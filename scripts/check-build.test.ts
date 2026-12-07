@@ -542,9 +542,11 @@ void test('what a visit downloads stays small enough for a phone on a slow netwo
   // search), the game, the texts of « En clair » and how the explained words are found (the
   // first question). Measured 12/11/2026: index 64 KB + titles and locators 33 KB, gzip. Each
   // is fetched once, then cached for a year under a name that says what it holds (the test
-  // below). The ceiling has not moved
-  // since; on 19/11/2026 the texts of the explained words left it for files of their own,
+  // below). On 19/11/2026 the texts of the explained words left it for files of their own,
   // fetched the first time one is opened, each with a ceiling of its own (PLAN-MOTS, D20.12).
+  // On 7/12/2026 the ceiling went from 130 to 134 KiB, the editor's answer (D22.7): what the
+  // sheet knows of our answers left the home page for the texts of « En clair », and thirteen
+  // answers more were to come.
   const firstUse = data.filter((f) =>
     /^(?:(?:index|meta|jeu|clair)-[0-9a-f]{16}|mots-[0-9a-f]{16})\.json$/.test(nameOf(f)),
   );
@@ -557,7 +559,7 @@ void test('what a visit downloads stays small enough for a phone on a slow netwo
     [],
     'a file of data that no budget knows',
   );
-  const budget = 130 * 1024;
+  const budget = 134 * 1024;
   const total = sum(firstUse);
   assert.ok(
     total <= budget,
@@ -847,7 +849,9 @@ void test('the explained words are a module of their own, asked for by the sheet
 
 void test('the sheet is told, for each of our published answers, the measures it rests on', (t) => {
   // A recognised objection shows these measures, not what its words find (src/lib/chat-local.ts,
-  // `measuresFor`). Read in every build whose home page carries the sheet — what ships first.
+  // `measuresFor`). Read in every build whose home page carries the sheet — in the texts of
+  // « En clair », whose address the page gives: since 7/12/2026 the page itself carries none of
+  // our answers, only that address (D22.7).
   const roots = ROOTS.filter(asks);
   if (roots.length === 0) {
     t.skip('no build here answers questions — run `npm run build` first');
@@ -862,23 +866,37 @@ void test('the sheet is told, for each of our published answers, the measures it
     ),
   );
   // Every answer the editor accepted, and none other (src/lib/notions.ts, `knownOf`): compared
-  // by name — a count let a pending answer stand for an accepted one (review 17, Q30).
+  // by name — a count let a pending answer stand for an accepted one (review 17, Q30) — and in
+  // the order of the file, since the first wording a question holds wins (ask-reviewed.ts).
   const accepted = (
     JSON.parse(read('data/2026/riposte.json')) as {
       entries: { slug: string; review: { status: string } }[];
     }
   ).entries
     .filter((entry) => entry.review.status !== 'pending')
-    .map((entry) => entry.slug)
-    .sort();
+    .map((entry) => entry.slug);
   for (const root of roots) {
     const island = /<script type="application\/json" id="chat-config">([^<]*)<\/script>/.exec(
       read(join(root, 'index.html')),
     )?.[1];
     assert.ok(island !== undefined, `${root}: the configuration of the sheet is not in the page`);
-    const config = JSON.parse(island) as { objections: { slug: string; supports: string[] }[] };
-    assert.deepEqual(config.objections.map((objection) => objection.slug).sort(), accepted, root);
-    for (const { slug, supports } of config.objections) {
+    const config = JSON.parse(island) as { plain?: unknown; objections?: unknown };
+    assert.equal(config.objections, undefined, `${root}: the page carries our answers (D22.7)`);
+    const at = config.plain;
+    assert.ok(
+      typeof at === 'string' && /^\/data\/clair-[0-9a-f]{16}\.json$/.test(at),
+      `${root}: the page names no texts of « En clair »`,
+    );
+    const texts = JSON.parse(read(join(root, at))) as {
+      objections: { slug: string; objection: string; supports: string[]; answer: string }[];
+    };
+    assert.deepEqual(
+      texts.objections.map((objection) => objection.slug),
+      accepted,
+      root,
+    );
+    for (const { slug, objection, supports, answer } of texts.objections) {
+      assert.ok(objection !== '' && answer !== '', `${root}, ${slug}: a wording or an answer`);
       assert.ok(supports.length >= 2, `${root}, ${slug}: ${String(supports.length)} measure(s)`);
       for (const id of supports) assert.ok(measures.has(id), `${slug}: ${id} is not a measure`);
     }

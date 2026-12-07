@@ -3,8 +3,9 @@
  * press of the button, never with the page.
  *
  * What happens when a question is asked, in order:
- *   1. it is cleaned, shown in the thread, and what a person already wrote about it — a card,
- *      an objection — is recognised on the phone and shown at once;
+ *   1. it is cleaned, shown in the thread, and what we already wrote about it — a card, an
+ *      objection — is recognised on the phone: a card at once, from the page; an objection with
+ *      the search, from the texts of « En clair » (D22.7) — both shown once it has searched;
  *   2. electoral silence is decided here before anything is sent, and closed when in doubt;
  *   3. the page searches, as it does while one types, and shows the three measures it ranks
  *      best: their links first;
@@ -49,7 +50,8 @@ import {
   type PageState,
   type Turn,
 } from '../lib/chat-view.ts';
-import { recognise } from '../lib/notions.ts';
+import { reviewedFor } from '../lib/ask-reviewed.ts';
+import { notionsIn } from '../lib/notions.ts';
 import type { Explained, TermWording } from '../lib/terms.ts';
 import { formatReopenTimeFr } from '../lib/silence.ts';
 import { enhanceOfficialLinks } from './deep-links.ts';
@@ -68,10 +70,11 @@ import type * as Explainer from './words.ts';
 
 interface Config {
   corpus: string;
-  /** Where the texts of « En clair » are: our cards, our answers — a static file. */
+  /**
+   * Where the texts of « En clair » are — a static file: our cards, and our answers with what
+   * each is recognised by and the measures it rests on (D22.7, src/lib/chat-data.ts).
+   */
   plain: string;
-  /** Our fifteen answers: what each is recognised by, and the measures it rests on. */
-  objections: { slug: string; objection: string; supports: string[] }[];
   cards: { id: string; term: string }[];
   /** Where the explained words are: how they are found, what they mean, their examples. */
   words: { finder: string; meanings: string; examples: string };
@@ -358,8 +361,8 @@ if (form && field && sheet && thread && scroller && composer && input && clear &
       const part = block(s.plainTitle, s.reviewed, 'c-plain');
       const { objection, cards } = view.plain;
       if (objection !== null) {
-        const entry = config.objections.find((o) => o.slug === objection);
-        const answer = plain?.objections[objection]?.answer;
+        const entry = plain?.objections.find((o) => o.slug === objection);
+        const answer = entry?.answer;
         if (answer !== undefined) part.append(written(answer));
         const link = el('a', answer === undefined ? (entry?.objection ?? '') : s.reviewedLink);
         link.href = `/r/${objection}/`;
@@ -744,8 +747,10 @@ if (form && field && sheet && thread && scroller && composer && input && clear &
     const turn = turns[index];
     if (asked !== epoch || turn === undefined) return;
     // A recognised objection shows the measures its written answer rests on; any other
-    // question, what the search ranks best — as links only when it names someone.
-    const reviewed = config.objections.find((entry) => entry.slug === turn.recognised.objection);
+    // question, what the search ranks best — as links only when it names someone. Our answers
+    // came with the texts of « En clair » (D22.7): without them none is recognised.
+    const slug = plain === null ? null : reviewedFor(question, plain.objections);
+    const reviewed = plain?.objections.find((entry) => entry.slug === slug);
     const supports = reviewed?.supports ?? [];
     // What the sheet knows of words came with its texts: the ordinary words a question is
     // made of, the sensitive subjects. Without them nothing says which is which: links.
@@ -769,7 +774,7 @@ if (form && field && sheet && thread && scroller && composer && input && clear &
       // says so — the card goes too, as in the catch of `ask` (review of 23/11/2026, S3).
       recognised:
         found?.reviewed === true
-          ? turn.recognised
+          ? { objection: slug, cards: turn.recognised.cards }
           : {
               objection: null,
               cards: found === null || found.charged === true ? [] : turn.recognised.cards,
@@ -795,7 +800,10 @@ if (form && field && sheet && thread && scroller && composer && input && clear &
     if (asked !== epoch) return;
     const index = turns.length;
     if (status !== null) status.textContent = '';
-    turns.push(newTurn(question, recognise(question, config), frozen()));
+    // The cards are recognised now, from the page; an objection, by the search (D22.7).
+    turns.push(
+      newTurn(question, { objection: null, cards: notionsIn(question, config.cards) }, frozen()),
+    );
     // The turn above is no longer the last one: its agreement, if it showed one, moves down.
     if (index > 0) update(index - 1);
     update(index);

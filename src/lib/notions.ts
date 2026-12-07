@@ -1,10 +1,11 @@
 /**
- * « En clair » — recognising, in a question, what we already wrote and re-read by hand: one of
- * the concept cards (data/2026/glossary.json), one of the fifteen objections
- * (data/2026/riposte.json). It is the first block of the sheet (PLAN-CHAT §1): shown at once,
- * without the network, without a model, without an agreement.
+ * « En clair » — recognising, in a question, what we already wrote: one of the concept cards
+ * (data/2026/glossary.json), one of our answers to objections (data/2026/riposte.json). It is
+ * the first block of the sheet (PLAN-CHAT §1): without a model, without an agreement.
  *
- * Pure, and shared. The page runs it before anything is sent; since D16.53 the Worker never
+ * Pure, and shared. The page recognises a card before anything is sent, from its own
+ * configuration, and an objection once the texts of « En clair » are there (D22.7,
+ * src/scripts/chat.ts); both show once it has searched. Since D16.53 the Worker never
  * receives a question — it is told which of our cards the visitor is reading, by their names,
  * so that an explanation rests on our words, not on what the model remembers of a notion.
  *

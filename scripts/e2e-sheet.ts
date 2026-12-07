@@ -744,6 +744,51 @@ async function runEngine(name: string, origin: string, manifest: Manifest): Prom
       await held.close();
     }
 
+    // --- 5 quater. texts of « En clair » the script cannot read. Our answers — what each is
+    // recognised by, its measures, its text — came with them on 7/12/2026 (D22.7): without
+    // them no objection is recognised, and nothing says which word is sensitive. The objection
+    // typed whole is then a question like another: links, no « En clair », nothing sent.
+    {
+      const from = 'unreadable texts';
+      const unread = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      const kept = await guard(unread, from, {
+        rewrite: (where) => (/^\/data\/clair-[0-9a-f]{16}\.json$/.test(where) ? '{' : null),
+      });
+      await kept.goto(`${origin}/`);
+      await until(kept, "!document.querySelector('#ask').disabled");
+      const objection = 'Ils veulent sortir de l’UE et de l’euro';
+      typing(objection);
+      await kept.fill('#q', objection);
+      await kept.click('#ask');
+      let settledThere = true;
+      try {
+        await until(kept, "document.querySelector('#chat-sheet').open");
+        await until(
+          kept,
+          `document.querySelector(${JSON.stringify(LAST)})?.getAttribute('aria-busy') === 'false'`,
+        );
+      } catch {
+        settledThere = false;
+      }
+      const said = await kept.evaluate<string>(
+        `document.querySelector(${JSON.stringify(LAST)})?.textContent ?? ''`,
+      );
+      check(
+        'texts of « En clair » unreadable: the objection is not recognised — links, nothing sent',
+        settledThere &&
+          (await kept.locator(`${LAST} .c-plain`).count()) === 0 &&
+          (await kept.locator(`${LAST} .c-gists .c-row`).count()) >= 1 &&
+          (await kept.locator(`${LAST} .c-gists [data-generated-by]`).count()) === 0 &&
+          traffic.some((sent) => sent.from === from && /\/data\/clair-/.test(sent.url)) &&
+          traffic.every((sent) => sent.from !== from || !sent.url.includes('/api/')) &&
+          !FAILURE.test(await oursOf(kept, LAST)),
+        said.slice(0, 200),
+      );
+      violations.push(...(await refusalsOf(kept, from)));
+      check(`${from}: the page opened no other`, unread.pages().length === 1);
+      await unread.close();
+    }
+
     // --- 6. a sentence of the base is text
     sim.gists = 'markup';
     const marked = await ask('et les retraites ?');
@@ -1173,12 +1218,21 @@ async function runEngine(name: string, origin: string, manifest: Manifest): Prom
         )),
     );
     // A recognised objection: the measures our written answer rests on, not what its words find.
+    // They are read where the sheet reads them — in the texts of « En clair », whose address the
+    // page gives (D22.7) —, from the disk: nothing more is asked of the server than the page asks.
+    const restsOf = async (slug: string): Promise<string[]> => {
+      const at = await page.evaluate<string>(
+        "JSON.parse(document.querySelector('#chat-config').textContent).plain",
+      );
+      const texts = JSON.parse(readFileSync(join(ROOT, at), 'utf8')) as {
+        objections: { slug: string; supports: string[] }[];
+      };
+      return texts.objections.find((objection) => objection.slug === slug)?.supports ?? [];
+    };
     const sentSoFar = posted.gists.length;
     await ask('Ils veulent sortir de l’UE et de l’euro');
     const objected = parsed(posted.gists[sentSoFar]);
-    const rests = await page.evaluate<string[]>(
-      "JSON.parse(document.querySelector('#chat-config').textContent).objections.find((o) => o.slug === 'europe').supports",
-    );
+    const rests = await restsOf('europe');
     check(
       'a recognised objection shows « En clair », then the measures its answer rests on',
       (await count(`${LAST} .c-plain`)) === 1 &&
@@ -1190,9 +1244,7 @@ async function runEngine(name: string, origin: string, manifest: Manifest): Prom
     const beforeExile = posted.gists.length;
     await ask('Avec la taxe Zucman, les riches vont tous partir');
     const exiled = parsed(posted.gists[beforeExile]);
-    const exileRests = await page.evaluate<string[]>(
-      "JSON.parse(document.querySelector('#chat-config').textContent).objections.find((o) => o.slug === 'exil-fiscal').supports",
-    );
+    const exileRests = await restsOf('exil-fiscal');
     check(
       'the objection on tax exile: « En clair », its measures, and the link to its page (D21.4)',
       (await count(`${LAST} .c-plain`)) === 1 &&
