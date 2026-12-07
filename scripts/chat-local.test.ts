@@ -48,10 +48,11 @@ import {
   sentenceWords,
   wordsShown,
 } from '../src/lib/chat-words.js';
-import { MAX_NOTIONS } from '../src/lib/notions.js';
+import { reviewedFor } from '../src/lib/ask-reviewed.js';
+import { MAX_NOTIONS, knownOf } from '../src/lib/notions.js';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { loadPage } from './ask-page.js';
+import { loadPage, loadSheet } from './ask-page.js';
 import { loadAskSet } from './ask-set.js';
 
 const CORPUS = '27ee6e713fe25e7e';
@@ -2047,5 +2048,59 @@ void test('what the review of 24/11/2026 found in the rules, both ways: a vote u
     'ce chat est maltraité, que prévoit le programme ?',
   ]) {
     assert.equal(asksAboutSite(question), false, question);
+  }
+});
+
+void test('each of our published answers, typed as written, is recognised and shown as ours, on the real lists (S3)', () => {
+  // What the sheet is given since D22.7 (src/lib/chat-data.ts, `chatPlain`): the published answers
+  // in the order of the file — the first wording a question holds wins —, typeset, with the
+  // measures each rests on, a paragraph of the book left out. Read here from the same files.
+  const written = (
+    JSON.parse(readFileSync('data/2026/riposte.json', 'utf8')) as {
+      entries: {
+        slug: string;
+        objection: string;
+        answer: string;
+        supports: { id: string }[];
+        review: { status: string };
+      }[];
+    }
+  ).entries;
+  const typeset = (text: string): string => text.replace(/'/g, '’');
+  const published = knownOf([], written).objections.map((entry) => ({
+    slug: entry.slug,
+    objection: typeset(entry.objection),
+    supports: (written.find((e) => e.slug === entry.slug)?.supports ?? [])
+      .map((support) => support.id)
+      .filter((id) => /-[km]\d{2}(?:\.s\d{1,2})?$/.test(id)),
+  }));
+  assert.ok(published.length >= 16, `${String(published.length)} published answers`);
+  // The sheet as the page has it: its search, its lists of words, the book (scripts/ask-page.ts).
+  const { find, lexicon, knows } = loadSheet();
+  for (const { slug, objection, supports } of published) {
+    // As written, and as a person types it: without the quotation marks.
+    for (const typed of [objection, objection.replace(/[«»]/g, '')]) {
+      const question = cleanQuestion(typed);
+      assert.ok(question !== null, `${slug}: « ${typed} » is no question`);
+      const said = `${slug}: « ${question} »`;
+      // Refused on the phone, before anything is searched: not one of ours.
+      assert.ok(!asksForVote(question), `${said} is taken for a request of a vote`);
+      assert.ok(!asksOffTopic(question), `${said} is refused as off the subject`);
+      assert.ok(!asksAboutSite(question), `${said} is taken for a question about the site`);
+      // Recognised, among all of them, as itself — and shown as our answer, on its measures.
+      assert.equal(reviewedFor(question, published), slug, `${said} is not recognised as itself`);
+      const found = measuresFor(
+        question,
+        supports,
+        find(question),
+        knows,
+        lexicon,
+        objection,
+        find,
+      );
+      assert.equal(found.reviewed, true, `${said} is not shown as our answer`);
+      assert.equal(found.sentences, true, `${said}: links only`);
+      assert.deepEqual(found.rows, supports.filter(knows).slice(0, SHOWN_MEASURES), said);
+    }
   }
 });

@@ -1,12 +1,13 @@
 /**
- * « Notre réponse, relue » — recognising one of the fifteen objections in a question (D16.1,
- * PLAN-JEU §2.2, route 2). No model runs for those: a person wrote the answer and re-read it.
+ * « Notre réponse » — recognising one of our objections in a question (D16.1, PLAN-JEU §2.2,
+ * route 2). No model runs for those: the answer is written ahead — prepared with an AI, published
+ * on the editor's word (D16.79).
  *
  * The rule is deliberately narrow: the question must carry the objection ITSELF — nearly all of
  * its words — not merely its theme. « La retraite à 60 ans, c'est infinançable » is recognised;
  * « Retraite à 60 ans : combien d'annuités ? » is a question about the same measure and must
  * get its own answer, not ours about financing. Missing a paraphrase costs nothing — the model
- * answers, and the chips of the home page still lead to the fifteen answers. A wrong match would
+ * answers, and the chips of the home page still lead to every answer. A wrong match would
  * put a text that answers something else at the top of the page.
  *
  * Pure: the page runs it before sending anything — a recognised objection never leaves the

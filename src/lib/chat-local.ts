@@ -1089,7 +1089,7 @@ export interface Found {
 /**
  * The measures a turn shows, and how.
  *
- * A question recognised as one of our fifteen objections gets the measures our written answer
+ * A question recognised as one of our objections gets the measures our written answer
  * rests on (data/2026/riposte.json, `supports`) — the answer and its measures then say one
  * thing; with our sentences when it is the objection and nothing more (`ridesAlong`). The words of an objection find anything: « Ils veulent sortir de l'UE et de l'euro »
  * found, first, a measure on an agreement with Israel (second review of 15/11/2026).

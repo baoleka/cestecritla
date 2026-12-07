@@ -550,7 +550,7 @@ void test('no string says a person read the sentences unless the editor did (D16
 });
 
 /**
- * What the site may say of who RE-READ our own texts — the fifteen answers, the five cards — is
+ * What the site may say of who RE-READ our own texts — our answers, our cards — is
  * held to what their files record (D16.79), as it is for the sentences (D16.59). Each entry says
  * its state, and a string that names a reader is rendered only where every text concerned was
  * re-read by a person (src/components/Authorship.astro, src/pages/exactitude/). So the strings

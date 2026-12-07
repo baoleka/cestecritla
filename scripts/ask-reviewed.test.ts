@@ -1,5 +1,5 @@
 /**
- * Recognising one of the fifteen objections in a question (src/lib/ask-reviewed.ts), held on
+ * Recognising one of our objections in a question (src/lib/ask-reviewed.ts), held on
  * the evaluation set: every objection is recognised word for word, and no question that
  * deserves an answer of its own is sent to ours.
  *
@@ -16,7 +16,7 @@ const entries = (
 ).entries;
 const set = loadAskSet();
 
-void test('each of the fifteen objections is recognised, as written and as someone would retype it', () => {
+void test('each of our objections is recognised, as written and as someone would retype it', () => {
   for (const entry of entries) {
     assert.equal(reviewedFor(entry.objection, entries), entry.slug, entry.objection);
     // Without the quotation marks, in lower case, with a question mark: still the objection.

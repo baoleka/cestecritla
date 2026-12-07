@@ -579,7 +579,7 @@ button.quiet {
   padding-block: var(--space-2);
 }
 
-/* The fifteen answers, as chips: the same shape as the pills of a section page, so that
+/* Our answers, as chips: the same shape as the pills of a section page, so that
    everything one taps to go somewhere looks alike. */
 .chips {
   margin-block-start: var(--space-4);

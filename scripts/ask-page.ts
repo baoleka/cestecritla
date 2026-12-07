@@ -15,8 +15,15 @@
 import { readFileSync } from 'node:fs';
 import MiniSearch from 'minisearch';
 import { MAX_SELECTED } from '../src/lib/ask-contract.js';
-import { askedOf, type Asked } from '../src/lib/ask-local.js';
-import { lexiconOf, measuresFor, rowsOf, type Found } from '../src/lib/chat-local.js';
+import { askedOf, type Asked, type LocalHit } from '../src/lib/ask-local.js';
+import {
+  lexiconOf,
+  measuresFor,
+  rowsOf,
+  type Found,
+  type Lexicon,
+  type Ranked,
+} from '../src/lib/chat-local.js';
 import {
   INDEX_OPTIONS,
   asWritten,
@@ -54,7 +61,19 @@ export interface PageAsk {
 
 const json = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 
-export function loadPage(): (question: string) => PageAsk {
+/** What the sheet reads a question with, as the page has it: its search, its words, the book. */
+export interface Sheet {
+  /** What the search finds for a question, as the sheet reads it — and the bench. */
+  find: (asked: string) => (Ranked & LocalHit)[];
+  /** What the sheet knows of words, as its own file gives it. */
+  lexicon: Lexicon;
+  /** True for a measure of the book the page can name. */
+  knows: (id: string) => boolean;
+  /** The order of the book: propositions only. */
+  order: string[];
+}
+
+export function loadSheet(): Sheet {
   const file = json('data/2026/search-index.json') as { index: unknown };
   const index = MiniSearch.loadJS<SearchDoc>(
     file.index as Parameters<typeof MiniSearch.loadJS>[0],
@@ -74,7 +93,7 @@ export function loadPage(): (question: string) => PageAsk {
     section.items.filter((item) => item.kind !== 'paragraph').map((item) => item.id),
   );
   // What the search finds for a question, as the sheet reads it.
-  const find = (asked: string) => {
+  const find = (asked: string): (Ranked & LocalHit)[] => {
     // Letters typed apart are one word, for the search as for the rules (`spelled`).
     // A phrase the book writes in other words is searched in its words (D21.8).
     const book = inBookWords(joinWords(spelled(asked)), bookWords);
@@ -95,12 +114,17 @@ export function loadPage(): (question: string) => PageAsk {
       on: r.terms.filter((found) => [...typed].some((term) => asWritten(term, [found]))),
     }));
   };
+  const known = new Set(order);
+  return { find, lexicon, knows: (id) => known.has(id), order };
+}
+
+export function loadPage(): (question: string) => PageAsk {
+  const { find, lexicon, knows, order } = loadSheet();
   return (asked) => {
     const hits = find(asked);
-    const known = new Set(order);
     return {
-      rows: rowsOf(hits, (id) => known.has(id)),
-      shown: measuresFor(asked, [], hits, (id) => known.has(id), lexicon, null, find),
+      rows: rowsOf(hits, knows),
+      shown: measuresFor(asked, [], hits, knows, lexicon, null, find),
       asked: askedOf(hits, order),
       own: groupBySection(hits)
         .slice(0, MAX_SELECTED)

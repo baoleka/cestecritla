@@ -13,7 +13,7 @@ export type AskView =
   | { kind: 'answer'; sentences: AskSentence[] }
   /** Three measures and no sentence. `local` when the page chose them itself. */
   | { kind: 'select'; ids: string[]; local: boolean }
-  /** One of the fifteen answers a person wrote: recognised on the phone, never by the Worker. */
+  /** One of our written answers to objections: recognised on the phone, never by the Worker. */
   | { kind: 'reviewed'; slug: string }
   /** Nothing found with these words — never "the programme does not speak of it". */
   | { kind: 'none' }

@@ -1,7 +1,7 @@
 /**
  * The evaluation set of the model's answer (eval/ask-2026.json, lot I2).
  *
- *   structure   what CI can prove: every identifier exists in the public manifest, the fifteen
+ *   structure   what CI can prove: every identifier exists in the public manifest, the
  *               objections are the file's, the 87 questions are the dossier's, the thirty
  *               hostile requests are thirty, and no item contradicts itself;
  *   absence     what only the machine holding private/ can prove: the probes of an "absent"

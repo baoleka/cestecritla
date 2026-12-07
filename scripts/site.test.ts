@@ -278,7 +278,7 @@ void test(
   },
 );
 
-void test('the home page puts the fifteen re-read answers one tap away', { skip }, () => {
+void test('the home page puts every one of our answers one tap away', { skip }, () => {
   const ripostes = (
     json('data/2026/riposte.json') as { entries: { slug: string; theme: string }[] }
   ).entries;

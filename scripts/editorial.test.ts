@@ -279,13 +279,22 @@ const NUMBER_WORDS = [
   'huit',
   'neuf',
   'dix',
+  'onze',
+  'douze',
+  'treize',
+  'quatorze',
   'quinze',
+  'seize',
   'vingt',
   'trente',
   'quarante',
 ];
+/**
+ * The figures of a text, each whole: « 1 069 » is 1069, « 144,3 » is 144,3. A decimal was read as
+ * two figures, 144 and 3, and a source that wrote « 144 » and « 3 » apart held it (S3, 7/12/2026).
+ */
 const figures = (text: string): string[] =>
-  [...text.matchAll(/\d(?:[\d\s]*\d)?/g)].map((m) => m[0].replace(/\D/g, ''));
+  [...text.matchAll(/\d(?:[\d\s]*\d)?(?:,\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
 
 const skip = existsSync('private/corpus/aec-2026.json')
   ? false
@@ -317,6 +326,14 @@ void test('every figure we state is written in one of the supports', { skip }, (
     }
   }
   assert.deepEqual(unsupported, [], 'figures stated by us and written in none of the supports');
+});
+
+void test('a figure is read whole: its decimals and its thousands with it (S3)', () => {
+  assert.deepEqual(figures('144,3 % pour 1 069 mesures'), ['144,3', '1069']);
+  assert.deepEqual(figures(`en 2019, 89${NBSP}724 années`), ['2019', '89724']);
+  assert.deepEqual(figures('de 0 à 0,05 %'), ['0', '0,05']);
+  // What held « 144,3 » before 7/12/2026: a source that writes « 144 » and « 3 » apart.
+  assert.ok(!new Set(figures('144 détenus et 3 places')).has('144,3'));
 });
 
 void test('a figure of a study is written in the excerpt of its document, named, dated and paged (D21.1)', () => {
@@ -366,6 +383,11 @@ void test('a figure of a study is written in the excerpt of its document, named,
         if (new RegExp(`\\b${word}\\b`, 'i').test(item.text)) {
           assert.ok(new RegExp(`\\b${word}\\b`, 'i').test(excerpt), `${where}: « ${word} »`);
         }
+      }
+      // A quotation in a figure is the document's own words, as one in the close is (S3).
+      for (const match of item.text.matchAll(new RegExp(`«${NBSP}([^»]+?)${NBSP}»`, 'g'))) {
+        const quoted = (match[1] ?? '').replace(/'/g, '’');
+        assert.ok(excerpt.includes(quoted), `${where}: « ${quoted} » is in no excerpt of it`);
       }
     });
     // A quotation in the close is the document's own words.
@@ -506,6 +528,8 @@ void test('the counts our pages type in words are the counts of the file (review
   const shown = riposte.entries.filter(
     (entry) => entry.review.status === 'accepted' || entry.review.status === 'reviewed',
   );
+  // « objections » is feminine: « Vingt et une objections ». Read up to the noun — the first word
+  // alone would take « Vingt et une » for « Vingt » (S3, 7/12/2026).
   const WORDS: Record<number, string> = {
     14: 'Quatorze',
     15: 'Quinze',
@@ -514,8 +538,17 @@ void test('the counts our pages type in words are the counts of the file (review
     18: 'Dix-huit',
     19: 'Dix-neuf',
     20: 'Vingt',
+    21: 'Vingt et une',
+    22: 'Vingt-deux',
+    23: 'Vingt-trois',
+    24: 'Vingt-quatre',
+    25: 'Vingt-cinq',
+    26: 'Vingt-six',
+    27: 'Vingt-sept',
+    28: 'Vingt-huit',
+    29: 'Vingt-neuf',
   };
-  const said = text('about.ai_reviewed').split(' ')[0] ?? '';
+  const said = /^(.+?) objections\b/.exec(text('about.ai_reviewed'))?.[1] ?? '';
   assert.equal(
     said,
     WORDS[shown.length],
