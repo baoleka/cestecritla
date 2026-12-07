@@ -26,7 +26,7 @@ import {
   type Say,
 } from '../src/lib/proofs.js';
 import { flatItems } from './aec26-core.js';
-import { LEVELS, excerptHash, type Attestation } from './riposte-sources.js';
+import { LEVELS, excerptHash, judgedSha256, type Attestation } from './riposte-sources.js';
 import type { ExposurePolicy, Manifest, PrivateCorpus, QuotesFile } from './aec26-types.js';
 
 interface Support {
@@ -95,7 +95,7 @@ interface SourcesFile {
       attested?: Attestation;
     }[]
   >;
-  verified: Record<string, { by: string; on: string; verdict: string }>;
+  verified: Record<string, { by: string; on: string; verdict: string; judged_sha256?: string }>;
 }
 const studyTexts = (studies: Studies): string[] => [
   studies.lead,
@@ -415,8 +415,25 @@ void test('a figure of a study is written in the excerpt of its document, named,
       const check = sources.verified[entry.id];
       assert.ok(check, `${entry.id}: published with figures nobody else checked`);
       assert.notEqual(check.by, 'session', `${entry.id}: checked by the one who wrote it`);
+      assert.match(check.by, /^claude-[a-z]+-\d+-\d+$/, `${entry.id}: checked by a model, named`);
+      // Every answer with a block was written by Opus 5.5 — the sixteenth (6a09927, 13e1df6) and
+      // those of PLAN-OBJECTIONS, at the editor's request —: its verifier is another model (§4).
+      assert.notEqual(
+        check.by,
+        'claude-opus-5-5',
+        `${entry.id}: checked by the model that wrote it`,
+      );
       assert.match(check.on, /^\d{4}-\d{2}-\d{2}$/);
+      assert.ok(check.on <= today, `${entry.id}: checked on a day to come`);
       assert.equal(check.verdict, 'ok', `${entry.id}: ${check.verdict}`);
+      // A verdict is worth the text it judged: retouched since — a word, a measure, an excerpt —,
+      // it is judged no more (S3b). The fingerprint of the text as it is now:
+      // npx tsx scripts/riposte-sources.ts --judged --only <rip-NN>.
+      assert.equal(
+        check.judged_sha256,
+        judgedSha256(entry, records),
+        `${entry.id}: retouched since it was checked on ${check.on} — to be checked again by another model`,
+      );
     }
   }
 });

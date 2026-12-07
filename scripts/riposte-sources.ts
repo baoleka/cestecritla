@@ -21,6 +21,9 @@
  *   --file     a copy made by hand, for the document at that address;
  *   --browser  a document the site refuses to a script is asked for by a browser of the machine
  *              (Playwright, already in the project) — some sites did, on 7/12/2026;
+ *   --judged   with --only, and nothing else: the fingerprint of the answer's judged text as it
+ *              is now — what `verified` records, once a verifier of another model said « ok » on
+ *              that very text (S3b). Nothing is fetched.
  *   --write    each excerpt gets its attestation in eval/riposte-sources.json: the fingerprint
  *              of the document, the page, the level, the day the document was fetched, and the
  *              fingerprint of the excerpt as it is written — never the excerpt itself, never
@@ -52,6 +55,7 @@ import { join } from 'node:path';
 import { parse } from 'node-html-parser';
 
 export const SOURCES_PATH = 'eval/riposte-sources.json';
+export const RIPOSTE_PATH = 'data/2026/riposte.json';
 export const COPIES_DIR = 'scratch/riposte-sources';
 
 /** A generic client name: nothing in it says who asks, or for which site. */
@@ -99,6 +103,58 @@ export interface SourcesFile {
 
 export const sha256 = (bytes: string | Uint8Array): string =>
   createHash('sha256').update(bytes).digest('hex');
+
+/** A value whose objects list their keys in one order: the same content, the same JSON. */
+export function canonical(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(canonical);
+  if (value !== null && typeof value === 'object') {
+    const object = value as Record<string, unknown>;
+    return Object.fromEntries(
+      Object.keys(object)
+        .sort()
+        .map((key) => [key, canonical(object[key])]),
+    );
+  }
+  return value;
+}
+
+/** What a verifier of another model judges of an answer (§4, pass 3; data/2026/riposte.json). */
+export interface Judged {
+  objection: string;
+  answer: string;
+  avoid: string;
+  /** The measures it rests on, each pinned by its fingerprint: the book they were read in. */
+  supports: readonly unknown[];
+  studies?: unknown;
+}
+
+/**
+ * The fingerprint of the text a verifier judged: our words — the objection, the answer, what not
+ * to say, the block of proofs —, the measures they rest on, and the excerpts of the documents,
+ * each with its address and its page. Its address, its chip and its review are not judged; the
+ * attestations and the days of reading are not text. A verdict is worth this fingerprint only:
+ * any retouch annuls it, and scripts/editorial.test.ts refuses it (S3b).
+ */
+export function judgedSha256(entry: Judged, records: readonly SourceRecord[]): string {
+  const excerpts = records
+    .map((record) => ({
+      for: record.for,
+      url: record.url,
+      where: record.where,
+      excerpt: record.excerpt,
+    }))
+    .map((record) => JSON.stringify(canonical(record)))
+    .sort();
+  const judged = {
+    objection: entry.objection,
+    answer: entry.answer,
+    avoid: entry.avoid,
+    supports: entry.supports,
+    studies: entry.studies ?? null,
+    excerpts,
+  };
+  return sha256(JSON.stringify(canonical(judged)).normalize('NFC'));
+}
 
 /** The fingerprint of an excerpt as it is written. */
 export const excerptHash = (excerpt: string): string => sha256(excerpt.normalize('NFC'));
@@ -397,6 +453,7 @@ export interface Options {
   offline: boolean;
   browser: boolean;
   write: boolean;
+  judged: boolean;
   files: Map<string, string>;
 }
 
@@ -407,6 +464,7 @@ export function optionsOf(argv: readonly string[]): Options | string {
     offline: false,
     browser: false,
     write: false,
+    judged: false,
     files: new Map(),
   };
   for (let i = 0; i < argv.length; i += 1) {
@@ -414,6 +472,7 @@ export function optionsOf(argv: readonly string[]): Options | string {
     if (arg === '--offline') options.offline = true;
     else if (arg === '--browser') options.browser = true;
     else if (arg === '--write') options.write = true;
+    else if (arg === '--judged') options.judged = true;
     else if (arg === '--only') {
       const id = argv[(i += 1)];
       if (id === undefined || !/^rip-\d{2}$/.test(id))
@@ -432,6 +491,16 @@ export function optionsOf(argv: readonly string[]): Options | string {
   }
   if (options.offline && options.browser)
     return '--offline asks nothing of the network: no --browser';
+  if (
+    options.judged &&
+    (options.only === null ||
+      options.offline ||
+      options.browser ||
+      options.write ||
+      options.files.size > 0)
+  ) {
+    return '--judged takes --only rip-NN, and nothing else';
+  }
   return options;
 }
 
@@ -442,6 +511,19 @@ async function main(): Promise<number> {
     return 2;
   }
   const file = JSON.parse(readFileSync(SOURCES_PATH, 'utf8')) as SourcesFile;
+  if (options.judged) {
+    const id = options.only ?? '';
+    const answers = JSON.parse(readFileSync(RIPOSTE_PATH, 'utf8')) as {
+      entries: (Judged & { id: string })[];
+    };
+    const entry = answers.entries.find((candidate) => candidate.id === id);
+    if (entry === undefined) {
+      console.error(`riposte-sources: no answer ${id} in ${RIPOSTE_PATH}`);
+      return 2;
+    }
+    console.log(`${id}: ${judgedSha256(entry, file.entries[id] ?? [])}`);
+    return 0;
+  }
   const ids = Object.keys(file.entries).filter(
     (id) => options.only === null || id === options.only,
   );

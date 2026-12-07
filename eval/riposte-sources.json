@@ -1,6 +1,6 @@
 {
   "meta": {
-    "note_fr": "Les extraits des documents publics d'où viennent les faits de nos blocs de preuves — « Ce que disent les études », « … les juges » (D21.1, D22.8 ; data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier fait ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre — entier, décimales comprises — et chaque nombre en lettres d'un de nos faits soit écrit dans un extrait de ce fait, et que toute citation d'un fait ou de la clôture soit mot pour mot dans un extrait. « attested » est écrit par scripts/riposte-sources.ts, qui a retrouvé l'extrait dans le document téléchargé : le jour du téléchargement, l'empreinte du document, la page, le niveau (exact, césures recollées, squelette) et l'empreinte de l'extrait tel qu'il est écrit — un extrait retouché n'est plus attesté, et la porte le refuse. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même. Ce ne sont pas des textes du programme.",
+    "note_fr": "Les extraits des documents publics d'où viennent les faits de nos blocs de preuves — « Ce que disent les études », « … les juges » (D21.1, D22.8 ; data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier fait ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre — entier, décimales comprises — et chaque nombre en lettres d'un de nos faits soit écrit dans un extrait de ce fait, et que toute citation d'un fait ou de la clôture soit mot pour mot dans un extrait. « attested » est écrit par scripts/riposte-sources.ts, qui a retrouvé l'extrait dans le document téléchargé : le jour du téléchargement, l'empreinte du document, la page, le niveau (exact, césures recollées, squelette) et l'empreinte de l'extrait tel qu'il est écrit — un extrait retouché n'est plus attesté, et la porte le refuse. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même, le jour, son verdict, et l'empreinte du texte qu'il a jugé (« judged_sha256 » : `npx tsx scripts/riposte-sources.ts --judged --only rip-NN`) — toute retouche de l'objection, de la réponse, de ses appuis, de son bloc ou de ses extraits l'annule, et la porte le refuse. Ce ne sont pas des textes du programme.",
     "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml)."
   },
   "entries": {
@@ -99,9 +99,10 @@
   },
   "verified": {
     "rip-16": {
-      "by": "claude-sonnet-5-5",
-      "on": "2026-11-23",
-      "verdict": "ok"
+      "by": "claude-fable-5-2",
+      "on": "2026-12-07",
+      "verdict": "ok",
+      "judged_sha256": "7a2d2542bdbcd8925443225d571d5666a63c39c528a4c3cc1f3f5166fb3a6b08"
     }
   }
 }

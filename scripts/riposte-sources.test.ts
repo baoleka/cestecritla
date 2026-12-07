@@ -9,16 +9,19 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   atoms,
+  canonical,
   excerptHash,
   figuresOf,
   findExcerpt,
   flat,
   htmlText,
   joined,
+  judgedSha256,
   optionsOf,
   pdfPages,
   skeleton,
   typeOf,
+  type SourceRecord,
 } from './riposte-sources.js';
 
 const NBSP = String.fromCodePoint(0xa0);
@@ -129,4 +132,76 @@ void test('the arguments are read strictly: anything unknown stops everything', 
   assert.equal(options.write, true);
   assert.equal(options.files.get('https://example.org/a.pdf'), '/tmp/a.pdf');
   assert.equal(options.files.get('https://example.org/doc?id=3'), '/tmp/b.html');
+});
+
+void test('a verdict is worth the text it judged: a retouch changes it, the bookkeeping does not (S3b)', () => {
+  const entry = {
+    objection: '« Ils vont tous partir »',
+    answer: 'Le programme crée un impôt plancher de 2 % du patrimoine.',
+    avoid: 'Ne pas avancer de recette.',
+    supports: [{ id: 'p2c2-s02-m03', sha256: 'a'.repeat(64), quote: true }],
+    studies: {
+      lead: 'L’étude ne montre aucun départ massif.',
+      items: [{ text: 'Chaque année, 0,2 % part.', source: { by: 'CAE', where: 'p. 3' } }],
+      close: 'Fin.',
+    },
+  };
+  const records: SourceRecord[] = [
+    {
+      for: 'items.0',
+      url: 'https://a.org/a.pdf',
+      where: 'p. 3',
+      excerpt: '0,2 %',
+      consulted_on: '2026-11-23',
+    },
+    {
+      for: 'close',
+      url: 'https://a.org/a.pdf',
+      where: 'p. 16',
+      excerpt: 'cible',
+      consulted_on: '2026-11-23',
+    },
+  ];
+  const judged = judgedSha256(entry, records);
+  assert.match(judged, /^[0-9a-f]{64}$/);
+  // The same text: keys in another order, records in another order, attested, read again later.
+  const reordered = canonical({
+    ...entry,
+    supports: [{ quote: true, sha256: 'a'.repeat(64), id: 'p2c2-s02-m03' }],
+  });
+  assert.equal(judgedSha256(reordered as typeof entry, [...records].reverse()), judged);
+  const kept = records.map((record) => ({
+    ...record,
+    consulted_on: '2026-12-07',
+    recheck_on: '2027-07-01',
+    attested: {
+      on: '2026-12-07',
+      type: 'pdf' as const,
+      document_sha256: 'b'.repeat(64),
+      page: '3',
+      level: 'exact' as const,
+      excerpt_sha256: 'c'.repeat(64),
+    },
+  }));
+  assert.equal(judgedSha256(entry, kept), judged);
+  // Another text: a word, a figure, a measure read in another book, an excerpt, its page.
+  const retouched = [
+    judgedSha256({ ...entry, answer: entry.answer.replace('plancher', 'minimal') }, records),
+    judgedSha256({ ...entry, studies: { ...entry.studies, close: 'Fin !' } }, records),
+    judgedSha256(
+      { ...entry, supports: [{ id: 'p2c2-s02-m03', sha256: 'd'.repeat(64), quote: true }] },
+      records,
+    ),
+    judgedSha256(entry, [
+      { ...records[0], excerpt: '0,3 %' } as SourceRecord,
+      records[1] as SourceRecord,
+    ]),
+    judgedSha256(entry, [
+      { ...records[0], where: 'p. 4' } as SourceRecord,
+      records[1] as SourceRecord,
+    ]),
+    judgedSha256(entry, records.slice(0, 1)),
+  ];
+  for (const other of retouched) assert.notEqual(other, judged);
+  assert.equal(new Set(retouched).size, retouched.length);
 });
