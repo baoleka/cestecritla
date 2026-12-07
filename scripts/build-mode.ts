@@ -631,13 +631,15 @@ export const EXPOSURE_POLICY_PATH = 'data/2026/exposure-policy.json';
 /** True once the editor has dated the citation policy (`validated_on`, D15.7). */
 /**
  * The ceilings of the citation policy as the editor validated them: on 12/11/2026 (D15.18), with
- * the display of the first words he decided on 14/11/2026 (D16.32) — the two changes the file
- * has had (`git log -- data/2026/exposure-policy.json`). A date alone was enough: the ceilings
+ * the display of the first words he decided on 14/11/2026 (D16.32), and fifty whole quotations
+ * instead of forty, decided on 7/12/2026 for thirteen answers more (D22.5) — the shares do not
+ * move (`git log -- data/2026/exposure-policy.json`). A date alone was enough: the ceilings
  * could move under it, and a day that is none, or to come, passed (review 11, M19). A change of
  * a ceiling is his to validate again — then this fingerprint, with the decision that says so.
+ * Before D22.5: b68cbb9d22ff…, forty quotations.
  */
 export const POLICY_AS_VALIDATED =
-  'b68cbb9d22ff0d04c158f6a2d218ada5056be6155934307914c2976115121c36';
+  '6c173476892e2b844428d5d79371b79ac9bf597ee5944e96f5f28763dded1ab1';
 
 /** The fingerprint of the policy's ceilings: every field but the day of its validation. */
 export function policyFingerprint(policy: Record<string, unknown>): string {

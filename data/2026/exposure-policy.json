@@ -9,8 +9,8 @@
   "incipit_max_item_share": 0.5,
   "max_share": 0.25,
   "max_fully_exposed": 0,
-  "max_quotes": 40,
+  "max_quotes": 50,
   "max_quote_share": 0.05,
   "license_statement_sha256": "992a4407626137dbd058725113349a8e6282c2db7e0f319a404857e72f4722c4",
-  "validated_on": "2026-11-12"
+  "validated_on": "2026-12-07"
 }

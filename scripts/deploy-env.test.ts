@@ -97,7 +97,7 @@ void test('the citation policy holds as the editor validated it: its ceilings, o
   const dir = scratch();
   try {
     const path = join(dir, 'exposure-policy.json');
-    const now = new Date('2026-11-25T12:00:00.000Z');
+    const now = new Date('2026-12-08T12:00:00.000Z');
     const at = (changes: Record<string, unknown>): boolean => {
       writeFileSync(path, JSON.stringify({ ...policy, ...changes }));
       return citationPolicyValidated(path, now);
@@ -107,7 +107,7 @@ void test('the citation policy holds as the editor validated it: its ceilings, o
     assert.equal(at({ max_share: 0.3 }), false);
     assert.equal(at({ locator_display: 'href' }), false);
     // A day that is none, or one to come.
-    for (const day of ['2026-02-30', '0000-00-00', '2026-12-01', '12/11/2026']) {
+    for (const day of ['2026-02-30', '0000-00-00', '2026-12-09', '07/12/2026']) {
       assert.equal(at({ validated_on: day }), false, day);
     }
     // Unreadable is not validated, and throws nothing.
