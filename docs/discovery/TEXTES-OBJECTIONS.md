@@ -2,7 +2,7 @@
 
 > **VALIDÉS LE 7 DÉCEMBRE 2026 (D22.14 à D22.17).** Aux questions posées avec ce document, chaque texte entier et quatre captures, l'éditeur a répondu « Je valide » pour chacune des trois réponses, « Je valide la retouche » pour « exil fiscal », « Je les valide » pour les quatre phrases nouvelles, « Dix-neuf », en lettres, « Certaines réponses », « Je valide » pour les mots, et « Toutes » pour les recommandations du §5. Les textes ci-dessous sont ceux qu'il a validés, mot pour mot : « accepted », jamais « reviewed ». Ils ont été écrits par la session (Opus 5.5) ; changer un mot redemande sa validation et une vérification de plus.
 >
-> **Nouveau depuis la build en ligne** (commit `1df9278`) : trois réponses aux objections (§1), la retouche d'« exil fiscal » que tu as demandée (D22.12, §2), six phrases d'interface (§3), vingt-quatre mots et un nom propre pour la liste des mots du site (§4). Rien de tout cela n'est servi.
+> **Nouveau depuis la build en ligne** (commit `1df9278`) : trois réponses aux objections (§1), la retouche d'« exil fiscal » que tu as demandée (D22.12, §2), six phrases d'interface (§3), vingt-quatre mots et un nom propre pour la liste des mots du site (§4). Rien de tout cela n'était servi avant ta validation : la production le sert depuis le 7 décembre 2026, 23 h 22 (D22.18).
 >
 > **Ce que ta validation change** : chaque réponse validée passe à « accepted », sous ton nom, avec une ligne de décision du jour qui la nomme. Jamais « reviewed » : le site continue de dire « Préparé avec une IA ». Changer un mot redemande ta validation et une vérification de plus, car un verdict ne vaut que pour l'empreinte du texte jugé.
 >

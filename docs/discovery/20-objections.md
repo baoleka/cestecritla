@@ -10,7 +10,7 @@
 
 ## Lot A — Promesses, travail, argent
 
-> **État au 7 décembre 2026, au soir** : les trois réponses sont écrites, vérifiées, et validées mot pour mot par l'éditeur (D22.14 à D22.17) : « accepted », jamais « reviewed ». Leur texte, et ce qui reste discutable, sont dans `TEXTES-OBJECTIONS.md` ; il a suivi chaque recommandation de la session sur les points discutables (D22.17). Le critère d'arrêt du §4 est tenu pour les trois : contrôles mécaniques verts ; verdict « ok » d'un autre modèle sur l'empreinte du texte final ; deux tours de suite sans trouvaille A ; chaque B sur la page, en fait ou en ligne « ne pas dire » ; les C consignées ici.
+> **État au 7 décembre 2026, au soir** : les trois réponses sont écrites, vérifiées, et validées mot pour mot par l'éditeur (D22.14 à D22.17) : « accepted », jamais « reviewed ». Elles sont en ligne depuis 23 h 22 (D22.18). Leur texte, et ce qui reste discutable, sont dans `TEXTES-OBJECTIONS.md` ; il a suivi chaque recommandation de la session sur les points discutables (D22.17). Le critère d'arrêt du §4 est tenu pour les trois : contrôles mécaniques verts ; verdict « ok » d'un autre modèle sur l'empreinte du texte final ; deux tours de suite sans trouvaille A ; chaque B sur la page, en fait ou en ligne « ne pas dire » ; les C consignées ici.
 
 ### rip-17 · `promesses` · « Promesses »
 
