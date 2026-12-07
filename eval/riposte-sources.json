@@ -21,6 +21,51 @@
         }
       },
       {
+        "for": "items.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 3",
+        "excerpt": "Figure 1. Taux moyen de départs par centile de distribution du revenu du capital en France, top 10 % (2017)",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "1ab4c6d7adc67013ddccc54b59941a2e43a22116bffc0bfbb27fefd0bcc2ba1e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 3",
+        "excerpt": "Lecture : 0,28 % du top 0,1 % des revenus du capital déclaré se sont expatriés fiscalement de France en 2017.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "85418ec319f23b00afba4780512acd42023580a745278882a24c6acf9fa8ddc5"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 14",
+        "excerpt": "Dans le second scénario, les recettes sont augmentées de 4 milliards d’euros par an, soit une hausse de 5,2 points de pourcentage du taux effectif.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "14",
+          "level": "exact",
+          "excerpt_sha256": "bc49fdabfb7f8abe8b44281e19c03f1747b0620c7c9f6da555e912daa4f55e1c"
+        }
+      },
+      {
         "for": "items.1",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
@@ -95,6 +140,370 @@
           "excerpt_sha256": "027333820293f0837f00ce23164f3cb20adad24f943cf579e1eb1afbbf78b977"
         }
       }
+    ],
+    "rip-18": [
+      {
+        "for": "items.0",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "réunies dans 560 000 foyers sociaux éligibles, ne perçoivent pas la prestation au dernier trimestre 2021. Le taux de non-recours au RSA, soit la part des foyers éligibles au RSA qui ne le perçoivent pas, est estimé entre 33 % et 37 %.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f3f34dd9f42bf6438d96148401fc49bd79c88f21f826296b9f5b21ae4e0cf99e"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "Les foyers non-recourants au RSA ont, en moyenne, un statut socio-économique moins défavorisé que les recourants : plus souvent propriétaires de leur logement, ils appartiennent à des ménages au niveau de vie plus élevé, sont plus diplômés et plus proches de l’emploi.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "9b908414c9ec45872093d0d61051b3b890079cc94b3cabe98f6b5baaeaea75ad"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 6",
+        "excerpt": "hors RSA plus élevé que les foyers recourants : 58 % appartiennent à des ménages du premier dixième, soit les 10 % de ménages les plus pauvres (contre 83 % des foyers recourants)",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "ee3276350751ab57ddb87d6b05dd56fbd84d85870e5ed3bb57d08d2eb78f2219"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
+        "where": "p. 102",
+        "excerpt": "II - L’accès à l’emploi reste difficile pour les bénéficiaires du RSA Les incitations monétaires étant globalement assurées, sauf dans des cas particuliers et avec les précautions qui ont été rappelées, reste la question de l’accès effectif à l’emploi.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "f9bb9576abccf55c9de90d61f8631baff8afdd38389a2c7aa37e92e6b889a785",
+          "page": "102",
+          "level": "exact",
+          "excerpt_sha256": "8777645716088a3cc2ce0b8a0f966c3d37ebfba0600c2fc85ac1f15a00940990"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
+        "where": "p. 1",
+        "excerpt": "Rapport public thématique Évaluation de politique publique Janvier 2022",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "f9bb9576abccf55c9de90d61f8631baff8afdd38389a2c7aa37e92e6b889a785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "bc309eef6aa2ed018fa2b7ed671c18deaa1f60d72cb60fc7714e6c999acc8acc"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 9",
+        "excerpt": "Plusieurs réévaluations opérées en 2025",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "79b425cc52245db310763d29b7e3d61e051396df7ac681435c32a18eddd542f1"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 10",
+        "excerpt": "L’évaluation financière correspondante est de 14 Md€ (contre 13 Md€ dans le rapport du HCFiPS de 2024).",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "b9c18514cf6009861235769b7d2a649a44bfa2149f5295e20fa9dbade61131a7"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 11",
+        "excerpt": "L’essentiel de la fraude demeure concentré sur le recouvrement des cotisations (plus de 52 % de la fraude évaluée).",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "01ea5dc648ec810c00b2d0331f597bade731227c6dab97086932080ca4feb5be"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 8",
+        "excerpt": "ceux constatés sur les prestations servies par la branche famille s’élèvent à 5 % en moyenne (mais à environ 15 % sur le RSA)",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "27643dbbb90b4d7219810dc2e74234d3d22c13b0b458a23926cdf1752ce8a867"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 9",
+        "excerpt": "La dernière évaluation date de 2025, portant sur l’année 2023, la précédente portait sur l’année 2022.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "1fb747799e9935f0a80748215b297da05fe25631e152fc6c597b4452aefc87f6"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 8",
+        "excerpt": "Les travaux d’évaluation, présentés ci-après, sont loin de montrer un système de protection sociale miné par la fraude même si certains secteurs ou certaines prestations sont sensiblement plus fraudogènes que d’autres",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "a18c26e22b8a19cbfc8d8413598b0557f2fd7c9617eae9bbfcb5dc0c8c0ee5d9"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 10",
+        "excerpt": "Pour les données d’évaluation, le RSA, la prime d’activité, les allocations logement et l’AAH représentent 90% des fraudes estimées.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "a300cad8fd33170c3c47420203e0030a2c1c22a63b3700e1aefeb426d1494e28"
+        },
+        "recheck_on": "2027-01-20"
+      },
+      {
+        "for": "close",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "On peut avoir droit au RSA et ne pas le percevoir, parce que le versement du RSA n’est pas automatique.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "70a74ce39d43ed248984915542949840fc4e4c895a8f0cc9a0ce063a2fe177ff"
+        }
+      }
+    ],
+    "rip-19": [
+      {
+        "for": "items.0",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 5",
+        "excerpt": "Il présente deux périmètres de suivi : un périmètre socle de 60 Md€ et un périmètre élargi de 166 Md€ en 2024.",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "0c70a6c19b0aec2180de17af614b38e9491784ce3307518fdf3a09b78b5f21e3"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 5",
+        "excerpt": "un recensement inédit de l’ensemble des aides de l’Etat et de ses opérateurs, hors dépenses des collectivités territoriales et des aides européennes",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "86d6e291f5b05b85efad9a5813493119564bb505454e9fbf75752bebf56d7f63"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 6",
+        "excerpt": "3,9 Md€ d’aides financières (appels en garantie des prêts garantis par l’État, réassurance des catastrophes naturelles, prêts à l’innovation)",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "d7a8b4531210dbe905be7a94a753ad7ceee172f3e89974370b7e06686adabf9e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 6",
+        "excerpt": "il est à noter que ces dispositifs donnent lieu à des retours pour l’État (remboursements, primes, dividendes)",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "02d253fc0e8a259f8ed8bebed7ad932aa6bbe0a6793c72fc9c909f93773acb07"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 6",
+        "excerpt": "Un périmètre « élargi » des aides ajoute les dispositifs pour lesquels l’appréciation d’au moins l’un des trois critères est incertaine.",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "4ba78bf13326037bb4a935076336afebd3dc1e570a715dc71946b79b5b1fdacd"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 34",
+        "excerpt": "Le périmètre élargi atteint 166,1 Md€, soit 5,7 % du PIB. Il ajoute 106,3 Md€ au périmètre socle, dont principalement : 64,7 Md€ d’allègements généraux, 22,6 Md€ de taux réduits de TVA",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "34",
+          "level": "exact",
+          "excerpt_sha256": "c796508f67b6b47f3fe14ead008ee88f9b4fe12bfc400e6dccc489326cf09f3e"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 9",
+        "excerpt": "Les travaux les plus récents situent le montant annuel des aides publiques aux entreprises entre 82 Md€ et 211 Md€, des périmètres intermédiaires conduisant à des ordres de grandeur de 108, 112 ou 170 Md€.",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "7cef0865fd7f690ad629a411c362e2588f7f08f9c9ab32b9222144ab753548f4"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 9",
+        "excerpt": "Appliqués aux données du budget exécuté 2023, ils conduisent à des montants respectifs de 82 Md€ et 187 Md€.",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "086c2226b74e0430f27590d762fab00200a013dacd84dbb59ad567d86d9ab402"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 9",
+        "excerpt": "a proposé une estimation agrégée des aides publiques, dite « au sens large » de 211 Md€ pour l’année 2023",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "c237212e44b65d4ef44ba163b52afc45c49eb565982094b8d182eb514cf164a1"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 5",
+        "excerpt": "permet de mieux identifier ces aides et ouvre la voie à une évaluation régulière de celles-ci.",
+        "consulted_on": "2026-12-07",
+        "recheck_on": "2027-10-15",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "6d7e8a92aacabea1cab317df12eeea4aa4b205224d8e7ea6dcfda1c7504a222a"
+        }
+      }
     ]
   },
   "verified": {
@@ -102,7 +511,25 @@
       "by": "claude-fable-5-2",
       "on": "2026-12-07",
       "verdict": "ok",
-      "judged_sha256": "7a2d2542bdbcd8925443225d571d5666a63c39c528a4c3cc1f3f5166fb3a6b08"
+      "judged_sha256": "a2f2c5e121c89074b8edaebe3911941b61b50a5e5883f04003d0502f7be0d609"
+    },
+    "rip-17": {
+      "by": "claude-fable-5-2",
+      "on": "2026-12-07",
+      "verdict": "ok",
+      "judged_sha256": "b25f7bd02c80c6dcfea6cab3254945ba9d58ec791a3f326688c50758bc182b1e"
+    },
+    "rip-18": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-07",
+      "verdict": "ok",
+      "judged_sha256": "877dd1e5dd8479930292ce924bab230d8f6080df92330b8836306ea0b7d3ef4a"
+    },
+    "rip-19": {
+      "by": "claude-fable-5-2",
+      "on": "2026-12-07",
+      "verdict": "ok",
+      "judged_sha256": "3d2613d3c48b70ede1f6332089cd51846453247387fdfbe58b1ecb1b9632185e"
     }
   }
 }

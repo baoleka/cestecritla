@@ -401,3 +401,51 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
 - **Ses réponses du 7 décembre au soir** (D22.11 à D22.13) : le socle poussé, puis l'aperçu, puis la production ; « exil fiscal » reprise avec le lot A (ses réserves 1, 2 et 5 ; amende D22.4 pour elle seule) ; sa déclaration à Google Search Console consignée, sans le compte (amende D18.2).
 - **Le socle en ligne, le 7 décembre au soir (D22.11)** : l'aperçu `beta.cestecritla.fr` le sert depuis 20 h 14 (19 h 14 UTC), Worker `cestecritla-preview` version `ae668bab` ; la production — `cestecritla.fr` et `www` — depuis 20 h 37 (19 h 37 UTC), Worker `cestecritla` version `a77cdc60`, commit `1df9278` (`home.serving`). Cinq fichiers envoyés, 1 393 déjà en ligne. **Vérifié en ligne** : sur les trois hôtes, 1 397 fichiers sur 1 400 identiques à la build (les trois écarts connus) ; la sonde de la feuille, 257 « ok » sur chacun des trois hôtes, dans trois moteurs ; les poids en gzip -9 : accueil 19 222 octets pour 20 480, données du premier usage 131 731 pour 137 216, script de la feuille 16 800 pour 17 408. **Les onglets ouverts avant le déploiement** (leçon de R73), sur la production, dans trois moteurs : un onglet qui avait déjà demandé rend un tour entier, « En clair » compris (son script et son fichier de textes sont déjà dans la page) ; un onglet qui n'avait jamais demandé perd « Demander » au premier clic et devient une page qui cherche — le bouton retiré, son étiquette réécrite, les résultats sous le champ, aucun mot de panne. C'est K2, voulu : S1 a changé le script de la feuille, l'ancien répond 404 ; c'est vrai de tout déploiement qui change ce script. Retour arrière, sa décision : l'étiquette locale `prod-avant-objections` (`ea5a1e3`).
 - **Trois défauts de nos sondes, trouvés en route — aucun du site.** La sonde de la feuille (`private/tmp/online-sheet.mts`) lisait encore les objections dans l'îlot de l'accueil, que S1 a vidé : elle les lit désormais dans le fichier de « En clair », et vérifie que l'îlot n'en a plus. La sonde des onglets anciens attendait par `waitForFunction`, que la règle de sécurité des pages refuse (pas de `unsafe-eval`) : elle n'attendait rien et refermait la feuille avant son ouverture ; elle attend désormais par `until` de `scripts/e2e-kit.ts`, qui portait déjà cette leçon. Elle cliquait aussi aussitôt le champ rempli, quand la ligne des mots expliqués déplace encore le bouton. Sur l'aperçu, les onglets anciens n'ont donc été mesurés qu'en partie : un moteur, un onglet qui n'avait jamais demandé, K2 constaté. Le push attend sa clé.
+
+### 7 décembre 2026, au soir — lot A, écrit, vérifié, validé par l'éditeur
+- **Étiquette** locale `prod-avant-objections-a` sur `1df9278`, le commit servi. Les mesures lues l'ont été par la session seule, dans les sections de D22.6 ; aucune autre n'a été ouverte.
+- **Écrit dans l'arbre de travail, « pending »** :
+  - les trois réponses, en fin de `data/2026/riposte.json` : `rip-17` `promesses`, sans bloc ; `rip-18` `solidarite`, avec études et rapports ; `rip-19` `argent-public`, avec un rapport ;
+  - leurs preuves dans `eval/riposte-sources.json` : 13 extraits pour `rip-18`, 10 pour `rip-19`. Deux séries portent leur date de relecture : la note annuelle du Haut Conseil sur la fraude (`recheck_on` le 20 janvier 2027) et l'annexe au budget (le 15 octobre 2027) ;
+  - leurs questions dans `eval/ask-2026.json` (`o17` à `o19`, `v18` à `v20`) ;
+  - deux citations entières de plus, 36 sur 50 (D22.5). `rip-17` cite une mesure que `rip-08` cite déjà ;
+  - 24 mots jugés « clairs » et un nom d'organisme, la DREES (`data/2026/vocabulary.json`) ;
+  - le genre « rapport public » (`src/lib/proofs.ts`) et ses quatre phrases d'interface (D22.9 g).
+- **« Exil fiscal », retouchée** (D22.12) : l'année des données au fait 1, « par an » au fait 2 (p. 14 et 15), les six auteurs nommés plutôt que le Conseil. Revérifiée par Fable 5.2 : « ok », empreinte `a2f2c5e121c8…`. Trois extraits de plus, 9 au lieu de 6.
+- **Les passes, et le critère d'arrêt tenu pour les trois** (détail : `20-objections.md`) :
+  - vérificateur d'un autre modèle : « ok » sur l'empreinte du texte final de chacune (Fable 5.2 ; Sonnet 5.5 pour la dernière retouche de `rip-18`, Fable étant hors quota) ;
+  - camp d'en face (Sonnet 5.5) : trois tours. Un seul A, au premier : « recense » pour « consacrée » ;
+  - lecteurs hostiles : trois tours, hors du dépôt ;
+  - deux précisions du taux de fraude du RSA refusées par le vérificateur (« des sommes versées », « mesuré en montants »). Le texte vérifié reste.
+- **Le dossier relu contre les documents avant d'être montré** : la session a retrouvé chaque page qu'il cite. Six lignes de son brouillon étaient fausses ou disaient plus que ce qui avait été lu, corrigées :
+  - une page (la fourchette de la DREES est fondée p. 7, pas p. 2) ;
+  - une réplique attribuée au Sénat sans lecture ;
+  - un article de la Constitution donné pour lu, quand c'était le raisonnement du camp d'en face ;
+  - un fait rapporté sans que la session ait ouvert le document (DREES n° 1379), désormais dit comme tel ;
+  - deux tournures trop proches des mots d'une mesure.
+- **Les portes, sur une copie jetable hors du dépôt où les trois réponses sont acceptées** (l'arbre du dépôt n'a pas d'« accepted » qu'il n'a pas donné) :
+  - `a11y` : 290 vérifications, 29 pages dont `/r/solidarite/`, aucune en échec ;
+  - `e2e` : 50, 47 et 47 vérifications ;
+  - `e2e:words` : 40, 33 et 33 ;
+  - `e2e:sheet` : 129, 121 et 121 ;
+  - `e2e:ask` : 110, 103 et 103 ;
+  - `e2e:game -- --no-lab` : 303, 286 et 286 ;
+  - les tests du dépôt : 771 passent, 12 sont sautés (sans `private/` ni build « scrutin »), et 3 échouent comme attendu. Deux échecs attendent sa réponse : la ligne de décision du jour, et « Seize objections ». Le troisième, le test du retrait, refuse une copie placée hors du dossier personnel ;
+  - les poids en gzip -9 : accueil 19 344 octets pour 20 480, premier usage 132 265 pour 137 216, script de la feuille 16 800 pour 17 408 ;
+  - l'anti-fuite sur l'arbre du dépôt : 9 sur 9, les deux documents nouveaux lus.
+- **Montré à l'éditeur** : `TEXTES-OBJECTIONS.md` (non commité avant sa réponse), les captures à 390 px (hors du dépôt : elles montrent le texte cité), puis ses dialogues de questions.
+- **Ses réponses, vers 22 h 40** (D22.14 à D22.17), sur `TEXTES-OBJECTIONS.md`, les captures et trois dialogues :
+  - les trois réponses et la retouche d'« exil fiscal », validées mot pour mot ;
+  - les quatre phrases du rapport public ; « Dix-neuf », en lettres ; « Certaines réponses » ;
+  - les 24 mots « clairs » et DREES ;
+  - « Toutes » mes recommandations sur les quatorze points discutables.
+
+  « accepted » par Baoleka, le 7 décembre, pour `rip-17` à `rip-19` ; `rip-16` redatée du même jour, comme à D21.43. Kit de chaînes 0.18.0. Restent ses accords du moment : le push, l'aperçu, la production.
+- **Les portes sur l'arbre du dépôt, avant le commit, toutes vertes** :
+  - les quatre builds ; `tsc` ; 785 tests sur 786 (un sauté) ; contraste ; `typecheck` ; `lint` ;
+  - `publish:2026 -- --check` ; les preuves hors ligne, 32 extraits sur 32 retrouvés mot pour mot ;
+  - `a11y` : 290 vérifications ;
+  - dans trois moteurs : `e2e` 50, 47 et 47 ; `e2e:words` 40, 33 et 33 ; `e2e:ask` 110, 103 et 103 ; `e2e:game` 323, 286 et 286, mesures du labo comprises ; `e2e:sheet` 129, 121 et 121 ;
+  - l'anti-fuite, 9 sur 9.
+
+  Poids mesurés par la porte de la build : accueil 19 451 octets gzip pour 20 480 ; données avant toute explication 132 101 pour 137 216 ; script de la feuille 16 874 pour 17 408. **Un faux échec, de notre ordre des portes** : `scripts/contrast.ts` réécrit `design/contrast-matrix.json` à l'identique, et `e2e:sheet` refuse une build d'essai plus ancienne qu'un de ses fichiers. La build d'essai refaite, la porte passe. Lancer `contrast.ts` avant les builds d'essai.

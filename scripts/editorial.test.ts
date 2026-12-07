@@ -472,7 +472,7 @@ void test('every excerpt was found again in its document, as it is written now (
   assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
-void test('a proof is a study, or a court decision, and one document is of one kind (D22.8)', () => {
+void test('a proof is a study, a public report or a court decision, and one document is of one kind (D22.8)', () => {
   // A closed list: each kind brings words of its own to the page — its name in the title, what
   // a second extract of it is called, the line that says what was checked —, and those are the
   // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
@@ -481,7 +481,7 @@ void test('a proof is a study, or a court decision, and one document is of one k
     const items = entry.studies?.items ?? [];
     for (const [i, { source }] of items.entries()) {
       assert.ok(
-        source.kind === undefined || source.kind === 'court',
+        source.kind === undefined || source.kind === 'report' || source.kind === 'court',
         `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
       );
     }
@@ -515,6 +515,22 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
     `Ce que disent les études et les juges${NBSP}:`,
   );
   assert.throws(() => proofsTitle([], say));
+  // A public report, the third kind, came with lot A (D22.9 g): its name, its « Même rapport »
+  // and its lines are new texts of that lot, his to validate word for word.
+  assert.equal(proofsTitle(['report'], say), `Ce que disent les rapports publics${NBSP}:`);
+  assert.equal(
+    proofsTitle(['study', 'report'], say),
+    `Ce que disent les études et les rapports publics${NBSP}:`,
+  );
+  assert.equal(sameName('report', say), 'Même rapport');
+  assert.equal(
+    checkedLine(['report'], say),
+    'Chiffres des rapports vérifiés contre leurs documents, liés sous chacun.',
+  );
+  assert.equal(
+    checkedLine(['study', 'report'], say),
+    'Chiffres des études et des rapports vérifiés contre leurs documents, liés sous chacun.',
+  );
   // A study keeps its words of 23/11/2026; the words a court decision needs beyond its title are
   // new texts, written with the lot that first cites one: until then the build stops.
   assert.equal(sameName('study', say), 'Même étude');
@@ -533,6 +549,10 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
   assert.deepEqual(kindsOf(block([true, false])), ['study', 'court']);
   assert.deepEqual(kindsOf(block([false, false])), ['study']);
   assert.deepEqual(kindsOf(block([true])), ['court']);
+  const mixed: Parameters<typeof kindsOf>[0] = {
+    items: [{ source: { kind: 'court' } }, { source: {} }, { source: { kind: 'report' } }],
+  };
+  assert.deepEqual(kindsOf(mixed), ['study', 'report', 'court']);
 });
 
 void test('a card accepted under the mandate is written in decisions.md, on its day, by its name (D20.14)', () => {

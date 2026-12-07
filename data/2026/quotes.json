@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 34,
-    "words": 674
+    "count": 36,
+    "words": 733
   },
   "quotes": [
     {
@@ -146,6 +146,16 @@
       ]
     },
     {
+      "id": "p2c2-s02-m17",
+      "text": "Rendre obligatoire la publication du montant des aides publiques perçues par les plus grandes entreprises ; créer une commission d’enquête afin d’évaluer leur efficacité et les conditionner au respect d’objectifs définis par le Plan",
+      "words": 34,
+      "sha256": "203f1969892b62dbbfd69b61e5fb617a42eeb52736cfff2dc09cf1be4442e6ce",
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/#faire-la-revolution-fiscale:~:text=Rendre%20obligatoire%20la%20publication",
+      "used_by": [
+        "riposte:rip-19"
+      ]
+    },
+    {
       "id": "p2c2-s03-k01",
       "text": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l’inflation dans le privé comme dans la fonction publique",
       "words": 24,
@@ -173,6 +183,16 @@
       "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/#un-nouveau-pacte-productif-pour-les-petites-entreprises:~:text=Cr%C3%A9er%20une%20caisse%20de",
       "used_by": [
         "riposte:rip-04"
+      ]
+    },
+    {
+      "id": "p3c1-s02-k01",
+      "text": "Créer une garantie d’emploi : tout chômeur de longue durée pourra se voir proposer d’être embauché au moins au SMIC revalorisé dans un secteur d’urgence",
+      "words": 25,
+      "sha256": "62d06e20b8fa4ac8ec9ae9d160c4355c2180149222fb2e261d70769ea57979d3",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/#etablir-la-garantie-d-emploi:~:text=Cr%C3%A9er%20une%20garantie%20d%E2%80%99emploi",
+      "used_by": [
+        "riposte:rip-18"
       ]
     },
     {
@@ -212,7 +232,8 @@
       "sha256": "1ab56a0a89197563108197c9003fdafa394798fbff985305613b6c3e790e36a3",
       "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#une-republique-de-la-souverainete-populaire-permanente:~:text=Instaurer%20le%20r%C3%A9f%C3%A9rendum%20d%E2%80%99initiative",
       "used_by": [
-        "riposte:rip-08"
+        "riposte:rip-08",
+        "riposte:rip-17"
       ]
     },
     {

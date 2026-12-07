@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Seize objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre."
+    "note_fr": "Dix-neuf objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026) dit le genre d'une preuve — une étude par défaut, un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -501,23 +501,23 @@
         "lead": "L'étude ne montre aucun départ massif : l'exil existe, mais il est faible.",
         "items": [
           {
-            "text": "Chaque année, 0,2 % du 1 % le plus riche en revenus du capital quitte la France : deux fois moins que l'ensemble des Français (0,38 %).",
+            "text": "En 2017, 0,2 % du 1 % le plus riche en revenus du capital a quitté la France : deux fois moins que l'ensemble des Français (0,38 %).",
             "source": {
-              "by": "Conseil d'analyse économique",
-              "title": "Focus n° 118",
+              "by": "Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres",
+              "title": "Focus n° 118 du Conseil d'analyse économique",
               "on": "2025-07",
               "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
               "where": "p. 3"
             }
           },
           {
-            "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus pour ce 1 %. Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %.",
+            "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour ce 1 %. Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %.",
             "source": {
-              "by": "Conseil d'analyse économique",
-              "title": "Focus n° 118",
+              "by": "Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres",
+              "title": "Focus n° 118 du Conseil d'analyse économique",
               "on": "2025-07",
               "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-              "where": "p. 15"
+              "where": "p. 14 et 15"
             }
           },
           {
@@ -535,7 +535,190 @@
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-25"
+        "on": "2026-12-07"
+      }
+    },
+    {
+      "id": "rip-17",
+      "slug": "promesses",
+      "theme": "Promesses",
+      "objection": "« Tous pareils, ils ne tiendront pas leurs promesses »",
+      "answer": "Le texte permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures. C'est le référendum d'initiative citoyenne. Le texte rend aussi effectif le non-cumul des mandats, y compris dans le temps. Et il fait appliquer la loi qui rend inéligible une personne condamnée pour corruption.",
+      "avoid": "Ne pas promettre que tout sera tenu : montrer comment les citoyens pourront sanctionner un élu. Ne pas avancer de délai ni de nombre de signatures pour révoquer : la mesure n'en fixe pas. Ne pas dire « à vie » pour les condamnés : la mesure ne fixe aucune durée.",
+      "supports": [
+        {
+          "id": "p5c1-s01-k01",
+          "sha256": "1ab56a0a89197563108197c9003fdafa394798fbff985305613b6c3e790e36a3",
+          "quote": true
+        },
+        {
+          "id": "p5c1-s01-m12",
+          "sha256": "1f4eddf039644f4344ed63d388822939a12a46ec54a1a7d5d84a2c8bb549f695"
+        },
+        {
+          "id": "p5c1-s04-m02",
+          "sha256": "60530e60fbe4ede2b3e7789176a851a1e49835fe083622cba100181c88759302"
+        }
+      ],
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-07"
+      }
+    },
+    {
+      "id": "rip-18",
+      "slug": "solidarite",
+      "theme": "Solidarité",
+      "objection": "« La gauche, c'est l'assistanat »",
+      "answer": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée, sur la base du volontariat. Chacun d'eux pourra se voir proposer un poste dans un secteur d'urgence, payé au moins au SMIC revalorisé. Le texte crée aussi une garantie d'autonomie : nul ne vivra sous le seuil de pauvreté.",
+      "avoid": "Ne pas cacher ce que le texte supprime : les 15 heures d'activité obligatoires, l'obligation d'accepter une offre raisonnable d'emploi, la radiation au premier rendez-vous manqué. Ne pas dire « un emploi pour tous » : la garantie vise les chômeurs de longue durée. Ne pas dire que la fraude au RSA est marginale : son taux dépasse la moyenne de la branche famille. Ne pas dire que le RSA suffit à ramener vers l'emploi : la Cour des comptes juge cet accès difficile.",
+      "supports": [
+        {
+          "id": "p3c1-s02-k01",
+          "sha256": "62d06e20b8fa4ac8ec9ae9d160c4355c2180149222fb2e261d70769ea57979d3",
+          "quote": true
+        },
+        {
+          "id": "p3c1-s02-p01",
+          "sha256": "9fc9d7447ba8e8233d98cd2c52609a87f5b5fc6af9b820b9a4c95be4fb95f35b"
+        },
+        {
+          "id": "p3c1-s05-m01",
+          "sha256": "5756729fdc5f7196bbac2ab7f197c6b1c9c72e6530377996c288759e55af7479"
+        },
+        {
+          "id": "p3c1-s01-k01",
+          "sha256": "4ffa2de9ada8d9394034882baf00fd864665d641a5642fa87ac6b524b08556f5"
+        },
+        {
+          "id": "p3c1-s05-m04",
+          "sha256": "e469572f99ad8dab0624a020affed65bd225eb449ccd8e7bc70948221a8e5f67"
+        },
+        {
+          "id": "p3c1-s05-m05",
+          "sha256": "262ad5248d1f70990c247e73571ae9cd09a63b91e24d2c82d37418cf52bb6f60"
+        }
+      ],
+      "studies": {
+        "lead": "Pour le RSA, les organismes publics décrivent un droit souvent non perçu, un accès à l'emploi difficile, et évaluent la fraude.",
+        "items": [
+          {
+            "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas.",
+            "source": {
+              "by": "DREES",
+              "title": "Études et Résultats n° 1370",
+              "on": "2026-05",
+              "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+              "where": "p. 1"
+            }
+          },
+          {
+            "text": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi. Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent.",
+            "source": {
+              "by": "DREES",
+              "title": "Études et Résultats n° 1370",
+              "on": "2026-05",
+              "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+              "where": "p. 1 et 6"
+            }
+          },
+          {
+            "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers ». L'accès à l'emploi, lui, « reste difficile ».",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Le revenu de solidarité active, évaluation de politique publique",
+              "on": "2022-01",
+              "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
+              "where": "p. 102"
+            }
+          },
+          {
+            "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros. Plus de la moitié porte sur les cotisations. Sur le RSA, le taux de fraude était d'environ 15 % en 2023, contre 5 % en moyenne pour l'ensemble de la branche famille, RSA compris. Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude ».",
+            "source": {
+              "kind": "report",
+              "by": "Haut Conseil du financement de la protection sociale",
+              "title": "Note annuelle de suivi et d'évaluation des fraudes sociales",
+              "on": "2026-01",
+              "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+              "where": "p. 8 à 11"
+            }
+          }
+        ],
+        "close": "Pour la DREES, on peut avoir droit au RSA sans le percevoir, parce que son versement « n'est pas automatique »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-07"
+      }
+    },
+    {
+      "id": "rip-19",
+      "slug": "argent-public",
+      "theme": "Argent public",
+      "objection": "« Les caisses sont vides, il n'y a plus d'argent »",
+      "answer": "Le texte rend public le montant des aides que reçoivent les plus grandes entreprises. Une commission d'enquête évaluera leur efficacité, pour les conditionner à des objectifs fixés par le Plan. Le texte supprime aussi la flat tax : les revenus du capital seront imposés comme ceux du travail. Et il instaure une taxe réelle sur les transactions financières.",
+      "avoid": "Ne pas parler de « cadeaux » : le périmètre élargi compte surtout des allègements de cotisations et des taux réduits de TVA. Ne pas dire qu'on peut tout supprimer : le texte veut évaluer et conditionner. Ne pas avancer de recette pour la fin de la flat tax ni pour la taxe sur les transactions : les mesures n'en donnent pas. Ne pas nier le déficit : dire où va l'argent, pas qu'il est sans limite.",
+      "supports": [
+        {
+          "id": "p2c2-s02-m17",
+          "sha256": "203f1969892b62dbbfd69b61e5fb617a42eeb52736cfff2dc09cf1be4442e6ce",
+          "quote": true
+        },
+        {
+          "id": "p2c2-s02-m04",
+          "sha256": "b4b0db0c29776c95ab0b9533ab5f38e8b9e4d545ddf874d97d1edcaa3991fabc"
+        },
+        {
+          "id": "p2c3-s01-k01",
+          "sha256": "d18b78151a28f0aca713589c70d67fe818d6144b7d5d98e217f33e8cee10db2a"
+        }
+      ],
+      "studies": {
+        "lead": "Pour la première fois, une annexe au projet de budget est consacrée aux aides publiques aux entreprises.",
+        "items": [
+          {
+            "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle ». Son périmètre « élargi » en compte 166 milliards. Les aides des collectivités et de l'Union européenne n'y sont pas comptées. Sur les 60 milliards du socle, 3,9 sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État ».",
+            "source": {
+              "kind": "report",
+              "by": "Gouvernement",
+              "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
+              "on": "2026-10",
+              "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+              "where": "p. 5 et 6"
+            }
+          },
+          {
+            "text": "Le périmètre élargi ajoute des dispositifs dont le statut d'aide est incertain. Cet ajout est fait, pour plus de la moitié, d'allègements généraux de cotisations ; viennent ensuite des taux réduits de TVA.",
+            "source": {
+              "kind": "report",
+              "by": "Gouvernement",
+              "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
+              "on": "2026-10",
+              "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+              "where": "p. 6 et 34"
+            }
+          },
+          {
+            "text": "Pour 2023, d'autres estimations allaient de 82 à 211 milliards d'euros, selon ce qu'on y comptait.",
+            "source": {
+              "kind": "report",
+              "by": "Gouvernement",
+              "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
+              "on": "2026-10",
+              "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+              "where": "p. 9"
+            }
+          }
+        ],
+        "close": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-07"
       }
     }
   ]

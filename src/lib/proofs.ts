@@ -19,8 +19,11 @@
  * also holds that every key named here is a key of the kit.
  */
 
-/** In the order the title names them. */
-export const PROOF_KINDS = ['study', 'court'] as const;
+/**
+ * In the order the title names them. « report » — a public report: the Cour des comptes, a
+ * haut conseil, a government annex to the budget — came with lot A (D22.9 g), its words his.
+ */
+export const PROOF_KINDS = ['study', 'report', 'court'] as const;
 export type ProofKind = (typeof PROOF_KINDS)[number];
 
 /** What a source says of its kind: nothing for a study (D22.8). */
@@ -46,6 +49,7 @@ interface KindWords {
 /** The keys of the kit each kind is said with; null where nothing is written yet. */
 export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
   study: { name: 'riposte.proofs_kind.study', same: 'riposte.proofs_same.study' },
+  report: { name: 'riposte.proofs_kind.report', same: 'riposte.proofs_same.report' },
   court: { name: 'riposte.proofs_kind.court', same: null },
 };
 
@@ -55,6 +59,8 @@ export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
  */
 export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   study: 'concept.authorship.studies',
+  report: 'concept.authorship.reports',
+  'study+report': 'concept.authorship.studies_reports',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */
