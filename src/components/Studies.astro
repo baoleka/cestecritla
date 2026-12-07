@@ -9,10 +9,15 @@
  * measures). Each figure is held by a gate to the excerpt of its document
  * (scripts/editorial.test.ts, eval/riposte-sources.json) — not to the book.
  *
+ * Since 7/12/2026 the block is titled by the kinds of document it cites (D22.8): « Ce que disent
+ * les études : », « Ce que disent les juges : », « Ce que disent les études et les juges : »
+ * (src/lib/proofs.ts). A kind whose words are not written yet stops the build.
+ *
  * A source that repeats the one above it is « Même étude », with its own page.
  */
 import { prose, type StudySource, type Studies } from '../lib/editorial.ts';
-import { frWhen, t } from '../lib/strings.ts';
+import { kindOf, kindsOf, proofsTitle, sameName } from '../lib/proofs.ts';
+import { frWhen, say } from '../lib/strings.ts';
 
 interface Props {
   studies: Studies;
@@ -21,7 +26,7 @@ const { studies } = Astro.props;
 
 const nameOf = (source: StudySource, before: StudySource | undefined): string => {
   const where = source.where === undefined ? [] : [source.where];
-  if (before?.url === source.url) return [t('riposte.studies_same'), ...where].join(', ');
+  if (before?.url === source.url) return [sameName(kindOf(source), say), ...where].join(', ');
   return [source.by, source.title, frWhen(source.on), ...where].map(prose).join(', ');
 };
 /**
@@ -36,7 +41,7 @@ const sameOf = (source: StudySource, before: StudySource | undefined): string | 
 ---
 
 <section class="studies" aria-labelledby="studies-title">
-  <h2 id="studies-title">{t('riposte.studies_label')}</h2>
+  <h2 id="studies-title">{proofsTitle(kindsOf(studies), say)}</h2>
   <p>{prose(studies.lead)}</p>
   <ul>
     {

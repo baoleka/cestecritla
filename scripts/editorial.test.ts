@@ -16,6 +16,15 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import {
+  PROOF_CHECKED,
+  PROOF_WORDS,
+  checkedLine,
+  kindsOf,
+  proofsTitle,
+  sameName,
+  type Say,
+} from '../src/lib/proofs.js';
 import { flatItems } from './aec26-core.js';
 import type { ExposurePolicy, Manifest, PrivateCorpus, QuotesFile } from './aec26-types.js';
 
@@ -52,6 +61,8 @@ interface StudySource {
   on: string;
   url: string;
   where?: string;
+  /** A court decision; a study when absent (D22.8). Read as written: the file is not typed. */
+  kind?: string;
 }
 interface Studies {
   lead: string;
@@ -376,6 +387,69 @@ void test('a figure of a study is written in the excerpt of its document, named,
       assert.equal(check.verdict, 'ok', `${entry.id}: ${check.verdict}`);
     }
   }
+});
+
+void test('a proof is a study, or a court decision, and one document is of one kind (D22.8)', () => {
+  // A closed list: each kind brings words of its own to the page — its name in the title, what
+  // a second extract of it is called, the line that says what was checked —, and those are the
+  // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
+  // be a second spelling of the same thing.
+  for (const entry of riposte.entries) {
+    const items = entry.studies?.items ?? [];
+    for (const [i, { source }] of items.entries()) {
+      assert.ok(
+        source.kind === undefined || source.kind === 'court',
+        `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
+      );
+    }
+    for (const a of items) {
+      for (const b of items) {
+        if (a.source.url === b.source.url) {
+          assert.equal(a.source.kind, b.source.kind, `${entry.id}: ${a.source.url}, two kinds`);
+        }
+      }
+    }
+  }
+});
+
+void test('the block of proofs is titled by what it cites: the editor’s three titles, word for word (D22.8)', () => {
+  // The kit as the pages read it (src/lib/strings.ts, `say`): its keys, its placeholders.
+  const kit = JSON.parse(readFileSync('design/strings.json', 'utf8')) as Record<string, unknown>;
+  const say: Say = (key, params = {}) => {
+    const value = kit[key];
+    assert.ok(key !== '$meta' && typeof value === 'string', `the kit holds no « ${key} »`);
+    return value.replace(/\{([a-zA-Z]+)\}/g, (_match, name: string) => params[name] ?? '');
+  };
+  // Every key the proofs name is a key of the kit — a missing one would stop the build.
+  for (const { name, same } of Object.values(PROOF_WORDS)) {
+    for (const key of [name, ...(same === null ? [] : [same])]) say(key);
+  }
+  for (const key of Object.values(PROOF_CHECKED)) if (key !== undefined) say(key);
+  assert.equal(proofsTitle(['study'], say), `Ce que disent les études${NBSP}:`);
+  assert.equal(proofsTitle(['court'], say), `Ce que disent les juges${NBSP}:`);
+  assert.equal(
+    proofsTitle(['study', 'court'], say),
+    `Ce que disent les études et les juges${NBSP}:`,
+  );
+  assert.throws(() => proofsTitle([], say));
+  // A study keeps its words of 23/11/2026; the words a court decision needs beyond its title are
+  // new texts, written with the lot that first cites one: until then the build stops.
+  assert.equal(sameName('study', say), 'Même étude');
+  assert.throws(() => sameName('court', say), /D22\.9/);
+  assert.equal(
+    checkedLine(['study'], say),
+    'Chiffres des études vérifiés contre leurs documents, liés sous chacun.',
+  );
+  assert.equal(checkedLine([], say), null);
+  assert.throws(() => checkedLine(['court'], say), /D22\.9/);
+  assert.throws(() => checkedLine(['study', 'court'], say), /D22\.9/);
+  // The order of the title is the order of the list, whatever the order of the figures.
+  const block = (courts: boolean[]): Parameters<typeof kindsOf>[0] => ({
+    items: courts.map((court) => ({ source: court ? { kind: 'court' as const } : {} })),
+  });
+  assert.deepEqual(kindsOf(block([true, false])), ['study', 'court']);
+  assert.deepEqual(kindsOf(block([false, false])), ['study']);
+  assert.deepEqual(kindsOf(block([true])), ['court']);
 });
 
 void test('a card accepted under the mandate is written in decisions.md, on its day, by its name (D20.14)', () => {

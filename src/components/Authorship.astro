@@ -11,17 +11,20 @@
  * published on the public site (scripts/launch.ts).
  *
  * A page that cites studies says one thing more: their figures are checked against their own
- * documents, linked under each — not against the book (D21.1).
+ * documents, linked under each — not against the book (D21.1). What it says is chosen by the
+ * kinds of proof the page cites (D22.8, src/lib/proofs.ts): a page that cites judges has a
+ * sentence of its own to come, the editor's to validate — until then the build stops.
  */
 import type { Review } from '../lib/editorial.ts';
-import { t } from '../lib/strings.ts';
+import { checkedLine, type ProofKind } from '../lib/proofs.ts';
+import { say, t } from '../lib/strings.ts';
 
 interface Props {
   review: Review;
-  /** The page cites studies (D21.1). */
-  studies?: boolean;
+  /** The kinds of proof the page cites, in the order of its title (D21.1, D22.8). */
+  proofs?: readonly ProofKind[];
 }
-const { review, studies = false } = Astro.props;
+const { review, proofs = [] } = Astro.props;
 const status =
   review.status === 'reviewed'
     ? t('concept.authorship.reviewed')
@@ -30,10 +33,9 @@ const status =
       : t('concept.authorship.pending');
 // Two sentences, each ended: the line of a re-read text has no full stop of its own, and the
 // sentence on the studies would run into it (review of 24/11/2026, K23).
+const checked = review.status === 'pending' ? null : checkedLine(proofs, say);
 const line =
-  studies && review.status !== 'pending'
-    ? `${/[.!?…]$/.test(status) ? status : `${status}.`} ${t('concept.authorship.studies')}`
-    : status;
+  checked !== null ? `${/[.!?…]$/.test(status) ? status : `${status}.`} ${checked}` : status;
 ---
 
 <p class="ref authorship" data-review={review.status}>{line}</p>

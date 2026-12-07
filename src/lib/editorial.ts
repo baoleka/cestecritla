@@ -26,6 +26,7 @@ import {
   type Quote,
   type Section,
 } from './edition.ts';
+import type { ProofKind } from './proofs.ts';
 import { t } from './strings.ts';
 
 export interface Support {
@@ -39,7 +40,7 @@ export interface Review {
   on: string | null;
 }
 /**
- * Where a study's figure comes from: a public document, named as it signs, dated, linked —
+ * Where a figure of a proof comes from: a public document, named as it signs, dated, linked —
  * and the page in it, so that anyone can find the sentence (D21.1).
  */
 export interface StudySource {
@@ -53,6 +54,12 @@ export interface StudySource {
   url: string;
   /** Where in it: « p. 3 ». */
   where?: string;
+  /**
+   * What the document is (D22.8, 7/12/2026): a court decision; a study when absent — what
+   * « exil fiscal » cites —, and never written « study ». A closed list (src/lib/proofs.ts):
+   * each kind brings words of its own to the page, the editor's to validate (D22.9).
+   */
+  kind?: Exclude<ProofKind, 'study'>;
 }
 /** One figure of a study, in our words. */
 export interface Study {
@@ -63,7 +70,9 @@ export interface Study {
  * « Ce que disent les études » (D21.1, 23/11/2026): a fourth voice, under the measures and never
  * under « Ce que dit le texte » (design/voice.md §0). Our sentence on what the figures say
  * together, the figures, and what their authors conclude. Each figure is held to the excerpt of
- * its document (eval/riposte-sources.json, scripts/editorial.test.ts), never to the book.
+ * its document (eval/riposte-sources.json, scripts/editorial.test.ts), never to the book. Since
+ * 7/12/2026 the block is titled by the kinds of document it cites — « Ce que disent les juges : »
+ * for court decisions (D22.8, src/lib/proofs.ts); its fields keep their first name.
  */
 export interface Studies {
   lead: string;

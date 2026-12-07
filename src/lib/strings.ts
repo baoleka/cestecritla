@@ -36,6 +36,18 @@ export function t(key: StringKey, params: Readonly<Record<string, string | numbe
   );
 }
 
+/**
+ * A string of the kit by a key that data names rather than code — the words of a kind of proof
+ * (src/lib/proofs.ts) —, read as `t` reads it. A key the kit does not hold stops the build, as
+ * a typed key would stop the compiler: never a blank on the page.
+ */
+export function say(key: string, params: Readonly<Record<string, string | number>> = {}): string {
+  if (key === '$meta' || !Object.hasOwn(kit, key)) {
+    throw new Error(`strings: the kit holds no « ${key} »`);
+  }
+  return t(key as StringKey, params);
+}
+
 /** `1069` → `1 069`, with a no-break space (the narrow one is absent from the fonts). */
 export function fr(n: number): string {
   return n.toLocaleString('fr-FR').replace(/\s/g, NBSP);
