@@ -26,6 +26,7 @@ import {
   type Say,
 } from '../src/lib/proofs.js';
 import { flatItems } from './aec26-core.js';
+import { LEVELS, excerptHash, type Attestation } from './riposte-sources.js';
 import type { ExposurePolicy, Manifest, PrivateCorpus, QuotesFile } from './aec26-types.js';
 
 interface Support {
@@ -83,7 +84,16 @@ interface RiposteFile {
 interface SourcesFile {
   entries: Record<
     string,
-    { for: string; url: string; where: string; excerpt: string; consulted_on: string }[]
+    {
+      for: string;
+      url: string;
+      where: string;
+      excerpt: string;
+      consulted_on: string;
+      recheck_on?: string;
+      /** Written by scripts/riposte-sources.ts --write: found again in its document (S4). */
+      attested?: Attestation;
+    }[]
   >;
   verified: Record<string, { by: string; on: string; verdict: string }>;
 }
@@ -409,6 +419,40 @@ void test('a figure of a study is written in the excerpt of its document, named,
       assert.equal(check.verdict, 'ok', `${entry.id}: ${check.verdict}`);
     }
   }
+});
+
+void test('every excerpt was found again in its document, as it is written now (S4)', () => {
+  // The CI cannot fetch a document (D14.13): scripts/riposte-sources.ts does, on a machine, and
+  // writes what it found. Here: that it found THIS excerpt — retouched since, it is attested no
+  // more —, on a page, at a level, on a day that has come, in a document named by its bytes.
+  const sources = json('eval/riposte-sources.json') as SourcesFile;
+  const today = new Date().toISOString().slice(0, 10);
+  let attested = 0;
+  for (const [id, records] of Object.entries(sources.entries)) {
+    for (const record of records) {
+      const where = `${id} ${record.for} (« ${record.where} »)`;
+      const seen = record.attested;
+      assert.ok(
+        seen !== undefined,
+        `${where}: never found in its document — npx tsx scripts/riposte-sources.ts --only ${id} --write`,
+      );
+      assert.equal(
+        seen.excerpt_sha256,
+        excerptHash(record.excerpt),
+        `${where}: the excerpt changed since it was found — read it again in its document (--write)`,
+      );
+      assert.ok(LEVELS.includes(seen.level), `${where}: level ${seen.level}`);
+      // Read from JSON: the type says what the file should hold, not what it holds.
+      assert.ok((['pdf', 'html'] as readonly string[]).includes(seen.type), `${where}: type`);
+      assert.match(seen.page, seen.type === 'pdf' ? /^\d+(?:-\d+)?$/ : /^1$/, `${where}: page`);
+      assert.match(seen.document_sha256, /^[0-9a-f]{64}$/, `${where}: the document's fingerprint`);
+      assert.match(seen.on, /^\d{4}-\d{2}-\d{2}$/, `${where}: day`);
+      assert.ok(seen.on <= today, `${where}: found on a day to come`);
+      attested += 1;
+    }
+  }
+  // « 0 checked » is no success.
+  assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
 void test('a proof is a study, or a court decision, and one document is of one kind (D22.8)', () => {

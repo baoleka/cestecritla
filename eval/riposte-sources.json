@@ -1,7 +1,7 @@
 {
   "meta": {
-    "note_fr": "Les extraits des documents publics d'où viennent les chiffres de nos blocs « Ce que disent les études » (D21.1, data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier chiffre ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre et chaque nombre en lettres d'un de nos chiffres d'étude soit écrit dans un extrait de ce chiffre, et que toute citation de la clôture soit dans un extrait. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même. Ce ne sont pas des textes du programme.",
-    "recheck": "Ces documents sont datés et ne changent pas ; une étude plus récente ne les rend pas faux, elle se cite à part."
+    "note_fr": "Les extraits des documents publics d'où viennent les faits de nos blocs de preuves — « Ce que disent les études », « … les juges » (D21.1, D22.8 ; data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier fait ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre — entier, décimales comprises — et chaque nombre en lettres d'un de nos faits soit écrit dans un extrait de ce fait, et que toute citation d'un fait ou de la clôture soit mot pour mot dans un extrait. « attested » est écrit par scripts/riposte-sources.ts, qui a retrouvé l'extrait dans le document téléchargé : le jour du téléchargement, l'empreinte du document, la page, le niveau (exact, césures recollées, squelette) et l'empreinte de l'extrait tel qu'il est écrit — un extrait retouché n'est plus attesté, et la porte le refuse. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même. Ce ne sont pas des textes du programme.",
+    "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml)."
   },
   "entries": {
     "rip-16": [
@@ -10,42 +10,90 @@
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 3",
         "excerpt": "seulement 0,2 % du top 1 % français s’expatrie chaque année, soit deux fois moins que lorsqu’on considère l’ensemble de la population française (0,38 %).",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "bd528cbb751b8bd16fd3b335bdb313dc5878190daf8268a5842bf486a66ac71f"
+        }
       },
       {
         "for": "items.1",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "Une réforme qui augmenterait le taux effectif d’imposition du top 1 % des revenus du capital de 5,2 points de pourcentage, et générerait un surplus de recettes fiscales de 4 milliards d’euros",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "fd9b5ee9e08c56b677770e8515a9d6e322fd24ff22dbcfabbf550c9e13dfca29"
+        }
       },
       {
         "for": "items.1",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "en considérant une réforme fiscale de +4 milliards de recettes (0,15 % du PIB), les effets agrégés sur l’activité économique à long terme restent faibles : l’exil fiscal entraînerait au plus une baisse de -0,03 % de chiffre d’affaires, -0,05 % de valeur ajoutée totale de l’économie française, et -0,04 % de l’emploi total.",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "2302458fb16b2fc8ff0d6a376e5692b0420c61c39a0aa5b31a6508ed1c111f1e"
+        }
       },
       {
         "for": "items.1",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "il faut donc interpréter le Tableau 1 de la façon suivante : les effets attendus de l’exil fiscal à la suite de la réforme se situent entre 0 et le résultat indiqué dans le tableau. Enfin, il faut rappeler que les effets reportés sont des effets à moyen, voire à long terme (au bout d’environ 15 à 20 ans). Les effets immédiats sont beaucoup plus faibles.",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "2a706d04d18f0cba5be83f5e4a074396bcfb87437a6f6cd3f0e223d7382287d5"
+        }
       },
       {
         "for": "items.2",
         "url": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO878968N011.html",
         "where": "compte rendu n° 011, mercredi 8 avril 2026",
         "excerpt": "Il nous est assez difficile de répondre précisément à cette question, faute de données. Sur la base des données scandinaves et des données françaises disponibles, lesquelles sont très parcellaires, je vous répondrais toutefois positivement. En effet, beaucoup de ceux qui s’expatrient finissent par revenir. Ainsi, les expatriations sont rarement définitives. Les taux de retour associés sont de l’ordre de 50 à 60 % après cinq à six ans, tant en France qu’en Scandinavie.",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "0f3a482b4dfcee8729ccfdbcafe7a678b7c58e7824cbd0ff233d7932804a9fbc",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "251643d53a8bed9ceec7ce6444e8d5c086a373e6f4b3d068a7c9f2b7f2bfbb4c"
+        }
       },
       {
         "for": "close",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 16",
         "excerpt": "Le débat public, en se focalisant sur l’exil fiscal, se trompe donc sans doute de cible. Au-delà de la question de l’expatriation, il nous semble essentiel de recentrer le débat sur les autres marges de réponse des hauts patrimoines à la fiscalité, notamment sur les stratégies d’optimisation pour échapper à l’impôt.",
-        "consulted_on": "2026-11-23"
+        "consulted_on": "2026-11-23",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "027333820293f0837f00ce23164f3cb20adad24f943cf579e1eb1afbbf78b977"
+        }
       }
     ]
   },

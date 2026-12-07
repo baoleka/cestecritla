@@ -1,0 +1,132 @@
+/**
+ * The tool that reads the proofs of our answers on their documents (scripts/riposte-sources.ts),
+ * held without the network: its pure functions, on strings. Where it found the six excerpts of
+ * « exil fiscal » on 7/12/2026, and the mutants it caught there, are in PLAN-OBJECTIONS.md.
+ *
+ * Run: npx tsx --test scripts/riposte-sources.test.ts
+ */
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import {
+  atoms,
+  excerptHash,
+  figuresOf,
+  findExcerpt,
+  flat,
+  htmlText,
+  joined,
+  optionsOf,
+  pdfPages,
+  skeleton,
+  typeOf,
+} from './riposte-sources.js';
+
+const NBSP = String.fromCodePoint(0xa0);
+const NNBSP = String.fromCodePoint(0x202f);
+const SOFT = String.fromCodePoint(0xad);
+
+void test('what a PDF never keeps is spelled one way: spaces, apostrophes, dashes, ligatures', () => {
+  assert.equal(flat(`l\u2019exil${NBSP}:  une${NNBSP}%\n part`), "l'exil : une % part");
+  assert.equal(flat('\ufb01scal'), 'fiscal');
+  assert.equal(flat('\u22120,03 \u2013 fin'), '-0,03 - fin');
+});
+
+void test('a word a line cut in two is joined again — and two words are not', () => {
+  assert.equal(joined('écono-\nmique'), 'économique');
+  assert.equal(joined(`écono${SOFT}mique`), 'économique');
+  // A capital after the cut is a name of its own: « Jean-⏎Pierre » keeps its hyphen.
+  assert.equal(joined('Jean-\nPierre'), 'Jean-\nPierre');
+});
+
+void test('a figure is read whole, and becomes one atom that no part of another matches', () => {
+  assert.deepEqual(figuresOf(`0,38 % de 1${NBSP}069 et 89 724`), ['0,38', '1069', '89724']);
+  assert.equal(atoms('soit 0,38 %'), 'soit \u27e60,38\u27e7 %');
+  assert.ok(!atoms('soit 0,38 %').includes(atoms('soit 0,3')));
+  assert.ok(!atoms('soit 0,38 %').includes(atoms('soit 0.38')));
+  // The skeleton forgives accents, case and punctuation — never the atoms.
+  // Without its atoms, a skeleton is letters and digits only: « 0,2 » would be « 02 ».
+  assert.equal(skeleton('Élevé, À 0,2 % !'), 'elevea02');
+});
+
+void test('the skeleton keeps each figure whole, its comma and its brackets with it', () => {
+  assert.equal(skeleton(atoms(flat('Élevé, à 0,2 % !'))), 'elevea\u27e60,2\u27e7');
+  assert.notEqual(skeleton(atoms(flat('à 0,2 %'))), skeleton(atoms(flat('à 0.2 %'))));
+});
+
+void test('an excerpt is found at the first level that holds it, on its page', () => {
+  const pages = [
+    'Page de garde.',
+    `Seulement 0,2 % du top 1 % s\u2019expatrie chaque année, soit deux fois moins (0,38${NBSP}%).`,
+    'Les effets sont faibles : une baisse de -0,05 % de la va-\nleur ajoutée.',
+  ];
+  const exact = findExcerpt("Seulement 0,2 % du top 1 % s'expatrie chaque année", pages);
+  assert.deepEqual(exact.found, { level: 'exact', page: '2' });
+  const hyphenated = findExcerpt('une baisse de -0,05 % de la valeur ajoutée.', pages);
+  assert.deepEqual(hyphenated.found, { level: 'hyphenation', page: '3' });
+  const skeletal = findExcerpt('SEULEMENT 0,2 % DU TOP 1 % S EXPATRIE', pages);
+  assert.deepEqual(skeletal.found, { level: 'skeleton', page: '2' });
+  // A sentence that runs from one page onto the next.
+  const across = findExcerpt('(0,38 %). Les effets sont faibles', pages);
+  assert.deepEqual(across.found, { level: 'exact', page: '2-3' });
+});
+
+void test('A FIGURE IS NEVER FUZZY: an excerpt with a figure altered is found at no level', () => {
+  const pages = [
+    'Ailleurs sur la page : 0,3 point, puis 2 graphiques et 0 cas.',
+    'soit deux fois moins que la population (0,38 %), et 0,2 % du top.',
+  ];
+  for (const mutant of [
+    'soit deux fois moins que la population (0,3', // a decimal cut short
+    'soit deux fois moins que la population (0,39 %)', // a digit changed
+    'et 0.2 % du top', // a comma made a point: « 0 » and « 2 » are written elsewhere
+    'et 2 % du top', // a figure cut short
+  ]) {
+    assert.equal(findExcerpt(mutant, pages).found, null, mutant);
+  }
+  // What a figure written nowhere is: said, for whoever reads the report.
+  assert.deepEqual(findExcerpt('la population (0,39 %)', pages).missing, ['0,39']);
+});
+
+void test('a document is recognised by its bytes, and its text is drawn page by page', () => {
+  assert.equal(typeOf(Buffer.from('%PDF-1.7\n…')), 'pdf');
+  assert.equal(typeOf(Buffer.from('  <!doctype html><html>')), 'html');
+  assert.equal(typeOf(Buffer.from('{"json": true}'), 'text/html; charset=utf-8'), 'html');
+  assert.equal(typeOf(Buffer.from('PK\u0003\u0004 a zip')), null);
+  assert.deepEqual(pdfPages('one\ftwo\f'), ['one', 'two']);
+  assert.deepEqual(pdfPages('alone'), ['alone']);
+  const text = htmlText(
+    '<html><head><style>p{}</style><script>var x = "texte caché";</script></head>' +
+      '<body><p>Il nous est <em>assez</em> difficile.</p><p>Ainsi.</p></body></html>',
+  );
+  assert.match(flat(text), /Il nous est assez difficile\. ?Ainsi\./);
+  assert.ok(!text.includes('caché'), 'a script is no text of the page');
+});
+
+void test('an excerpt is fingerprinted as it is written, whatever its Unicode form', () => {
+  assert.equal(excerptHash('\u00e9'), excerptHash('e\u0301'));
+  assert.notEqual(excerptHash('0,38 %'), excerptHash('0,3 %'));
+});
+
+void test('the arguments are read strictly: anything unknown stops everything', () => {
+  assert.equal(typeof optionsOf(['--bogus']), 'string');
+  assert.equal(typeof optionsOf(['--only', 'exil-fiscal']), 'string');
+  assert.equal(typeof optionsOf(['--only']), 'string');
+  assert.equal(typeof optionsOf(['--only', 'rip-16', '--only', 'rip-17']), 'string');
+  assert.equal(typeof optionsOf(['--file', 'https://example.org/a.pdf']), 'string');
+  assert.equal(typeof optionsOf(['--file', 'http://example.org/a.pdf=/x']), 'string');
+  assert.equal(typeof optionsOf(['--offline', '--browser']), 'string');
+  const options = optionsOf([
+    '--only',
+    'rip-16',
+    '--write',
+    '--file',
+    'https://example.org/a.pdf=/tmp/a.pdf',
+    '--file',
+    'https://example.org/doc?id=3=/tmp/b.html',
+  ]);
+  assert.ok(typeof options !== 'string');
+  assert.equal(options.only, 'rip-16');
+  assert.equal(options.write, true);
+  assert.equal(options.files.get('https://example.org/a.pdf'), '/tmp/a.pdf');
+  assert.equal(options.files.get('https://example.org/doc?id=3'), '/tmp/b.html');
+});

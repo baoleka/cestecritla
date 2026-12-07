@@ -1,4 +1,4 @@
-# Daily watch on aec2027.fr (risk R6, runbook sheet 10), and the two reminders of the site.
+# Daily watch on aec2027.fr (risk R6, runbook sheet 10), and the three reminders of the site.
 #
 # Kept out of recrawl.yml on purpose: that workflow only opens a weekly reminder — the source is
 # checked from a residential connection since D14.13 — and 14-risques.md asks for one HEAD PER
@@ -168,14 +168,42 @@ jobs:
             gh issue create --title "$title" --body-file /tmp/words-body.md --label mots
           fi
 
+      # The proofs of our answers that belong to a series — a monthly count, a yearly note — are
+      # read again on the day their excerpt names (PLAN-OBJECTIONS §5, S4; R72): a dated study is
+      # never recalled. Once per due day, the latest one. It asks nothing of the network
+      # (D14.13), and it is not a guard: a figure a new edition changed stays until rewritten.
+      - name: Are proofs of our answers due for a reading?
+        id: proofs
+        run: |
+          set +e
+          npx tsx scripts/riposte-recall.ts > /tmp/proofs.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/proofs.md
+
+      - name: Open the reminder of the proofs, once per due day
+        if: steps.proofs.outputs.code == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="$(head -n 1 /tmp/proofs.md)"
+          key="$(printf '%s' "$title" | cut -d']' -f1)]"
+          tail -n +3 /tmp/proofs.md > /tmp/proofs-body.md
+          gh label create preuves --force --color 212320 \
+            --description "Réponses aux objections : relire une série"
+          found="$(KEY="$key" gh issue list --state all --limit 1000 --json title --jq '[.[] | select(.title | startswith(env.KEY))] | length')"
+          if [ "$found" = "0" ]; then
+            gh issue create --title "$title" --body-file /tmp/proofs-body.md --label preuves
+          fi
+
       - name: A reminder that could not be computed is seen
         if: always()
         env:
           SCRUTIN: ${{ steps.scrutin.outputs.code }}
           WORDS: ${{ steps.words.outputs.code }}
+          PROOFS: ${{ steps.proofs.outputs.code }}
         run: |
           failed=0
-          for pair in "scrutin:$SCRUTIN" "words:$WORDS"; do
+          for pair in "scrutin:$SCRUTIN" "words:$WORDS" "proofs:$PROOFS"; do
             case "${pair#*:}" in
               0 | 3) ;;
               *) echo "::error::the reminder ${pair%%:*} exited ${pair#*:}: it could not be computed"; failed=1 ;;
