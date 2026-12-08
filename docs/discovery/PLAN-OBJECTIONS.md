@@ -542,3 +542,9 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
   - **Les onglets ouverts avant le déploiement** (leçon de R73), sur l'aperçu puis sur la production, dans trois moteurs : tous bons. Un onglet qui avait déjà demandé rend un tour entier, « En clair » compris. Un onglet qui n'avait jamais demandé rend un tour de trois liens, sans « En clair » ni mot de panne : le fichier de « En clair » qu'il nomme n'est plus servi. Recharger la page rend tout.
 - **Le push** est accordé (D22.23) et part quand sa clé est chargée ; `git log origin/main..main` dit ce qui reste.
 - **Prochain : le lot C** (immigration : `rip-24` à `rip-26`, la 26 sous réserve). Ses textes, le push, l'aperçu et la production seront ses accords du moment. Avant d'écrire : une copie brute de chaque page officielle de chapitre, chargée une fois (D22.22).
+
+### 8 décembre 2026, au matin — le push (D22.23)
+- **Sa clé** : sa première ligne `! ssh-add ~/.ssh/id_ed25519`, tapée depuis un autre appareil, est arrivée comme un message. Lancée par la session sans terminal, la commande ne peut pas demander la phrase secrète : rien n'a été ajouté, et on le lui a dit. Il l'a chargée sur sa machine.
+- **Avant le push** : l'anti-fuite, 9 sur 9 ; les seize commits signés, au nom de Baoleka.
+- **`git push origin main`** à 8 h 39 (7 h 39 UTC) : `3e6336f..eca8ff5`, les seize commits du chantier, du plan (`ae365b5`) au lot B en ligne (`eca8ff5`). `main` seule.
+- **La CI** (run `48012474281`) : `gates` verte en cinq minutes, `accessibility` verte en quatorze.
