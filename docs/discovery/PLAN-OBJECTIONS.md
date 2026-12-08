@@ -605,3 +605,21 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
 
   Poids : accueil 19 708 octets gzip pour 20 480 ; données du premier usage 133 192 pour 137 216 ; script de la feuille 16 874 pour 17 408, inchangé.
 - **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.
+
+### 8 décembre 2026, à midi — le push et le lot C en ligne (D22.27)
+- **Ses réponses, vers midi et quart** (D22.27) : le push, puis l'aperçu, puis la production. Sa décision est commitée d'abord (`23366a3`), pour que le commit servi la porte ; les deux builds en sont tirées, sur un arbre propre.
+- **Le push** : l'anti-fuite, 9 sur 9, puis `git push origin main` à 12 h 15 (11 h 15 UTC) : `f7b969c..23366a3`, les deux commits du lot (`54bf9ab`, `23366a3`), signés au nom de Baoleka. `main` seule. La CI (run `48048008497`) : `gates` verte en six minutes, `accessibility` verte en quinze.
+- **L'aperçu** `beta.cestecritla.fr` sert le lot C depuis 12 h 17 (11 h 17 UTC), Worker `cestecritla-preview` version `ef2f825a`. **La production** — `cestecritla.fr` et `www` — depuis 12 h 28 (11 h 28 UTC), Worker `cestecritla` version `84b3ba9c`, commit `23366a3` (`home.serving`).
+  - **Ce qui a changé** : douze fichiers envoyés, 1 404 déjà en ligne. Cinq sont nouveaux : les deux pages, leurs deux fichiers de mots, le fichier de « En clair ». Sept ont changé : l'accueil et ses puces, la liste des objections, « Quartiers populaires » (son objection suivante mène désormais à l'aide médicale d'État), À propos, Méthode, Exactitude, le plan du site. Le script de la feuille ne change pas : même fichier, même nom.
+  - **Vérifié en ligne** :
+    - sur les trois hôtes, 1 415 fichiers sur 1 418 identiques à la build (les trois écarts connus) ;
+    - la sonde de la feuille, dans trois moteurs, donne 284 « ok » sur l'aperçu, 284 sur `cestecritla.fr` et 284 sur `www`. Elle tape désormais les neuf objections nouvelles des lots A à C telles que la page les écrit : chacune montre « En clair », notre réponse, puis les mesures sur lesquelles elle s'appuie ;
+    - les poids, mesurés sur la build : accueil 19 708 octets gzip pour 20 480 ; données du premier usage 133 192 pour 137 216 ; script de la feuille 16 874 pour 17 408.
+  - **Les onglets ouverts avant le déploiement** (leçon de R73), sur l'aperçu puis sur la production, dans trois moteurs : tous bons.
+    - Un onglet qui avait déjà demandé rend un tour entier, « En clair » compris.
+    - Un onglet qui n'avait jamais demandé rend un tour de trois liens, sans « En clair » ni mot de panne : le fichier de « En clair » qu'il nomme n'est plus servi. Recharger la page rend tout.
+- **Rangé** :
+  - la copie de travail jetable, retirée après une vérification : elle ne tenait rien que le commit n'ait déjà, sinon des versions intermédiaires du kit de chaînes et d'un commentaire ;
+  - les copies brutes des trois pages de chapitre, effacées ;
+  - les cinq fichiers que le camp d'en face avait écrits, effacés aussi.
+- **Prochain : le lot D** (médias et démocratie : les médias, la radicalité sous réserve, l'antisémitisme sur pièces, D22.10). Ses textes, le push, l'aperçu et la production seront ses accords du moment. Avant d'écrire : une copie brute de chaque page officielle de chapitre, chargée une fois (D22.22). Le vérificateur d'un autre modèle peut redevenir Fable 5.2, dont le quota revient le 8 décembre à 19 h.
