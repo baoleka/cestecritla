@@ -687,3 +687,29 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
 
   Poids : accueil 19 809 octets gzip pour 20 480 ; données du premier usage 133 875 pour 137 216 ; script de la feuille 16 874 pour 17 408, inchangé.
 - **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.
+
+### 8 décembre 2026, au soir — le push et le lot D en ligne (D22.31)
+- **Ses réponses, vers 18 h 37** (D22.31) : les trois B du quatrième tour sur `medias`, tels quels, classés C ; le push, puis l'aperçu, puis la production. Sa décision est commitée d'abord (`8e2028f`), pour que le commit servi la porte ; les deux builds en sont tirées, sur un arbre propre.
+- **Le push** : l'anti-fuite, 9 sur 9, puis `git push origin main` à 18 h 39 (17 h 39 UTC) : `2dd7b1a..8e2028f`, les deux commits du lot (`fe5d395`, `8e2028f`), signés au nom de Baoleka. `main` seule. La CI (run `48120889397`) : `gates` verte en quatre minutes, `accessibility` verte en seize.
+- **L'aperçu** `beta.cestecritla.fr` sert le lot D depuis 18 h 41 (17 h 41 UTC), Worker `cestecritla-preview` version `1aafdb3c`. **La production** — `cestecritla.fr` et `www` — depuis 18 h 54 (17 h 54 UTC), Worker `cestecritla` version `cf136160`, commit `8e2028f` (`home.serving`).
+  - **Ce qui a changé** : quatorze fichiers envoyés, 1 408 déjà en ligne. Sept sont nouveaux : les trois pages, leurs trois fichiers de mots, le fichier de « En clair ». Sept ont changé : l'accueil et ses puces, la liste des objections, « Régularisation » (son objection suivante mène désormais aux médias), À propos, Méthode, Exactitude, le plan du site. Le script de la feuille ne change pas : même fichier, même nom.
+  - **Vérifié en ligne** :
+    - sur les trois hôtes, 1 421 fichiers sur 1 424 identiques à la build (les trois écarts connus) ;
+    - la sonde de la feuille, dans trois moteurs, donne 293 « ok » sur l'aperçu, 293 sur `cestecritla.fr` et 293 sur `www`. Elle tape désormais les douze objections nouvelles des lots A à D telles que la page les écrit : chacune montre « En clair », notre réponse, puis les mesures sur lesquelles elle s'appuie ;
+    - les poids, mesurés sur la build : accueil 19 809 octets gzip pour 20 480 ; données du premier usage 133 875 pour 137 216 ; script de la feuille 16 874 pour 17 408.
+  - **Les onglets ouverts avant le déploiement** (leçon de R73), sur l'aperçu puis sur la production, dans trois moteurs : tous bons.
+    - Un onglet qui avait déjà demandé rend un tour entier, « En clair » compris.
+    - Un onglet qui n'avait jamais demandé rend un tour de trois liens, sans « En clair » ni mot de panne : le fichier de « En clair » qu'il nomme n'est plus servi. Recharger la page rend tout.
+- **Rangé** :
+  - la copie de travail jetable, retirée après une vérification : elle ne tenait rien que les commits n'aient déjà, sinon des versions intermédiaires ;
+  - les copies brutes des trois pages de chapitre, effacées ;
+  - les fichiers que deux sous-agents avaient écrits au tour 1, contre leur consigne, effacés aussi.
+- **Le chantier est fait.** Douze réponses de plus sont en ligne, `rip-17` à `rip-29` ; `rip-26` (`integration`) est sortie du lot C (D22.9 e). Le site en sert vingt-huit. Clôture :
+  - `CLAUDE.md` dit l'état ;
+  - le registre des risques étend R72 aux douze réponses : des pages qui argumentent, des preuves qui vieillissent ou se retournent, la campagne, la page sur l'antisémitisme ;
+  - la notice des données dit les quatre genres de preuve et leur relecture à date ;
+  - la mémoire de la session dit où est ce plan.
+- **Reste ouvert, pour lui, sans date** :
+  - **R75** : des questions chargées reçoivent nos phrases, sans nommer personne, deux du lot C et cinq du lot D, avec l'écart des dates. Elles sont tenues telles quelles pendant le chantier, sur sa décision (D22.26, D22.30). Les corriger, c'est retoucher les règles de « Demander » : sa décision, avec une revue (R74) ;
+  - les rappels de relecture des preuves, un ticket à chaque date (`recheck_on`) : le 31 décembre 2026 (le comptage mensuel des détenus), le 20 janvier 2027 (la note annuelle du HCFiPS), le 1er mars 2027 (deux faits de droit), le 20 avril 2027 (la mission Santé), le 1er juin 2027 (`cannabis`) et le 15 octobre 2027 (`argent-public`) ;
+  - un vrai téléphone et un juriste n'ont lu aucune de ces pages : HYPOTHÈSE.
