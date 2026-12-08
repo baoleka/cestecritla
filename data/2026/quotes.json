@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 36,
-    "words": 733
+    "count": 41,
+    "words": 862
   },
   "quotes": [
     {
@@ -216,6 +216,16 @@
       ]
     },
     {
+      "id": "p3c4-s04-k01",
+      "text": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
+      "words": 33,
+      "sha256": "1f401fa8e9830ac3b663ac1a2d22ca4e48488a391854cd6f39b585ff56910db0",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/#organiser-la-formation-des-fonctionnaires-au-contact-du-public-et-creer-un-brevet-obligatoire-pour-les-policiers:~:text=Mettre%20en%20place%20le",
+      "used_by": [
+        "riposte:rip-21"
+      ]
+    },
+    {
       "id": "p4c1-s02-k01",
       "text": "Consacrer une « règle bleue » sur le principe de la « règle verte » : ne pas prélever, ni transformer, ni polluer le cycle de l’eau au-delà de ce que la nature peut reconstituer",
       "words": 35,
@@ -223,6 +233,16 @@
       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/#l-eau-enjeu-central-pour-l-humanite:~:text=Consacrer%20une%20%C2%AB%E2%80%AFr%C3%A8gle",
       "used_by": [
         "mot:regle-verte"
+      ]
+    },
+    {
+      "id": "p4c4-s06-k01",
+      "text": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l’addiction",
+      "words": 31,
+      "sha256": "1eae1a7a4d8770303049ae6c823c398fe9315df9c61c08ceb46dee8961062c7d",
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4/#addictions-et-drogues-pour-une-strategie-sanitaire:~:text=L%C3%A9galiser%20et%20encadrer%20par",
+      "used_by": [
+        "riposte:rip-22"
       ]
     },
     {
@@ -298,6 +318,26 @@
       ]
     },
     {
+      "id": "p5c2-s04-m05",
+      "text": "Lutter contre l’impunité des agresseurs sexuels, la correctionnalisation des viols et la victimisation secondaire lors des procédures judiciaires",
+      "words": 18,
+      "sha256": "cbfecdf327ff24d4754976f5bb6c4001c56d2f60c270a4399e151a8d9b98daa8",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/#une-politique-de-justice-efficace:~:text=Lutter%20contre%20l%E2%80%99impunit%C3%A9%20des",
+      "used_by": [
+        "riposte:rip-20"
+      ]
+    },
+    {
+      "id": "p5c2-s05-m01",
+      "text": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse",
+      "words": 22,
+      "sha256": "ff1fa7930cfece0c66d69bf246a32c6ad8ff2d471d5e36638b2d3d05f16d6850",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/#la-justice-au-nom-du-peuple:~:text=Planifier%20des%20moyens%20pour",
+      "used_by": [
+        "riposte:rip-20"
+      ]
+    },
+    {
       "id": "p5c3-s01-m04",
       "text": "Augmenter l’enveloppe budgétaire des communes rurales par la création d’un fonds de soutien communal, notamment pour recruter et revaloriser les agents",
       "words": 21,
@@ -315,6 +355,16 @@
       "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/#l-organisation-de-l-etat-au-service-de-la-planification-ecologique:~:text=Mettre%20en%20place%20des%20assembl%C3%A9es",
       "used_by": [
         "mot:planification-ecologique"
+      ]
+    },
+    {
+      "id": "p5c3-s03-m02",
+      "text": "Organiser des états généraux des quartiers populaires et des états généraux des espaces ruraux pour construire une véritable égalité territoriale, notamment dans les services publics",
+      "words": 25,
+      "sha256": "ac133f08e38ddb009f92e3c47d57a08e5651cff63a82dddec60bae8aa0c37e17",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/#l-egalite-des-populations-par-la-democratie-et-les-services-publics:~:text=Organiser%20des%20%C3%A9tats%20g%C3%A9n%C3%A9raux",
+      "used_by": [
+        "riposte:rip-23"
       ]
     },
     {

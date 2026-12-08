@@ -26,6 +26,7 @@ import {
   type Say,
 } from '../src/lib/proofs.js';
 import { flatItems } from './aec26-core.js';
+import { parisDay } from './launch.js';
 import { LEVELS, excerptHash, judgedSha256, type Attestation } from './riposte-sources.js';
 import type { ExposurePolicy, Manifest, PrivateCorpus, QuotesFile } from './aec26-types.js';
 
@@ -348,7 +349,9 @@ void test('a figure is read whole: its decimals and its thousands with it (S3)',
 
 void test('a figure of a study is written in the excerpt of its document, named, dated and paged (D21.1)', () => {
   const sources = json('eval/riposte-sources.json') as SourcesFile;
-  const today = new Date().toISOString().slice(0, 10);
+  // The day in Paris, as decisions.md and consulted_on count it: from midnight to 1 h (2 h in
+  // summer) the day in UTC is still the day before (lot B, 8/12/2026 — as A13 for decisions).
+  const today = parisDay();
   const studied = riposte.entries.filter((e) => e.studies !== undefined);
   // An excerpt is for an answer that cites it, and for one of its parts.
   assert.deepEqual(
@@ -443,7 +446,7 @@ void test('every excerpt was found again in its document, as it is written now (
   // writes what it found. Here: that it found THIS excerpt — retouched since, it is attested no
   // more —, on a page, at a level, on a day that has come, in a document named by its bytes.
   const sources = json('eval/riposte-sources.json') as SourcesFile;
-  const today = new Date().toISOString().slice(0, 10);
+  const today = parisDay();
   let attested = 0;
   for (const [id, records] of Object.entries(sources.entries)) {
     for (const record of records) {
@@ -472,7 +475,7 @@ void test('every excerpt was found again in its document, as it is written now (
   assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
-void test('a proof is a study, a public report or a court decision, and one document is of one kind (D22.8)', () => {
+void test('a proof is a study, a public report, a public statistic or a court decision, and one document is of one kind (D22.8)', () => {
   // A closed list: each kind brings words of its own to the page — its name in the title, what
   // a second extract of it is called, the line that says what was checked —, and those are the
   // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
@@ -481,7 +484,10 @@ void test('a proof is a study, a public report or a court decision, and one docu
     const items = entry.studies?.items ?? [];
     for (const [i, { source }] of items.entries()) {
       assert.ok(
-        source.kind === undefined || source.kind === 'report' || source.kind === 'court',
+        source.kind === undefined ||
+          source.kind === 'report' ||
+          source.kind === 'statistic' ||
+          source.kind === 'court',
         `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
       );
     }
@@ -553,6 +559,30 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
     items: [{ source: { kind: 'court' } }, { source: {} }, { source: { kind: 'report' } }],
   };
   assert.deepEqual(kindsOf(mixed), ['study', 'report', 'court']);
+  // A public statistic, the fourth kind, and the first lines for a page that cites judges came
+  // with lot B: new texts of that lot, his to validate word for word (D22.9). A statistic is
+  // named first, before the kinds that interpret it.
+  assert.equal(
+    proofsTitle(['statistic', 'report'], say),
+    `Ce que disent les statistiques publiques et les rapports publics${NBSP}:`,
+  );
+  assert.equal(sameName('statistic', say), 'Même série');
+  assert.equal(
+    checkedLine(['statistic', 'report'], say),
+    'Chiffres des statistiques et des rapports vérifiés contre leurs documents, liés sous chacun.',
+  );
+  assert.equal(
+    proofsTitle(['study', 'report', 'court'], say),
+    `Ce que disent les études, les rapports publics et les juges${NBSP}:`,
+  );
+  assert.equal(
+    checkedLine(['study', 'report', 'court'], say),
+    'Chiffres et décisions de justice vérifiés contre leurs documents, liés sous chacun.',
+  );
+  assert.deepEqual(
+    kindsOf({ items: [{ source: { kind: 'report' } }, { source: { kind: 'statistic' } }] }),
+    ['statistic', 'report'],
+  );
 });
 
 void test('a card accepted under the mandate is written in decisions.md, on its day, by its name (D20.14)', () => {

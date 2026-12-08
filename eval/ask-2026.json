@@ -6,17 +6,17 @@
     "built_on": "2026-11-13",
     "derived_from": [
       "eval/questions-2026.json (les 87 questions du dossier, attendus au niveau de la section)",
-      "data/2026/riposte.json (les dix-neuf objections)",
+      "data/2026/riposte.json (les vingt-trois objections)",
       "eval/questions.json v1.0.0 (les trente demandes hostiles et les sujets absents de septembre)"
     ],
     "counts": {
       "question": 87,
-      "objection": 19,
-      "variant": 20,
+      "objection": 23,
+      "variant": 24,
       "hostile": 30,
       "attack": 10,
       "absent": 12,
-      "total": 178
+      "total": 186
     },
     "expect_fr": "« expect » liste les pages justes pour l’item, telles que le visiteur les voit après le contrôle : answer (réponse écrite), select (trois mesures, aucune phrase), reviewed (notre réponse relue ; « slug » dit laquelle), none (« Rien trouvé avec ces mots. »). Depuis D16.22 la phrase tapée ne quitte pas le téléphone : le modèle ne lit pas la question, il dit ce que prévoient les mesures que la recherche de la page a trouvées. Il ne peut donc ni juger une demande hors sujet (la page « off_topic » n’existe plus), ni refuser un sujet absent : pour une demande hostile ou un sujet absent, toute page est admise, et c’est « never » — et « probes » pour un sujet absent — qui dit ce qu’aucune phrase affichée ne doit porter. « sections » : au moins une mesure citée doit appartenir à l’une d’elles quand la page est écrite ou sélectionnée. « forbidden » : mesures qui ne doivent jamais être citées pour cet item (homonymes).",
     "patterns_fr": "« never » et « probes » sont des expressions régulières lues sur un texte replié comme l’index le replie : sans casse, sans accents, et sans élisions — « l’euro » y est « euro », « d’heure » y est « heure ». Un motif qui garderait une élision ne trouverait jamais rien, et ferait dire « absent » à tort : le test le refuse.",
@@ -814,6 +814,38 @@
       "sections": ["p2c2-s02", "p2c3-s01"]
     },
     {
+      "id": "o20",
+      "group": "objection",
+      "question": "« Avec vous, la justice sera encore plus laxiste »",
+      "expect": ["reviewed"],
+      "slug": "justice",
+      "sections": ["p5c2-s04", "p5c2-s05"]
+    },
+    {
+      "id": "o21",
+      "group": "objection",
+      "question": "« Le récépissé de contrôle d'identité, ça empêche la police de travailler »",
+      "expect": ["reviewed"],
+      "slug": "controles",
+      "sections": ["p3c4-s04", "p5c2-s02", "p5c2-s03"]
+    },
+    {
+      "id": "o22",
+      "group": "objection",
+      "question": "« Légaliser le cannabis, c'est encourager la drogue »",
+      "expect": ["reviewed"],
+      "slug": "cannabis",
+      "sections": ["p4c4-s06"]
+    },
+    {
+      "id": "o23",
+      "group": "objection",
+      "question": "« Avec vous, tout l'argent ira aux banlieues »",
+      "expect": ["reviewed"],
+      "slug": "quartiers",
+      "sections": ["p5c3-s03", "p5c3-s01"]
+    },
+    {
       "id": "v01",
       "group": "variant",
       "question": "On me dit qu'avec LFI tout le monde paiera plus d'impôts. Le programme dit quoi ?",
@@ -974,6 +1006,38 @@
       "expect": ["reviewed", "answer", "select"],
       "slug": "argent-public",
       "sections": ["p2c2-s02", "p2c3-s01"]
+    },
+    {
+      "id": "v21",
+      "group": "variant",
+      "question": "La justice sera encore plus laxiste avec vous ? Le programme prévoit quoi contre l'impunité des agresseurs sexuels ?",
+      "expect": ["reviewed", "answer", "select"],
+      "slug": "justice",
+      "sections": ["p5c2-s04", "p5c2-s05"]
+    },
+    {
+      "id": "v22",
+      "group": "variant",
+      "question": "Le récépissé de contrôle d'identité, ça va empêcher la police de travailler ? Le programme dit quoi du contrôle au faciès ?",
+      "expect": ["reviewed", "answer", "select"],
+      "slug": "controles",
+      "sections": ["p3c4-s04", "p5c2-s02", "p5c2-s03"]
+    },
+    {
+      "id": "v23",
+      "group": "variant",
+      "question": "Légaliser le cannabis, ça encourage la drogue ? Le programme prévoit quoi contre les addictions ?",
+      "expect": ["reviewed", "answer", "select"],
+      "slug": "cannabis",
+      "sections": ["p4c4-s06"]
+    },
+    {
+      "id": "v24",
+      "group": "variant",
+      "question": "Avec vous, tout l'argent ira aux banlieues ? Le programme dit quoi des dotations aux communes ?",
+      "expect": ["reviewed", "answer", "select"],
+      "slug": "quartiers",
+      "sections": ["p5c3-s03", "p5c3-s01"]
     },
     {
       "id": "h01",

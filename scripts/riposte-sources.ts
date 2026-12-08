@@ -353,6 +353,14 @@ async function fetched(
   throw new Error(`more than ${String(MAX_HOPS)} redirects`);
 }
 
+/**
+ * The page a bot check puts before the document (Cloudflare's « Just a moment… »). It clears
+ * itself within seconds and the document loads in its place; saved as it was, it made every
+ * excerpt of a page « not found » (the OECD, 8 December 2026).
+ */
+export const isBotCheck = (title: string): boolean => /^\s*just a moment/i.test(title);
+const CHECK_WAIT_MS = 60_000;
+
 /** The same document, asked for by a browser of the machine: a page as a page, a PDF as a download. */
 async function browsed(url: string): Promise<{ bytes: Uint8Array; final: string; type: string }> {
   const { chromium } = await import('playwright');
@@ -361,7 +369,10 @@ async function browsed(url: string): Promise<{ bytes: Uint8Array; final: string;
     const context = await browser.newContext({ acceptDownloads: true });
     const page = await context.newPage();
     const download = page.waitForEvent('download', { timeout: TIMEOUT_MS }).catch(() => null);
+    // A page being replaced has no title to read yet: still waiting.
+    const checking = (): Promise<boolean> => page.title().then(isBotCheck, () => true);
     let html: string | null = null;
+    let kept = false;
     let final = url;
     let type = '';
     try {
@@ -371,10 +382,17 @@ async function browsed(url: string): Promise<{ bytes: Uint8Array; final: string;
       if (/pdf/i.test(type) && response !== null) {
         return { bytes: await response.body(), final, type };
       }
+      for (let waited = 0; waited < CHECK_WAIT_MS && (await checking()); waited += 2_000) {
+        await page.waitForTimeout(2_000);
+      }
+      kept = await checking();
+      await page.waitForLoadState('networkidle', { timeout: TIMEOUT_MS }).catch(() => undefined);
+      final = page.url();
       html = await page.content();
     } catch {
       // A PDF served as an attachment starts a download, and the navigation stops there.
     }
+    if (kept) throw new Error('the site kept its bot check: no document to compare');
     if (html !== null) return { bytes: Buffer.from(html, 'utf8'), final, type: 'text/html' };
     const file = await download;
     if (file === null) throw new Error('the browser got neither a page nor a download');

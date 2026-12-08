@@ -15,6 +15,7 @@ import {
   findExcerpt,
   flat,
   htmlText,
+  isBotCheck,
   joined,
   judgedSha256,
   optionsOf,
@@ -103,6 +104,13 @@ void test('a document is recognised by its bytes, and its text is drawn page by 
   );
   assert.match(flat(text), /Il nous est assez difficile\. ?Ainsi\./);
   assert.ok(!text.includes('caché'), 'a script is no text of the page');
+});
+
+void test('a bot check is waited out, never saved as the document (the OECD, 8/12/2026)', () => {
+  assert.ok(isBotCheck('Just a moment...'));
+  assert.ok(isBotCheck('  just a moment…'));
+  assert.ok(!isBotCheck('Use of drugs among adolescents and adults | Health at a Glance'));
+  assert.ok(!isBotCheck(''));
 });
 
 void test('an excerpt is fingerprinted as it is written, whatever its Unicode form', () => {

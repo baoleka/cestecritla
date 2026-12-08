@@ -457,3 +457,76 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
   - **Les onglets ouverts avant le déploiement** (leçon de R73), sur l'aperçu puis sur la production, dans trois moteurs. Un onglet qui avait déjà demandé rend un tour entier, « En clair » compris. Un onglet qui n'avait jamais demandé garde « Demander », dont le script n'a pas changé. Il rend un tour de trois liens, sans « En clair » ni mot de panne : le fichier de « En clair » qu'il nomme répond 404, et la feuille sans ses fichiers donne des liens. Recharger la page rend tout.
 - **Un défaut de notre sonde, trouvé en route — pas du site** : la sonde des onglets anciens relevait les requêtes de l'onglet « neuf » dès l'ouverture de la feuille, avant la fin du tour. Le fichier de « En clair » et `/api/gists` lui échappaient. Elle les relève désormais une fois le tour fini, compte « En clair » et cherche un mot de panne. Sur l'aperçu, cet onglet n'a donc été mesuré qu'en partie : un tour de trois liens, sans que le mot de panne y soit cherché.
 - **Le push** est accordé (D22.18) et part quand sa clé est chargée ; `git log origin/main..main` dit ce qui reste.
+
+### 8 décembre 2026, dans la nuit — lot B, écrit et vérifié, montré à l'éditeur
+- **Étiquette** locale `prod-avant-objections-b` sur `018e4d1`, le commit servi. Les mesures lues l'ont été par la session seule, dans les sections de D22.6. Une section voisine, p3c3-s02 (les violences sexistes et sexuelles), n'a pas été ouverte : elle n'est pas dans la liste.
+- **Écrit dans l'arbre de travail, « pending »** :
+  - les quatre réponses, en fin de `data/2026/riposte.json` :
+    - `rip-20` `justice`, avec une statistique publique et des rapports ;
+    - `rip-21` `controles`, avec une étude, un rapport et une décision de justice ;
+    - `rip-22` `cannabis`, avec des études et des rapports ;
+    - `rip-23` `quartiers`, avec un rapport ;
+  - leurs preuves dans `eval/riposte-sources.json` : 25, 29, 20 et 19 extraits, 93 en tout. Deux séries portent leur date de relecture : la mesure mensuelle de l'incarcération (`recheck_on` le 31 décembre 2026) et EnCLASS (le 1er juin 2027) ;
+  - leurs questions dans `eval/ask-2026.json` (`o20` à `o23`, `v21` à `v24` ; 186 questions) ;
+  - cinq citations entières de plus, 41 sur 50 (D22.5) ;
+  - 106 racines jugées (`data/2026/vocabulary.json`) : 96 « claires », 5 « à surveiller » sans explication, 5 noms de lieux ;
+  - le genre « statistique publique » (`src/lib/proofs.ts`, en tête des genres), ses deux mots, et deux lignes de bas de page, dont la première pour une page qui cite des juges : kit 0.19.0, proposé ;
+  - les listes littérales : `scripts/game-page.test.ts` (« Cannabis » et « Contrôles d'identité » s'appuient sur des sections dont le jeu ne tire aucun mot ; `DOOR_THEMES` ne bouge pas).
+- **Deux défauts de nos outils, trouvés en route — aucun du site** :
+  - L'OCDE sert d'abord une page d'attente contre les robots (« Just a moment… »). L'outil des preuves l'enregistrait comme le document : chaque extrait y était « introuvable ». Il attend désormais qu'elle passe, une minute au plus, et refuse de garder une page d'attente (`isBotCheck`, testé). La copie de la page a finalement été faite à la main (`--file`).
+  - Entre minuit et une heure à Paris, deux tests des preuves lisaient la date en UTC, donc la veille : un extrait consulté le 8 décembre y était daté du lendemain. Ils lisent le jour de Paris (`parisDay`), comme les décisions.
+- **Un défaut du site, trouvé en regardant une capture** : la puce « Contrôles d'identité » s'affichait avec une apostrophe droite, la seule du site. Le thème d'une puce passe désormais par `prose`, comme l'objection (`src/components/Chips.astro`, `Game2.astro`). Aucune autre puce ne change : aucune n'a d'apostrophe.
+- **Les passes** (détail : `20-objections.md`) :
+  - vérificateur d'un autre modèle, Sonnet 5.5, Fable 5.2 étant hors quota jusqu'au 8 décembre, 19 h : « ok » sur l'empreinte du texte final de chacune (`justice` et `quartiers` en version 6, `cannabis` en version 5, `controles` en version 7) ;
+  - camp d'en face, Sonnet 5.5 : trois tours. Un A au tour 3 de `controles`, corrigé et revérifié ; un A au tour 2 de `quartiers`, reclassé en C par la session ;
+  - lecteurs hostiles : trois tours, hors du dépôt, Sonnet 5.5 et Haiku 5.5 ;
+  - le critère d'arrêt : tenu pour `justice` et `cannabis`. Pour `controles` et `quartiers`, il dépend de la lecture de la règle que l'éditeur retiendra.
+- **Écarts et omissions, dits tels quels** :
+  - D22.9 (a) : chaque passe du vérificateur a rechargé la page officielle de son chapitre, soit 21 chargements de quatre pages. Proposé pour les lots C et D : une copie brute par chapitre, chargée une fois ;
+  - au tour 2, le B1 de `justice` (le taux de réponse pénale) n'a pas été traité ; il est sur la page depuis la version 6 ;
+  - « près de 47 millions » a été retiré de `controles` après le tour 1, sans que la raison soit notée ;
+  - les lecteurs du dernier tour ont lu le texte d'avant les versions 6 et 7.
+- **Les portes, sur une copie jetable hors du dépôt où les quatre réponses sont acceptées** (l'arbre du dépôt n'a pas d'« accepted » qu'il n'a pas donné). Première passe :
+  - `contrast`, les trois builds, `typecheck` et `lint` : sans erreur ;
+  - `a11y` : 300 vérifications, 30 pages dont `/r/controles/`, la page au bloc le plus long, aucune en échec ;
+  - `e2e` : 50, 47 et 47 vérifications ;
+  - `e2e:words` : 40, 33 et 33 ;
+  - `e2e:ask` : 110, 103 et 103 ;
+  - `e2e:game -- --no-lab`, comme la CI : 303, 286 et 286 ;
+  - `e2e:sheet` ne part pas : les tests réécrivent `design/contrast-matrix.json`, et la feuille refuse une build d'essai plus ancienne qu'un de ses fichiers ;
+  - les tests du dépôt : 772 passent, 12 sont sautés (sans `private/`), 3 échouent. La ligne de décision du jour attend sa réponse. La première proposition pour `accuracy.studies` avait 17 mots : la porte des quinze mots la refuse. Le troisième est le cas décrit à la seconde passe.
+- **Seconde passe**, après la correction de l'apostrophe et avec la proposition de quinze mots :
+  - la build ne diffère de la précédente que par deux pages, et à ces deux endroits : la puce de l'accueil, la phrase de l'Exactitude ;
+  - `contrast`, les trois builds et `lint` : sans erreur ;
+  - les tests du dépôt : 773 passent, 12 sont sautés, 2 échouent comme attendu. L'un est la ligne de décision du jour. L'autre est le cas `robots.txt` du test du retrait : il écrit le chemin du dossier où tournent les tests, et la garde (`distLeftovers`, `scripts/build-mode.ts`) y cherche le dossier personnel et celui de la build. La copie est hors du dossier personnel : rien ne correspond, et le cas échoue là. Il passe dans le dépôt ;
+  - `e2e:sheet`, sur une build d'essai refaite après les tests : 129, 121 et 121 ;
+  - les poids en gzip -9 : accueil 19 614 octets pour 20 480, premier usage 132 991 pour 137 216, script de la feuille 16 874 pour 17 408.
+- **Sur l'arbre du dépôt**, avant de rien montrer :
+  - `publish:2026 -- --check` : les fichiers publiés sont exactement ce que donnent le livre et la politique ;
+  - les preuves hors ligne : 125 extraits sur 125 retrouvés, dont les 93 du lot B ;
+  - l'anti-fuite : 9 sur 9, `TEXTES-OBJECTIONS.md` et le dossier du lot compris ;
+  - les tests du dépôt : 782 passent, 1 est sauté, 4 échouent comme attendu tant que le lot est « pending » ou que les builds d'essai ne sont pas refaites. Deux attendent l'« accepted » de l'éditeur (la liste littérale du jeu, la porte du lancement) ; deux, des builds d'essai refaites.
+- **Montré à l'éditeur** : `TEXTES-OBJECTIONS.md` (non commité avant sa réponse ; le lot A y passe sous le lot B, ses textes inchangés), les captures à 390 px, puis ses dialogues de questions.
+
+### 8 décembre 2026, dans la nuit — ses réponses sur le lot B (D22.19 à D22.22)
+- **Montrés** : `TEXTES-OBJECTIONS.md` et cinq captures à 390 px, puis deux dialogues de questions. Les captures sont celles de l'accueil et des quatre pages. Celle de `/r/controles/`, haute de 8 112 px, lui est parvenue réduite à 8 000.
+- **Ses réponses, toutes sur l'option recommandée** :
+  - les quatre réponses, validées mot pour mot ; la règle d'arrêt lue comme la session le recommandait, pour `controles` et pour `quartiers` (D22.19) ;
+  - le quatrième genre, la statistique publique, avec ses mots ; les deux lignes de bas de page ; « Vingt-trois » ; la phrase proposée pour l'Exactitude (D22.20) ;
+  - les 106 mots, tels que jugés (D22.21) ;
+  - les 22 points discutables, comme recommandé. Pour les lots C et D : une copie brute de chaque page officielle de chapitre, chargée une fois (D22.22).
+- **Écrit sur sa parole** :
+  - « accepted », par Baoleka, le 08/12/2026, pour `rip-20` à `rip-23` ;
+  - le kit de chaînes 0.19.0 ;
+  - `/r/controles/` dans la porte d'accessibilité ;
+  - les mentions « proposée » et « à valider » retirées de `design/strings.json`, `design/voice.md`, `20-objections.md` et `TEXTES-OBJECTIONS.md`.
+- **Les portes sur l'arbre du dépôt, indexé, avant le commit, toutes vertes** :
+  - les quatre builds. Celle du silence électoral datait du lot A : refaite après les autres portes, et les trois fichiers de tests qui la lisent rejoués (54 tests sur 55, un sauté) ;
+  - `tsc` ; 786 tests sur 787 (un sauté) ; contraste ; `typecheck` ; `lint` ;
+  - `publish:2026 -- --check` ; les preuves hors ligne, 125 extraits sur 125 retrouvés (122 mot pour mot, 3 au niveau squelette) ;
+  - `a11y` : 300 vérifications ;
+  - dans trois moteurs : `e2e` 50, 47 et 47 ; `e2e:words` 40, 33 et 33 ; `e2e:ask` 110, 103 et 103 ; `e2e:game` 303, 286 et 286, sans les mesures du labo, comme la CI (la sortie du bloc du jeu ne change pas) ; `e2e:sheet` 129, 121 et 121, sur une build d'essai refaite après les tests ;
+  - l'anti-fuite, 9 sur 9.
+
+  Poids : accueil 19 614 octets gzip pour 20 480 ; données du premier usage 132 991 pour 137 216 ; script de la feuille 16 874 pour 17 408.
+- **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.

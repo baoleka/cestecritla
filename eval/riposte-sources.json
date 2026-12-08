@@ -504,6 +504,1416 @@
           "excerpt_sha256": "6d7e8a92aacabea1cab317df12eeea4aa4b205224d8e7ea6dcfda1c7504a222a"
         }
       }
+    ],
+    "rip-20": [
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
+        "where": "p. 37",
+        "excerpt": "Cette évolution s’accompagne d’une augmentation du niveau de quantum ferme total prononcé et de l’allongement des durées de peines prononcées, qui constituent la quatrième tendance : 89 724 années de prison fermes ont été prononcées en 2019 contre 53 810 en en 2000",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "34211bcb1668c0fd9a9c082311523b8c63095fdebb87a5dbe9c2c207b71ce361",
+          "page": "37",
+          "level": "exact",
+          "excerpt_sha256": "4edc01b96cc318539fc3ff3b016fabc261bd561c4d3ea18e9e0b8de9a12a598a"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
+        "where": "p. 37",
+        "excerpt": "Ces tendances, qui attestent d’un durcissement de la réponse pénale pendant les vingt dernières années, n’ont pas été perçues par l’opinion publique, qui continue de considérer la justice comme trop laxiste",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "34211bcb1668c0fd9a9c082311523b8c63095fdebb87a5dbe9c2c207b71ce361",
+          "page": "37",
+          "level": "exact",
+          "excerpt_sha256": "d79f795532698a6344c0f9b2dbac6efdbd4e4f91707dfe52b95c5878e9bbeb49"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
+        "where": "p. 1",
+        "excerpt": "UNE SURPOPULATION CARCÉRALE PERSISTANTE, UNE POLITIQUE D’EXÉCUTION DES PEINES EN QUESTION Rapport public thématique Octobre 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "34211bcb1668c0fd9a9c082311523b8c63095fdebb87a5dbe9c2c207b71ce361",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5c1d76aaca8555b92fef4581918fe9b51807850953c282f83270397e8d6eaee8"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
+        "where": "p. 38",
+        "excerpt": "Mais quelles que soient les explications, ces tendances conduisent le système carcéral à prendre en charge une population qui ne diminue pas, l’effet de substitution entre mesures alternatives et incarcération ne s’étant pas concrétisé.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "34211bcb1668c0fd9a9c082311523b8c63095fdebb87a5dbe9c2c207b71ce361",
+          "page": "38",
+          "level": "exact",
+          "excerpt_sha256": "8fdd471aa3e8056733d0ef7275110a10beb7581f7ec2a392716958927969a0c9"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 16",
+        "excerpt": "Pour les délits, qui représentent, en 2024, 94 % des infractions principales sanctionnées par une condamnation définitive enregistrée",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "305f5999074876fa3cfd20f90f29c6b3591351faa07bbd4a5a3188748a47823d"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 17",
+        "excerpt": "au casier judiciaire national (CJN), les peines fermes passent de 8 à 11 mois entre 2017 et 2024. Cette augmentation poursuit une tendance qui s’amplifie depuis 2015.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "ff3e818f2eecab582321b521251547058003fe01c107534f598d0de379403231"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 19",
+        "excerpt": "entre 2017 et 2024, les quanta moyens fermes prononcés ont augmenté de trois mois",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "538aa3a93b2f644e8cecb55487bf9030034f33e960829b8f92e38b09d3912f82"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 17",
+        "excerpt": "Sur une longue période, l’analyse chronologique illustre que l’augmentation du nombre des personnes incarcérées depuis les années 1980, toutes catégories confondues, se rattache à des évolutions normatives (création des peines planchers, par exemple) ou à des évènements tragiques (faits divers médiatisés ou attentats de 2015).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "cc65583477567c39db68ab38a286e3f9116e893afdf7346e7a8f6c4fc17e2c75"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 17",
+        "excerpt": "Elle traduit également une augmentation de la sévérité du système répressif qui se manifeste par une plus grande systématicité et fermeté de la réponse pénale.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "1bac9cc6b818413fb1f155e41d3e833e509c203dc4f234a6f26557939551c523"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 18",
+        "excerpt": "Plusieurs facteurs ont contribué à ce durcissement de la réponse pénale.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "7cb3065a2d6d1ffec3c22a5d854081555e5715b0576f2ea2931568c89b8547d3"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 17",
+        "excerpt": "est passé de 68 % à 86,4 % entre 2000 et 2024. Resté stable entre 2014 et 2022 (89 %), il a connu une légère baisse à partir de 2023 traduisant à la fois la suppression des rappels à la loi et l’augmentation des classements sans suite",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "8dcf1071008a2c6396136f87ba82bd619f157d4bbbca3dc3e5e066599651cd94"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 18",
+        "excerpt": "Au plan national, le contentieux des violences commises par conjoint a généré entre 2018 et 2023 un accroissement de plus de 60 % des condamnations et de 70 % des années d’emprisonnement ferme prononcées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "83f72020a5eef63d6ba0fed27cc398ed0125b6008ed0c7159af077ae93a1262e"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 18",
+        "excerpt": "Paradoxalement, la loi du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice (LPJ), dont l’objectif était que l’incarcération cesse de constituer la peine de référence, explique aussi cette évolution. Elle a réduit les possibilités de prononcer des courtes peines d’incarcération",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "5eda6408dc82b3e23cff848927ca591b42f01cf0407726f3ece1ec09ca1b5b08"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 19",
+        "excerpt": "Le graphique ci-dessous illustre l’impact de la LPJ sur les quanta de peine ferme prononcés.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "75ae70dc71e16a15584b84c88f4213739eabbd7e655a6036ac6423db0cf39274"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 5",
+        "excerpt": "La présente note de synthèse sectorielle fait partie d’une série de travaux réalisés par la Cour des comptes",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "ba5e6da67da8171d46899d59c9f89f8b11b3323ea25aaa7464f21201883a14ca"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+        "where": "p. 1",
+        "excerpt": "Indicateurs clés au 1er novembre 2026 Au 1er novembre 2026 Au 1er novembre 2025",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "66743f75ad4e256e76ca3b01dbb4129d4a174b296088e32e97293c4c9881de3e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5a174622702e45f41c901615be97b2ee98c8f862b93c0034a751ea84f8b3b901"
+        },
+        "recheck_on": "2026-12-31"
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+        "where": "p. 1",
+        "excerpt": "Densité carcérale globale 144,3 % 136,2 %",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "66743f75ad4e256e76ca3b01dbb4129d4a174b296088e32e97293c4c9881de3e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "1846fb1e49d8cf371ce50519a4e7e2afb4d25e8999a5a721ee2abd9acb4332b6"
+        },
+        "recheck_on": "2026-12-31"
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+        "where": "p. 6",
+        "excerpt": "Densité carcérale : Rapport entre le nombre de personnes détenues et le nombre de places opérationnelles.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "66743f75ad4e256e76ca3b01dbb4129d4a174b296088e32e97293c4c9881de3e",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "90a5d6800770c0723e46531adf52f33393349e914f971dc37a51365982678f5b"
+        },
+        "recheck_on": "2026-12-31"
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 31",
+        "excerpt": "A - Face à l’urgence, mettre en place un mécanisme législatif de régulation de la population carcérale",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "f40545db63e5f65998d5b0d080475462fabf5c16a8efe2f79d8d64ba4d427ec8"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Elle permettrait aussi de mettre un terme à l’utilisation des réductions et des aménagements de peines aujourd’hui utilisés comme substitut de fait à un mécanisme institutionnel reposant sur des critères objectivés et homogènes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "9395854f8eaeb519ab67cb9deb340f4f7ed9d5836cab83a875b3a289d2dd28b8"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "L’accélération de la construction des nouveaux établissements d’ores et déjà engagée est impérative.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "4b5c2615bc500cfa2ae8741a6d12eebbfe97626ab6f2ce9ec34842735b1498f3"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Enfin, la mobilisation des mesures alternatives à l’incarcération s’impose. Moins coûteuses et d’une efficacité au moins équivalente à la prison, elles doivent gagner en crédibilité en tant que sanction à travers un contrôle mieux établi de leurs conditions de mise en œuvre.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "adf3ea80f14461ed76159f664f43f59b86f62868d6dd6c48fea04ccd7eb9d173"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 1",
+        "excerpt": "L’EXÉCUTION DES SANCTIONS PÉNALES LA SURPOPULATION CARCÉRALE, UN OBSTACLE À L’EFFICACITÉ DES PEINES LES ENJEUX STRUCTURELS POUR LA FRANCE DÉCEMBRE 2026",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "393ffe16f43dbfcf77d8e123e954a3067bf83d6061fb682af62e80f78fe495d9"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Ceci traduit l’injonction paradoxale à laquelle est confrontée la politique pénale. Une pression sociale réclame une sévérité accrue, qui se traduit notamment par une augmentation de la durée moyenne de détention.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "bfd198c7804549fbab294543438284243e8345c602d69b1bc18da0efe54f8a92"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Dans le même temps, la saturation des prisons oblige le ministère de la justice à faire sortir un flux régulier de condamnés en vue de libérer des places via des décisions de justice de sortie de détention systématisées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "103bf4fbdacf2c1fa16f90b56236e2807a6449cd106e45eb258b4d8cd4022939"
+        }
+      }
+    ],
+    "rip-21": [
+      {
+        "for": "items.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 4",
+        "excerpt": "La proportion de personnes ayant fait l’objet d’un contrôle d’identité a connu une forte augmentation entre 2016 et 2024 : 26 % de la population de France métropolitaine a été contrôlée au moins une fois sur les 5 dernières années en 2024, contre 16 % en 2016.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "28bf18c5d192bfe81629cdced7e7d8ea371397e5b1a00ad2360d5b232887a503"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 4",
+        "excerpt": "Pour plus d’une personne contrôlée sur deux, le motif du contrôle n’est pas explicité par les forces de sécurité.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "4a6f68cfad84c290157a183b48e4cb25d22cd134b687842b6fbe7b626105f34c"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 11",
+        "excerpt": "en 2016, 16 % de la population âgée de 18 à 79 ans déclare avoir été contrôlée par la police ou la gendarmerie au moins une fois au cours des cinq dernières années. C’est le cas de 26 % de la population en 2024.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "0054f5155917d508305d818f82d99602a4aabf06745a6048d72c59eb71935a48"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 4",
+        "excerpt": "L’augmentation des contrôles concerne toutes les catégories de population, y compris des groupes sociaux auparavant peu contrôlés",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "66be6698d558bcd8710889b3781290ebb8bf7698c37137ca14c658cda3d130ff"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 10",
+        "excerpt": "La hausse globale des contrôles correspond donc principalement à une hausse des opérations de simple vérification des titres d’identité.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "8f92d0e4471c3d225e2c9f9d309db160121e7ca16e13b6fd9112c9ca2d3b0cc1"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 15",
+        "excerpt": "Les personnes perçues comme noires, arabes ou maghrébines ont également plus de risque d’être contrôlées : 39 % d’entre elles l’ont été au moins une fois sur les 5 dernières années en 2024, contre 23 % des personnes perçues comme blanches exclusivement.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "0c340e347169e61b0bb309d352aeb79325974338f234833cda5394e32e446bce"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 15",
+        "excerpt": "Lorsque l’effet des autres facteurs sociodémographiques est neutralisé, elles ont 30 % de risque en plus de faire l’objet d’un contrôle d’identité",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "20534dc42b9b14aa623b9a25101e43a53481e9b0eb034b795a8a6e2a887fbd4b"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 15",
+        "excerpt": "Si l’on combine ces différents critères, toutes choses égales par ailleurs, les jeunes hommes perçus comme noirs, arabes ou maghrébins ont ainsi 4 fois plus de risque de faire l’objet d’au moins un contrôle d’identité que le reste de la population.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "96577dbec6e4fc221dc53f4122fce66f4984d21aa2351be1f66b23e59cb43739"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 15",
+        "excerpt": "Finalement, si les jeunes hommes perçus comme arabes, noirs ou maghrébins ont 4 fois plus de risque d’avoir été contrôlés au moins une fois par la police que le reste de la population, ils ont 12 fois plus de risque d’avoir connu un contrôle poussé.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "479303cb25a719c8fd1eed3a19570f5b0fd655004b4bcc119ac2534aaff419d0"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 4",
+        "excerpt": "faire l’objet d’un contrôle « poussé » (fouille, palpation, conduite au poste, injonction à quitter les lieux)",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "1ab7fe484250b6a7761ca6430937c077ad997e8a9b9de2b73b78caded0592bb8"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 16",
+        "excerpt": "Si cette baisse relative pourrait être considérée comme une évolution positive, elle doit toutefois être nuancée. En effet, les jeunes hommes perçus comme noirs, arabes ou maghrébins ne sont pas moins contrôlés que par le passé : c’est le reste de la population qui l’est plus souvent, ce qui fait mécaniquement diminuer leur poids parmi les personnes contrôlées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "6ffdd5ad1cb13ce4e66437f424b4d607aaf66d2901e064b9ddac39df6277ed6d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "Pratiquée au Royaume-Uni et dans certaines régions d’Espagne, la remise d’un récépissé de contrôle d’identité a été proposée à de nombreuses reprises en France afin de renforcer la traçabilité des contrôles",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "1a42a484866372b2a3b160a6b2d21366490d20900824526deae7be95f0891d3e"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "L’exemple des pratiques étrangères montre qu’un tel outil concourt en réalité à d’autres objectifs, y compris au bénéfice des forces de sécurité intérieure",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "5c583039391984b4b98dc86e675bb93bae7311ca4c907d951f979b2e0c91835e"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "il permet d’établir des statistiques détaillées sur les pratiques de contrôle et leurs effets, au-delà même de la relation du policier ou du gendarme avec la personne qu’il contrôle",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "69a775912aff924821d7b86568de6922ca3bd9cde935f57c70392da68f9b4405"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "Au vu des constats posés par le présent rapport, ces motivations pourraient trouver à s’appliquer en France. Néanmoins la mise en place de récépissés fait l’objet d’une opposition constamment rappelée du ministère de l’intérieur, compte tenu de la charge qu’elle imposerait aux policiers et aux gendarmes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "4366e2a6402ce90b00487ad1fba8832af8f7e62c1458959704619804c00219e4"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 1",
+        "excerpt": "LES CONTRÔLES D’IDENTITÉ Une pratique généralisée aux finalités à préciser Rapport public thématique Décembre 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5f616d5481acc27eaa6649aa8e0ae86a8010811b6673453d6ca2964cec56b85c"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "Compte tenu de l’absence de traçabilité administrative des contrôles d’identité effectués sur le territoire et de l’impossibilité qui en résulte de déterminer leur nombre et leurs motifs",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "4ccb3ec2980d7ef772d8cac54f7793f1b9d4de0474b1475602e633a921be7505"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "l’ensemble des témoignages et rapports produits, notamment les études réalisées par le Défenseur des droits, permet de tenir pour suffisamment établie l’existence d’une pratique de contrôles d’identité motivés par les caractéristiques physiques, associées à une origine réelle ou supposée, des personnes contrôlées, qui ne peut être regardée comme se réduisant à des cas isolés.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "4c3e2b5aea1080b25cecb1ea441a94b15d5741cfdd0a52167438a93bdbc36741"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "S’ils ne revêtent pas, comme le prétendent les requérantes, un caractère « systémique » ou « généralisé », de tels faits, qui créent un dommage pour les personnes qui y sont exposées, constituent une méconnaissance caractérisée de l’interdiction des pratiques discriminatoires",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "6724fe2926ff411572f21365e6f2f1fe3d04857528cad654396233f0e915144f"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "Elles soutiennent, en outre, qu’il conviendrait d’imposer la remise d’un récépissé de contrôle aux personnes contrôlées",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "be3c6985d0f5d98fad920dc96a89f1b6ac255f6c8d1e2a84f2d31ba98441d9b5"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 11",
+        "excerpt": "Ces mesures visent en réalité à une redéfinition générale des choix de politique publique en matière de recours aux contrôles d’identité",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "f8c56a01432460d97a1d4462d87342669df0270d1b028978a6e48368494227d1"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 11",
+        "excerpt": "Elles relèvent donc de la détermination d’une politique publique et excèdent par suite, ainsi qu’il a été dit aux points 8 et 9, l’office du juge de l’action de groupe.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "91e1cad3b25fa4961e2f744120a05fbad2ab693b105403bd543f6bab5f5f862d"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 11",
+        "excerpt": "Article 3 : La requête des associations Amnesty International France et autres est rejetée.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "832de2ee6a47be433c1c483bb592d91ce855fe8aac6074e9dacd1e524cff0d8e"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 1",
+        "excerpt": "Séance du 29 septembre 2023 Décision du 11 octobre 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "73ebacbce847ddcdfee2c7fbce3f464cebf554e60365ba73e59f6e0041e5da44"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 1",
+        "excerpt": "CONSEIL D'ETAT statuant au contentieux N° 454836",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "9d8ddc09e4e9df7995b68bfef616501cc2fd7b5e9f15f81a3380ac183905f457"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 10",
+        "excerpt": "La nécessité opérationnelle des contrôles d’identité fait l’objet d’un consensus unanime au sein des forces de sécurité intérieure.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "8cf168f61bde4e02b87e5f862a89fdcfb7ffff1c95de5220b567dc3102f9afa6"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "le « coût opérationnel » (durée, procédure) de l’émission du récépissé dissuaderait les représentants des forces de l’ordre de multiplier les contrôles.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "b07ee952700a5ae00de017bbf9d1cb24047ea51b2521fa47a699d4e11e6f4828"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "Pour être efficace, le récépissé devrait s’accompagner d’un enregistrement des détails du contrôle (notamment de l’identité du policier ou du gendarme et de celle de la personne contrôlée). Cela suppose de déployer un nouveau fichier à cette fin.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "c2c7ffeeceabb438aa63f2a5a5be27e603830ab95e85f7d685fb776f9b980b8d"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 10",
+        "excerpt": "Pourtant, malgré cette place centrale, les forces de sécurité ne se sont pas donné les moyens de recenser de manière exhaustive les contrôles réalisés ni d’en comprendre les motifs et d’en analyser les résultats.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "cd4445122c241e801826cfb6d66d6dc6d1f994bc6cb2908bea069a67e85a1c48"
+        }
+      }
+    ],
+    "rip-22": [
+      {
+        "for": "items.0",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+        "where": "p. 11",
+        "excerpt": "L’expérimentation du cannabis concerne en 2024 moins de un cinquième des lycéens (16,1 %), contre près d’un quart (22,5 %) en 2022.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "5c94f30011da9b22ab579125fb6e0c68c2cb989d6b48ded4aadd6176a6dd4218",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "59df262e17183fbc838a7dc64b97cf92773ccd33b42b91ce7d0419cad36ad2a7"
+        },
+        "recheck_on": "2027-06-01"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+        "where": "p. 11",
+        "excerpt": "Cependant, sur une tendance plus longue (depuis 2011), l’ensemble des indicateurs d’usage de cannabis chez les lycéens indique une baisse",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "5c94f30011da9b22ab579125fb6e0c68c2cb989d6b48ded4aadd6176a6dd4218",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "25b19f2c0b0079c1d797492af9fbfb9c33bc3fa56d33a20733f8cd7f92d31923"
+        },
+        "recheck_on": "2027-06-01"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+        "where": "p. 2",
+        "excerpt": "La collecte 2024 s’est déroulée dans 99 collèges et 175 lycées dans toute la France hexagonale.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "5c94f30011da9b22ab579125fb6e0c68c2cb989d6b48ded4aadd6176a6dd4218",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "70ca7ef7e1430a5957fc0dbe3f61e654149adc4c76b3e671479d9ee3c496af76"
+        },
+        "recheck_on": "2027-06-01"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+        "where": "p. 11",
+        "excerpt": "un lycéen usager de cannabis dans l’année sur quatre (24,9 %) présenterait un risque élevé d’usage problématique ou de dépendance au cannabis en 2024. Cette part demeure constante depuis l’introduction du CAST dans l’enquête en 2011",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "5c94f30011da9b22ab579125fb6e0c68c2cb989d6b48ded4aadd6176a6dd4218",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "e190104af2dbe85ea88c726bc470a76806bda4f4cd831e912da42ab20ff14047"
+        },
+        "recheck_on": "2027-06-01"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html",
+        "where": "Use of drugs among adolescents and adults",
+        "excerpt": "Cannabis use is highest in Italy, Spain, France and Czechia, with 18% or more people aged 15 to 34 reporting to have used cannabis in the last year (Figure 4.9).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "f62893bfe5ea742c4288e5ad0429401a3928db4a10c60bd8620458915b897108",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "72da36fae01e701f7139777d7a3a5fd89c06e1f13b8a59b981bd8ff1f4d57423"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html",
+        "where": "Use of drugs among adolescents and adults",
+        "excerpt": "Data on drug use prevalence are from national population surveys, as gathered by the European Union Drugs Agency (EUDA).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "f62893bfe5ea742c4288e5ad0429401a3928db4a10c60bd8620458915b897108",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "77bd912e4bdacbf6a03f14a642cf967b93a0f20c7eb845693383a98b9a4602b2"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html",
+        "where": "Use of drugs among adolescents and adults",
+        "excerpt": "The study year ranges from 2017 to 2024.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "f62893bfe5ea742c4288e5ad0429401a3928db4a10c60bd8620458915b897108",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "786e70748bf014ac1c65fea42a8c9f0428baa1ed2d27edac40883d380c4dc995"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html",
+        "where": "Use of drugs among adolescents and adults",
+        "excerpt": "Around 15% (15.4 million) of people aged 15 to 34 in EU countries reported having used cannabis in the last year based on the most recent surveys available.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "f62893bfe5ea742c4288e5ad0429401a3928db4a10c60bd8620458915b897108",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "948fe5eaecf31e7c3cbe19505633012d2c8c8e190846cde40088f627f1f8df3c"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html",
+        "where": "Use of drugs among adolescents and adults",
+        "excerpt": "The information is based on the latest survey available for each country.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "html",
+          "document_sha256": "f62893bfe5ea742c4288e5ad0429401a3928db4a10c60bd8620458915b897108",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "07c7effcabc394e6ebceeccbabbd933cddb7a4e142981299400be1731e5176bf"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
+        "where": "p. 1",
+        "excerpt": "Cannabis : sortir du statu quo, vers une légalisation encadrée JANVIER 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dc9e902e7e2b8f6488734e4921a4cc48b066b61f4020e36aa95888aa6897fa5e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4449d587af7e7e6b846a417b06805b838c6cd5ba546bbb3c8b77309de6bbb672"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
+        "where": "p. 76",
+        "excerpt": "Scrutin sur l’ensemble de l’avis. Le CESE a adopté. Nombre de votantes et de votants : 131 Pour : 88 Contre : 26 Abstentions : 17",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dc9e902e7e2b8f6488734e4921a4cc48b066b61f4020e36aa95888aa6897fa5e",
+          "page": "77",
+          "level": "exact",
+          "excerpt_sha256": "c9fc1cc8af1bc32eaa6b07edbaa29f54a65f4406da9c7c8fb511fbf025e9e678"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
+        "where": "p. 10",
+        "excerpt": "d’autoriser la distribution aux seules personnes majeures dans des points de vente dédiés soumis à licence",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dc9e902e7e2b8f6488734e4921a4cc48b066b61f4020e36aa95888aa6897fa5e",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "3980a37e22c706b524c7d0cb0206b9671c9c05de05f067b74032cd05f3648801"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
+        "where": "p. 9",
+        "excerpt": "de protéger en priorité les mineurs en développant une politique d’accompagnement et de prise en charge des usages, particulièrement lorsqu’ils sont problématiques et en interdisant la vente ou la provocation à l’usage du cannabis à leur intention",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dc9e902e7e2b8f6488734e4921a4cc48b066b61f4020e36aa95888aa6897fa5e",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "30de831b60ff3bffb7938b529bd33cb6c984aa61ff666e0de322068fb675c341"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 1",
+        "excerpt": "Les notes du conseil d’analyse économique, n° 52, juin 2019",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "70b3fbc12157be0be22ac45429b14728cb3894cdf0763da160c9fa624bc43526"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 8",
+        "excerpt": "Recommandation 2. Instaurer un monopole public de la production et de la distribution du cannabis récréatif.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "166dc9ab3a02f0e67d3375016667df92952da35daec9931c04a947d6af32b954"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 1",
+        "excerpt": "Cette note est publiée sous la responsabilité des auteurs et n’engage que ceux-ci.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "7487cfa9a3ac6a53f804cf166a7e144283a4c7ad1c02e5d2e387d4478bbf9a6d"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 1",
+        "excerpt": "nous recommandons la mise en place d’un monopole de production et de distribution du cannabis, placé sous l’égide d’une autorité de régulation indépendante.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "1",
+          "level": "skeleton",
+          "excerpt_sha256": "25b15bd850577fcc1b764a42bfff339bd7022de63296cdff59dd706a19c74cda"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 5",
+        "excerpt": "Constat 4. La légalisation s’accompagne d’une hausse de l’usage chez les consommateurs réguliers et d’une diminution de la consommation chez les jeunes quand l’interdit de vente aux mineurs est respecté.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "7854d7eefcba53212579e945d6eef5bd22e5610e5174bbcd1f414fca2bbfb539"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 8",
+        "excerpt": "L’État doit notamment prévoir un approvisionnement suffisant en amont de la légalisation pour éviter les phénomènes de rationnement et le maintien du marché noir.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "8",
+          "level": "skeleton",
+          "excerpt_sha256": "ab8e93b859e0066097b5d9165f89b1094c7cf97cef0bc29660e58958f2e78a59"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 1",
+        "excerpt": "Nous recommandons de faire de la protection des mineurs et de l’éradication des trafics les deux objectifs prioritaires de la légalisation.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "1",
+          "level": "skeleton",
+          "excerpt_sha256": "353ca41dae09a89ae28f48d9cba765ca293d25ee6f33613575179888faf1fdd7"
+        }
+      }
+    ],
+    "rip-23": [
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 386",
+        "excerpt": "En 2025, 1 362 QPV en métropole et 247 en outre-mer regroupent 8,7 % de la population française. Ils bénéficient de moyens budgétaires de l’État spécifiques, d’un montant exécuté de 524 M€ en 2024.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "b5dab7e76079817bc847d7266469977cd7c55b893601ea0b92b88bc8c87d0aec"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 386",
+        "excerpt": "Ils bénéficient à ce titre de moyens spécifiques, qui complètent en principe le droit commun",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "2649e11f665cac529a32dfd92737af6c92cd7bf9d82731ce68133e950cb19c6a"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "Parmi ces moyens spécifiques, les dépenses fiscales en faveur des QPV s’élèvent en 2024 à 245 M€",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "0f2be736fe90c60f90f929122a6bf795ccae9761a1a525b77e12ab6eca876adb"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "Seul le montant des subventions de la dotation politique de la ville (DPV) est connu, fixé chaque année depuis 2017 à 150 M€",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "254887999dd65f0181fe08d34c201f1913e1a8404c49c522ff4ba01a22d2efc0"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "Ces subventions de l’État sont attribuées aux communes éligibles à la dotation de solidarité urbaine (DSU)",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "c77afb0cdef744d93b4ed45b75e862832b8ecccfa35fe53c6cc9a9329d0c6db4"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "La DPV est légèrement sous-exécutée (117 M€ de crédits de paiement consommés en 2024).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "861deb2e1ed986e066fbfb43c2531ff3a4f9eb1d1b1b5185bd2f3a1dca6f7724"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 394",
+        "excerpt": "La cohésion sociale est au cœur des moyens dit « spécifiques », regroupés au sein du programme budgétaire 147 - Politique de la ville. Ces crédits ont fluctué après 2006, avant de se stabiliser depuis 2020 pour atteindre 524 M€ exécutés en 2024.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "713abf20fac63869d1cffd71ae59d3f5f1e4949cf6992d4c447f0ef37f79c8ef"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 454",
+        "excerpt": "(cumul autorisations d’engagement DETR, DSIL, DSID, DPV)",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "77",
+          "level": "exact",
+          "excerpt_sha256": "abfbadfdecf1a17e52a1b48c0ed4b1ae51bac7d5fe0a82567f5107966b394583"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 454",
+        "excerpt": "pour l’ensemble des dotations d’investissement du programme 119",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "77",
+          "level": "exact",
+          "excerpt_sha256": "126d534ca2a111d61dce5612e947b629b85acd3497be130883baf62f56d859dc"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 394",
+        "excerpt": "L’atteinte de ces objectifs, qui balayent tous les champs de l’action publique, suppose en premier lieu la mobilisation de crédits de droit commun de l’État.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "b091cc3ee04c9b64e2608efbea189f6c804350fba140b0817d165d788eda75a2"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 394",
+        "excerpt": "Ils sont recensés dans un document de politique transversale (DPT Ville) qui n’est pas fiable, en l’absence d’une méthodologie harmonisée entre les ministères. Le montant global des moyens budgétaires dont bénéficient les QPV est dès lors inconnu.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "ef17ec9665c2095021064f2082cbc3d937fabc4ea6f29d16b3d587b283fa046c"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 405",
+        "excerpt": "1. Des risques avérés d’éviction des moyens de droit commun",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "10827e56f1488b0f3085940a791965593245be50a391a0bbc6f9143a8f04250f"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 405",
+        "excerpt": "L’une des conséquences observées de l’apport de crédits spécifiques dans les QPV est le risque de substitution ou d’éviction des crédits de droit commun.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "061949620ec1e230d2a103d690ea4deebf88535b071f527e37bc3dad50d92eec"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 405",
+        "excerpt": "Ainsi, à Pau, l’action « élèves ambassadeurs CM2/6ème », qui s’adresse à des élèves en risque de décrochage et facilite le passage du primaire au collège, est financée par la cité éducative dans le QPV alors que la même action est financée par la commune dans trois écoles hors QPV.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "808a01a197ed3e36be57bd0139ba07febc9c13ec1e12717aef9297a9a26c6943"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 406",
+        "excerpt": "L’ampleur de l’effet de substitution ou d’éviction est difficilement évaluable.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "29",
+          "level": "exact",
+          "excerpt_sha256": "3b7cbf60afcd7b2eb75056614a6bccb01973793a45327daaea6d8bb730f79495"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "Un nouveau programme (NPNRU) engagé sur la période 2014-2030 concerne 446 des 1 362 QPV pour un total de 14 Md€ de concours financiers programmés, dont 10 Md€ par Action Logement, 2,7 Md€ par les bailleurs sociaux et 1,2 Md€ par l’État.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "41fa313de6fad45f8998cd79eb9b1844d2f4c48b75603f5b5b986400f7525094"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 400",
+        "excerpt": "Ces constats au mieux mitigés s’agissant des évolutions de la situation des QPV sont à mettre en regard de l’ambition comme du nombre élevé des objectifs fixés à la politique de la ville",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "d97031c4b34d205094c6d5ca1e33b9118088221130e27231d0498beba69c63bf"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 409",
+        "excerpt": "Elle va de pair avec des moyens budgétaires importants, mais éparpillés en de multiples actions.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "32",
+          "level": "exact",
+          "excerpt_sha256": "abe7621bdafbe52b4ea3b707a55ef8b5b8f89e793c3617846b57118a451d53b3"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 409",
+        "excerpt": "1. identifier les moyens et l’ensemble des actions de droit commun de l’État déployés dans les quartiers prioritaires de la ville (2026)",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "32",
+          "level": "exact",
+          "excerpt_sha256": "b6228cf3bdacd0db531d795dfbbda0b2e0e703fddcc45a5f77b5b7e023d739ff"
+        }
+      }
     ]
   },
   "verified": {
@@ -530,6 +1940,30 @@
       "on": "2026-12-07",
       "verdict": "ok",
       "judged_sha256": "3d2613d3c48b70ede1f6332089cd51846453247387fdfbe58b1ecb1b9632185e"
+    },
+    "rip-22": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "afd9f6d5b79edb26a10c3a159ecc07b42682e58ada73e082f76b49be7b3d0642"
+    },
+    "rip-23": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "a16b59812c2b58c140a071609f767ebfb9c0aea8ba2cab694f60383e7d48be82"
+    },
+    "rip-20": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "f0b6239c9f1b2870e96da0d6a9edeffa60f22e4c0a76f2466492ec5add7bb432"
+    },
+    "rip-21": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "ebbd4c7c2a4178d58a716ff50dec6cfa00cbac3c66b5057d97b764b325e18684"
     }
   }
 }

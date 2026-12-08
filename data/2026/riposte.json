@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Dix-neuf objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026) dit le genre d'une preuve — une étude par défaut, un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
+    "note_fr": "Vingt-trois objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -719,6 +719,329 @@
         "status": "accepted",
         "by": "Baoleka",
         "on": "2026-12-07"
+      }
+    },
+    {
+      "id": "rip-20",
+      "slug": "justice",
+      "theme": "Justice",
+      "objection": "« Avec vous, la justice sera encore plus laxiste »",
+      "answer": "Le texte lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols. Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse. Il confie au Parlement l'orientation de la politique pénale : un débat et un vote, chaque année. Il veut aussi sortir du tout carcéral et en finir avec la surpopulation des prisons, par un mécanisme contraignant de régulation.",
+      "avoid": "Ne pas nier les sorties anticipées : pour la Cour des comptes, elles sont systématisées. Ne pas dire que la Cour approuve le texte : elle juge aussi impératif d'accélérer la construction de prisons. Ne pas dire qu'une régulation ne fait sortir personne : elle fait sortir plus tôt des condamnés en fin de peine. Ne pas promettre que les alternatives à l'incarcération désengorgeront les prisons : selon la Cour des comptes, elles ne s'y sont pas substituées. Ne pas dire que la prison ne sert à rien.",
+      "supports": [
+        {
+          "id": "p5c2-s04-m05",
+          "sha256": "cbfecdf327ff24d4754976f5bb6c4001c56d2f60c270a4399e151a8d9b98daa8",
+          "quote": true
+        },
+        {
+          "id": "p5c2-s05-m01",
+          "sha256": "ff1fa7930cfece0c66d69bf246a32c6ad8ff2d471d5e36638b2d3d05f16d6850",
+          "quote": true
+        },
+        {
+          "id": "p5c2-s04-k01",
+          "sha256": "ee0292080cd5395c2d1b66775d1142f864411e7fdb92e7a9a4e3d6fb176ed66f"
+        },
+        {
+          "id": "p5c2-s04-m03",
+          "sha256": "e1d66dc85599471649c08303cf635c33feaa6ed275051ecb454ae2e1a1cb5441"
+        }
+      ],
+      "studies": {
+        "lead": "La Cour des comptes décrit des peines de plus en plus longues et des prisons saturées.",
+        "items": [
+          {
+            "text": "En 2019, 89 724 années de prison ferme ont été prononcées, contre 53 810 en 2000. En 2023, la Cour des comptes notait que ce durcissement échappait à l'opinion, « qui continue de considérer la justice comme trop laxiste ».",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Une surpopulation carcérale persistante, une politique d'exécution des peines en question, rapport public thématique",
+              "on": "2023-10",
+              "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
+              "where": "p. 37"
+            }
+          },
+          {
+            "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024. Une loi de 2019, qui ne voulait plus faire de la prison la peine de référence, y a paradoxalement contribué, en restreignant les courtes peines. La Cour des comptes cite d'autres facteurs de durcissement, dont la hausse des condamnations pour violences conjugales. Selon elle, la hausse du nombre de détenus depuis les années 1980 traduit aussi « une augmentation de la sévérité du système répressif ». Le taux de réponse pénale est ainsi passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "L'exécution des sanctions pénales, note de synthèse sectorielle",
+              "on": "2026-12",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+              "where": "p. 16 à 19"
+            }
+          },
+          {
+            "text": "Au 1er novembre 2026, la densité carcérale globale atteignait 144,3 %, contre 136,2 % un an plus tôt. Elle rapporte le nombre de personnes détenues au nombre de places opérationnelles.",
+            "source": {
+              "kind": "statistic",
+              "by": "Ministère de la Justice",
+              "title": "Mesure de l'incarcération au 1er novembre 2026",
+              "on": "2026-11",
+              "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+              "where": "p. 1 et 6"
+            }
+          },
+          {
+            "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale. Selon elle, ce mécanisme mettrait fin à l'usage des réductions et des aménagements de peines comme « substitut de fait ». Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées. Pour elle, les alternatives à l'incarcération, moins coûteuses et d'une « efficacité au moins équivalente à la prison », doivent gagner en crédibilité comme sanction.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "L'exécution des sanctions pénales, note de synthèse sectorielle",
+              "on": "2026-12",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+              "where": "p. 8 et 31"
+            }
+          }
+        ],
+        "close": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale ». Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-21",
+      "slug": "controles",
+      "theme": "Contrôles d'identité",
+      "objection": "« Le récépissé de contrôle d'identité, ça empêche la police de travailler »",
+      "answer": "Le texte met en place le récépissé de contrôle d'identité, contre le contrôle au faciès. Il l'entoure de formation, de contrôle et de sanctions ; la formation des policiers contre les discriminations devient un brevet obligatoire. Il remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, qui pourra sanctionner les agents fautifs. Il met fin à la politique du chiffre et aux primes aux résultats : les agents seront évalués sur la qualité du service rendu.",
+      "avoid": "Ne pas dire que la Cour des comptes recommande le récépissé : elle évoque d'autres évolutions possibles. Ne pas dire que le Conseil d'État a condamné l'État : il a rejeté la requête. Ne pas citer l'écart des jeunes hommes sans dire qu'il combine l'âge, le sexe et l'origine perçue. Ne pas reprendre les chiffres de l'ancienne enquête du Défenseur des droits : selon lui, l'écart a baissé car les autres sont plus souvent contrôlés. Ne pas dire que le récépissé ne coûte rien : selon la Cour des comptes, il prend du temps, et son efficacité suppose un nouveau fichier. Ne pas dire qu'il laissera le nombre de contrôles inchangé : selon elle, son coût dissuaderait de les multiplier.",
+      "supports": [
+        {
+          "id": "p3c4-s04-k01",
+          "sha256": "1f401fa8e9830ac3b663ac1a2d22ca4e48488a391854cd6f39b585ff56910db0",
+          "quote": true
+        },
+        {
+          "id": "p3c4-s04-m02",
+          "sha256": "3b8102517ab9749dac1524ade7487470265eba5ffdc487df013c03e2a6143d3b"
+        },
+        {
+          "id": "p5c2-s02-m02",
+          "sha256": "4803c678de42a1fe04bb1c35ec7bf2ba1b275a116a475effb1693fd3fd39ef0d"
+        },
+        {
+          "id": "p5c2-s03-m02",
+          "sha256": "46cf447d8780759b76819e2f98bb87564b0f66127a0b1298e3aa21e5c775233a"
+        }
+      ],
+      "studies": {
+        "lead": "Le Défenseur des droits décrit des contrôles nombreux, souvent inexpliqués, inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire. La Cour des comptes rapporte à quoi le récépissé sert à l'étranger.",
+        "items": [
+          {
+            "text": "En 2024, en France métropolitaine, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans. Ils étaient 16 % en 2016. La hausse touche toutes les catégories de population ; elle tient surtout à de simples vérifications d'identité. Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué.",
+            "source": {
+              "by": "Défenseur des droits",
+              "title": "Enquête sur l'accès aux droits, relations police/population",
+              "on": "2025-06",
+              "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+              "where": "p. 4, 10 et 11"
+            }
+          },
+          {
+            "text": "En 2024, à autres facteurs égaux, les personnes perçues comme noires, arabes ou maghrébines avaient 30 % de risque en plus d'être contrôlées. En combinant l'âge, le sexe et l'origine perçue, les jeunes hommes ainsi perçus en avaient 4 fois plus que le reste de la population. Pour un contrôle « poussé », avec fouille ou palpation par exemple, c'était 12 fois plus.",
+            "source": {
+              "by": "Défenseur des droits",
+              "title": "Enquête sur l'accès aux droits, relations police/population",
+              "on": "2025-06",
+              "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+              "where": "p. 4 et 15"
+            }
+          },
+          {
+            "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi d'autres objectifs, « y compris au bénéfice des forces de sécurité intérieure ». Il permet d'« établir des statistiques détaillées sur les pratiques de contrôle et leurs effets ». Selon elle, ces motivations « pourraient trouver à s'appliquer en France ». Le ministère de l'intérieur s'opposait au récépissé, « compte tenu de la charge » qu'il imposerait aux policiers et aux gendarmes.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Les contrôles d'identité, rapport public thématique",
+              "on": "2023-12",
+              "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+              "where": "p. 58 et 59"
+            }
+          },
+          {
+            "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles fondés sur des caractéristiques physiques associées à une origine réelle ou supposée. Faute de traçabilité des contrôles, il s'est fondé sur des témoignages et des rapports, dont les études du Défenseur des droits. Il n'a pas retenu le caractère « systémique » ou « généralisé » qu'affirmaient les associations à l'origine de la requête. Mais il n'y a pas vu de simples « cas isolés » : il y a vu « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires ». Il a rejeté la requête. Selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient le rôle du juge d'une action de groupe.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 454836",
+              "on": "2023-10-11",
+              "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+              "where": "p. 10 et 11"
+            }
+          }
+        ],
+        "close": "Pour la Cour des comptes, la nécessité des contrôles fait consensus au sein des forces de sécurité. Pourtant, elles ne se sont pas donné les moyens de tous les recenser, ni « d'en comprendre les motifs et d'en analyser les résultats »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-22",
+      "slug": "cannabis",
+      "theme": "Cannabis",
+      "objection": "« Légaliser le cannabis, c'est encourager la drogue »",
+      "answer": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente. Les recettes de ses taxes financent la lutte contre les addictions, notamment à l'école, la prévention et l'aide à la désintoxication. Le pilotage de la lutte contre les drogues passe de l'Intérieur à la Santé. La police et les douanes reçoivent plus de moyens pour remonter les filières du crime organisé.",
+      "avoid": "Ne pas promettre que la consommation baissera : selon les auteurs de la note, elle augmente chez les consommateurs réguliers. Ne pas promettre la fin des trafics : selon les auteurs de la note, sans offre légale suffisante, le marché noir se maintient. Ne pas détailler l'âge ou le prix de vente : ces mesures ne les fixent pas. Ne pas dire que l'interdiction échoue chez les lycéens : leur usage baisse. Ne pas dire que le Conseil économique, social et environnemental défend un monopole d'État : il propose des points de vente sous licence. Ne pas transposer les résultats du Canada, de l'Uruguay ou de l'Allemagne : leurs règles ne sont pas celles du texte.",
+      "supports": [
+        {
+          "id": "p4c4-s06-k01",
+          "sha256": "1eae1a7a4d8770303049ae6c823c398fe9315df9c61c08ceb46dee8961062c7d",
+          "quote": true
+        },
+        {
+          "id": "p4c4-s06-m01",
+          "sha256": "e6ba6b106a929c22e73a1a0735ab286ee89e289ceedc39fd5c5ff9e68eea4c71"
+        },
+        {
+          "id": "p4c4-s06-m04",
+          "sha256": "6fe8c695b2c4ead542025230990322007419bd847ae99e6f53d0f47e13437d85"
+        },
+        {
+          "id": "p4c4-s06-m05",
+          "sha256": "30fde6df0ff71fd54167cec94f7a8278222b0ec921169f46e6a5e46f3cfdb5cb"
+        }
+      ],
+      "studies": {
+        "lead": "Chez les lycéens, l'usage du cannabis baisse. Chez les jeunes adultes, la France figure parmi les pays de l'Union européenne où il est le plus élevé.",
+        "items": [
+          {
+            "text": "En 2024, 16,1 % des lycéens de France hexagonale avaient déjà essayé le cannabis, contre 22,5 % en 2022. Depuis 2011, tous les indicateurs d'usage du cannabis baissent chez eux. Parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance. Cette part est stable depuis 2011.",
+            "source": {
+              "by": "Observatoire français des drogues et des tendances addictives",
+              "title": "Les usages de substances psychoactives chez les collégiens et les lycéens, résultats EnCLASS 2024",
+              "on": "2026-02",
+              "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+              "where": "p. 2 et 11"
+            }
+          },
+          {
+            "text": "Chez les 15 à 34 ans, l'usage du cannabis dans l'année est le plus élevé en Italie, en Espagne, en France et en Tchéquie. Il y concerne 18 % d'entre eux ou plus, contre environ 15 % dans l'ensemble de l'Union européenne. Selon les pays, les enquêtes nationales, rassemblées par l'Agence de l'Union européenne sur les drogues, datent de 2017 à 2024.",
+            "source": {
+              "by": "OCDE et Commission européenne",
+              "title": "Health at a Glance: Europe 2026, Use of drugs among adolescents and adults",
+              "on": "2026-11",
+              "url": "https://www.oecd.org/en/publications/health-at-a-glance-europe-2026_64707ff8-en/full-report/use-of-drugs-among-adolescents-and-adults_d68acf4b.html"
+            }
+          },
+          {
+            "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée » : 88 voix pour, 26 contre, 17 abstentions. Il y préconisait la vente aux seuls majeurs, dans des points de vente sous licence. Il voulait aussi « protéger en priorité les mineurs ».",
+            "source": {
+              "kind": "report",
+              "by": "Conseil économique, social et environnemental",
+              "title": "Cannabis : sortir du statu quo, vers une légalisation encadrée, avis",
+              "on": "2023-01",
+              "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
+              "where": "p. 9, 10 et 76"
+            }
+          },
+          {
+            "text": "En 2019, une note du Conseil d'analyse économique recommandait « un monopole public de la production et de la distribution du cannabis récréatif ». Elle n'engage que ses auteurs. Ils plaçaient ce monopole sous le contrôle d'une autorité de régulation indépendante. Selon eux, une légalisation s'accompagne d'une hausse de l'usage chez les consommateurs réguliers. Chez les jeunes, ils relèvent une baisse de la consommation quand l'interdit de vente aux mineurs est respecté.",
+            "source": {
+              "by": "Emmanuelle Auriol et Pierre-Yves Geoffard",
+              "title": "Note n° 52 du Conseil d'analyse économique",
+              "on": "2019-06",
+              "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+              "where": "p. 1, 5 et 8"
+            }
+          }
+        ],
+        "close": "Pour les auteurs de cette note, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-23",
+      "slug": "quartiers",
+      "theme": "Quartiers populaires",
+      "objection": "« Avec vous, tout l'argent ira aux banlieues »",
+      "answer": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux. Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition, celle de territoires délaissés. Il renforce les dotations de l'État aux collectivités selon leurs inégalités sociales et économiques. Il rééquilibre la dotation globale de fonctionnement des communes, contre les inégalités territoriales, et l'indexe sur l'inflation.",
+      "avoid": "Ne pas opposer banlieues et campagnes : le texte les range ensemble parmi les territoires délaissés. Ne pas promettre de montant, ni aux quartiers ni aux campagnes : les mesures citées n'en fixent aucun. Ne pas dire que ces quartiers ne reçoivent presque rien : pour la Cour des comptes, leurs moyens spécifiques sont importants, mais éparpillés. Ne pas dire que la politique de la ville a réussi : la Cour des comptes en doute.",
+      "supports": [
+        {
+          "id": "p5c3-s03-m02",
+          "sha256": "ac133f08e38ddb009f92e3c47d57a08e5651cff63a82dddec60bae8aa0c37e17",
+          "quote": true
+        },
+        {
+          "id": "p5c3-s03-p01",
+          "sha256": "a4b9fb2c6ca8cdeb0ef28539bb78b16d11ee8cf22918204b81a4c397755759c6"
+        },
+        {
+          "id": "p5c3-s03-m05",
+          "sha256": "6a47d4a9a33d3e4c4c84d0d411ec5ccb744e4ee2a460c412c547cc3d2fe3c1e9"
+        },
+        {
+          "id": "p5c3-s01-m02",
+          "sha256": "2c4478ebd9f2ff02f249568472b3f4426ec39ea765e44d5b80861e464775fa36"
+        }
+      ],
+      "studies": {
+        "lead": "La Cour des comptes a cherché ce que l'État dépense dans les quartiers prioritaires.",
+        "items": [
+          {
+            "text": "En 2025, 1 362 quartiers prioritaires en métropole et 247 en outre-mer regroupaient 8,7 % de la population française. En 2024, l'État leur a consacré 524 millions d'euros de crédits spécifiques, qui complètent « en principe » ceux du droit commun. S'y ajoutaient 245 millions d'euros de dépenses fiscales et 117 millions d'euros d'une dotation de l'État à certaines des communes concernées.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Rapport public annuel 2026, Articuler davantage la politique de la ville et les politiques de droit commun dans les quartiers prioritaires de la ville",
+              "on": "2026-03",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+              "where": "p. 386, 394, 397 et 454"
+            }
+          },
+          {
+            "text": "Pour la Cour, le montant global des moyens budgétaires dont bénéficient ces quartiers est « inconnu ». Le document qui recense les crédits de droit commun de l'État « n'est pas fiable », faute de méthode commune aux ministères.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Rapport public annuel 2026, Articuler davantage la politique de la ville et les politiques de droit commun dans les quartiers prioritaires de la ville",
+              "on": "2026-03",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+              "where": "p. 394"
+            }
+          },
+          {
+            "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires. À Pau, la cité éducative paie dans le quartier une action contre le décrochage que la commune finance elle-même dans trois écoles hors quartier. L'ampleur de cette substitution est « difficilement évaluable ».",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Rapport public annuel 2026, Articuler davantage la politique de la ville et les politiques de droit commun dans les quartiers prioritaires de la ville",
+              "on": "2026-03",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+              "where": "p. 405 et 406"
+            }
+          },
+          {
+            "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030. Action Logement en apporte 10 milliards, les bailleurs sociaux 2,7 milliards et l'État 1,2 milliard. Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés ».",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Rapport public annuel 2026, Articuler davantage la politique de la ville et les politiques de droit commun dans les quartiers prioritaires de la ville",
+              "on": "2026-03",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+              "where": "p. 397 et 400"
+            }
+          }
+        ],
+        "close": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
       }
     }
   ]

@@ -55,9 +55,10 @@ export interface StudySource {
   /** Where in it: « p. 3 ». */
   where?: string;
   /**
-   * What the document is (D22.8, 7/12/2026): a court decision; a study when absent — what
-   * « exil fiscal » cites —, and never written « study ». A closed list (src/lib/proofs.ts):
-   * each kind brings words of its own to the page, the editor's to validate (D22.9).
+   * What the document is (D22.8, 7/12/2026): a court decision, a public report (lot A), a
+   * series of the public statistics (lot B); a study when absent — what « exil fiscal »
+   * cites —, and never written « study ». A closed list (src/lib/proofs.ts): each kind brings
+   * words of its own to the page, the editor's to validate (D22.9).
    */
   kind?: Exclude<ProofKind, 'study'>;
 }

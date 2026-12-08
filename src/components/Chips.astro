@@ -24,8 +24,11 @@ const entries = ripostes();
     {
       entries.map((entry) => (
         <li>
-          <a href={`/r/${entry.slug}/`} aria-label={`${entry.theme} : ${prose(entry.objection)}`}>
-            {entry.theme}
+          <a
+            href={`/r/${entry.slug}/`}
+            aria-label={`${prose(entry.theme)} : ${prose(entry.objection)}`}
+          >
+            {prose(entry.theme)}
           </a>
         </li>
       ))

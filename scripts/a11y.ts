@@ -59,6 +59,7 @@ const APP_PATHS: readonly string[] = [
   // The one answer with a block of studies (D21.1): its sources are links of their own.
   '/r/exil-fiscal/',
   '/r/solidarite/',
+  '/r/controles/',
   '/r/rip-01/',
   '/mot/',
   '/mot/regle-verte/',

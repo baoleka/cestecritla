@@ -22,8 +22,11 @@
 /**
  * In the order the title names them. « report » — a public report: the Cour des comptes, a
  * haut conseil, a government annex to the budget — came with lot A (D22.9 g), its words his.
+ * « statistic » — a series of the public statistics, such as the monthly count of prisoners —
+ * came with lot B, where to file it being his question (PLAN-OBJECTIONS §5, S2): first, the most
+ * factual of the four, and no title written before it names one.
  */
-export const PROOF_KINDS = ['study', 'report', 'court'] as const;
+export const PROOF_KINDS = ['statistic', 'study', 'report', 'court'] as const;
 export type ProofKind = (typeof PROOF_KINDS)[number];
 
 /** What a source says of its kind: nothing for a study (D22.8). */
@@ -48,6 +51,7 @@ interface KindWords {
 
 /** The keys of the kit each kind is said with; null where nothing is written yet. */
 export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
+  statistic: { name: 'riposte.proofs_kind.statistic', same: 'riposte.proofs_same.statistic' },
   study: { name: 'riposte.proofs_kind.study', same: 'riposte.proofs_same.study' },
   report: { name: 'riposte.proofs_kind.report', same: 'riposte.proofs_same.report' },
   court: { name: 'riposte.proofs_kind.court', same: null },
@@ -61,6 +65,8 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   study: 'concept.authorship.studies',
   report: 'concept.authorship.reports',
   'study+report': 'concept.authorship.studies_reports',
+  'statistic+report': 'concept.authorship.statistics_reports',
+  'study+report+court': 'concept.authorship.studies_reports_courts',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */

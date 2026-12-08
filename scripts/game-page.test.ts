@@ -200,10 +200,11 @@ void test('the themes under the first gesture are six published answers of ours,
     doorRefusals(themes, among, wordless, (measure) => sectionOf.get(measure));
   assert.equal(DOOR_THEMES.length, 6);
   assert.deepEqual(refusals(DOOR_THEMES), []);
-  // The rule bites, on the answers as they are: the three themes a capture could turn with a
-  // turtle beside them are exactly those it leaves out — computed, not listed.
+  // The rule bites, on the answers as they are: the themes a capture could turn with a turtle
+  // beside them are exactly those it leaves out — computed, not listed (two more with lot B of
+  // PLAN-OBJECTIONS, 8/12/2026).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
-  assert.deepEqual(out.sort(), ['immigration', 'laicite', 'police']);
+  assert.deepEqual(out.sort(), ['cannabis', 'controles', 'immigration', 'laicite', 'police']);
   for (const slug of out) assert.match(refusals([slug]).join('\n'), /no word of the game/);
   // …and on what a list could become: a theme twice, a name nobody filed, an answer that is
   // not published, a measure no section holds.
