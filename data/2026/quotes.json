@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 41,
-    "words": 862
+    "count": 43,
+    "words": 890
   },
   "quotes": [
     {
@@ -162,7 +162,8 @@
       "sha256": "dd01234c845b18ab83e9d1017fda01c930328402895194e56cc453592de7e9c0",
       "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/#augmenter-les-salaires:~:text=Porter%20imm%C3%A9diatement%20le%20SMIC",
       "used_by": [
-        "riposte:rip-04"
+        "riposte:rip-04",
+        "riposte:rip-25"
       ]
     },
     {
@@ -415,6 +416,26 @@
       "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/#pour-une-politique-migratoire-humaniste-et-realiste:~:text=Faciliter%20l%E2%80%99acc%C3%A8s%20aux%20visas",
       "used_by": [
         "riposte:rip-05"
+      ]
+    },
+    {
+      "id": "p6c3-s02-m09",
+      "text": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
+      "words": 9,
+      "sha256": "447b947c58d22ffef63c3a0a7332c99df370b0d0f99aded3defbbdffa6189cca",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/#pour-une-politique-migratoire-humaniste-et-realiste:~:text=R%C3%A9gulariser%20les%20travailleurs%2C%20%C3%A9tudiants",
+      "used_by": [
+        "riposte:rip-25"
+      ]
+    },
+    {
+      "id": "p6c3-s02-m13",
+      "text": "Garantir l’accès à l’aide médicale d’État (AME) et assurer un accès effectif au soutien psychosocial pour les demandeurs d’asile",
+      "words": 19,
+      "sha256": "9434d0c6bcc277c02888e7b666f1966101b0d8b2763b9eb6073a11aa850b9056",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/#pour-une-politique-migratoire-humaniste-et-realiste:~:text=Garantir%20l%E2%80%99acc%C3%A8s%20%C3%A0%20l%E2%80%99aide",
+      "used_by": [
+        "riposte:rip-24"
       ]
     }
   ]

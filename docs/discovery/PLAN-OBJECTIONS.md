@@ -548,3 +548,60 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
 - **Avant le push** : l'anti-fuite, 9 sur 9 ; les seize commits signés, au nom de Baoleka.
 - **`git push origin main`** à 8 h 39 (7 h 39 UTC) : `3e6336f..eca8ff5`, les seize commits du chantier, du plan (`ae365b5`) au lot B en ligne (`eca8ff5`). `main` seule.
 - **La CI** (run `48012474281`) : `gates` verte en cinq minutes, `accessibility` verte en quatorze.
+
+### 8 décembre 2026, au matin — lot C, écrit et vérifié, montré à l'éditeur
+- **Étiquette** locale `prod-avant-objections-c` sur `30de4c6`, le commit servi. Les mesures lues l'ont été par la session seule, dans les sections de D22.6 : p6c3-s02, p4c4-s04, p2c2-s03, p3c4-s02 et p3c4-s03. Aucune autre.
+- **Les pages officielles des chapitres** p6c3, p4c4 et p2c2 : une copie brute chacune, chargée une fois par la session et lue par toutes les passes (D22.22). Elles sont hors du dépôt, et effacées à la fin du lot.
+- **Écrit dans l'arbre de travail, « pending »** :
+  - les deux réponses, en fin de `data/2026/riposte.json` :
+    - `rip-24` `aide-medicale`, avec des rapports publics (le rapport annuel de performances de la mission Santé, la Cour des comptes, la mission Évin-Stefanini) ;
+    - `rip-25` `regularisation`, avec des études (une note et deux documents de travail du CEPII) ;
+  - leurs preuves dans `eval/riposte-sources.json` : 38 et 41 extraits, 79 en tout. Deux séries portent leur date de relecture : le rapport annuel de performances et l'analyse de l'exécution budgétaire de la mission Santé (`recheck_on` le 20 avril 2027) ;
+  - leurs questions dans `eval/ask-2026.json` (`o24`, `o25`, `v25`, `v26` ; 190 questions) ;
+  - deux citations entières de plus, 43 sur 50 (D22.5) ;
+  - 93 racines jugées (`data/2026/vocabulary.json`) : 88 « claires », 1 « à surveiller » sans explication, 4 noms d'auteurs.
+- **`rip-26` (`integration`) sort du lot** (D22.9 e) : aucune mesure publique ne compare deux époques, et son libellé ne passe pas le test du sujet. L'éditeur l'a su avec le document.
+- **Les passes** (détail : `20-objections.md`) :
+  - vérificateur d'un autre modèle, Sonnet 5.5 (Fable 5.2 hors quota jusqu'au 8 décembre, 19 h) : trois tours, puis la version 4 de chacune, « ok » sur l'empreinte du texte final (`f932439c02d1…`, `f06527fb10c0…`) ;
+  - camp d'en face, Sonnet 5.5 : trois tours. Aucun A pour `aide-medicale` ; un A au tour 2 de `regularisation`, corrigé, aucun au tour 3 ;
+  - lecteurs hostiles : trois tours, hors du dépôt, Sonnet 5.5 et Haiku 5.5 ;
+  - le critère d'arrêt : tenu pour `aide-medicale`. Pour `regularisation`, il dépend de la lecture de la règle que l'éditeur retiendra : les deux tours sans A ne se suivent pas.
+- **Écarts et omissions, dits tels quels** :
+  - au tour 2, le camp d'en face d'`aide-medicale` a écrit cinq fichiers dans le dossier de travail de la session, contre sa consigne. Rien n'est entré dans le dépôt ni dans `private/` ; ils sont effacés à la fin du lot ;
+  - la consigne de la version 4 donnait « p. 4 » pour l'enquête citée par la mission, une coquille de la session : les données disent p. 15, et le vérificateur l'a relevé ;
+  - le plan voulait, à chaque lot, une question « avec charge » dans le jeu d'essai de « Demander ». Aucun lot ne l'y a écrite. Au lot B, huit formes chargées avaient été essayées hors du dépôt, sans que ce soit écrit nulle part. Dit à l'éditeur, avec les huit du lot C : six n'ont que des liens, deux reçoivent nos phrases (il en était ainsi avant le lot) ;
+  - le document de validation disait d'abord qu'aucune forme chargée n'avait été essayée au lot B : corrigé avant de le lui montrer.
+- **Les portes, sur une copie jetable hors du dépôt où les deux réponses sont acceptées** :
+  - `contrast`, les trois builds, `typecheck` et `lint` : sans erreur ;
+  - `a11y` : 310 vérifications, 31 pages dont `/r/aide-medicale/`, la page au bloc le plus long, aucune en échec ;
+  - `e2e` : 50, 47 et 47 vérifications ; `e2e:words` : 40, 33 et 33 ; `e2e:ask` : 110, 103 et 103 ; `e2e:game -- --no-lab` : 303, 286 et 286 ;
+  - `e2e:sheet`, sur une build d'essai refaite après les tests (ils réécrivent `design/contrast-matrix.json`, comme au lot B) : 129, 121 et 121 ;
+  - les tests du dépôt : 773 passent, 12 sont sautés (sans `private/`), 2 échouent comme attendu : la ligne de décision du jour, et le cas `robots.txt` du test du retrait, qui passe dans le dépôt ;
+  - les poids en gzip -9 : accueil 19 708 octets pour 20 480, premier usage 133 192 pour 137 216, script de la feuille 16 874 pour 17 408.
+- **« Demander »**, essayé hors navigateur sur les règles telles qu'elles sont : chacune des deux objections, telle qu'écrite ou sans guillemets, est reconnue comme elle-même et montrée comme notre réponse, sur ses mesures ; les vingt-trois réponses en ligne le restent ; aucune des 190 questions du jeu d'essai n'est reconnue autrement.
+- **Sur l'arbre du dépôt**, avant de rien montrer : `publish:2026 -- --check` (les fichiers publiés sont exactement ce que donnent le livre et la politique) ; l'anti-fuite, 9 sur 9, `TEXTES-OBJECTIONS.md` et le dossier du lot compris.
+- **Montré à l'éditeur** : `TEXTES-OBJECTIONS.md`, partie C (non commité avant sa réponse), trois captures à 390 px — les deux pages, que le chat a réduites à 8 000 px de haut, et les puces de l'accueil —, puis deux dialogues de questions.
+
+### 8 décembre 2026, à midi — ses réponses sur le lot C (D22.24 à D22.26)
+- **Ses réponses, toutes sur l'option recommandée** :
+  - les deux réponses, validées mot pour mot ; la règle d'arrêt lue comme la session le recommandait pour `regularisation` ; son bloc gardé tel quel, avec ses seules études de rang 3 et ses résultats partagés (D22.24) ;
+  - les 93 mots, tels que jugés, et « Vingt-cinq » (D22.25) ;
+  - les vingt-cinq puces, telles quelles ; les deux questions chargées qui reçoivent nos phrases, telles quelles pendant le chantier et au registre des risques (R75) ; les quatorze formes chargées qui n'ont que des liens, en porte ; les autres points du §4, comme recommandé (D22.26).
+- **Écrit sur sa parole** :
+  - « accepted », par Baoleka, le 08/12/2026, pour `rip-24` et `rip-25` ;
+  - le kit de chaînes 0.20.0 (`about.ai_reviewed` : « Vingt-cinq ») ;
+  - `/r/aide-medicale/` dans la porte d'accessibilité ; `aide-medicale` et `regularisation` dans la liste littérale de `scripts/game-page.test.ts` (elles s'appuient sur des sections dont le jeu ne tire aucun mot ; `DOOR_THEMES` ne bouge pas) ;
+  - la porte des quatorze formes chargées (`scripts/chat-local.test.ts`), sans toucher aux règles. Elle échoue bien quand on y glisse l'une des deux questions qui reçoivent nos phrases (essayé, puis retiré) ;
+  - R75 au registre des risques ;
+  - les mentions « à valider » retirées de `20-objections.md` et `TEXTES-OBJECTIONS.md`.
+- **Les portes sur l'arbre du dépôt, indexé, avant le commit** : toutes vertes :
+  - les quatre builds ;
+  - `tsc` ; contraste ; `typecheck` ; `lint` ;
+  - les tests du dépôt : 787 sur 788, un sauté. Le premier passage en avait 2 en échec : le script des portes les avait lancés avant de refaire la build d'essai de la feuille, qu'ils lisent, et ils y cherchaient les deux réponses. Rejoués sur la build refaite : sans échec ;
+  - `publish:2026 -- --check` ; les preuves hors ligne, 204 extraits sur 204 retrouvés (200 mot pour mot, 4 au niveau squelette), dont les 79 du lot C ;
+  - `a11y` : 310 vérifications sur 31 pages ;
+  - dans trois moteurs : `e2e` 50, 47 et 47 ; `e2e:words` 40, 33 et 33 ; `e2e:ask` 110, 103 et 103 ; `e2e:game` 303, 286 et 286, sans les mesures du labo, comme la CI ; `e2e:sheet` 129, 121 et 121, sur une build d'essai refaite après les tests ;
+  - l'anti-fuite, 9 sur 9.
+
+  Poids : accueil 19 708 octets gzip pour 20 480 ; données du premier usage 133 192 pour 137 216 ; script de la feuille 16 874 pour 17 408, inchangé.
+- **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.

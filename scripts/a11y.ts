@@ -60,6 +60,7 @@ const APP_PATHS: readonly string[] = [
   '/r/exil-fiscal/',
   '/r/solidarite/',
   '/r/controles/',
+  '/r/aide-medicale/',
   '/r/rip-01/',
   '/mot/',
   '/mot/regle-verte/',

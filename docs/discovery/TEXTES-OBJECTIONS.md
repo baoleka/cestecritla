@@ -1,6 +1,310 @@
 # Les textes des objections
 
-Ce document tient les textes que l'éditeur valide mot pour mot, lot par lot : le lot B d'abord, validé le 8 décembre 2026 ; le lot A ensuite, validé le 7 décembre 2026.
+Ce document tient les textes que l'éditeur valide mot pour mot, lot par lot : le lot C d'abord, validé le 8 décembre 2026 ; le lot B, validé le même jour ; le lot A, validé le 7 décembre 2026.
+
+## Lot C — Immigration : validés par l'éditeur le 8 décembre 2026
+
+> **VALIDÉS LE 8 DÉCEMBRE 2026 (D22.24 à D22.26).** Aux questions posées avec ce document et trois captures, l'éditeur a répondu :
+> - « Je valide » pour « Aide médicale d'État » ;
+> - « Valide, règle tenue » pour « Régularisation » (§4, point 1), et « Garder le bloc tel quel » pour sa preuve (§4, points 2 et 3) ;
+> - « Tels que proposés » pour les mots et la phrase « Vingt-cinq » (§2 et §3) ;
+> - « Telles quelles » pour les puces, « Tel quel, au registre » pour les deux questions chargées qui reçoivent nos phrases (§4, points 9 et 16), « Les écrire en porte » pour les quatorze formes chargées (point 17), et « Comme recommandé » pour les autres points du §4.
+>
+> Les textes ci-dessous sont ceux qu'il a validés, mot pour mot : « accepted », jamais « reviewed ». Ils ont été écrits par la session (Opus 5.5) ; changer un mot redemande sa validation et une vérification de plus.
+>
+> **Nouveau depuis la build en ligne** (commit `30de4c6`) :
+> - deux réponses aux objections, sur l'aide médicale d'État et la régularisation (§1) ;
+> - une phrase changée : « Vingt-cinq » au lieu de « Vingt-trois » (§2) ;
+> - quatre-vingt-treize mots pour la liste des mots du site (§3).
+>
+> Rien de tout cela n'est servi avant que tu donnes ton accord pour l'aperçu, puis pour la production.
+>
+> **La troisième réponse prévue, « Intégration », sort du lot** (D22.9 e). Ses raisons sont au §1.
+>
+> **Ce que ta validation change** : chaque réponse validée passe à « accepted », sous ton nom, avec une ligne de décision du jour qui la nomme. Jamais « reviewed » : le site continue de dire « Préparé avec une IA ». Un verdict ne vaut que pour l'empreinte du texte jugé : changer un mot redemande ta validation et une vérification de plus.
+>
+> **Les captures** à la largeur d'un téléphone (390 px) restent hors du dépôt : elles montrent le texte du programme cité. Elles sont faites sur une copie jetable du dépôt, où les deux réponses sont acceptées. Le dépôt lui-même ne porte jamais un « accepted » que tu n'as pas donné.
+
+### 1. Les deux réponses
+
+Chaque page suit le gabarit des réponses en ligne :
+- le titre, puis « Ce que dit le texte » ;
+- la citation entière d'une ou deux mesures, puis « Où c'est écrit » ;
+- le bloc de preuves ;
+- « Ce qu'il vaut mieux ne pas dire », puis la ligne du bas.
+
+La mesure citée n'est pas recopiée ici : son texte reste sur le site officiel. Les deux titres de bloc existent déjà : « Ce que disent les rapports publics : » (comme « Quartiers populaires ») et « Ce que disent les études : » (comme « Exil fiscal »). Les deux lignes du bas aussi.
+
+Les puces s'ajoutent à la fin de « Ce qu'on entend souvent », sous le champ : vingt-cinq en tout. Le premier écran ne change pas. Leur nombre, tu avais choisi d'en reparler à ce lot (D22.17) : voir le §4.
+
+#### `rip-24` · `/r/aide-medicale/` · puce « Aide médicale d'État »
+
+**Le titre de la page** (sous « Ce qu'on entend souvent ») : « L'aide médicale d'État, c'est un gouffre »
+
+**Ce que dit le texte :**
+
+> Le texte garantit l'accès à l'aide médicale d'État. Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial. Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.
+
+**Texte du programme** (citée en entier, sous la réponse) : `p6c3-s02-m13` — son texte reste sur le site officiel et dans `private/`.
+
+**Où c'est écrit** (liens) : `p6c3-s02-m13`, `p6c3-s02-m09`.
+
+**Ce que disent les rapports publics :**
+
+> Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas. Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État.
+>
+> - En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an. Les soins à l'hôpital en représentaient 65 %. Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %. La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard. Parmi eux, 2 % présentaient une anomalie et ont été rejetés.  
+>   *Gouvernement, Rapport annuel de performances de la mission Santé, annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2025, avril 2026, p. 71, 79 et 80*
+> - Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations. Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment. Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient. Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie. Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025. Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle. Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette.  
+>   *Cour des comptes, Mission Santé, analyse de l'exécution budgétaire 2025, avril 2026, p. 5, 9 et 31*
+> - En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ». Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière. Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles ». Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France. Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État. Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent ». Elle jugeait que le dispositif « mérite d'être adapté ».  
+>   *Claude Évin et Patrick Stefanini, Rapport sur l'aide médicale de l'État, décembre 2023, p. 7, 8, 15 et 27*
+> - Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée. L'ampleur de ce basculement « reste à évaluer », précise-t-elle. Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville. Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État. Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ». Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration.  
+>   *Même rapport, p. 22*
+>
+> Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France ».
+
+**Ce qu'il vaut mieux ne pas dire :**
+
+> Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne. Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer. Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles. Ne pas avancer une part du budget de l'État calculée de tête. Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent. Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité. Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate. Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle.
+
+**En bas de page :** Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre. Chiffres des rapports vérifiés contre leurs documents, liés sous chacun.
+
+#### `rip-25` · `/r/regularisation/` · puce « Régularisation »
+
+**Le titre de la page** (sous « Ce qu'on entend souvent ») : « Régulariser les sans-papiers, ça fait baisser les salaires »
+
+**Ce que dit le texte :**
+
+> Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers. Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation.
+
+**Texte du programme** (citées en entier, sous la réponse) : `p6c3-s02-m09`, `p2c2-s03-k01` — leur texte reste sur le site officiel et dans `private/`.
+
+**Où c'est écrit** (liens) : `p6c3-s02-m09`, `p2c2-s03-k01`.
+
+**Ce que disent les études :**
+
+> Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires. Leurs résultats diffèrent selon les pays et selon les travailleurs.
+>
+> - Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs. Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle. Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir. Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation ».  
+>   *Anthony Edo, Régularisation exceptionnelle de 1981 : des retombées positives pour l'économie, La Lettre du CEPII n° 446, mai 2024, p. 2 et 4*
+> - Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour. Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs. Près des deux tiers vivaient en Île-de-France. Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points. L'écart s'est ensuite estompé. Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %. Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes.  
+>   *Même étude, p. 1 à 4*
+> - Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation. Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé. Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas. Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif. Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît. Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière. Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet.  
+>   *George J. Borjas et Anthony Edo, Monopsony, Efficiency, and the Regularization of Undocumented Immigrants, document de travail du CEPII n° 2023-18, juillet 2023, p. 29, 30 et 39*
+> - Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour. Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme. Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative. Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires. À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires. Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi.  
+>   *Gianluca Orefice, Giovanni Peri et Gianluca Santoni, Immigrants' Regularization and Native Workers' Response, document de travail du CEPII n° 2026-09, juillet 2026, p. 2, 18, 20, 23 et 30*
+>
+> Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens. Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux.
+
+**Ce qu'il vaut mieux ne pas dire :**
+
+> Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu. Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative. Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé. Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas. Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs. Ne pas trancher la question de l'appel d'air. Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer. La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux. L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement.
+
+**En bas de page :** Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre. Chiffres des études vérifiés contre leurs documents, liés sous chacun.
+
+#### `rip-26` · « Intégration » : sortie du lot
+
+L'objection de travail était « Avant, les immigrés s'intégraient », à reformuler. Le plan la mettait « sous réserve » : elle ne sortait que si deux mesures lues y répondaient directement, et si son libellé passait le test du sujet (§2 du plan). Aucune des deux conditions n'est tenue :
+- les mesures lues le 8 décembre (p3c4-s02, p3c4-s03) portent sur la nationalité et le droit de vote aux élections locales. Elles ne répondent pas à une objection qui compare deux époques de l'intégration ;
+- le libellé a pour sujet une population, pas le programme ni ses auteurs ;
+- la seule source relevée, une *Insee Première* de 2023, ne compare pas deux époques, et la même enquête montre aussi des écarts, dans l'emploi.
+
+Rien n'est écrit. Sur la même règle, la session ne te propose pas d'autre libellé.
+
+### 2. Une phrase d'interface
+
+Une seule phrase change : elle dit le nombre de réponses.
+
+| Clé | En ligne | Proposé | Où on la lit |
+|---|---|---|---|
+| `about.ai_reviewed` | Vingt-trois objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ». | **Vingt-cinq** objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ». | À propos, Méthode, Exactitude |
+
+Kit de chaînes 0.20.0. Les titres de bloc et les lignes du bas existent déjà ; la page « Toutes les objections » compte seule.
+
+### 3. Les mots nouveaux
+
+Le site juge chaque racine qu'il montre pour un élève qui entre en seconde (D20.9, `data/2026/vocabulary.json`). Les deux réponses en apportent quatre-vingt-treize. La session propose de les juger ainsi.
+
+**Quatre-vingt-huit « claires »** :
+
+> accru, acquis, acquise, anomalie, apparaît, apparaître, attractivité, baissait, basculement, basculer, cachait, clandestinité, comparaison, comptant, concluait, confirme (confirmé), confirmer, continuera, coûterait, craignent, croissance, croître, début, dégrader, délicate, devraient, durent, émigrer, enfin, enregistré, estime, estompé, eu, exclut, existaient, existent, existerait, expliquerait, expulsés, faiblement, faisaient, fasse, freine, gagnent, gouffre, hasard, Italiens, italienne, leçon, mérite, mesurer, mi-2023, négatif, notent, observé, paraît, parisienne, perdants, perfectibles, positif, présentaient, préviennent, prévus, probablement, productivité, profil, progressé, provinces, pu, publié (publiée), récemment, régularisation (régularisations), régularisés, renouvelés, représentaient, résidant, semble, souffert, soutenue, stimulé, structurelle (structurelles), suivent, toutefois, trancher, visait, vivaient, voit, vulnérabilité
+
+**Un « à surveiller »**, sans explication : significatif.
+- C'est un mot courant qui a ici un sens technique : en statistique, un effet « significatif » est un effet qu'on ne peut pas attribuer au seul hasard, pas forcément un effet important.
+- La page l'emploie trois fois (« significatif », « significative »), toujours dans ce sens.
+- 97 autres racines « à surveiller » du site n'ont pas d'explication non plus. L'expliquer ouvrirait le fichier scellé des mots expliqués : une décision à part, la tienne.
+
+**Quatre noms de personnes** : Anthony, Edo, George, Borjas. Ce sont les auteurs de deux des études, nommés pour les leur attribuer (D21.2). Les autres auteurs ne sont nommés que dans les lignes de source.
+
+### 4. Ce que les relectures laissent « discutable »
+
+Rien de ce qui suit n'est faux : le vérificateur a rendu « ok » sur le texte final de chaque réponse. Ce qui reste :
+- une question sur la règle d'arrêt du plan ;
+- deux questions sur la preuve de « Régularisation » ;
+- des lectures possibles, des omissions assumées, des choix.
+
+Pour chaque point, la recommandation de la session. Le détail est au dossier public du lot (`20-objections.md`).
+
+**La règle d'arrêt : une question pour toi**
+
+1. **« Régularisation » : un A au deuxième tour, corrigé.**
+   - **Ce qui s'est passé.** Au tour 2, le camp d'en face trouve un A. Une ligne « ne pas dire » affirmait : « Ne pas confondre régulariser des personnes déjà présentes et accueillir de nouveaux arrivants : ces études ne mesurent que le premier cas. » C'est faux pour l'étude italienne : la loi de 2002 a aussi accru les entrées d'immigrés en règle (p. 3).
+   - **La correction.** La phrase est retirée. Depuis le tour 3, la ligne sur l'appel d'air dit ce qu'en écrit chacun des trois documents. Au tour 3, le camp d'en face ne trouve aucun A.
+   - Les tours donnent donc 0, 1, puis 0 A : il n'y a pas deux tours de suite sans A.
+   - **Lecture recommandée : la règle est tenue**, comme tu l'as lue pour « Contrôles d'identité » (D22.19). La réponse ne « garde » aucun A au troisième tour. Et le texte corrigé a passé un tour entier du camp d'en face sans A, ce que « Contrôles d'identité » n'avait pas eu.
+   - **Lecture stricte** : la réponse sort du lot, sauf si tu autorises un quatrième tour du camp d'en face, sur le texte final.
+   - « Aide médicale d'État » n'a eu aucun A en trois tours : la règle est tenue.
+
+**La preuve de « Régularisation » : deux questions pour toi**
+
+2. **Des études seulement.** Le bloc cite une note et deux documents de travail du CEPII, un institut public de recherche : le rang 3 de l'échelle du plan.
+   - Le plan se contredit sur ce point. Son §4 veut qu'une réponse sans source de rang 1 ou 2 lue en entier sorte sans bloc. Son annexe A (n° 9), approuvée avec lui, garde cette réponse avec la *Lettre* du CEPII, « rang 3, ses limites dites ».
+   - Aucune source de rang 1 ou 2 sur l'effet d'une régularisation sur les salaires n'a été trouvée.
+   - Les limites sont sur la page : celles que posent les auteurs (un résultat qui dépend de la méthode de calcul, une leçon « moins simple qu'il n'y paraît »), et ce qui ne se transpose pas aux étudiants ni aux parents.
+   - *Recommandé : garder le bloc, comme le prévoyait l'annexe A.* Autres choix : la réponse sans bloc (le texte du programme et la ligne « ne pas dire » seuls) ; ou la retirer.
+3. **Des résultats partagés.** L'étude italienne donne en partie raison à l'objection : à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé. La page le dit, dans un fait et dans la ligne « ne pas dire ».
+   - La thèse de la page tient pour la session. Les deux études ne trouvent pas de baisse du salaire moyen des nationaux : en France, une hausse estimée ; en Italie, aucun effet à l'échelle des provinces. Elles trouvent des gagnants et des perdants. Ce sont les conclusions des auteurs eux-mêmes.
+   - **Une nuance du même document, que la page ne reprend pas.** Suivis un par un, les Italiens dans leur ensemble voient aussi leur salaire baisser à long terme (tableau 8). Selon le même tableau, les peu qualifiés perdent ; les qualifiés, pas de façon significative. Et, parmi les groupes de salaire, c'est le deuxième en partant du bas qui perd le plus. La page suit le texte des auteurs, qui le disent des peu qualifiés (p. 20 et 23) ; « les plus touchés » laisse entendre que d'autres le sont aussi.
+   - Le plan dit : si la réplique renverse la thèse, la réponse sort du lot. La session juge qu'elle ne la renverse pas. C'est ta décision.
+   - *Recommandé : tel quel.* Autres choix : une phrase de plus sur ce tableau, avec une vérification de plus ; ou retirer la réponse.
+
+**La version citée**
+
+4. **Le document de travail de 2023.** Le fait 3 cite le document de travail du CEPII de juillet 2023 (George Borjas et Anthony Edo).
+   - Une version révisée existe, datée de juillet 2024 : un manuscrit des auteurs, sans collection. La session l'a lue : chaque phrase de la page s'y retrouve sur le fond. Ses chiffres diffèrent un peu (« environ 4 points » d'emploi au lieu de 4,5 ; la page tient ses 4,5 points de la *Lettre*).
+   - Un article est paru en août 2026 dans une revue à comité de lecture. Il est payant : seul son résumé est public, et ses chiffres n'ont pas été lus. Son résumé dit, comme la page, que la régularisation a augmenté l'emploi et les salaires des hommes peu qualifiés, nationaux et immigrés.
+   - *Recommandé : garder la version de 2023*, publiée en accès libre par un institut public. Autre choix : citer la version de 2024, avec de nouveaux extraits et une vérification de plus.
+
+**Des B que la session a reclassés en C**
+
+5. Un B est une omission qui change le sens, et le plan veut chaque B sur la page. Ceux-ci, la session les a jugés C : un désaccord d'interprétation, ou une omission qui ne change pas le sens.
+   - **« Aide médicale d'État »** :
+     - une prévision de 1 470 millions d'euros pour 2025 : les trois nombres de la phrase de la Cour des comptes ne se recoupent pas, et son tableau donne 1 351 millions pour le même périmètre ;
+     - une dette projetée à 700 millions en 2027 : une projection de la direction de la sécurité sociale, que la Cour reprend. La page dit que la dette « continuera de croître de façon soutenue » ;
+     - 458 681 bénéficiaires au 30 septembre 2025 : la page donne leur évolution, tirée du même document.
+   - **« Régularisation »** :
+     - 600 000 à 700 000 personnes sans titre de séjour aujourd'hui : une estimation du ministère, que la *Lettre* reprend. Un chiffre qu'un document ne fait que reprendre n'entre pas ;
+     - la régularisation espagnole de 2005 : l'étude qui la mesure n'a été lue ni par la session ni par le camp d'en face. L'étude italienne la résume : aucun effet sur l'emploi déclaré ni sur les salaires des Espagnols en général (p. 4), et moins d'emploi non déclaré pour les peu qualifiés. La page concède déjà des pertes, et un bloc a quatre faits au plus ;
+     - les pertes italiennes sans chiffre : les coefficients du tableau 8 se lisent par unité d'exposition, pas en pourcentage. Les traduire serait un calcul maison ;
+     - « le salaire moyen des Italiens n'en a pas souffert » repose sur une estimation imprécise : la page le dit au nom des auteurs, qui l'écrivent ;
+     - d'autres groupes de salariés perdent aussi à long terme : voir le point 3 ;
+     - la hausse du salaire minimum en 1981 : la version de 2024 du document de travail la teste, et conclut qu'elle n'explique pas le résultat.
+     - **La loi italienne réglait aussi l'entrée de nouveaux travailleurs, sous quotas.** Le fait est exact. La session le tient pour un C, et ce jugement est le sien. Les auteurs présentent leur étude comme celle de la régularisation ; les arrivées qui ont pu suivre, ils les testent comme un effet possible de la loi, et la ligne « ne pas dire » dit leur résultat. Des arrivées en plus auraient d'ailleurs pesé sur les salaires, pas l'inverse.
+
+   *Recommandé : tels quels.* Pour les quotas italiens, autre choix : une ligne « ne pas dire » de plus, avec une vérification de plus.
+
+**Pour les deux pages**
+
+6. **« Ce qu'il vaut mieux ne pas dire » se lit comme une « antisèche », et se capture.** Le lecteur qui croit l'objection l'a fait sur les deux pages, à chaque tour. Ses légendes :
+   - « L'antisèche est restée sur la copie » ;
+   - « Leur argumentaire : surtout, ne promettez pas que ça marche » ;
+   - « L'antisèche des militants : les peu qualifiés y perdent, mais chut sur le reste ».
+
+   C'était déjà le cas aux lots A et B, et tu l'as gardée (D22.17). *Recommandé : tel quel.*
+7. **Les lecteurs hostiles ont lu le texte du tour 3**, pas la version 4. Les retouches de la version 4 ajoutent des précisions tirées des documents ; seul le vérificateur les a relues. *Recommandé : tel quel.* Autre choix : un tour de lecture de plus, sur les textes finaux.
+8. **Des lecteurs capturent « Pas encore validé pour publication ».** Cette ligne n'est que sur une page construite en local avant ta validation. Une page servie ne la porte jamais. *Rien à décider.*
+9. **Vingt-cinq puces sous le champ.** Tu as choisi d'en reparler à ce lot (D22.17). Elles sont un écran sous le jeu, et la capture les montre toutes. Les deux nouvelles, « Aide médicale d'État » et « Régularisation », sont des sujets lourds, comme « Immigration », déjà en ligne. Au bout du chantier, il y en aurait vingt-huit au plus : « Intégration » sort du lot. *Recommandé : telles quelles.* Autre choix : ne garder sous le champ que les premières, et mener aux autres par la page « Toutes les objections » — un changement de l'accueil, à préparer et à te montrer à part.
+10. **À la largeur d'un téléphone, le titre de « Régularisation » se coupe en « sans-pa- / piers ».** C'est la coupure automatique des mots, la même sur tout le site, qui évite qu'un mot long déborde de l'écran. *Recommandé : tel quel.*
+
+**« Aide médicale d'État »**
+
+11. **L'ouverture concède d'abord**, comme le veut la voix du site : le coût augmente, et les crédits ne suivent pas. Le lecteur qui croit l'objection la capture : « Pour prouver que ce n'est pas un gouffre, ils expliquent que le trou grandit. » *Recommandé : tel quel* : la concession est ce qui rend la page difficile à prendre en défaut. Autre choix : ouvrir sur la conclusion de la mission, avec une vérification de plus.
+12. **« La page ne dit pas combien coûte la mesure du texte »** (un lecteur). Le texte ne chiffre pas sa mesure, et la chiffrer serait un calcul maison. *Recommandé : tel quel.*
+13. **Trois documents lus et non cités.**
+    - La certification des comptes du régime général pour 2025 (Cour des comptes, mai 2026) confirme le fait 2. Le bloc a ses quatre faits.
+    - Le rapport du Sénat sur le budget pour 2027 (mission Santé) est de rang 4 : il reprend les chiffres de la direction de la sécurité sociale.
+    - Le chapitre de l'OCDE sur l'effet de l'immigration sur les finances publiques (2021) ne donne aucun chiffre propre à la France. C'est trop mince pour une page : l'objection générale sur le coût de l'immigration n'est pas traitée, et la réponse a pris le libellé de repli du plan, « L'aide médicale d'État, c'est un gouffre ».
+
+    *Recommandé : tel quel.*
+
+**« Régularisation »**
+
+14. **Le mécanisme d'abord ?** Celui qui approuve la page ouvre, à deux tours, par le mécanisme du fait 1 : « Un sans-papiers qui a peur d'être expulsé, son patron le tient. » Il propose qu'il ouvre la page. Le fait 1 est déjà le premier du bloc ; l'ouverture, sans chiffre, dit ce qui a été mesuré. *Recommandé : tel quel.* Autre choix : réécrire l'ouverture autour du mécanisme, avec une vérification de plus.
+15. **« Les salaires n'ont pas baissé. Ils ont juste baissé. »** Au tour 2, le lecteur qui croit l'objection capture ainsi le fait 3, et dit lui-même que la légende est de mauvaise foi. Le fait dit ce que les auteurs mesurent : le salaire moyen observé a baissé, et selon eux parce que des hommes moins bien payés sont entrés dans l'emploi. *Recommandé : tel quel.*
+
+**« Demander »**
+
+16. **Deux questions chargées reçoivent nos phrases.** « Les étrangers ruinent la Sécu avec l'aide médicale d'État » et « Les sans-papiers font baisser les salaires » ne sont pas reconnues comme nos objections. La feuille leur montre donc, comme à toute question, les mesures trouvées et leurs phrases.
+    - Ce n'est pas ce lot : il en était déjà ainsi avant lui.
+    - Les autres formes chargées essayées n'ont que des liens : avec un nom de responsable politique, avec « clandestins », avec « les Africains », avec « volent nos emplois », avec « les musulmans ».
+    - Le plan ne retouche pas les règles de « Demander » (R74).
+
+    *Recommandé : tel quel dans ce lot*, et l'inscrire au registre des risques. Autre choix : un correctif à part, après ce chantier, essayé dans les deux sens.
+17. **Une étape du plan que la session n'a pas faite.** Pour chaque lot, le plan voulait une question « avec charge » dans le jeu d'essai de « Demander » (`eval/ask-2026.json`). Aucun lot ne l'y a écrite, et la session ne te l'avait pas dit.
+    - Au lot B, la session avait essayé huit formes chargées, hors du dépôt : toutes n'avaient que des liens. Elle ne l'avait écrit nulle part.
+    - Pour ce lot, elle en a essayé huit autres : six n'ont que des liens, deux reçoivent nos phrases (point 16).
+    - *Recommandé : écrire en porte, dans le commit du lot, les quatorze formes qui n'ont que des liens*, sans toucher aux règles. Une forme qui recevrait un jour nos phrases ferait échouer la porte. Autre choix : rien de plus, comme aux lots A et B.
+
+**La méthode**
+
+18. **Un écart à la consigne du camp d'en face.** Au tour 2, celui d'« Aide médicale d'État » a écrit cinq fichiers dans le dossier de travail de la session : deux rapports du Sénat téléchargés, leur texte, et le texte d'un des documents de la page. Sa consigne disait de n'en créer aucun. Rien n'est entré dans le dépôt ni dans `private/`. Ces fichiers sont effacés à la fin du lot, avec les copies des pages officielles. *Rien à décider.*
+
+### 5. Ce qui a été vérifié
+
+- **Les preuves, mécaniquement.** Lancé hors ligne, `scripts/riposte-sources.ts` retrouve les 79 extraits du lot C dans leurs documents, à la page qu'ils disent : 78 mot pour mot, 1 au niveau « squelette » (la *Lettre* du CEPII, p. 4), aucun manquant. Avec les réponses en ligne, 204 extraits sur 204. Chaque chiffre est comparé entier et à sa place, et chaque extrait a son attestation.
+- **Le vérificateur d'un autre modèle**, Sonnet 5.5. Il travaille sur les documents eux-mêmes (les copies que lit l'outil) et sur une copie brute de la page officielle de chaque chapitre, chargée une fois par la session (D22.22). Fable 5.2 était hors quota jusqu'au 8 décembre, 19 h. Un verdict ne vaut que pour l'empreinte du texte jugé, et les portes refusent un texte retouché depuis.
+
+  | Réponse | Ses passes | Verdict | Empreinte du texte jugé |
+  |---|---|---|---|
+  | `rip-24` « Aide médicale d'État » | à corriger, à corriger, à corriger, puis « ok » sur la version 4 | ok | `f932439c02d1…` |
+  | `rip-25` « Régularisation » | à corriger, à corriger, à corriger, puis « ok » sur la version 4 | ok | `f06527fb10c0…` |
+
+  Ce que ses « à corriger » ont changé :
+  - au tour 1, rien sur le fond. Ses deux passes avaient recalculé l'empreinte sur le texte de la page, qui n'est pas celui que l'outil empreinte ; sa consigne le lui interdit depuis ;
+  - « Aide médicale d'État » :
+    - au tour 2, une phrase disait la dépense « connue l'année suivante » : c'est vrai de son montant définitif seulement, elle est retirée ; « doit protéger » est devenu « vise à protéger » ;
+    - au tour 3, « structurelle » et « qui freine la dépense » (p. 31), « reste à évaluer » (p. 22), et une déduction retirée de la ligne « ne pas dire » ;
+  - « Régularisation » :
+    - au tour 2, la phrase du point 1 ; la clôture sur l'Italie, réécrite sur la phrase des auteurs (p. 30) ; la population du salaire moyen observé, nommée ; une phrase sur le salaire minimum, retirée au tour 3 ;
+    - au tour 3, « sans travail clandestin » rendait mal les mots des auteurs : c'est devenu « sans travailleurs en situation irrégulière ».
+
+  Aux tours 2 et 3 de « Régularisation », il n'a pas ouvert la page officielle : « Ce que dit le texte » a été vérifié mot pour mot au tour 1 et sur la version 4. Sur la version 4 d'« Aide médicale d'État », il ne l'a pas rouverte : « Ce que dit le texte », inchangé depuis le tour 1, y avait été vérifié aux tours 1 à 3. Ses réserves sur la version 4 ne font aucun « à corriger » : deux pour « Aide médicale d'État », six pour « Régularisation », toutes au dossier. Le point 3 du §4 en vient.
+- **Le vérificateur de faits du camp d'en face** (Sonnet 5.5, avec les documents et le droit de chercher, jamais `private/`). Trois tours ; ses trouvailles A, B et C :
+
+  | | Tour 1 | Tour 2 | Tour 3 |
+  |---|---|---|---|
+  | « Aide médicale d'État » | 0, 2, 3 | 0, 4, 5 | 0, 4, 3 |
+  | « Régularisation » | 0, 4, 2 | **1** (corrigé), 4, 1 | 0, 5, 3 |
+
+  Ce qu'il a fait entrer sur les pages :
+  - « Aide médicale d'État » : les crédits sous-évalués et la dette envers l'assurance maladie, d'après la Cour des comptes ; les abus que la mission confirme sans les mesurer ; les soins urgents après une entrée régulière ; les revenus du conjoint ; les contrôles « perfectibles » ; l'enquête sur ceux qui disent être venus pour se soigner. Il a aussi signalé la certification des comptes pour 2025 : la session l'a lue, elle confirme le fait 2 ;
+  - « Régularisation » : l'étude italienne (fait 4) ; le salaire moyen observé en baisse, et pourquoi selon les auteurs ; la hausse française qui dépend de la méthode ; l'appel d'air, tel que l'écrit chacun des trois documents ; les pertes italiennes, au-delà des seuls changements d'employeur.
+- **Les lecteurs hostiles**, hors du dépôt, sur le seul texte des pages. Trois tours, avec Sonnet 5.5 et Haiku 5.5 ; à chaque tour, l'un croit l'objection, l'autre approuve la page. Aucun ne dit avoir reçu d'information sur le projet ; ceux de Sonnet notent que le contexte joint d'office porte l'adresse du compte. Haiku a refusé deux fois d'écrire des légendes moqueuses.
+
+  Ce que répète celui qui approuve la page :
+  - « Ce qu'on ne soigne pas au cabinet peut finir à l'hôpital. » Il refuse d'en faire « ça coûterait plus cher » ;
+  - « Un sans-papiers qui a peur d'être expulsé, son patron le tient. » ;
+  - au tour 1, il arrondit 131 360 à « environ 130 000 », et dit que les salaires « ont monté » sans « selon son estimation » : c'est la déformation à attendre.
+- **Les portes, sur la copie jetable** où les deux réponses sont acceptées :
+  - **les tests du dépôt** : 773 passent, 12 sont sautés (la copie n'a pas `private/`), 2 échouent comme attendu. L'un attend ta ligne de décision du jour. L'autre est un cas d'un test du retrait qui suppose le dépôt rangé dans le dossier personnel : il passe dans le dépôt.
+  - **les pages, dans trois moteurs** (Chromium, Firefox, WebKit) :
+    - l'accessibilité : 310 vérifications sur 31 pages, dont « Aide médicale d'État », la plus longue, aucune en échec ;
+    - les pages : 50, 47 et 47 vérifications ;
+    - les mots expliqués : 40, 33 et 33 ;
+    - « Demander » : 110, 103 et 103 ;
+    - le jeu : 303, 286 et 286 ;
+    - la feuille de « Demander » : 129, 121 et 121.
+
+    Aucune n'échoue. La feuille a été rejouée sur une build d'essai refaite : la première refusait de tourner, plus ancienne qu'un fichier que les tests réécrivent.
+- **Les poids**, en gzip -9, sur la même copie : accueil 19 708 octets (plafond 20 480) ; données du premier usage 133 192 (plafond 137 216) ; script de la feuille 16 874 (plafond 17 408), inchangé.
+- **« Demander »** : chacune des vingt-cinq réponses, tapée telle qu'écrite, est reconnue comme elle-même et montrée comme notre réponse sur ses mesures. Les 190 questions du jeu d'essai sont reconnues comme avant. Aucune règle de « Demander » n'est retouchée (R74). Les formes chargées : points 16 et 17.
+- **Reste HYPOTHÈSE** :
+  - les lecteurs et les vérificateurs sont des modèles, de la même famille que celui qui écrit ;
+  - aucun spécialiste n'a relu ;
+  - personne n'a lu ces pages sur un vrai téléphone ;
+  - aucune édition nouvelle ne doit paraître avant le vote. Deux séries sont rappelées à date : le rapport annuel de performances et l'analyse de l'exécution budgétaire de la mission Santé, attendus en avril 2027 (rappel le 20 avril 2027).
+
+### 6. Après ta réponse
+
+Sur ton « je valide », dans l'ordre :
+1. « accepted » sous ton nom, et la ligne de décision du jour ;
+2. la phrase du §2 (kit de chaînes 0.20.0) et les mots du §3 ;
+3. la page « Aide médicale d'État », celle au bloc le plus long, dans la porte d'accessibilité ; les deux réponses dans la liste de la porte du jeu ;
+4. les portes ;
+5. un seul commit pour le lot, puis l'anti-fuite ;
+6. le push, l'aperçu et la production, chacun sur ton accord du moment ;
+7. les copies des pages officielles et les fichiers du point 18, effacés.
 
 ## Lot B — Justice et quartiers : validés par l'éditeur le 8 décembre 2026
 

@@ -202,9 +202,17 @@ void test('the themes under the first gesture are six published answers of ours,
   assert.deepEqual(refusals(DOOR_THEMES), []);
   // The rule bites, on the answers as they are: the themes a capture could turn with a turtle
   // beside them are exactly those it leaves out — computed, not listed (two more with lot B of
-  // PLAN-OBJECTIONS, 8/12/2026).
+  // PLAN-OBJECTIONS, 8/12/2026, and two more with its lot C the same day).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
-  assert.deepEqual(out.sort(), ['cannabis', 'controles', 'immigration', 'laicite', 'police']);
+  assert.deepEqual(out.sort(), [
+    'aide-medicale',
+    'cannabis',
+    'controles',
+    'immigration',
+    'laicite',
+    'police',
+    'regularisation',
+  ]);
   for (const slug of out) assert.match(refusals([slug]).join('\n'), /no word of the game/);
   // …and on what a list could become: a theme twice, a name nobody filed, an answer that is
   // not published, a measure no section holds.

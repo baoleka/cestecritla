@@ -1914,6 +1914,1215 @@
           "excerpt_sha256": "b6228cf3bdacd0db531d795dfbbda0b2e0e703fddcc45a5f77b5b7e023d739ff"
         }
       }
+    ],
+    "rip-24": [
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 1",
+        "excerpt": "Rapport annuel de performances Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l’année 2025 Budget général Mission ministérielle Santé",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "afc478089d9ff080b02e079c82c001d636d3569348da6364644a84c8c5377c4e"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 79",
+        "excerpt": "Au 31 décembre 2025, les dépenses de l’AME de droit commun s’élèvent à 1 341 M€.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "79",
+          "level": "exact",
+          "excerpt_sha256": "3c589465412e2dcafbd93df3f26f0cc60acc18b21d4b197fdf42100d90ad4001"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 79",
+        "excerpt": "Les soins en établissements hospitaliers représentent, en 2025, 65 % de la dépense totale engagée par l’assurance maladie.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "79",
+          "level": "exact",
+          "excerpt_sha256": "895c42241d88347bbf6612d4fee1b3754c26da0d4d320e1b1ec9c50167b7dda4"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 79",
+        "excerpt": "Les dépenses enregistrées par la CNAM à fin décembre 2025 s’élèvent à 1 340 M€ [2], en hausse de 7 % par rapport à 2024.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "79",
+          "level": "exact",
+          "excerpt_sha256": "69f1710f9f204dadb118769ea4b7d7f5cebcaab2cfd1a86f9f574a681cf30b63"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 80",
+        "excerpt": "D’une part, la hausse des dépenses s’expliquerait par la progression des dépenses moyennes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "80",
+          "level": "exact",
+          "excerpt_sha256": "a620ce263fa525ff909606a9b9c2225a41ed224fbaa2d39b1e17ab84d9a3aaaa"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 80",
+        "excerpt": "D’autre part, elle résulterait également, mais plus légèrement, de la progression du taux de consommants.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "80",
+          "level": "exact",
+          "excerpt_sha256": "4bf98a2814804bb988257e088e42134dd9a476d1396fa7afdc34f1a837dd5b01"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 80",
+        "excerpt": "Cette dynamique globale est atténuée par la baisse concomitante du nombre total de bénéficiaires (-1,5 %).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "80",
+          "level": "exact",
+          "excerpt_sha256": "2856a8a7740b8fd94e06c921afe04af54d78b869e0815060a02983c1515aa967"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 71",
+        "excerpt": "L’indicateur mesure le pourcentage de dossiers de demande d’AME attribués et renouvelés ayant fait l’objet d’un contrôle aléatoire approfondi par l’agent comptable (justification de l’identité, des ressources déclarées, de la stabilité et de la régularité de la résidence), rapporté au nombre total de dossiers de demande d’AME attribués et renouvelés.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "71",
+          "level": "exact",
+          "excerpt_sha256": "d328ee4406d7eee04feeeeb0d04eff1521cd83afaa03dc9a7f90a1cb373e0094"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+        "where": "p. 71",
+        "excerpt": "En 2025, le taux de dossiers contrôlés s’établit à 16,24 %. 50 601 dossiers donnant lieu à un accord d’AME ont ainsi fait l’objet d’un contrôle a priori et, parmi eux, 1028 ont présenté une anomalie menant à un rejet du dossier, soit 2 % des dossiers contrôlés.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "48eef12be866d22debbbb8676003abc213d92fa61b25599173026e86d1050e2a",
+          "page": "71",
+          "level": "exact",
+          "excerpt_sha256": "5cbd9df672f6956dea4fed252b83ae16351df5b64398550739d5fa4990610300"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 1",
+        "excerpt": "FINANCES ET COMPTES PUBLICS ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 2025 Mission Santé Avril 2026",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5963d19781f99bc68eb969839a3fa359866547f95cbd6b3785432a7c1697f5e0"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 5",
+        "excerpt": "Les dépenses programmées d’AME de droit commun apparaissent sous-budgétisées, dans la mesure où des données de prévision relativement fiables étaient disponibles.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "91812a97d9fae6791ee515cff9c295557e669aa29d986de04abbe8cea196363d"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 5",
+        "excerpt": "La supériorité des dépenses réelles d’AME par rapport aux crédits budgétaires disponibles, qui est observée pour la deuxième année consécutive, aggrave la dette de l’État vis-à-vis de la branche maladie.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "d497a4b2e41461720668ed1d834441d5dd6de8a6f982aa4a67881e66b61eb297"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 5",
+        "excerpt": "Le montant de cette dette devrait s’établir à 399 M€ au 31 décembre 2025, dont 53 % au titre du seul exercice 2025.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "b97a2f658100146cbda386842af43ae616e23d413256bc50a064eda325064b5b"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 31",
+        "excerpt": "En l’absence de perspective de réforme structurelle du dispositif de nature à freiner la dépense, la dette va donc continuer de croître de manière soutenue.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "a12da790b3256e1ca68bc8750605c55f7c30ead9506418f940cd679d8840bc30"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 31",
+        "excerpt": "Des procédures perfectibles de contrôles dans l’attribution et la consommation de ce droit",
+        "consulted_on": "2026-12-08",
+        "recheck_on": "2027-04-20",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "9578f53c1304a1ed8019843ace2af25547cfe89f2e7ed6ead0b190acf4b30494"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 31",
+        "excerpt": "la Cour des comptes soulignait les limites persistantes des opérations de contrôle relatives à l’AME, qu’il s’agisse des procédures d’attribution de droit ou des contrôles mis en œuvre par la branche maladie relatifs à la consommation de ce dernier.",
+        "consulted_on": "2026-12-08",
+        "recheck_on": "2027-04-20",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "4c3f345d0ad68805ca2280b4c8d95b157d1426e849b75de77a3041f05340c22b"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 31",
+        "excerpt": "Ces limites portaient en particulier sur les opérations de vérification mises en œuvre par la branche maladie sur la situation déclarée des demandeurs, qui n’exploitent pas la totalité des informations dont disposent les administrations",
+        "consulted_on": "2026-12-08",
+        "recheck_on": "2027-04-20",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "8dd7260a059fc91241bbdb5b851ff8d6b9fcb4994764b144dd33aff84acfb939"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 31",
+        "excerpt": "sont toutefois venues renforcer les moyens de lutte contre la fraude",
+        "consulted_on": "2026-12-08",
+        "recheck_on": "2027-04-20",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "b2ff3e592e5675848d8e4913a58893d42a786305b6d9f52be4c668292ab1a4a0"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 9",
+        "excerpt": "Budgétiser les dépenses d’AME en LFI sur la base des prévisions de consommation les plus récentes",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "264208ae92ee35b28f88826da4f52c6c1ebca91165a312bec62f4ab42a7ffcbd"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+        "where": "p. 9",
+        "excerpt": "Mettre en place un plan de remboursement de la dette d’AME constituée à l’égard de la CNAM",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "189b3ccfe8966f82ce4866d7395baef25bf6c9d85cb5da3f52d6d8564a5ab6ac",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "4853fa2806d183ae530fa67bbbad8af23e041c34c6db3d96c06e33108e07c19c"
+        },
+        "recheck_on": "2027-04-20"
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 1",
+        "excerpt": "Établi par Claude EVIN Ancien ministre Patrick STEFANINI Conseiller d’État honoraire avec l’appui de l’inspection générale de l’administration et de l’inspection générale des affaires sociales Décembre 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "2cd6abecaa151e90e9c74318b94934dd17dc857406d145f61ca556d64ef7544f"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 6",
+        "excerpt": "Par lettre du 10 octobre 2023, vous nous avez chargés d’une mission d’évaluation du dispositif de l’aide médicale de l’État (AME).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "1b2df0884ff31d9cdaf9fb01aa14de12029aabf6718168b2436be27160e62817"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 7",
+        "excerpt": "Il se dégage le constat d’un dispositif sanitaire utile, maîtrisé pour l’essentiel mais exposé à l’augmentation récente du nombre de ses bénéficiaires, en conséquence du nombre de personnes en situation irrégulière présentes sur le territoire, et qui mérite d’être adapté.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "7",
+          "level": "exact",
+          "excerpt_sha256": "acfc34f350d3768499da4f336665a043a8ea44ee4c3ece13da2cb8faad838418"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 8",
+        "excerpt": "Le nombre de bénéficiaires de l’AME a cru de près de 123.000 personnes entre la fin 2015 et la mi2023, soit une progression de 39 % sur 7 ans et demi.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "2b172e9d82f3ed3418b339ec62381c1d18aa47b2b1d28ddaaf7c06544174d623"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 27",
+        "excerpt": "mis en œuvre et contrôlé de manière professionnelle par les services de l’assurance maladie et qui ne génère pas de consommations de soins faisant apparaître des atypismes, abus ou fraudes structurelles.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "27",
+          "level": "exact",
+          "excerpt_sha256": "a07fdc1eb2bcf4809d7f6442f204093dcc1602bd95b59a88df233ddf28ffebd0"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Par ailleurs, sans lien direct avec l’AME, il demeure dans le dispositif français un risque d’abus ou de fraudes dont certains témoignages ont confirmé l’existence sans en apporter l’étendue ou la fréquence. La mission n’a eu ni les moyens, ni le temps de mesurer ce que pouvaient peser ces risques et abus, mais elle peut confirmer qu’ils existent.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "4537148baaf933db89eb181f18c108f93ade4f540006d5fba9e44bca5b8e0396"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Ils s’adossent principalement sur les entrées régulières en France (sans visa pour les pays dont les ressortissants en sont dispensés et avec visa malgré l’obligation d’une assurance médicale privée exigée par les consulats mais de durée limitée) et sur la délivrance, dans un délai très rapide après l’arrivée en France, de soins urgents et vitaux.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "98f9b9e2c1a6041dea8af5405302b7b951e796f1a298387a0375451a091a91a2"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Le sujet de l’AME rejoint ces abus et fraudes lorsque les soins nécessitent des suites plus ou moins longues. Ces personnes souvent dans des situations médicales complexes restent sur le territoire en situation irrégulière afin de continuer, via l’AME, à bénéficier des soins.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "3f89ed31a0ef6d3aabb608671ad247c8fcbbd4e8bb3fbab0cf84be713aa3550c"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Sans avoir eu la capacité de mesurer et d’objectiver ces phénomènes, il est vraisemblable qu’une partie des 9,5 % personnes bénéficiaires de l’AME (donc plusieurs milliers par an) identifiées dans l’enquête",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "aa29e7d223ed5c70201cd9dd5aa2c7a90fd690863d6c99b6a9f1e40672f8ec69"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 28",
+        "excerpt": "Les dispositions actuelles permettent, lorsqu’un demandeur de l’AME a pour conjoint, partenaire de PACS ou concubin, une personne de nationalité française ou en situation régulière, que les ressources de cette dernière ne soient pas prises en compte pour l’admission à l’AME.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "e641c56f375f721554c5ddf52e50063cf7cdd3f077c01ca4b12416cd9453a09c"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 28",
+        "excerpt": "la mission recommande que, dans tous les cas, les ressources à prendre en compte pour l’admission à l’AME soient celles de l’ensemble du foyer lorsque les personnes sont conjoints, partenaires de PACS ou concubins.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "3b5b80d1b621c1a88ac901098835f73ec63fd44e49caf11a0301b94989910a70"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "Une partie de ces consultations resteraient possible (grossesse, vaccination, diagnostic et traitement des maladies graves), mais une partie, qui reste à évaluer, basculerait sur l’hôpital, à un stade qui pourrait être plus dégradé de la pathologie concernée, en cas de remplacement de l’AME par une AMU.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "10084186dcbe26fa8fe997019ef5d262e63ba1f0df606b9cdaab3b29b666c409"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "Sur le plan budgétaire les hospitalisations sont beaucoup plus coûteuses que les soins prodigués en ambulatoire.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "20710136b763ac29944c224c1fa2ffac2cdd355f32058ea4b57319ab9e508c9e"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "il n’est pas acquis que le remplacement de l’AMU par une aide médicale urgente se traduirait par des économies pour les dépenses de l’État.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "9818dc4f4a37062a0245f16f956ef0f4f302fa5cc24c9acbccec6702f16eda67"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "L’AME n’apparaît pas comme un facteur d’attractivité pour les candidats à l’immigration, mais elle contribue au maintien en situation de clandestinité d’étrangers dont elle est parfois le seul droit Si la comparaison des conditions d’accès aux soins pour les ESI en Europe occidentale se révèle délicate",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "f8088613a133f638fcee7e4d6f45a811f0cb8df524f99cc79502b285e55793a6"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "ne permet pas de conclure à l’existence d’un facteur d’attractivité de nature à orienter vers la France les flux migratoires, les auditions que la mission a réalisées invitent à la même conclusion.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "d39265a9a4e41ed3a9e2f99357466d638b31e36098c8ff8236cbd1dc21fcdec0"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "Au-delà de l’AME proprement dite, l’offre de soins délivrée dans notre pays fait probablement partie d’un ensemble de facteurs qui oriente les parcours de migration",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "556162c395672fbe9f1a0bb533123b06433f2c735e3268028e56aac2ffa2701e"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 16",
+        "excerpt": "Elle répond à une double vocation, l’affirmation par la nation d’un principe humanitaire et éthique et la protection de la santé individuelle des personnes et de la santé collective de la population résidant en France.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "a0c2b0ccefba0de0727095142a073646cd94c41f68755ded918c079ff379efce"
+        }
+      }
+    ],
+    "rip-25": [
+      {
+        "for": "items.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 1",
+        "excerpt": "N° 446 – Mai 2024 La Lettre du Régularisation exceptionnelle de 1981 : des retombées positives pour l’économie Anthony Edo",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4d9818c4e3dc7d0175d6ffc6b196412ae36c3ef65cd20bc4d2f38885ca0a65e1"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "Cette situation de vulnérabilité extrême confère aux employeurs un pouvoir de marché (l’inverse du pouvoir de négociation des travailleurs), qui peut donner lieu à des situations d’exploitation où les travailleurs illégaux sont rémunérés en dessous du salaire qu’ils percevraient en l’absence de ce pouvoir de marché des employeurs.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "79bcfc81267e8aecb6d2743bf277ff308b4c9720c1d2f39171cb01b321b8fdbc"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "Ainsi, des études ont montré, qu’à niveaux de productivité similaires, les illégaux ont des salaires plus faibles (d’au moins 4 à 8 %) que les étrangers légaux.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "7eeadfa2fd7f6499562cccfe277821e81ee7bc84f66adcc5a366e62ad09a29a7"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "La régularisation du statut des travailleurs étrangers élimine les craintes d’expulsion, les restrictions de mobilité auxquelles ils faisaient face, et accroît leurs opportunités économiques.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "aa472a68e22f0a344f5fb83c3cd77edd9ff57cb649bf6dfe12252d3bb8e3caf1"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 4",
+        "excerpt": "Au contraire, ce sont les éléments qui renforcent le pouvoir de marché des employeurs, comme la hausse du nombre d’étrangers en situation irrégulière ou le durcissement des conditions de régularisation, qui tendent à dégrader la situation des travailleurs étrangers et nationaux sur le marché du travail et à améliorer celle des employeurs.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "3cf8d321d05e6c58408832076f9708d50cfe2355445ce56968e5f485e4347c18"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 1",
+        "excerpt": "La première politique de régularisation à grande échelle a été décidée en France juste après l’élection de François Mitterrand en mai 1981. Au total, c’est le statut de 131 360 étrangers qui a été régularisé.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5a7acd0ab84b131fc67c04fd74f1b37442949c0e57e08021b27106fea36cf856"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "Avec 131 360 titres de séjour délivrés, c’est près de 90 % des demandes qui ont été satisfaites. Ces étrangers nouvellement régularisés représentaient près de 12 % de la main-d’œuvre étrangère et un peu moins de 1 % de l’ensemble des travailleurs.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "111a63e0403369bd235adc57b84a92547a03360c93280145ff91c14be74bb3dc"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "La circulaire interministérielle du 11 août 1981 stipule que « pour pouvoir obtenir la régularisation de leur situation, les étrangers en situation irrégulière devront être arrivés en France avant le 1er janvier 1981 » et occuper « un emploi stable », assorti ou non d’un contrat de travail.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "e9db2cf572b8e49b50792248ff694243aacb32e3c20ed15a6a44139146a16509"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 2",
+        "excerpt": "Le champ des bénéficiaires a donc été élargi à de nouvelles catégories d’étrangers comme les salariés à employeurs multiples, travailleurs intérimaires, titulaires de contrat d’apprentissage, certains saisonniers, demandeurs du statut de réfugiés, femmes enceintes ou étrangers licenciés à la suite de leur demande de régularisation.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "c0a404c4a232587ab39e4ccc32f0c08403d5cc59d80f007175ff604b70a5e173"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 3",
+        "excerpt": "Troisièmement, les étrangers régularisés étaient majoritairement des hommes (83 %), jeunes (80 % ont moins de 32 ans) et en emploi (95 %).",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "ee8f47e145f5340f2f9c582960ef2f1dc760f9daeba1470456a1b30e9bb96239"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 3",
+        "excerpt": "Enfin, les régularisés résidaient avant tout en Île-de-France, pour près des deux tiers (63 %), 15 % en Provence-Alpes-Côte d’Azur (PACA) et moins de 5 % dans les autres régions françaises",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "a8b8c052cc4a0c7a246231ccec77609b49244e54d2989b6d8844d667f0904f92"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 3",
+        "excerpt": "Le groupe de contrôle est construit en attribuant un système de pondération aux régions (hors Île-de-France et PACA) faiblement touchées par la politique de régularisation",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "a5630b016cc6446ac6b5b0bcd32c92c03a6913d9feb651fb7ef436faae8d452c"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 3",
+        "excerpt": "Cette amélioration n’est toutefois pas pérenne, les différences de taux d’emploi s’estompant dans le temps. Plus précisément, à court terme (entre 1978-1981 et 1982-1983), la régularisation a augmenté le taux d’emploi des hommes français faiblement diplômés de 4,5 points de pourcentage",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "3728da3907ddc7db1c43479e02ef91d0afc7da997a67c11d8ed32b1610412ac8"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 4",
+        "excerpt": "La politique de régularisation a aussi contribué à la hausse du salaire moyen des travailleurs masculins français faiblement diplômés d’Île-de-France (et issus du secteur privé) de l’ordre de 3 %.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "4",
+          "level": "skeleton",
+          "excerpt_sha256": "98e476ebb922d3aa988ab503bf2d53c3c490483ab12bace4a4f6790348b43253"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 3",
+        "excerpt": "En revanche, le programme de régularisation ne semble pas avoir eu d’effet significatif sur le taux d’emploi des femmes, qu’elles soient faiblement ou fortement diplômées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "dd6cd0b7e855f7b7921b028b4ea8efbf50c327444bc9c83853b5255e81234467"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 1",
+        "excerpt": "No 2023-18 – July Working Paper Monopsony, Efficiency, and the Regularization of Undocumented Immigrants George J. Borjas & Anthony Edo",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f852c7a54fa2f8fe49ea77f6c281b8b81f0ad48fbfe0a5a1d943273866f4bc4b"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 29",
+        "excerpt": "indicate that the average wage of low-educated French men in the Paris region fell after the policy change.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "29",
+          "level": "exact",
+          "excerpt_sha256": "6e15c7130569a5026c78e604df62f047f954b641f83ad9d026144055985496f3"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 29",
+        "excerpt": "If there is positive selection into employment and if regularization indeed increased the wage of low-skill workers, the mean wage of the French men who entered the market after 1982 would be below the mean wage of the pre-existing workers. The changing sample composition mechanically reduces the observed mean wage in the market.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "29",
+          "level": "exact",
+          "excerpt_sha256": "c9ca1a943a00a9d46655b18ea4a055704caeebd92219f81b342b52fb5655c4bf"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 30",
+        "excerpt": "turn positive and significant when we use a subsample of the male workforce that has a high level of labor force attachment, reducing the possibility of selection bias.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "d9d2832ed7b487471b29c798bca659c9c0c7fc8383d8681e8c3db7ac62e54bc8"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 39",
+        "excerpt": "It is important to emphasize that the implications of the analysis for the policy issues surrounding undocumented immigration are less transparent than the “regularization expands the economy” inference would make it seem.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "39",
+          "level": "exact",
+          "excerpt_sha256": "bab5caf9c22efeb770e94ee434f546176b6b1591cacff2a42952eb83b6a76645"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 39",
+        "excerpt": "After all, the inefficiency would not have existed had there been no undocumented labor market in the first place.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "39",
+          "level": "exact",
+          "excerpt_sha256": "19b2457cf7b7b123373bfa23accae6555acc5df450ef1f321fb5870f011f7dae"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 39",
+        "excerpt": "Moreover, amnesty programs may affect migration incentives in sending countries, perhaps creating new inefficiencies in the process.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "39",
+          "level": "exact",
+          "excerpt_sha256": "408f6bb067788d619c1ada5c1d9c064031edbee67cddafcf08866030aacc4ec8"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 39",
+        "excerpt": "Finally, there are fiscal consequences, in terms of both social expenditures and tax revenues, that would need to be included in a full accounting of the costs and benefits of regularization policies.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "39",
+          "level": "exact",
+          "excerpt_sha256": "c76dc4a1a129bdcaa3b0afc0bfe156c4e535f3c3fca8dce7d9ac5aabc6b25b47"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 1",
+        "excerpt": "Immigrants' Regularization and Native Workers' Response Gianluca Orefice, Giovanni Peri & Gianluca Santoni",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "38532d852dc7221d33cee3a943f384db4e2b5f35f296f6971791dc2b9834a066"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 2",
+        "excerpt": "Our empirical strategy takes advantage of the 2002 Bossi-Fini law that unexpectedly regularized 634,000 undocumented non-EU immigrants, with variation across firms and provinces that was not correlated with previous economic performance.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "bade1e142ebf20b93cbcd2767ea97a28b3e0d19a16c88023acf0d36bc76aeb9a"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 18",
+        "excerpt": "First, the average wages of native workers were not affected by the regularization.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "614aa6051b926078c79f82c8f560766d29509ec4579d8c6b6794c2c5cb3f12f8"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 18",
+        "excerpt": "Second, provinces that were relatively more affected by the Bossi-Fini law experienced null employment change in the short-run (in line with results in Elias et al. 2024), and a positive employment change for natives in the long-run",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "2a4bd0673cc615cfcf61fff9cc9c5a38d84a0f9b921c66fb98001b542291235a"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "First, average wages at local labor market level (i.e. province) were not affected by the amnesty. Second a positive employment effect at both province and firm level is found, especially in the long run",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "0b8911ac106c81b8b543a21588a49c55a5af1a147ec363366ac5bcc4d243da84"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "Such re-allocation of native workers implied winners and losers in terms of wages: higher (lower) wages for workers transitioning toward more (less) productive firms.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "96cca135829de681f060ff039a09dee0db05fc2d2184db910adce9d714251f37"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "The results that amnestied immigrant workers stimulated the local economy and employment with no negative effects on average natives’ wages is an important finding.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "ff30cf8713d6054af1e88d3f4a57bf5c7e5f0a15ce94c4c340040d3c344f4a19"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "However, inequality may have increased as well, implying the presence of losers among native workers.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "b8adbc5505eae9ed2f58cc23e214730d22ac6506aa04437d6bbcb80e2487b84f"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 20",
+        "excerpt": "First, while skilled native workers do not face significant changes in their wage – see third row of Table 8, unskilled native",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "9451fc253a412232e1d78a0032f3cf553414ce6cc21355d4f30a85eebf4db527"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "workers experienced a significant reduction in their wage. This is consistent with the fact that the expansion of firms showed at both province (Table 6) and firm level (Table 7) hid a significant downward wage pressure for unskilled workers.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "888f983840cd2ce6f86467fee5d6a194f563b5a595d17341559f674670d645db"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "we find that middleability workers suffer the most the competition from regularized immigrant workers.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "91a8dd0c827b86dcdb15a4c8fb92727581b4452dc90bc6a9cd0db53449ba99f1"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "when splitting the sample of workers based on quintiles of their residual pre-2002 wage",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "ea2217ae963ad7445770e31513084a59fbd317801e2d5026240471275195a8f5"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "We use the residual wage as a proxy of the intrinsic worker’s type. Residual wage is conditional on worker’s age, age squared, gender, age × gender, age squared × gender, employer’s size, occupation fixed effects and province-sector fixed effects.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "69ec3e6f5c97851e2b2fa9349f2be3abbcac042c27c45667fa9cc354f6e53197"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "Only workers in the first and second quintile of residual wage, likely with lower ability, suffered the competition from regularized immigrants and experienced a statistically significant reduction in the employment probability in the medium and long run.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "b5d57f4270b9611b141d9d79f90f85a109e8ddf7ecccb379542c0ae0a74a2fad"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 11",
+        "excerpt": "This suggests (as in Elias et al. (2024)) that the amnesty did not generate a subsequent increased immigration magnet at the aggregate level.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "e177971161a6694f3923fe1037feade2eb5fc855c29353b505ca431f983cb20f"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 11",
+        "excerpt": "This is only partially confirmed by results reported in Table 3.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "ee97dd86460f8b2f3b73cf0fdc3de94d3d3bbdf6a7f16da0658ddb658c02ae25"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "The results that amnestied immigrant workers stimulated the local economy and employment with no negative effects on average natives’ wages is an important finding.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "ff30cf8713d6054af1e88d3f4a57bf5c7e5f0a15ce94c4c340040d3c344f4a19"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "However, inequality may have increased as well, implying the presence of losers among native workers.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "b8adbc5505eae9ed2f58cc23e214730d22ac6506aa04437d6bbcb80e2487b84f"
+        }
+      }
     ]
   },
   "verified": {
@@ -1964,6 +3173,18 @@
       "on": "2026-12-08",
       "verdict": "ok",
       "judged_sha256": "ebbd4c7c2a4178d58a716ff50dec6cfa00cbac3c66b5057d97b764b325e18684"
+    },
+    "rip-24": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "f932439c02d10665547b19991809cfdd573eb5773b6dc948752a540123734aa5"
+    },
+    "rip-25": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "f06527fb10c0d5eec77df4590b3cb4a5f0fa8b10b6c6d012002dd529df3fb389"
     }
   }
 }

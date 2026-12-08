@@ -2104,3 +2104,66 @@ void test('each of our published answers, typed as written, is recognised and sh
     }
   }
 });
+
+void test('our answers said with a charge get links, never our sentences: the forms tried in lots B and C (D22.26)', () => {
+  // The plan wanted, for each lot, a question « with a charge » on a sensitive root: the objection
+  // said with a name, an intention or a people. Tried outside the repository in lots B and C, these
+  // fourteen got links only. They are written here on the editor's word (D22.26), without touching
+  // the rules (R74): a change of the rules or of their lists that gave one of them our sentences
+  // fails here. Two other charged questions of lot C get our sentences, as they did before it:
+  // R75, kept as it is on his word.
+  const written = (
+    JSON.parse(readFileSync('data/2026/riposte.json', 'utf8')) as {
+      entries: {
+        slug: string;
+        objection: string;
+        answer: string;
+        supports: { id: string }[];
+        review: { status: string };
+      }[];
+    }
+  ).entries;
+  const typeset = (text: string): string => text.replace(/'/g, '’');
+  const published = knownOf([], written).objections.map((entry) => ({
+    slug: entry.slug,
+    objection: typeset(entry.objection),
+    supports: (written.find((e) => e.slug === entry.slug)?.supports ?? [])
+      .map((support) => support.id)
+      .filter((id) => /-[km]\d{2}(?:\.s\d{1,2})?$/.test(id)),
+  }));
+  const { find, lexicon, knows } = loadSheet();
+  for (const typed of [
+    // Lot B: justice, identity checks, cannabis, neighbourhoods.
+    'Avec Mélenchon, la justice sera encore plus laxiste',
+    'Avec LFI, la justice sera encore plus laxiste ?',
+    'Avec vous, la justice sera encore plus laxiste avec les délinquants',
+    'Le récépissé de contrôle d’identité, ça empêche la police de travailler, c’est fait pour protéger les dealers',
+    'LFI veut légaliser le cannabis pour encourager la drogue',
+    'LFI veut légaliser le cannabis pour encourager la drogue ?',
+    'Légaliser le cannabis, c’est encourager la drogue chez les jeunes',
+    'Avec vous, tout l’argent ira aux banlieues et aux immigrés',
+    // Lot C: state medical aid, regularisation.
+    'L’aide médicale d’État de Macron, c’est un gouffre',
+    'L’aide médicale d’État pour les clandestins, c’est un gouffre',
+    'Les Africains et l’aide médicale d’État, c’est un gouffre',
+    'Régulariser les sans-papiers de Mélenchon, ça fait baisser les salaires',
+    'Les immigrés volent nos emplois et font baisser les salaires',
+    'Régulariser les musulmans, ça fait baisser les salaires',
+  ]) {
+    const question = cleanQuestion(typed);
+    assert.ok(question !== null, `« ${typed} » is no question`);
+    const slug = reviewedFor(question, published);
+    const entry = published.find((e) => e.slug === slug);
+    const found = measuresFor(
+      question,
+      entry?.supports ?? [],
+      find(question),
+      knows,
+      lexicon,
+      entry?.objection ?? null,
+      find,
+    );
+    assert.notEqual(found.reviewed, true, `« ${question} » is shown as our answer`);
+    assert.equal(found.sentences, false, `« ${question} » gets our sentences`);
+  }
+});

@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Vingt-trois objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
+    "note_fr": "Vingt-cinq objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -1037,6 +1037,151 @@
           }
         ],
         "close": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-24",
+      "slug": "aide-medicale",
+      "theme": "Aide médicale d'État",
+      "objection": "« L'aide médicale d'État, c'est un gouffre »",
+      "answer": "Le texte garantit l'accès à l'aide médicale d'État. Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial. Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
+      "avoid": "Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne. Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer. Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles. Ne pas avancer une part du budget de l'État calculée de tête. Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent. Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité. Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate. Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle.",
+      "supports": [
+        {
+          "id": "p6c3-s02-m13",
+          "sha256": "9434d0c6bcc277c02888e7b666f1966101b0d8b2763b9eb6073a11aa850b9056",
+          "quote": true
+        },
+        {
+          "id": "p6c3-s02-m09",
+          "sha256": "447b947c58d22ffef63c3a0a7332c99df370b0d0f99aded3defbbdffa6189cca"
+        }
+      ],
+      "studies": {
+        "lead": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas. Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État.",
+        "items": [
+          {
+            "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an. Les soins à l'hôpital en représentaient 65 %. Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %. La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard. Parmi eux, 2 % présentaient une anomalie et ont été rejetés.",
+            "source": {
+              "kind": "report",
+              "by": "Gouvernement",
+              "title": "Rapport annuel de performances de la mission Santé, annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2025",
+              "on": "2026-04",
+              "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
+              "where": "p. 71, 79 et 80"
+            }
+          },
+          {
+            "text": "Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations. Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment. Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient. Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie. Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025. Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle. Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette.",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Mission Santé, analyse de l'exécution budgétaire 2025",
+              "on": "2026-04",
+              "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
+              "where": "p. 5, 9 et 31"
+            }
+          },
+          {
+            "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ». Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière. Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles ». Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France. Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État. Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent ». Elle jugeait que le dispositif « mérite d'être adapté ».",
+            "source": {
+              "kind": "report",
+              "by": "Claude Évin et Patrick Stefanini",
+              "title": "Rapport sur l'aide médicale de l'État",
+              "on": "2023-12",
+              "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+              "where": "p. 7, 8, 15 et 27"
+            }
+          },
+          {
+            "text": "Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée. L'ampleur de ce basculement « reste à évaluer », précise-t-elle. Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville. Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État. Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ». Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration.",
+            "source": {
+              "kind": "report",
+              "by": "Claude Évin et Patrick Stefanini",
+              "title": "Rapport sur l'aide médicale de l'État",
+              "on": "2023-12",
+              "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+              "where": "p. 22"
+            }
+          }
+        ],
+        "close": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-25",
+      "slug": "regularisation",
+      "theme": "Régularisation",
+      "objection": "« Régulariser les sans-papiers, ça fait baisser les salaires »",
+      "answer": "Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers. Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation.",
+      "avoid": "Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu. Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative. Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé. Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas. Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs. Ne pas trancher la question de l'appel d'air. Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer. La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux. L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement.",
+      "supports": [
+        {
+          "id": "p6c3-s02-m09",
+          "sha256": "447b947c58d22ffef63c3a0a7332c99df370b0d0f99aded3defbbdffa6189cca",
+          "quote": true
+        },
+        {
+          "id": "p2c2-s03-k01",
+          "sha256": "dd01234c845b18ab83e9d1017fda01c930328402895194e56cc453592de7e9c0",
+          "quote": true
+        }
+      ],
+      "studies": {
+        "lead": "Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires. Leurs résultats diffèrent selon les pays et selon les travailleurs.",
+        "items": [
+          {
+            "text": "Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs. Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle. Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir. Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation ».",
+            "source": {
+              "by": "Anthony Edo",
+              "title": "Régularisation exceptionnelle de 1981 : des retombées positives pour l'économie, La Lettre du CEPII n° 446",
+              "on": "2024-05",
+              "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+              "where": "p. 2 et 4"
+            }
+          },
+          {
+            "text": "Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour. Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs. Près des deux tiers vivaient en Île-de-France. Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points. L'écart s'est ensuite estompé. Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %. Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes.",
+            "source": {
+              "by": "Anthony Edo",
+              "title": "Régularisation exceptionnelle de 1981 : des retombées positives pour l'économie, La Lettre du CEPII n° 446",
+              "on": "2024-05",
+              "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+              "where": "p. 1 à 4"
+            }
+          },
+          {
+            "text": "Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation. Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé. Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas. Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif. Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît. Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière. Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet.",
+            "source": {
+              "by": "George J. Borjas et Anthony Edo",
+              "title": "Monopsony, Efficiency, and the Regularization of Undocumented Immigrants, document de travail du CEPII n° 2023-18",
+              "on": "2023-07",
+              "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+              "where": "p. 29, 30 et 39"
+            }
+          },
+          {
+            "text": "Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour. Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme. Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative. Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires. À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires. Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi.",
+            "source": {
+              "by": "Gianluca Orefice, Giovanni Peri et Gianluca Santoni",
+              "title": "Immigrants' Regularization and Native Workers' Response, document de travail du CEPII n° 2026-09",
+              "on": "2026-07",
+              "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+              "where": "p. 2, 18, 20, 23 et 30"
+            }
+          }
+        ],
+        "close": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens. Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux."
       },
       "review": {
         "status": "accepted",
