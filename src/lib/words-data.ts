@@ -21,6 +21,7 @@
 import { readFileSync } from 'node:fs';
 import { canonicalHash } from './fingerprint.js';
 import { notionsIn, type NotionEntry } from './notions.js';
+import { entryTexts, type Answer } from './replies.js';
 import {
   cardWordings,
   parseTerms,
@@ -32,19 +33,6 @@ import {
 
 export const TERMS_PATH = 'data/2026/terms.json';
 const CARDS_PATH = 'data/2026/glossary.json';
-
-/** A block of studies of an answer (D21.1), as data/2026/riposte.json holds it. */
-interface Studies {
-  lead: string;
-  items: { text: string }[];
-  close: string;
-}
-/** Its sentences — its sources are signatures, not prose. Kept here: see `cardsOf` below. */
-const studyTexts = (studies: Studies): string[] => [
-  studies.lead,
-  ...studies.items.map((item) => item.text),
-  studies.close,
-];
 
 /**
  * Our cards, by their terms (data/2026/glossary.json). Read here rather than through
@@ -255,24 +243,13 @@ export function wordsPages(entries: readonly TermEntry[] = explainedTerms()): Wo
     if (ids.length > 0) out.push({ kind: 'c', key: card.id, ids });
   }
   const answers = read('data/2026/riposte.json') as {
-    entries: (Supported & {
-      slug: string;
-      objection: string;
-      answer: string;
-      avoid: string;
-      studies?: Studies;
-    })[];
+    entries: (Supported & Answer & { slug: string })[];
   };
   for (const answer of answers.entries) {
-    // The words of a block of studies are explained under the page too (D21.1).
-    const studies = answer.studies === undefined ? [] : studyTexts(answer.studies);
-    const ids = idsIn([
-      answer.objection,
-      answer.answer,
-      answer.avoid,
-      ...studies,
-      ...quoted(answer),
-    ]);
+    // Every text the page prints, in either form — the words of a block of studies (D21.1), of
+    // what is said and of what comes back (D23.1) are explained under the page too: one list,
+    // src/lib/replies.ts.
+    const ids = idsIn([...entryTexts(answer), ...quoted(answer)]);
     if (ids.length > 0) out.push({ kind: 'r', key: answer.slug, ids });
   }
   return out;

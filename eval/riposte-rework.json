@@ -1,0 +1,1501 @@
+{
+  "meta": {
+    "note_fr": "Le registre de la refonte des réponses aux objections (PLAN-QUOI-DIRE §5 et §6.6 ; D23.4, D23.7). Une ligne par phrase de « Ce que dit le texte », de « Ce qu'il vaut mieux ne pas dire » et des blocs de preuves, telles que le site les servait le jour du gel (« frozen_on », commit « served_at ») ; « frozen_sha256 » est l'empreinte de ces phrases, qui ne se retouchent plus. Quand une réponse est refaite, chaque ligne reçoit sa destination (« to ») : « reply » ou « comebacks.N » (dite), « answer », « studies.lead », « studies.items.N », « studies.close » (dans le dossier), « studies.items.N.limit » (la limite sous sa preuve), « rule » ou « order » (une règle d'écriture, l'ordre de la réponse : « why » dit laquelle), « dropped » (retirée : « why » dit pourquoi, et c'est une décision de l'éditeur). La porte (scripts/riposte-rework.test.ts) refuse une réponse refaite dont une ligne n'a pas de destination. « written_by » nomme le ou les modèles qui écrivent cette refonte : chaque réponse refaite les compte parmi ses auteurs (eval/riposte-sources.json, « written_by »), et son vérificateur n'est aucun d'eux (D23.8 ; 14-risques.md R84). Ce ne sont pas des textes du programme.",
+    "frozen_on": "2026-12-08",
+    "served_at": "8e2028f",
+    "frozen_sha256": "75dc6120ebbc48d62a600f0a2b937823a8b8d5fa7394abf934cdcabec2c297a4",
+    "written_by": [
+      "claude-fable-5-2"
+    ]
+  },
+  "entries": {
+    "rip-01": [
+      {
+        "from": "answer.1",
+        "text": "Le programme rend l'impôt sur le revenu plus progressif : un barème à 14 tranches contre 5 aujourd'hui."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il rétablit l'ISF."
+      },
+      {
+        "from": "answer.3",
+        "text": "Sous 150 000 euros, un héritage ne paie plus de droits de succession."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire « personne ne paiera plus »."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas avancer de seuil de revenu : le texte donne le nombre de tranches, pas leurs montants."
+      }
+    ],
+    "rip-02": [
+      {
+        "from": "answer.1",
+        "text": "Le texte rétablit la retraite à 60 ans à taux plein, avec 40 annuités de cotisation."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il nomme des recettes : la fin des avantages fiscaux de la capitalisation, et la compensation des exonérations de cotisations."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas avancer un coût en milliards de tête : la section n'en donne pas."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire « ça ne coûte rien »."
+      }
+    ],
+    "rip-03": [
+      {
+        "from": "answer.1",
+        "text": "Le programme dit où il prend l'argent : niches fiscales passées au crible, taxe sur les superprofits, fraude et évasion fiscales en priorité."
+      },
+      {
+        "from": "answer.2",
+        "text": "Pour la dette publique, il réinstaure un circuit du Trésor, hors des marchés financiers."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas improviser un chiffrage global : ces sections n'en contiennent pas."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Citer les recettes que le texte nomme."
+      }
+    ],
+    "rip-04": [
+      {
+        "from": "answer.1",
+        "text": "Le texte porte le SMIC à 1 700 euros net et indexe les salaires sur l'inflation."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il prévoit aussi une caisse de péréquation entre entreprises, pour les TPE-PME."
+      },
+      {
+        "from": "answer.3",
+        "text": "Et l'égalité devant l'impôt entre PME et grands groupes."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas nier que le coût du travail augmente : montrer la caisse de péréquation et les sanctions contre les retards de paiement."
+      }
+    ],
+    "rip-05": [
+      {
+        "from": "answer.1",
+        "text": "Le programme organise l'accueil : accès aux visas facilité, une carte de séjour de dix ans qui devient le titre de référence, un guichet unique."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il agit aussi sur les causes des départs, comme les accords commerciaux inéquitables."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas répondre par un chiffre de tête."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Dire ce que la section organise : visas, titre de séjour, accueil."
+      }
+    ],
+    "rip-06": [
+      {
+        "from": "answer.1",
+        "text": "Le programme renforce les effectifs spécialisés contre la criminalité organisée, les trafics et la délinquance financière."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il double les moyens de la police scientifique."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il porte à deux ans la formation des gardiens de la paix et rétablit la police de proximité."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas cacher la mesure clé : elle rétablit la police de proximité et démantèle les BAC et les BRAV-M."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Commencer par les effectifs et la formation."
+      }
+    ],
+    "rip-07": [
+      {
+        "from": "answer.1",
+        "text": "Le programme garantit une distance maximale, de 15 à 30 minutes, entre chaque habitation et les services publics essentiels."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il rouvre des lignes de train du quotidien."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il crée un fonds de soutien pour les communes rurales."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas opposer villes et campagnes."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas promettre une gare ou une maternité précise : citer la règle de distance du texte."
+      }
+    ],
+    "rip-08": [
+      {
+        "from": "answer.1",
+        "text": "La nouvelle Constitution est écrite par une Assemblée constituante, puis soumise à référendum."
+      },
+      {
+        "from": "answer.2",
+        "text": "Le programme instaure aussi le référendum d'initiative citoyenne, qui permet de révoquer des élus."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas personnaliser : répondre par la procédure."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Un référendum ouvre le processus, un autre le conclut."
+      }
+    ],
+    "rip-09": [
+      {
+        "from": "answer.1",
+        "text": "Le programme garantit des prix planchers aux agriculteurs."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il encadre les marges de l'agroalimentaire et de la grande distribution."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il reprend les dettes de ceux qui sont passés au 100 % bio et vise 500 000 emplois agricoles."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Face à un agriculteur, commencer par le revenu : prix planchers, marges encadrées."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Les pesticides viennent après."
+      }
+    ],
+    "rip-10": [
+      {
+        "from": "answer.1",
+        "text": "Le texte supprime les lignes aériennes intérieures quand le train fait le trajet en moins de quatre heures."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il rouvre des lignes de train du quotidien."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il développe les transports à la demande hors des zones denses."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire « on ne touche pas à l'avion » : la suppression des lignes courtes est écrite."
+      }
+    ],
+    "rip-11": [
+      {
+        "from": "answer.1",
+        "text": "Le programme garantit la liberté de conscience et une application stricte de la laïcité."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il refuse les financements publics des édifices religieux."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il abroge le concordat d'Alsace-Moselle."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas reprendre le mot de l'accusation ni débattre d'une religion : lire la mesure clé."
+      }
+    ],
+    "rip-12": [
+      {
+        "from": "answer.1",
+        "text": "Le chapitre Europe prévoit un droit d'objection : le Parlement français peut suspendre certaines règles européennes, le temps de les réviser."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il propose aussi de changer les traités."
+      },
+      {
+        "from": "answer.3",
+        "text": "Tout accord est soumis à référendum."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne dire ni « on restera quoi qu'il arrive » ni « on sortira » : le texte parle de suspension, de négociation et de référendum."
+      }
+    ],
+    "rip-13": [
+      {
+        "from": "answer.1",
+        "text": "Le texte planifie une énergie 100 % renouvelable, au plus tard en 2060."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il déploie des technologies de stockage pour équilibrer le système."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il ferme progressivement les centrales nucléaires, sans les prolonger au-delà de 60 ans."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas cacher la sortie du nucléaire : elle est écrite, avec sa limite de 60 ans."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas promettre une date de fermeture par centrale."
+      }
+    ],
+    "rip-14": [
+      {
+        "from": "answer.1",
+        "text": "Le programme encadre les loyers partout, à la baisse dans les grandes villes."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il protège aussi le bailleur : une garantie universelle couvre les impayés."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il produit 200 000 logements publics par an pendant 5 ans."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire « les propriétaires paieront » : la garantie des loyers les protège aussi."
+      }
+    ],
+    "rip-15": [
+      {
+        "from": "answer.1",
+        "text": "Le programme revient sur des privatisations qu'il nomme : aéroports, autoroutes, Française des jeux."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il crée des pôles publics dans des secteurs listés."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il inscrit dans la Constitution la liste des biens communs."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne dire ni « rien ne sera nationalisé » ni « tout » : citer la liste."
+      }
+    ],
+    "rip-16": [
+      {
+        "from": "answer.1",
+        "text": "Le programme crée la taxe Zucman : un impôt plancher de 2 % du patrimoine pour chaque centimillionnaire."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il rétablit et renforce l'ISF."
+      },
+      {
+        "from": "answer.3",
+        "text": "Contre l'évasion fiscale, il rétablit aussi une exit tax renforcée et instaure un impôt universel, sur les entreprises comme sur les revenus des particuliers."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire « personne ne part » : l'exil existe, il est faible."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire que ces études mesurent la taxe Zucman ou les centimillionnaires."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Leurs auteurs jugent difficile d'étendre leurs résultats à une réforme très différente, visant les très hauts patrimoines."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas avancer de recette : la mesure n'en chiffre pas."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "L'étude ne montre aucun départ massif : l'exil existe, mais il est faible."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2017, 0,2 % du 1 % le plus riche en revenus du capital a quitté la France : deux fois moins que l'ensemble des Français (0,38 %)."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour ce 1 %."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "De l'ordre de 50 à 60 % de ceux qui quittent la France y reviennent après cinq à six ans ; les données françaises restent rares."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour les auteurs de l'étude, le débat sur l'exil « se trompe donc sans doute de cible »."
+      },
+      {
+        "from": "studies.close.2",
+        "text": "Ils jugent essentiel de porter aussi le débat sur les stratégies pour échapper à l'impôt."
+      }
+    ],
+    "rip-17": [
+      {
+        "from": "answer.1",
+        "text": "Le texte permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures."
+      },
+      {
+        "from": "answer.2",
+        "text": "C'est le référendum d'initiative citoyenne."
+      },
+      {
+        "from": "answer.3",
+        "text": "Le texte rend aussi effectif le non-cumul des mandats, y compris dans le temps."
+      },
+      {
+        "from": "answer.4",
+        "text": "Et il fait appliquer la loi qui rend inéligible une personne condamnée pour corruption."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas promettre que tout sera tenu : montrer comment les citoyens pourront sanctionner un élu."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas avancer de délai ni de nombre de signatures pour révoquer : la mesure n'en fixe pas."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas dire « à vie » pour les condamnés : la mesure ne fixe aucune durée."
+      }
+    ],
+    "rip-18": [
+      {
+        "from": "answer.1",
+        "text": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée, sur la base du volontariat."
+      },
+      {
+        "from": "answer.2",
+        "text": "Chacun d'eux pourra se voir proposer un poste dans un secteur d'urgence, payé au moins au SMIC revalorisé."
+      },
+      {
+        "from": "answer.3",
+        "text": "Le texte crée aussi une garantie d'autonomie : nul ne vivra sous le seuil de pauvreté."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas cacher ce que le texte supprime : les 15 heures d'activité obligatoires, l'obligation d'accepter une offre raisonnable d'emploi, la radiation au premier rendez-vous manqué."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire « un emploi pour tous » : la garantie vise les chômeurs de longue durée."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas dire que la fraude au RSA est marginale : son taux dépasse la moyenne de la branche famille."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas dire que le RSA suffit à ramener vers l'emploi : la Cour des comptes juge cet accès difficile."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Pour le RSA, les organismes publics décrivent un droit souvent non perçu, un accès à l'emploi difficile, et évaluent la fraude."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers »."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "L'accès à l'emploi, lui, « reste difficile »."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Plus de la moitié porte sur les cotisations."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Sur le RSA, le taux de fraude était d'environ 15 % en 2023, contre 5 % en moyenne pour l'ensemble de la branche famille, RSA compris."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude »."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour la DREES, on peut avoir droit au RSA sans le percevoir, parce que son versement « n'est pas automatique »."
+      }
+    ],
+    "rip-19": [
+      {
+        "from": "answer.1",
+        "text": "Le texte rend public le montant des aides que reçoivent les plus grandes entreprises."
+      },
+      {
+        "from": "answer.2",
+        "text": "Une commission d'enquête évaluera leur efficacité, pour les conditionner à des objectifs fixés par le Plan."
+      },
+      {
+        "from": "answer.3",
+        "text": "Le texte supprime aussi la flat tax : les revenus du capital seront imposés comme ceux du travail."
+      },
+      {
+        "from": "answer.4",
+        "text": "Et il instaure une taxe réelle sur les transactions financières."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas parler de « cadeaux » : le périmètre élargi compte surtout des allègements de cotisations et des taux réduits de TVA."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire qu'on peut tout supprimer : le texte veut évaluer et conditionner."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas avancer de recette pour la fin de la flat tax ni pour la taxe sur les transactions : les mesures n'en donnent pas."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas nier le déficit : dire où va l'argent, pas qu'il est sans limite."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Pour la première fois, une annexe au projet de budget est consacrée aux aides publiques aux entreprises."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle »."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Son périmètre « élargi » en compte 166 milliards."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Les aides des collectivités et de l'Union européenne n'y sont pas comptées."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Sur les 60 milliards du socle, 3,9 sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État »."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Le périmètre élargi ajoute des dispositifs dont le statut d'aide est incertain."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Cet ajout est fait, pour plus de la moitié, d'allègements généraux de cotisations ; viennent ensuite des taux réduits de TVA."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "Pour 2023, d'autres estimations allaient de 82 à 211 milliards d'euros, selon ce qu'on y comptait."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides."
+      }
+    ],
+    "rip-20": [
+      {
+        "from": "answer.1",
+        "text": "Le texte lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il confie au Parlement l'orientation de la politique pénale : un débat et un vote, chaque année."
+      },
+      {
+        "from": "answer.4",
+        "text": "Il veut aussi sortir du tout carcéral et en finir avec la surpopulation des prisons, par un mécanisme contraignant de régulation."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas nier les sorties anticipées : pour la Cour des comptes, elles sont systématisées."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire que la Cour approuve le texte : elle juge aussi impératif d'accélérer la construction de prisons."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas dire qu'une régulation ne fait sortir personne : elle fait sortir plus tôt des condamnés en fin de peine."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas promettre que les alternatives à l'incarcération désengorgeront les prisons : selon la Cour des comptes, elles ne s'y sont pas substituées."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas dire que la prison ne sert à rien."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "La Cour des comptes décrit des peines de plus en plus longues et des prisons saturées."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2019, 89 724 années de prison ferme ont été prononcées, contre 53 810 en 2000."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "En 2023, la Cour des comptes notait que ce durcissement échappait à l'opinion, « qui continue de considérer la justice comme trop laxiste »."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Une loi de 2019, qui ne voulait plus faire de la prison la peine de référence, y a paradoxalement contribué, en restreignant les courtes peines."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "La Cour des comptes cite d'autres facteurs de durcissement, dont la hausse des condamnations pour violences conjugales."
+      },
+      {
+        "from": "studies.items.1.4",
+        "text": "Selon elle, la hausse du nombre de détenus depuis les années 1980 traduit aussi « une augmentation de la sévérité du système répressif »."
+      },
+      {
+        "from": "studies.items.1.5",
+        "text": "Le taux de réponse pénale est ainsi passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "Au 1er novembre 2026, la densité carcérale globale atteignait 144,3 %, contre 136,2 % un an plus tôt."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Elle rapporte le nombre de personnes détenues au nombre de places opérationnelles."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Selon elle, ce mécanisme mettrait fin à l'usage des réductions et des aménagements de peines comme « substitut de fait »."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Pour elle, les alternatives à l'incarcération, moins coûteuses et d'une « efficacité au moins équivalente à la prison », doivent gagner en crédibilité comme sanction."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale »."
+      },
+      {
+        "from": "studies.close.2",
+        "text": "Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés »."
+      }
+    ],
+    "rip-21": [
+      {
+        "from": "answer.1",
+        "text": "Le texte met en place le récépissé de contrôle d'identité, contre le contrôle au faciès."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il l'entoure de formation, de contrôle et de sanctions ; la formation des policiers contre les discriminations devient un brevet obligatoire."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, qui pourra sanctionner les agents fautifs."
+      },
+      {
+        "from": "answer.4",
+        "text": "Il met fin à la politique du chiffre et aux primes aux résultats : les agents seront évalués sur la qualité du service rendu."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire que la Cour des comptes recommande le récépissé : elle évoque d'autres évolutions possibles."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire que le Conseil d'État a condamné l'État : il a rejeté la requête."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas citer l'écart des jeunes hommes sans dire qu'il combine l'âge, le sexe et l'origine perçue."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas reprendre les chiffres de l'ancienne enquête du Défenseur des droits : selon lui, l'écart a baissé car les autres sont plus souvent contrôlés."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas dire que le récépissé ne coûte rien : selon la Cour des comptes, il prend du temps, et son efficacité suppose un nouveau fichier."
+      },
+      {
+        "from": "avoid.6",
+        "text": "Ne pas dire qu'il laissera le nombre de contrôles inchangé : selon elle, son coût dissuaderait de les multiplier."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Le Défenseur des droits décrit des contrôles nombreux, souvent inexpliqués, inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "La Cour des comptes rapporte à quoi le récépissé sert à l'étranger."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2024, en France métropolitaine, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Ils étaient 16 % en 2016."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "La hausse touche toutes les catégories de population ; elle tient surtout à de simples vérifications d'identité."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "En 2024, à autres facteurs égaux, les personnes perçues comme noires, arabes ou maghrébines avaient 30 % de risque en plus d'être contrôlées."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "En combinant l'âge, le sexe et l'origine perçue, les jeunes hommes ainsi perçus en avaient 4 fois plus que le reste de la population."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "Pour un contrôle « poussé », avec fouille ou palpation par exemple, c'était 12 fois plus."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi d'autres objectifs, « y compris au bénéfice des forces de sécurité intérieure »."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Il permet d'« établir des statistiques détaillées sur les pratiques de contrôle et leurs effets »."
+      },
+      {
+        "from": "studies.items.2.3",
+        "text": "Selon elle, ces motivations « pourraient trouver à s'appliquer en France »."
+      },
+      {
+        "from": "studies.items.2.4",
+        "text": "Le ministère de l'intérieur s'opposait au récépissé, « compte tenu de la charge » qu'il imposerait aux policiers et aux gendarmes."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles fondés sur des caractéristiques physiques associées à une origine réelle ou supposée."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Faute de traçabilité des contrôles, il s'est fondé sur des témoignages et des rapports, dont les études du Défenseur des droits."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Il n'a pas retenu le caractère « systémique » ou « généralisé » qu'affirmaient les associations à l'origine de la requête."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Mais il n'y a pas vu de simples « cas isolés » : il y a vu « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires »."
+      },
+      {
+        "from": "studies.items.3.5",
+        "text": "Il a rejeté la requête."
+      },
+      {
+        "from": "studies.items.3.6",
+        "text": "Selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient le rôle du juge d'une action de groupe."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour la Cour des comptes, la nécessité des contrôles fait consensus au sein des forces de sécurité."
+      },
+      {
+        "from": "studies.close.2",
+        "text": "Pourtant, elles ne se sont pas donné les moyens de tous les recenser, ni « d'en comprendre les motifs et d'en analyser les résultats »."
+      }
+    ],
+    "rip-22": [
+      {
+        "from": "answer.1",
+        "text": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente."
+      },
+      {
+        "from": "answer.2",
+        "text": "Les recettes de ses taxes financent la lutte contre les addictions, notamment à l'école, la prévention et l'aide à la désintoxication."
+      },
+      {
+        "from": "answer.3",
+        "text": "Le pilotage de la lutte contre les drogues passe de l'Intérieur à la Santé."
+      },
+      {
+        "from": "answer.4",
+        "text": "La police et les douanes reçoivent plus de moyens pour remonter les filières du crime organisé."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas promettre que la consommation baissera : selon les auteurs de la note, elle augmente chez les consommateurs réguliers."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas promettre la fin des trafics : selon les auteurs de la note, sans offre légale suffisante, le marché noir se maintient."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas détailler l'âge ou le prix de vente : ces mesures ne les fixent pas."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas dire que l'interdiction échoue chez les lycéens : leur usage baisse."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas dire que le Conseil économique, social et environnemental défend un monopole d'État : il propose des points de vente sous licence."
+      },
+      {
+        "from": "avoid.6",
+        "text": "Ne pas transposer les résultats du Canada, de l'Uruguay ou de l'Allemagne : leurs règles ne sont pas celles du texte."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Chez les lycéens, l'usage du cannabis baisse."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "Chez les jeunes adultes, la France figure parmi les pays de l'Union européenne où il est le plus élevé."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2024, 16,1 % des lycéens de France hexagonale avaient déjà essayé le cannabis, contre 22,5 % en 2022."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Depuis 2011, tous les indicateurs d'usage du cannabis baissent chez eux."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Cette part est stable depuis 2011."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Chez les 15 à 34 ans, l'usage du cannabis dans l'année est le plus élevé en Italie, en Espagne, en France et en Tchéquie."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Il y concerne 18 % d'entre eux ou plus, contre environ 15 % dans l'ensemble de l'Union européenne."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "Selon les pays, les enquêtes nationales, rassemblées par l'Agence de l'Union européenne sur les drogues, datent de 2017 à 2024."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée » : 88 voix pour, 26 contre, 17 abstentions."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Il y préconisait la vente aux seuls majeurs, dans des points de vente sous licence."
+      },
+      {
+        "from": "studies.items.2.3",
+        "text": "Il voulait aussi « protéger en priorité les mineurs »."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "En 2019, une note du Conseil d'analyse économique recommandait « un monopole public de la production et de la distribution du cannabis récréatif »."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Elle n'engage que ses auteurs."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Ils plaçaient ce monopole sous le contrôle d'une autorité de régulation indépendante."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Selon eux, une légalisation s'accompagne d'une hausse de l'usage chez les consommateurs réguliers."
+      },
+      {
+        "from": "studies.items.3.5",
+        "text": "Chez les jeunes, ils relèvent une baisse de la consommation quand l'interdit de vente aux mineurs est respecté."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour les auteurs de cette note, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics »."
+      }
+    ],
+    "rip-23": [
+      {
+        "from": "answer.1",
+        "text": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux."
+      },
+      {
+        "from": "answer.2",
+        "text": "Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition, celle de territoires délaissés."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il renforce les dotations de l'État aux collectivités selon leurs inégalités sociales et économiques."
+      },
+      {
+        "from": "answer.4",
+        "text": "Il rééquilibre la dotation globale de fonctionnement des communes, contre les inégalités territoriales, et l'indexe sur l'inflation."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas opposer banlieues et campagnes : le texte les range ensemble parmi les territoires délaissés."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas promettre de montant, ni aux quartiers ni aux campagnes : les mesures citées n'en fixent aucun."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas dire que ces quartiers ne reçoivent presque rien : pour la Cour des comptes, leurs moyens spécifiques sont importants, mais éparpillés."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas dire que la politique de la ville a réussi : la Cour des comptes en doute."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "La Cour des comptes a cherché ce que l'État dépense dans les quartiers prioritaires."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2025, 1 362 quartiers prioritaires en métropole et 247 en outre-mer regroupaient 8,7 % de la population française."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "En 2024, l'État leur a consacré 524 millions d'euros de crédits spécifiques, qui complètent « en principe » ceux du droit commun."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "S'y ajoutaient 245 millions d'euros de dépenses fiscales et 117 millions d'euros d'une dotation de l'État à certaines des communes concernées."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Pour la Cour, le montant global des moyens budgétaires dont bénéficient ces quartiers est « inconnu »."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Le document qui recense les crédits de droit commun de l'État « n'est pas fiable », faute de méthode commune aux ministères."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "À Pau, la cité éducative paie dans le quartier une action contre le décrochage que la commune finance elle-même dans trois écoles hors quartier."
+      },
+      {
+        "from": "studies.items.2.3",
+        "text": "L'ampleur de cette substitution est « difficilement évaluable »."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Action Logement en apporte 10 milliards, les bailleurs sociaux 2,7 milliards et l'État 1,2 milliard."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés »."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers."
+      }
+    ],
+    "rip-24": [
+      {
+        "from": "answer.1",
+        "text": "Le texte garantit l'accès à l'aide médicale d'État."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas avancer une part du budget de l'État calculée de tête."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent."
+      },
+      {
+        "from": "avoid.6",
+        "text": "Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité."
+      },
+      {
+        "from": "avoid.7",
+        "text": "Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate."
+      },
+      {
+        "from": "avoid.8",
+        "text": "Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Les soins à l'hôpital en représentaient 65 %."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard."
+      },
+      {
+        "from": "studies.items.0.5",
+        "text": "Parmi eux, 2 % présentaient une anomalie et ont été rejetés."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient."
+      },
+      {
+        "from": "studies.items.1.4",
+        "text": "Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie."
+      },
+      {
+        "from": "studies.items.1.5",
+        "text": "Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025."
+      },
+      {
+        "from": "studies.items.1.6",
+        "text": "Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle."
+      },
+      {
+        "from": "studies.items.1.7",
+        "text": "Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires »."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière."
+      },
+      {
+        "from": "studies.items.2.3",
+        "text": "Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles »."
+      },
+      {
+        "from": "studies.items.2.4",
+        "text": "Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France."
+      },
+      {
+        "from": "studies.items.2.5",
+        "text": "Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État."
+      },
+      {
+        "from": "studies.items.2.6",
+        "text": "Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent »."
+      },
+      {
+        "from": "studies.items.2.7",
+        "text": "Elle jugeait que le dispositif « mérite d'être adapté »."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "L'ampleur de ce basculement « reste à évaluer », précise-t-elle."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État."
+      },
+      {
+        "from": "studies.items.3.5",
+        "text": "Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration »."
+      },
+      {
+        "from": "studies.items.3.6",
+        "text": "Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit »."
+      },
+      {
+        "from": "studies.items.3.7",
+        "text": "Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France »."
+      }
+    ],
+    "rip-25": [
+      {
+        "from": "answer.1",
+        "text": "Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs."
+      },
+      {
+        "from": "avoid.6",
+        "text": "Ne pas trancher la question de l'appel d'air."
+      },
+      {
+        "from": "avoid.7",
+        "text": "Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer."
+      },
+      {
+        "from": "avoid.8",
+        "text": "La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux."
+      },
+      {
+        "from": "avoid.9",
+        "text": "L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "Leurs résultats diffèrent selon les pays et selon les travailleurs."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation »."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "Près des deux tiers vivaient en Île-de-France."
+      },
+      {
+        "from": "studies.items.1.4",
+        "text": "Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points."
+      },
+      {
+        "from": "studies.items.1.5",
+        "text": "L'écart s'est ensuite estompé."
+      },
+      {
+        "from": "studies.items.1.6",
+        "text": "Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %."
+      },
+      {
+        "from": "studies.items.1.7",
+        "text": "Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé."
+      },
+      {
+        "from": "studies.items.2.3",
+        "text": "Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas."
+      },
+      {
+        "from": "studies.items.2.4",
+        "text": "Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif."
+      },
+      {
+        "from": "studies.items.2.5",
+        "text": "Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît."
+      },
+      {
+        "from": "studies.items.2.6",
+        "text": "Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière."
+      },
+      {
+        "from": "studies.items.2.7",
+        "text": "Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet."
+      },
+      {
+        "from": "studies.items.3.1",
+        "text": "Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour."
+      },
+      {
+        "from": "studies.items.3.2",
+        "text": "Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme."
+      },
+      {
+        "from": "studies.items.3.3",
+        "text": "Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative."
+      },
+      {
+        "from": "studies.items.3.4",
+        "text": "Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires."
+      },
+      {
+        "from": "studies.items.3.5",
+        "text": "À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires."
+      },
+      {
+        "from": "studies.items.3.6",
+        "text": "Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens."
+      },
+      {
+        "from": "studies.close.2",
+        "text": "Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux."
+      }
+    ],
+    "rip-27": [
+      {
+        "from": "answer.1",
+        "text": "Le texte veut démanteler les grands groupes de médias détenus par des milliardaires."
+      },
+      {
+        "from": "answer.2",
+        "text": "Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées."
+      },
+      {
+        "from": "answer.3",
+        "text": "Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance."
+      },
+      {
+        "from": "answer.4",
+        "text": "Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance."
+      },
+      {
+        "from": "answer.5",
+        "text": "Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale."
+      },
+      {
+        "from": "avoid.5",
+        "text": "Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution."
+      },
+      {
+        "from": "avoid.6",
+        "text": "Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée."
+      },
+      {
+        "from": "avoid.7",
+        "text": "Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle »."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions »."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Pour l'avenir, la loi peut fixer des règles plus rigoureuses."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif."
+      },
+      {
+        "from": "studies.items.0.5",
+        "text": "Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes."
+      },
+      {
+        "from": "studies.items.0.6",
+        "text": "Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu »."
+      },
+      {
+        "from": "studies.items.1.1",
+        "text": "En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information."
+      },
+      {
+        "from": "studies.items.1.2",
+        "text": "Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution."
+      },
+      {
+        "from": "studies.items.1.3",
+        "text": "Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom."
+      },
+      {
+        "from": "studies.items.1.4",
+        "text": "Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions."
+      },
+      {
+        "from": "studies.items.1.5",
+        "text": "Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée »."
+      },
+      {
+        "from": "studies.items.2.1",
+        "text": "En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias."
+      },
+      {
+        "from": "studies.items.2.2",
+        "text": "Il a rejeté le recours : c'est au législateur de fixer ces règles."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs »."
+      }
+    ],
+    "rip-28": [
+      {
+        "from": "answer.1",
+        "text": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen."
+      },
+      {
+        "from": "answer.2",
+        "text": "Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche »."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas comparer avec d'autres partis : l'objection porte sur ce programme."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police."
+      },
+      {
+        "from": "studies.lead.1",
+        "text": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme."
+      },
+      {
+        "from": "studies.lead.2",
+        "text": "Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné."
+      },
+      {
+        "from": "studies.items.0.1",
+        "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement."
+      },
+      {
+        "from": "studies.items.0.2",
+        "text": "Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné »."
+      },
+      {
+        "from": "studies.items.0.3",
+        "text": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche »."
+      },
+      {
+        "from": "studies.items.0.4",
+        "text": "Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations."
+      },
+      {
+        "from": "studies.items.0.5",
+        "text": "Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes."
+      },
+      {
+        "from": "studies.close.1",
+        "text": "Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée »."
+      }
+    ],
+    "rip-29": [
+      {
+        "from": "answer.1",
+        "text": "Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme."
+      },
+      {
+        "from": "answer.2",
+        "text": "Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes."
+      },
+      {
+        "from": "answer.3",
+        "text": "Il prévoit un milliard pour l'ensemble de ce plan."
+      },
+      {
+        "from": "answer.4",
+        "text": "Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels."
+      },
+      {
+        "from": "answer.5",
+        "text": "Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom."
+      },
+      {
+        "from": "answer.6",
+        "text": "Il lui donne notamment pour objectif d'accompagner les victimes."
+      },
+      {
+        "from": "avoid.1",
+        "text": "Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan."
+      },
+      {
+        "from": "avoid.2",
+        "text": "Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée."
+      },
+      {
+        "from": "avoid.3",
+        "text": "Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures."
+      },
+      {
+        "from": "avoid.4",
+        "text": "Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite."
+      }
+    ]
+  }
+}

@@ -11,6 +11,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import type { PrivateItem } from './aec26-types.js';
+import { entryTexts, type Answer } from '../src/lib/replies.js';
 import { terms } from '../src/lib/search-core.js';
 import { explainedTerms } from '../src/lib/words-data.js';
 import { CARD_PREFIX, spansIn, type TermWording } from '../src/lib/terms.js';
@@ -544,28 +545,12 @@ export function publicTexts(): Placed[] {
     const texts = [card.plain, card.why, card.objection?.text, card.objection?.answer];
     for (const text of texts) if (text !== undefined) out.push({ where: `mot:${card.id}`, text });
   }
-  const riposte = read('data/2026/riposte.json') as {
-    entries: {
-      slug: string;
-      objection: string;
-      answer: string;
-      avoid: string;
-      studies?: { lead: string; items: { text: string }[]; close: string };
-    }[];
-  };
+  const riposte = read('data/2026/riposte.json') as { entries: (Answer & { slug: string })[] };
   for (const answer of riposte.entries) {
-    // A block of studies is our prose too (D21.1); its sources are signatures, not prose.
-    const studies =
-      answer.studies === undefined
-        ? []
-        : [
-            answer.studies.lead,
-            ...answer.studies.items.map((item) => item.text),
-            answer.studies.close,
-          ];
-    for (const text of [answer.objection, answer.answer, answer.avoid, ...studies]) {
-      out.push({ where: `r:${answer.slug}`, text });
-    }
+    // Every text the page prints, in either form (src/lib/replies.ts): a block of studies is
+    // our prose too (D21.1) — its sources are signatures, not prose —, and so is what is said
+    // and what comes back (D23.1).
+    for (const text of entryTexts(answer)) out.push({ where: `r:${answer.slug}`, text });
   }
   const gists = read('data/2026/game-gists.json') as { gists: { id: string; text: string }[] };
   for (const gist of gists.gists) out.push({ where: `jeu:${gist.id}`, text: gist.text });

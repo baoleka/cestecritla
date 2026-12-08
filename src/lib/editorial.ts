@@ -27,6 +27,7 @@ import {
   type Section,
 } from './edition.ts';
 import type { ProofKind } from './proofs.ts';
+import { shapeProblems, type Comeback, type Reply } from './replies.ts';
 import { t } from './strings.ts';
 
 export interface Support {
@@ -66,6 +67,12 @@ export interface StudySource {
 export interface Study {
   text: string;
   source: StudySource;
+  /**
+   * What bounds the fact, in a short line under it (D23.7, 8/12/2026): a caveat that « ne pas
+   * dire » held and that cannot be said aloud. Written with a tightened block — never on a page
+   * that is not reworked (src/lib/replies.ts, `shapeProblems`).
+   */
+  limit?: string;
 }
 /**
  * « Ce que disent les études » (D21.1, 23/11/2026): a fourth voice, under the measures and never
@@ -80,25 +87,38 @@ export interface Studies {
   items: Study[];
   close: string;
 }
-export interface Riposte {
+interface RiposteBase {
   id: string;
   slug: string;
   theme: string;
   objection: string;
   answer: string;
-  avoid: string;
   supports: Support[];
   /** Figures of public studies, in a block of their own (D21.1) — only where an answer needs them. */
   studies?: Studies;
   review: Review;
 }
+/** An answer as every page was written until December 2026: it ends on what not to say. */
+export interface LegacyRiposte extends RiposteBase {
+  avoid: string;
+}
+/**
+ * An answer reworked for conversation (D23.1, 8/12/2026): what to say, at the top, and what
+ * comes back, each with its reply — src/lib/replies.ts says what each rests on.
+ */
+export interface SpokenRiposte extends RiposteBase {
+  reply: Reply;
+  comebacks: Comeback[];
+}
+/**
+ * One form or the other, never both: the twenty-eight answers are reworked lot by lot
+ * (PLAN-QUOI-DIRE §7), and a page is whole in one form. At the closing of the plan: the spoken
+ * form alone.
+ */
+export type Riposte = LegacyRiposte | SpokenRiposte;
 
-/** Every sentence of ours in a block of studies, in the order the page shows them. */
-export const studyTexts = (studies: Studies): string[] => [
-  studies.lead,
-  ...studies.items.map((item) => item.text),
-  studies.close,
-];
+/** The spoken form, for the compiler: `'reply' in entry` narrows where a page needs it. */
+export const spoken = (entry: Riposte): entry is SpokenRiposte => 'reply' in entry;
 export interface Card {
   id: string;
   term: string;
@@ -123,8 +143,18 @@ function read(path: string): unknown {
   return JSON.parse(readFileSync(path, 'utf8'));
 }
 
-export const ripostes = (): Riposte[] =>
-  (read('data/2026/riposte.json') as { entries: Riposte[] }).entries;
+/**
+ * Our answers to objections. An answer whose form is wrong stops the build, and says what is
+ * wrong: a page is never built from half a form (src/lib/replies.ts, `shapeProblems`).
+ */
+export function ripostes(): Riposte[] {
+  const { entries } = read('data/2026/riposte.json') as { entries: Riposte[] };
+  for (const entry of entries) {
+    const problems = shapeProblems(entry);
+    if (problems.length > 0) throw new Error(`riposte:${entry.id}: ${problems.join(' ; ')}`);
+  }
+  return entries;
+}
 export const cards = (): Card[] => (read('data/2026/glossary.json') as { entries: Card[] }).entries;
 
 /** Our own sentences are typed with straight apostrophes; the page shows typographic ones. */

@@ -10,6 +10,11 @@
  *   studies      (D21.1) a figure of a study is never held to the book: every one of them is
  *                written in the excerpt of its own document (eval/riposte-sources.json), whose
  *                page is named, and a quotation in the close is in an excerpt word for word.
+ *   spoken       (D23.1, D23.2) an answer reworked for conversation says what to say and what
+ *                comes back: each reply is short, speaks in no one's name, and each of its
+ *                figures is written in a ground it designates — a fact of its block or an
+ *                attested excerpt (here), a measure (where the book is, which writes that it
+ *                did: scripts/riposte-book.ts).
  *
  * Run: npx tsx --test scripts/editorial.test.ts
  */
@@ -25,9 +30,32 @@ import {
   sameName,
   type Say,
 } from '../src/lib/proofs.js';
+import { namesSomeone } from '../src/lib/chat-local.js';
+import {
+  LIMITS,
+  attributionProblems,
+  entryTexts,
+  isSpoken,
+  lengthProblems,
+  repliesOf,
+  sentencesOf,
+  shapeProblems,
+  voiceProblems,
+  wordsOf,
+  type Comeback,
+  type Reply,
+} from '../src/lib/replies.js';
 import { flatItems } from './aec26-core.js';
+import { NUMBER_WORDS, figures, spokenProblems } from './figures.js';
 import { parisDay } from './launch.js';
-import { LEVELS, excerptHash, judgedSha256, type Attestation } from './riposte-sources.js';
+import { unopened } from './riposte-book.js';
+import {
+  LEVELS,
+  excerptHash,
+  judgedSha256,
+  type Attestation,
+  type BookAttestation,
+} from './riposte-sources.js';
 import type { ExposurePolicy, Manifest, PrivateCorpus, QuotesFile } from './aec26-types.js';
 
 interface Support {
@@ -68,16 +96,20 @@ interface StudySource {
 }
 interface Studies {
   lead: string;
-  items: { text: string; source: StudySource }[];
+  /** `limit`: what bounds the fact, under it (D23.7) — on a reworked page only. */
+  items: { text: string; limit?: string; source: StudySource }[];
   close: string;
 }
 interface RiposteFile {
-  entries: (Omit<Entry, 'texts'> & {
+  /** One form or the other (src/lib/replies.ts): `avoid`, or `reply` and `comebacks`. */
+  entries: (Omit<Entry, 'texts' | 'ours' | 'short'> & {
     slug: string;
     theme: string;
     objection: string;
     answer: string;
-    avoid: string;
+    avoid?: string;
+    reply?: Reply;
+    comebacks?: Comeback[];
     studies?: Studies;
   })[];
 }
@@ -97,12 +129,11 @@ interface SourcesFile {
     }[]
   >;
   verified: Record<string, { by: string; on: string; verdict: string; judged_sha256?: string }>;
+  /** The models that wrote each answer, from the history: its verifier is none of them (D23.8). */
+  written_by?: Record<string, string[]>;
+  /** Written by scripts/riposte-book.ts: the figures the book holds, read in the book (D23.2). */
+  book?: Record<string, BookAttestation>;
 }
-const studyTexts = (studies: Studies): string[] => [
-  studies.lead,
-  ...studies.items.map((item) => item.text),
-  studies.close,
-];
 interface GlossaryFile {
   entries: (Omit<Entry, 'texts' | 'ours' | 'short'> & {
     term: string;
@@ -120,15 +151,12 @@ const entries: Entry[] = [
   ...riposte.entries.map((e) => ({
     ...e,
     id: `riposte:${e.id}`,
-    // The sentences of a block of studies obey the voice too; their figures are held to their
-    // documents, not to the book (`ours` is what the book must carry).
-    texts: [
-      e.objection,
-      e.answer,
-      e.avoid,
-      ...(e.studies === undefined ? [] : studyTexts(e.studies)),
-    ],
-    ours: [e.answer, e.avoid],
+    // Every sentence the page prints, in either form (src/lib/replies.ts): the sentences of a
+    // block of studies obey the voice too, and so does what is said and what comes back. Their
+    // figures are held elsewhere: a block's to its documents, a reply's to the grounds it
+    // designates — `ours` is what the book must carry whole.
+    texts: entryTexts(e),
+    ours: [e.answer, ...(e.avoid === undefined ? [] : [e.avoid])],
     short: false,
   })),
   ...glossary.entries.map((e) => ({
@@ -217,21 +245,13 @@ void test('identifiers and addresses are stable, unique and never collide', () =
   }
 });
 
-const sentencesOf = (text: string): string[] =>
-  text
-    .split(/[.!?…]+(?=[\s»]|$)/)
-    .map((part) => part.trim())
-    .filter((part) => part.length > 0);
-const wordsOf = (sentence: string): string[] =>
-  sentence.split(/\s+/).filter((token) => /[\p{L}\p{N}]/u.test(token));
-
 void test('our sentences obey the voice: short, typeset, calm, and they name no machine', () => {
   for (const entry of entries) {
     for (const text of entry.texts) {
       const where = `${entry.id}: « ${text.slice(0, 40)}… »`;
       for (const sentence of sentencesOf(text)) {
         assert.ok(
-          wordsOf(sentence).length <= 25,
+          wordsOf(sentence).length <= LIMITS.sentenceWords,
           `${where}: a sentence of ${String(wordsOf(sentence).length)} words`,
         );
       }
@@ -265,6 +285,94 @@ void test('our sentences obey the voice: short, typeset, calm, and they name no 
   }
 });
 
+void test('an answer has one form, whole: what not to say, or what to say and what comes back (D23.1)', () => {
+  // The build stops on the same list (src/lib/editorial.ts, `ripostes`): a page is never built
+  // from half a form. Here for the CI, which does not always build.
+  for (const entry of riposte.entries) {
+    assert.deepEqual(shapeProblems(entry), [], `${entry.id}: its form`);
+  }
+});
+
+void test('what is said is short, speaks in no one’s name and says where it is written (D23.1)', () => {
+  // The charter of a sentence to say (PLAN-QUOI-DIRE §6.4), as far as a pattern can read it:
+  // two or three sentences at the top, one to three under a comeback; no « nous », no « on », no
+  // address, no question; nothing « proved », no verdict, nothing denied of the whole programme;
+  // a reply that rests on a measure names the text. The rest — a modal dropped, a concession
+  // left alone, a promise in the future tense — is read by the verifier and the hostile readers.
+  const problems: string[] = [];
+  for (const entry of riposte.entries.filter(isSpoken)) {
+    const where = (problem: string): string => `${entry.id}: ${problem}`;
+    problems.push(...lengthProblems(entry).map(where));
+    problems.push(...attributionProblems(entry).map(where));
+    for (const { part, reply } of repliesOf(entry)) {
+      problems.push(...voiceProblems(reply.text).map((problem) => where(`${part}: ${problem}`)));
+    }
+  }
+  assert.deepEqual(problems, []);
+});
+
+void test('what is said names no politician and no party, and neither does a comeback as heard (D21.2, D22.2)', () => {
+  // Hit the argument, never a person. The list is the one « Demander » reads a question with
+  // (src/lib/chat-local.ts, `namesSomeone`): names the book holds, parties, nicknames — a law
+  // that carries a name (« la taxe Zucman ») is no one. A comeback is someone else's sentence,
+  // and it is ours to print: its wording names no one either (PLAN-QUOI-DIRE §6.5, R79).
+  // The objections are not read here: they are as they are heard, and one of them names a man.
+  for (const entry of riposte.entries) {
+    for (const { part, reply, heard } of repliesOf(entry)) {
+      assert.ok(!namesSomeone(reply.text), `${entry.id}, ${part}: names someone`);
+      if (heard !== null)
+        assert.ok(!namesSomeone(heard), `${entry.id}, ${part}, as heard: names someone`);
+    }
+  }
+  // The rule reads what it says it reads: a name, a party, and a law that carries a name.
+  assert.ok(namesSomeone('Macron a dit le contraire.'));
+  assert.ok(namesSomeone('Le RN vote contre.'));
+  assert.ok(!namesSomeone('Le programme crée la taxe Zucman.'));
+});
+
+void test('each figure said aloud is written in a ground its reply designates — in public here, in the book where the book is (D23.2)', () => {
+  // A reply may take a figure of the block of its page (D23.2, which amends D21.1), or of a
+  // measure. The public half is proved here, on the fact and on the excerpts attested for it or
+  // for the reply itself. The other half needs the text of the measures: the machine that holds
+  // it plays it (scripts/riposte-book.ts) and writes that it did, for the text as it was that day.
+  const sources = json('eval/riposte-sources.json') as SourcesFile;
+  const today = parisDay();
+  const reworked = riposte.entries.filter(isSpoken);
+  for (const id of Object.keys(sources.book ?? {})) {
+    assert.ok(
+      reworked.some((entry) => entry.id === id),
+      `eval/riposte-sources.json: « book » holds ${id}, which says nothing aloud`,
+    );
+  }
+  for (const entry of reworked) {
+    const records = sources.entries[entry.id] ?? [];
+    assert.deepEqual(
+      spokenProblems(entry, records, null).problems,
+      [],
+      `${entry.id}: said aloud, and written in no ground of its reply`,
+    );
+    // The session opens the measures of thirty-four sections, and asks for any other (D23.5).
+    assert.deepEqual(
+      unopened(entry),
+      [],
+      `${entry.id}: a support in a section the editor did not open`,
+    );
+    if (entry.review.status === 'pending') continue;
+    const attested = sources.book?.[entry.id];
+    assert.ok(
+      attested,
+      `${entry.id}: its figures were never read in the book — npx tsx scripts/riposte-book.ts --write`,
+    );
+    assert.match(attested.on, /^\d{4}-\d{2}-\d{2}$/, `${entry.id}: read in the book when?`);
+    assert.ok(attested.on <= today, `${entry.id}: read in the book on a day to come`);
+    assert.equal(
+      attested.judged_sha256,
+      judgedSha256(entry, records),
+      `${entry.id}: retouched since its figures were read in the book — npx tsx scripts/riposte-book.ts --write`,
+    );
+  }
+});
+
 void test('the state of each text is said, and whoever accepted or re-read it is named, with a day', () => {
   for (const entry of entries) {
     // Three states (src/lib/editorial.ts, D16.79): « accepted » is published on the editor's
@@ -279,33 +387,6 @@ void test('the state of each text is said, and whoever accepted or re-read it is
     }
   }
 });
-
-const NUMBER_WORDS = [
-  'deux',
-  'trois',
-  'quatre',
-  'cinq',
-  'six',
-  'sept',
-  'huit',
-  'neuf',
-  'dix',
-  'onze',
-  'douze',
-  'treize',
-  'quatorze',
-  'quinze',
-  'seize',
-  'vingt',
-  'trente',
-  'quarante',
-];
-/**
- * The figures of a text, each whole: « 1 069 » is 1069, « 144,3 » is 144,3. A decimal was read as
- * two figures, 144 and 3, and a source that wrote « 144 » and « 3 » apart held it (S3, 7/12/2026).
- */
-const figures = (text: string): string[] =>
-  [...text.matchAll(/\d(?:[\d\s]*\d)?(?:,\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
 
 const skip = existsSync('private/corpus/aec-2026.json')
   ? false
@@ -337,6 +418,15 @@ void test('every figure we state is written in one of the supports', { skip }, (
     }
   }
   assert.deepEqual(unsupported, [], 'figures stated by us and written in none of the supports');
+  // What is said (D23.2): each figure of a reply in a ground the reply designates — here with the
+  // measures' own text, which the CI does not have.
+  const sources = json('eval/riposte-sources.json') as SourcesFile;
+  const said: string[] = [];
+  for (const entry of riposte.entries.filter(isSpoken)) {
+    const check = spokenProblems(entry, sources.entries[entry.id] ?? [], texts);
+    said.push(...check.problems.map((problem) => `${entry.id}: ${problem}`));
+  }
+  assert.deepEqual(said, [], 'figures said aloud and written in no ground of their reply');
 });
 
 void test('a figure is read whole: its decimals and its thousands with it (S3)', () => {
@@ -362,7 +452,13 @@ void test('a figure of a study is written in the excerpt of its document, named,
   for (const entry of studied) {
     const studies = entry.studies as Studies;
     const records = sources.entries[entry.id] ?? [];
-    const parts = new Set(['close', ...studies.items.map((_item, i) => `items.${String(i)}`)]);
+    // …a fact, the close, or — on a reworked page — a reply that says of a document more than
+    // its fact writes (D23.2): « reply », « comebacks.0 »…
+    const parts = new Set([
+      'close',
+      ...studies.items.map((_item, i) => `items.${String(i)}`),
+      ...repliesOf(entry).map(({ part }) => part),
+    ]);
     for (const record of records) {
       assert.ok(parts.has(record.for), `${entry.id}: an excerpt for « ${record.for} »`);
       assert.match(record.url, /^https:\/\/[^\s/]+\/\S+$/, `${entry.id}: ${record.url}`);
@@ -412,33 +508,72 @@ void test('a figure of a study is written in the excerpt of its document, named,
         `${entry.id}: « ${quoted} » is in no excerpt of the close`,
       );
     }
-    // Published, its figures were read again on their documents by another model than the one
-    // that wrote them — what « vérifiés contre leurs documents » says on the page.
-    if (entry.review.status !== 'pending') {
-      const check = sources.verified[entry.id];
-      assert.ok(check, `${entry.id}: published with figures nobody else checked`);
-      assert.notEqual(check.by, 'session', `${entry.id}: checked by the one who wrote it`);
-      assert.match(check.by, /^claude-[a-z]+-\d+-\d+$/, `${entry.id}: checked by a model, named`);
-      // Every answer with a block was written by Opus 5.5 — the sixteenth (6a09927, 13e1df6) and
-      // those of PLAN-OBJECTIONS, at the editor's request —: its verifier is another model (§4).
-      assert.notEqual(
-        check.by,
-        'claude-opus-5-5',
-        `${entry.id}: checked by the model that wrote it`,
-      );
-      assert.match(check.on, /^\d{4}-\d{2}-\d{2}$/);
-      assert.ok(check.on <= today, `${entry.id}: checked on a day to come`);
-      assert.equal(check.verdict, 'ok', `${entry.id}: ${check.verdict}`);
-      // A verdict is worth the text it judged: retouched since — a word, a measure, an excerpt —,
-      // it is judged no more (S3b). The fingerprint of the text as it is now:
-      // npx tsx scripts/riposte-sources.ts --judged --only <rip-NN>.
-      assert.equal(
-        check.judged_sha256,
-        judgedSha256(entry, records),
-        `${entry.id}: retouched since it was checked on ${check.on} — to be checked again by another model`,
+  }
+});
+
+void test('an answer with proofs, or with something to say, was checked on the text as it is by a model that did not write it (S3b, D23.8)', () => {
+  // « vérifiés contre leurs documents » is what the page says of a block; a reply to say is a
+  // sentence people will repeat. Published, each was read again — on the documents, on the
+  // official page of its chapter — by another model than those that wrote it, and the verdict is
+  // worth the text it judged: retouched since — a word, a measure, an excerpt —, it is judged no
+  // more (S3b). The fingerprint of the text as it is now:
+  // npx tsx scripts/riposte-sources.ts --judged --only <rip-NN>.
+  //
+  // Held for every answer that has a block, something to say, OR a verdict on file: until
+  // 8/12/2026 the verdicts of « promesses » and « antisémitisme », which have no block, were held
+  // by nothing — retouched, their page would have kept a verdict given to another text.
+  const sources = json('eval/riposte-sources.json') as SourcesFile;
+  const today = parisDay();
+  const known = new Set(riposte.entries.map((entry) => entry.id));
+  const reworkedBy = (json('eval/riposte-rework.json') as { meta: { written_by: string[] } }).meta
+    .written_by;
+  for (const id of [...Object.keys(sources.verified), ...Object.keys(sources.written_by ?? {})]) {
+    assert.ok(known.has(id), `eval/riposte-sources.json: ${id} is no answer`);
+  }
+  let due = 0;
+  for (const entry of riposte.entries) {
+    // Who wrote it, from the history of the file (the Co-Authored-By of each commit that changed
+    // its words): three models have, and a model never verifies an answer it wrote (§4, R84).
+    const writers = sources.written_by?.[entry.id] ?? [];
+    assert.ok(writers.length > 0, `${entry.id}: written by which model(s)?`);
+    for (const writer of writers) {
+      assert.match(writer, /^claude-[a-z]+-\d+-\d+$/, `${entry.id}: written by a model, named`);
+    }
+    // Reworked, it was written again: by a model the ledger of the rework names — forgotten in
+    // this list, that model could be given the answer to verify (R84).
+    if (isSpoken(entry)) {
+      assert.ok(
+        writers.some((writer) => reworkedBy.includes(writer)),
+        `${entry.id}: reworked, and none of ${reworkedBy.join(', ')} among its writers`,
       );
     }
+    const check = sources.verified[entry.id];
+    if (entry.studies === undefined && !isSpoken(entry) && check === undefined) continue;
+    due += 1;
+    // Not published yet: it is checked before it is, on the text it will be published with.
+    if (entry.review.status === 'pending') continue;
+    assert.ok(check, `${entry.id}: published with proofs or a reply nobody else checked`);
+    assert.match(check.by, /^claude-[a-z]+-\d+-\d+$/, `${entry.id}: checked by a model, named`);
+    assert.ok(!writers.includes(check.by), `${entry.id}: checked by a model that wrote it`);
+    // A reworked answer is checked by none of the models that write the rework, whichever of
+    // them wrote this one: a change of writer in the middle of a lot leaves no way through (R84).
+    if (isSpoken(entry)) {
+      assert.ok(
+        !reworkedBy.includes(check.by),
+        `${entry.id}: reworked, and checked by a model that writes the rework`,
+      );
+    }
+    assert.match(check.on, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(check.on <= today, `${entry.id}: checked on a day to come`);
+    assert.equal(check.verdict, 'ok', `${entry.id}: ${check.verdict}`);
+    assert.equal(
+      check.judged_sha256,
+      judgedSha256(entry, sources.entries[entry.id] ?? []),
+      `${entry.id}: retouched since it was checked on ${check.on} — to be checked again by another model`,
+    );
   }
+  // « 0 checked » is no success: the thirteen of December, at least, are due a verdict.
+  assert.ok(due >= 13, `${String(due)} answer(s) due a verdict`);
 });
 
 void test('every excerpt was found again in its document, as it is written now (S4)', () => {
@@ -626,6 +761,15 @@ void test('an answer accepted since 23 November 2026 is named in a decision of i
     .filter((row) => /^\| D\d+\.\d+ \|/.test(row));
   for (const entry of riposte.entries) {
     const on = entry.review.on ?? '';
+    // A reworked answer was validated again, word for word (D23.8): its day is the day of that
+    // validation, never the day of the page it replaces. Fourteen of the first fifteen, accepted
+    // before 23 November, were outside this gate: reworked, each one enters it.
+    if (isSpoken(entry) && entry.review.status !== 'pending') {
+      assert.ok(
+        on >= '2026-12-08',
+        `riposte:${entry.id}: reworked, and still dated ${on} — the day of the page it replaces`,
+      );
+    }
     if (entry.review.status !== 'accepted' || on < '2026-11-23') continue;
     assert.ok(
       rows.some(

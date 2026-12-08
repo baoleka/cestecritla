@@ -4,3 +4,9 @@ data/2026/manifest.json
 data/2026/quotes.json
 data/2026/id-map-2025.json
 data/2026/search-index.json
+
+# Written by their tools (scripts/riposte-sources.ts, scripts/riposte-book.ts,
+# scripts/riposte-rework.ts) as JSON.stringify writes: a formatter that folds a short list on one
+# line would be undone, and redone, at each attestation.
+eval/riposte-sources.json
+eval/riposte-rework.json

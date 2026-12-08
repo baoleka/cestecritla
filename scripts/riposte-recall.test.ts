@@ -8,7 +8,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { dueProofs, reminderAt, type SourcesFile } from './riposte-recall.js';
+import { dueProofs, reminderAt, saidOn, type SourcesFile } from './riposte-recall.js';
 
 const FILE: SourcesFile = {
   entries: {
@@ -81,6 +81,71 @@ void test('one reminder per due day: its title names the latest day and the answ
   assert.match(later.body, /dernière édition de chaque série, ou le dernier état du droit/);
   // Never a guard: the text says so.
   assert.match(later.body, /n'est pas une garde/);
+});
+
+void test('a proof that is said aloud is named as such: the replies that rest on it are read first (D23.1)', () => {
+  // Invented: an answer reworked for conversation, whose reply at the top and second comeback
+  // rest on the monthly count.
+  const NB = String.fromCodePoint(0xa0);
+  const said = saidOn([
+    {
+      id: 'rip-20',
+      objection: `«${NB}Les prisons sont vides${NB}»`,
+      answer: 'Le programme construit des places.',
+      supports: [{ id: 'p9c9-s01-m01' }],
+      reply: { text: 'x', rests_on: [{ on: 'p9c9-s01-m01' }, { on: 'items.0' }] },
+      comebacks: [
+        { heard: `«${NB}Et alors ?${NB}»`, reply: { text: 'x', rests_on: [{ on: 'items.1' }] } },
+        { heard: `«${NB}Et après ?${NB}»`, reply: { text: 'x', rests_on: [{ on: 'items.0' }] } },
+      ],
+    },
+    // An answer that is not reworked says nothing aloud.
+    { id: 'rip-18', objection: 'o', answer: 'a', avoid: 'v', supports: [{ id: 'p9c9-s01-m01' }] },
+  ]);
+  assert.deepEqual(said, {
+    'rip-20': {
+      reply: ['reply'],
+      'items.0': ['reply', 'comebacks.1'],
+      'comebacks.0': ['comebacks.0'],
+      'items.1': ['comebacks.0'],
+      'comebacks.1': ['comebacks.1'],
+    },
+  });
+  const now = new Date('2027-01-21T06:00:00Z');
+  assert.deepEqual(
+    dueProofs(FILE, now, said).map((proof) => [proof.id, proof.for, proof.said]),
+    [
+      ['rip-20', 'items.0', ['reply', 'comebacks.1']],
+      ['rip-18', 'items.1', []],
+    ],
+  );
+  const reminder = reminderAt(FILE, now, said);
+  assert.ok(reminder !== null);
+  assert.match(
+    reminder.body,
+    /`rip-20` items\.0 .+mesure-mensuelle — \*\*dite à voix haute\*\* \(reply, comebacks\.1\)\n/,
+  );
+  assert.match(reminder.body, /`rip-18` items\.1 .+hcfips-note-2026\.pdf\n/);
+  assert.match(reminder.body, /à relire en premier/);
+  // Nothing said aloud: the reminder is the one it was.
+  const plain = reminderAt(FILE, now);
+  assert.ok(plain !== null);
+  assert.doesNotMatch(plain.body, /voix haute/);
+  // An excerpt attested for a reply itself is said by that reply.
+  const own: SourcesFile = {
+    entries: {
+      'rip-20': [
+        {
+          for: 'comebacks.0',
+          url: 'https://www.justice.gouv.fr/mesure-mensuelle',
+          where: 'p. 6',
+          consulted_on: '2026-12-07',
+          recheck_on: '2027-01-05',
+        },
+      ],
+    },
+  };
+  assert.deepEqual(dueProofs(own, now, said)[0]?.said, ['comebacks.0']);
 });
 
 void test('the file of the repository: a day to read a series again comes after the day it was read', () => {

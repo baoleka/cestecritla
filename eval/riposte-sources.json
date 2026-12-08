@@ -1,7 +1,9 @@
 {
   "meta": {
     "note_fr": "Les extraits des documents publics d'où viennent les faits de nos blocs de preuves — « Ce que disent les études », « … les juges » (D21.1, D22.8 ; data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier fait ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre — entier, décimales comprises — et chaque nombre en lettres d'un de nos faits soit écrit dans un extrait de ce fait, et que toute citation d'un fait ou de la clôture soit mot pour mot dans un extrait. « attested » est écrit par scripts/riposte-sources.ts, qui a retrouvé l'extrait dans le document téléchargé : le jour du téléchargement, l'empreinte du document, la page, le niveau (exact, césures recollées, squelette) et l'empreinte de l'extrait tel qu'il est écrit — un extrait retouché n'est plus attesté, et la porte le refuse. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même, le jour, son verdict, et l'empreinte du texte qu'il a jugé (« judged_sha256 » : `npx tsx scripts/riposte-sources.ts --judged --only rip-NN`) — toute retouche de l'objection, de la réponse, de ses appuis, de son bloc ou de ses extraits l'annule, et la porte le refuse. Ce ne sont pas des textes du programme.",
-    "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml). Un fait qui dépend de l'état du droit — une loi attendue, une circulaire par élection — porte aussi « recheck_on », sur l'extrait qui le porte : le jour où relire l'état du droit (D22.30)."
+    "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml). Un fait qui dépend de l'état du droit — une loi attendue, une circulaire par élection — porte aussi « recheck_on », sur l'extrait qui le porte : le jour où relire l'état du droit (D22.30).",
+    "written_by": "Qui a écrit les mots de chaque réponse, d'après l'historique de data/2026/riposte.json (la ligne « Co-Authored-By » de chaque commit qui a changé son objection, sa réponse, « ne pas dire » ou son bloc). Le vérificateur d'une réponse n'est aucun de ses auteurs (PLAN-QUOI-DIRE §5, D23.8 ; 14-risques.md R84) : la porte le tient pour chaque verdict. Un modèle qui retouche une réponse s'ajoute à sa liste dans le même commit.",
+    "book": "« book » dit, pour une réponse refaite (D23.1), que chaque chiffre de ce qui s'y dit et qu'aucun document public ne porte a été retrouvé dans le texte d'une mesure que la phrase désigne — par scripts/riposte-book.ts, sur la machine qui tient le livre, le jour dit, pour l'empreinte du texte jugé (« judged_sha256 »). La CI n'a pas le livre : elle exige cette attestation, sur le texte tel qu'il est (D23.2)."
   },
   "entries": {
     "rip-16": [
@@ -3765,5 +3767,95 @@
       "verdict": "ok",
       "judged_sha256": "9bcc139873a5a2370cab1ecb7bf89655ebdb803f7624d7a8426cbc90757829cd"
     }
+  },
+  "written_by": {
+    "rip-01": [
+      "claude-fable-5-2"
+    ],
+    "rip-02": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "rip-03": [
+      "claude-fable-5-2"
+    ],
+    "rip-04": [
+      "claude-fable-5-2"
+    ],
+    "rip-05": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "rip-06": [
+      "claude-fable-5-2"
+    ],
+    "rip-07": [
+      "claude-fable-5-2"
+    ],
+    "rip-08": [
+      "claude-fable-5-2"
+    ],
+    "rip-09": [
+      "claude-fable-5-2"
+    ],
+    "rip-10": [
+      "claude-fable-5-2"
+    ],
+    "rip-11": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "rip-12": [
+      "claude-fable-5-2"
+    ],
+    "rip-13": [
+      "claude-fable-5-2",
+      "claude-opus-5-5"
+    ],
+    "rip-14": [
+      "claude-fable-5-2"
+    ],
+    "rip-15": [
+      "claude-fable-5-2"
+    ],
+    "rip-16": [
+      "claude-opus-5-5"
+    ],
+    "rip-17": [
+      "claude-opus-5-5"
+    ],
+    "rip-18": [
+      "claude-opus-5-5"
+    ],
+    "rip-19": [
+      "claude-opus-5-5"
+    ],
+    "rip-20": [
+      "claude-opus-5-5"
+    ],
+    "rip-21": [
+      "claude-opus-5-5"
+    ],
+    "rip-22": [
+      "claude-opus-5-5"
+    ],
+    "rip-23": [
+      "claude-opus-5-5"
+    ],
+    "rip-24": [
+      "claude-opus-5-5"
+    ],
+    "rip-25": [
+      "claude-opus-5-5"
+    ],
+    "rip-27": [
+      "claude-opus-5-5"
+    ],
+    "rip-28": [
+      "claude-opus-5-5"
+    ],
+    "rip-29": [
+      "claude-opus-5-5"
+    ]
   }
 }

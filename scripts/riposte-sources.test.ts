@@ -212,4 +212,114 @@ void test('a verdict is worth the text it judged: a retouch changes it, the book
   ];
   for (const other of retouched) assert.notEqual(other, judged);
   assert.equal(new Set(retouched).size, retouched.length);
+  // An answer that is not reworked keeps the fingerprint it had before the two forms existed
+  // (8/12/2026): computed by the function as it was at 1400f3b, on this same text. The thirteen
+  // verdicts of December are held to it by scripts/editorial.test.ts.
+  assert.equal(judged, 'd8f56039d84efe4a0c54f40214e096f155b4a01411937962a214d91298d21d8b');
+});
+
+void test('a verdict covers what is said: the reply, each comeback, each ground, a limit under a fact (D23.1, D23.7)', () => {
+  const NB = String.fromCodePoint(0xa0);
+  const entry = {
+    objection: `«${NB}Ils vont tous partir${NB}»`,
+    answer: 'Le programme crée un impôt plancher de 2 % du patrimoine.',
+    supports: [{ id: 'p2c2-s02-m03', sha256: 'a'.repeat(64), quote: true }],
+    reply: {
+      text: 'Des départs existent, mais peu. Le programme crée un impôt plancher.',
+      rests_on: [{ on: 'p2c2-s02-m03' }, { on: 'items.0' }],
+    },
+    comebacks: [
+      {
+        heard: `«${NB}Donc personne ne part ?${NB}»`,
+        reply: { text: 'Si : des départs existent.', rests_on: [{ on: 'items.0', where: 'p. 3' }] },
+      },
+    ],
+    studies: {
+      lead: 'L’étude ne montre pas de départ massif.',
+      items: [
+        {
+          text: 'Chaque année, 0,2 % part.',
+          limit: 'L’étude ne porte pas sur cet impôt.',
+          source: { by: 'CAE', where: 'p. 3' },
+        },
+      ],
+      close: 'Fin.',
+    },
+  };
+  const records: SourceRecord[] = [
+    {
+      for: 'items.0',
+      url: 'https://a.org/a.pdf',
+      where: 'p. 3',
+      excerpt: '0,2 %',
+      consulted_on: '2026-11-23',
+    },
+    {
+      for: 'comebacks.0',
+      url: 'https://a.org/a.pdf',
+      where: 'p. 3',
+      excerpt: 'des départs existent',
+      consulted_on: '2026-12-08',
+    },
+  ];
+  const judged = judgedSha256(entry, records);
+  const [comeback] = entry.comebacks;
+  assert.ok(comeback !== undefined);
+  const [fact] = entry.studies.items;
+  assert.ok(fact !== undefined);
+  const retouched = [
+    // A word of the reply, a ground it rests on, the page shown under it.
+    judgedSha256(
+      { ...entry, reply: { ...entry.reply, text: entry.reply.text.replace('peu', 'rares') } },
+      records,
+    ),
+    judgedSha256(
+      { ...entry, reply: { ...entry.reply, rests_on: [{ on: 'p2c2-s02-m03' }] } },
+      records,
+    ),
+    judgedSha256(
+      {
+        ...entry,
+        comebacks: [
+          {
+            ...comeback,
+            reply: { ...comeback.reply, rests_on: [{ on: 'items.0', where: 'p. 4' }] },
+          },
+        ],
+      },
+      records,
+    ),
+    // A comeback as heard, its reply, one comeback more.
+    judgedSha256(
+      { ...entry, comebacks: [{ ...comeback, heard: `«${NB}Donc aucun départ ?${NB}»` }] },
+      records,
+    ),
+    judgedSha256(
+      { ...entry, comebacks: [{ ...comeback, reply: { ...comeback.reply, text: 'Si.' } }] },
+      records,
+    ),
+    judgedSha256({ ...entry, comebacks: [comeback, comeback] }, records),
+    // The limit under a fact, and its withdrawal.
+    judgedSha256(
+      {
+        ...entry,
+        studies: { ...entry.studies, items: [{ ...fact, limit: 'L’étude porte sur 2017.' }] },
+      },
+      records,
+    ),
+    judgedSha256(
+      {
+        ...entry,
+        studies: { ...entry.studies, items: [{ text: fact.text, source: fact.source }] },
+      },
+      records,
+    ),
+    // The excerpt attested for a reply.
+    judgedSha256(entry, records.slice(0, 1)),
+  ];
+  for (const other of retouched) assert.notEqual(other, judged);
+  assert.equal(new Set(retouched).size, retouched.length);
+  // The same page with « ne pas dire » beside what it says is another text — and no page at all:
+  // the build refuses both forms at once (src/lib/replies.ts).
+  assert.notEqual(judgedSha256({ ...entry, avoid: 'Ne pas dire.' }, records), judged);
 });

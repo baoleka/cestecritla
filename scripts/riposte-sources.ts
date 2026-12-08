@@ -95,10 +95,22 @@ export interface SourceRecord {
   attested?: Attestation;
 }
 
+/** What the machine that holds the book wrote of an answer (scripts/riposte-book.ts). */
+export interface BookAttestation {
+  /** The day, in Paris. */
+  on: string;
+  /** The fingerprint of the text that was checked: retouched since, it is attested no more. */
+  judged_sha256: string;
+}
+
 export interface SourcesFile {
   meta: Record<string, unknown>;
   entries: Record<string, SourceRecord[]>;
   verified: Record<string, unknown>;
+  /** The models that wrote each answer, from the history: its verifier is none of them. */
+  written_by?: Record<string, string[]>;
+  /** The figures of each spoken answer that the book holds, read in the book (D23.2). */
+  book?: Record<string, BookAttestation>;
 }
 
 export const sha256 = (bytes: string | Uint8Array): string =>
@@ -122,18 +134,28 @@ export function canonical(value: unknown): unknown {
 export interface Judged {
   objection: string;
   answer: string;
-  avoid: string;
+  /** What not to say: the form of a page that is not reworked (src/lib/replies.ts). */
+  avoid?: string;
+  /** What to say, and what comes back: the form of a reworked page (D23.1). */
+  reply?: unknown;
+  comebacks?: unknown;
   /** The measures it rests on, each pinned by its fingerprint: the book they were read in. */
   supports: readonly unknown[];
+  /** The block of proofs, the limit under a fact with it (D23.7). */
   studies?: unknown;
 }
 
 /**
  * The fingerprint of the text a verifier judged: our words — the objection, the answer, what not
- * to say, the block of proofs —, the measures they rest on, and the excerpts of the documents,
- * each with its address and its page. Its address, its chip and its review are not judged; the
- * attestations and the days of reading are not text. A verdict is worth this fingerprint only:
- * any retouch annuls it, and scripts/editorial.test.ts refuses it (S3b).
+ * to say or what to say and what comes back, the block of proofs —, the measures they rest on,
+ * and the excerpts of the documents, each with its address and its page. Its address, its chip
+ * and its review are not judged; the attestations and the days of reading are not text. A verdict
+ * is worth this fingerprint only: any retouch annuls it, and scripts/editorial.test.ts refuses it
+ * (S3b).
+ *
+ * Only the keys an answer HAS are written: an answer that is not reworked yet keeps the
+ * fingerprint — and so the verdict — it had before the two forms existed (PLAN-QUOI-DIRE §5; the
+ * thirteen verdicts of December are the proof that the schema changed nothing for them).
  */
 export function judgedSha256(entry: Judged, records: readonly SourceRecord[]): string {
   const excerpts = records
@@ -148,7 +170,9 @@ export function judgedSha256(entry: Judged, records: readonly SourceRecord[]): s
   const judged = {
     objection: entry.objection,
     answer: entry.answer,
-    avoid: entry.avoid,
+    ...(entry.avoid === undefined ? {} : { avoid: entry.avoid }),
+    ...(entry.reply === undefined ? {} : { reply: entry.reply }),
+    ...(entry.comebacks === undefined ? {} : { comebacks: entry.comebacks }),
     supports: entry.supports,
     studies: entry.studies ?? null,
     excerpts,

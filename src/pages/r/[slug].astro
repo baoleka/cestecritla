@@ -15,7 +15,7 @@ import Authorship from '../../components/Authorship.astro';
 import Base from '../../layouts/Base.astro';
 import Studies from '../../components/Studies.astro';
 import Supports from '../../components/Supports.astro';
-import { prose, resolve, ripostes, type Riposte } from '../../lib/editorial.ts';
+import { prose, resolve, ripostes, spoken, type Riposte } from '../../lib/editorial.ts';
 import { kindsOf } from '../../lib/proofs.ts';
 import { t } from '../../lib/strings.ts';
 import { pageWordsFile } from '../../lib/words-built.ts';
@@ -44,6 +44,15 @@ export function getStaticPaths() {
 }
 
 const { entry, next, moved } = Astro.props;
+/**
+ * An answer reworked for conversation says what to say and what comes back (D23.1, 8/12/2026):
+ * its page is drawn at lot 1 of PLAN-QUOI-DIRE (§4). Until then such an answer stops the build —
+ * printed with this template it would lose what it says, and a page is whole in one form or the
+ * other.
+ */
+if (spoken(entry)) {
+  throw new Error(`riposte:${entry.id}: an answer to say, and no page drawn for it yet`);
+}
 const supports = moved ? [] : resolve(`riposte:${entry.id}`, entry.supports);
 // The explained words of the answer (PLAN-MOTS, lot 4), where the build shows them on its pages.
 const Words = __CEL_WORDS_PAGES__ ? (await import('../../components/Words.astro')).default : null;
