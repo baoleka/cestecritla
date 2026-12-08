@@ -13,7 +13,7 @@ Ce document tient les textes que l'éditeur valide mot pour mot, lot par lot : l
 >
 > Les textes ci-dessous sont ceux qu'il a validés, mot pour mot : « accepted », jamais « reviewed ». Ils ont été écrits par la session (Opus 5.5) ; changer un mot redemande sa validation et une vérification de plus.
 >
-> **Nouveau depuis la build en ligne** (commit `018e4d1`) : quatre réponses aux objections (§1) ; un genre de preuve nouveau, avec ses mots, deux lignes de bas de page et deux phrases changées (§2) ; cent six mots pour la liste des mots du site (§3). Rien de tout cela n'est encore servi : la mise en ligne reste ton accord du moment.
+> **Nouveau depuis la build en ligne** (commit `018e4d1`) : quatre réponses aux objections (§1) ; un genre de preuve nouveau, avec ses mots, deux lignes de bas de page et deux phrases changées (§2) ; cent six mots pour la liste des mots du site (§3). Rien de tout cela n'était servi avant ta validation : la production le sert depuis le 8 décembre 2026, 4 h 17 (D22.23).
 >
 > **Ce que ta validation change** : chaque réponse validée passe à « accepted », sous ton nom, avec une ligne de décision du jour qui la nomme. Jamais « reviewed » : le site continue de dire « Préparé avec une IA ». Un verdict ne vaut que pour l'empreinte du texte jugé : changer un mot redemande ta validation et une vérification de plus.
 >

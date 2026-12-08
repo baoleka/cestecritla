@@ -201,7 +201,7 @@
 
 ## Lot B — Justice et quartiers
 
-> **État au 8 décembre 2026, dans la nuit** : les quatre réponses sont écrites, vérifiées, et validées mot pour mot par l'éditeur (D22.19 à D22.22) : « accepted », jamais « reviewed ». Chacune a le verdict « ok » d'un vérificateur d'un autre modèle sur l'empreinte de son texte final. Ce vérificateur est Sonnet 5.5, Fable 5.2 étant hors quota. Leur texte, et ce qui reste discutable, sont dans `TEXTES-OBJECTIONS.md` ; il a suivi chaque recommandation de la session sur les points discutables (D22.22).
+> **État au 8 décembre 2026, dans la nuit** : les quatre réponses sont écrites, vérifiées, et validées mot pour mot par l'éditeur (D22.19 à D22.22) : « accepted », jamais « reviewed ». Elles sont en ligne depuis 4 h 17 (D22.23). Chacune a le verdict « ok » d'un vérificateur d'un autre modèle sur l'empreinte de son texte final. Ce vérificateur est Sonnet 5.5, Fable 5.2 étant hors quota. Leur texte, et ce qui reste discutable, sont dans `TEXTES-OBJECTIONS.md` ; il a suivi chaque recommandation de la session sur les points discutables (D22.22).
 >
 > **Le critère d'arrêt du §4** est tenu pour les quatre. Pour `controles` et `quartiers`, il l'est selon la lecture de la règle que la session recommandait, et que l'éditeur a retenue (D22.19) :
 > - `controles` a eu un A au troisième et dernier tour, corrigé puis revérifié : il n'est pas « gardé », et les tours 1 et 2, sans A, sont les deux tours de suite ;

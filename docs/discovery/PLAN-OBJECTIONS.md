@@ -530,3 +530,15 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
 
   Poids : accueil 19 614 octets gzip pour 20 480 ; données du premier usage 132 991 pour 137 216 ; script de la feuille 16 874 pour 17 408.
 - **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.
+
+### 8 décembre 2026, au petit matin — le lot B en ligne (D22.23)
+- **Ses réponses, vers 4 h** (D22.23) : le push, puis l'aperçu, puis la production. Sa décision est commitée d'abord (`30de4c6`), pour que le commit servi la porte ; les deux builds en sont tirées, sur un arbre propre.
+- **L'aperçu** `beta.cestecritla.fr` sert le lot B depuis 4 h 02 (3 h 02 UTC), Worker `cestecritla-preview` version `3dc51674`. **La production** — `cestecritla.fr` et `www` — depuis 4 h 17 (3 h 17 UTC), Worker `cestecritla` version `22b8b420`, commit `30de4c6` (`home.serving`).
+  - **Ce qui a changé** : seize fichiers envoyés, 1 396 déjà en ligne. Neuf sont nouveaux : les quatre pages, leurs quatre fichiers de mots, le fichier de « En clair ». Sept ont changé : l'accueil et ses puces, la liste des objections, « Argent public » (son objection suivante), À propos, Méthode, Exactitude, le plan du site. Le script de la feuille ne change pas : même fichier, même nom.
+  - **Vérifié en ligne** :
+    - sur les trois hôtes, 1 411 fichiers sur 1 414 identiques à la build (les trois écarts connus) ;
+    - la sonde de la feuille donne 278 « ok » sur l'aperçu, 278 sur `cestecritla.fr` et 278 sur `www`, dans trois moteurs. Elle tape désormais les sept objections nouvelles telles que la page les écrit : chacune montre « En clair », notre réponse, puis les mesures sur lesquelles elle s'appuie ;
+    - les poids, mesurés sur la build : accueil 19 614 octets gzip pour 20 480 ; données du premier usage 132 991 pour 137 216 ; script de la feuille 16 874 pour 17 408.
+  - **Les onglets ouverts avant le déploiement** (leçon de R73), sur l'aperçu puis sur la production, dans trois moteurs : tous bons. Un onglet qui avait déjà demandé rend un tour entier, « En clair » compris. Un onglet qui n'avait jamais demandé rend un tour de trois liens, sans « En clair » ni mot de panne : le fichier de « En clair » qu'il nomme n'est plus servi. Recharger la page rend tout.
+- **Le push** est accordé (D22.23) et part quand sa clé est chargée ; `git log origin/main..main` dit ce qui reste.
+- **Prochain : le lot C** (immigration : `rip-24` à `rip-26`, la 26 sous réserve). Ses textes, le push, l'aperçu et la production seront ses accords du moment. Avant d'écrire : une copie brute de chaque page officielle de chapitre, chargée une fois (D22.22).
