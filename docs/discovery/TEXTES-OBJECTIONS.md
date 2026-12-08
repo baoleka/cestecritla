@@ -275,6 +275,7 @@ Le plan (§4) demande deux tours de suite sans trouvaille A (faux, périmé, plu
     - **l'élection des présidents par le Parlement**, sans la décision de 2009 : c'est le point 9, déjà tranché.
     - Ses trois C : le règlement européen et ses garde-fous ; un avis qui porte sur une proposition de loi plus étroite que le programme ; une décision de juillet qui ne touche le programme que de loin.
     - *Recommandé : tels quels, classés C.* Je te le soumets avec l'accord pour le push.
+    - **Ta réponse (D22.31) : « Tels quels, classés C ».** La page ne change pas.
 
 ### 5. Ce qui a été vérifié
 
