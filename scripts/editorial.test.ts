@@ -546,7 +546,6 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
     'Chiffres des études vérifiés contre leurs documents, liés sous chacun.',
   );
   assert.equal(checkedLine([], say), null);
-  assert.throws(() => checkedLine(['court'], say), /D22\.9/);
   assert.throws(() => checkedLine(['study', 'court'], say), /D22\.9/);
   // The order of the title is the order of the list, whatever the order of the figures.
   const block = (courts: boolean[]): Parameters<typeof kindsOf>[0] => ({
@@ -578,6 +577,20 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
   assert.equal(
     checkedLine(['study', 'report', 'court'], say),
     'Chiffres et décisions de justice vérifiés contre leurs documents, liés sous chacun.',
+  );
+  // A page that cites only judges, or public reports and judges, came with lot D: new texts of
+  // that lot, his to validate word for word (D22.9).
+  assert.equal(
+    checkedLine(['court'], say),
+    'Décisions de justice vérifiées contre leurs documents, liées sous chacune.',
+  );
+  assert.equal(
+    proofsTitle(['report', 'court'], say),
+    `Ce que disent les rapports publics et les juges${NBSP}:`,
+  );
+  assert.equal(
+    checkedLine(['report', 'court'], say),
+    'Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun.',
   );
   assert.deepEqual(
     kindsOf({ items: [{ source: { kind: 'report' } }, { source: { kind: 'statistic' } }] }),

@@ -623,3 +623,67 @@ Mêmes sources interdites que la page : presse, institut de camp, ONG sans méth
   - les copies brutes des trois pages de chapitre, effacées ;
   - les cinq fichiers que le camp d'en face avait écrits, effacés aussi.
 - **Prochain : le lot D** (médias et démocratie : les médias, la radicalité sous réserve, l'antisémitisme sur pièces, D22.10). Ses textes, le push, l'aperçu et la production seront ses accords du moment. Avant d'écrire : une copie brute de chaque page officielle de chapitre, chargée une fois (D22.22). Le vérificateur d'un autre modèle peut redevenir Fable 5.2, dont le quota revient le 8 décembre à 19 h.
+
+### 8 décembre 2026, au soir — lot D, écrit et vérifié, montré à l'éditeur
+- **Étiquette** locale `prod-avant-objections-d` sur `23366a3`, le commit servi. Les mesures lues l'ont été par la session seule, dans les sections de D22.6 : p5c1-s06, p5c1-s01, p5c2-s01 et p3c4-s01. Aucune autre. `scripts/probe-2026.ts` a cherché dix motifs dans le livre entier, sans rien imprimer d'autre que des identifiants et des nombres.
+- **Les pages officielles des chapitres** p5c1, p5c2 et p3c4 : une copie brute chacune, chargée une fois par la session et lue par toutes les passes (D22.22). Elles sont hors du dépôt, et effacées à la fin du lot.
+- **Écrit dans l'arbre de travail, « pending »** :
+  - les trois réponses, en fin de `data/2026/riposte.json` :
+    - `rip-27` `medias`, avec des rapports publics et des décisions de justice : la décision n° 84-181 DC du Conseil constitutionnel (1984), l'avis du Conseil d'État du 29 janvier 2026 et sa décision n° 512798 du 27 juillet 2026 ;
+    - `rip-28` `radicalite`, avec une décision de justice : la décision n° 512694 du Conseil d'État (27 février 2026). Le plan la gardait « sous réserve » (D22.9 e) ; elle tient sa condition : trois mesures de deux sections, sans doubler `institutions` ni nommer personne, et un libellé dont le sujet est le programme ;
+    - `rip-29` `antisemitisme`, le programme seul, sans bloc (D22.10) ;
+  - leurs preuves dans `eval/riposte-sources.json` : 29 et 8 extraits, 37 en tout ;
+  - leurs questions dans `eval/ask-2026.json` (`o27` à `o29`, `v27` à `v29` ; 196 questions) ;
+  - six citations entières de plus, 49 sur 50 (D22.5) ;
+  - 48 racines jugées (`data/2026/vocabulary.json`) : 47 « claires », 1 « à surveiller » sans explication, aucun nom ;
+  - deux lignes du bas nouvelles : l'une pour une page qui ne cite que des juges, l'autre pour une page qui cite des rapports publics et des juges.
+- **Les passes** (détail : `20-objections.md`) :
+  - vérificateur d'un autre modèle, Sonnet 5.5 (Fable 5.2 hors quota) : « ok » sur l'empreinte du texte final de chacune. Pour `radicalite`, à la troisième passe ; pour `antisemitisme`, à la quatrième. Pour `medias`, à la cinquième, puis à la sixième, après qu'un extrait a été raccourci (plus bas) ;
+  - camp d'en face, Sonnet 5.5 : trois tours. `radicalite` n'a eu aucun A. `antisemitisme` en a eu un au tour 1, corrigé, puis aucun aux tours 2 et 3. `medias` en a eu un à chacun des trois tours, chaque fois corrigé ;
+  - lecteurs hostiles : trois tours, hors du dépôt, Sonnet 5.5 et Haiku 5.5 ;
+  - le critère d'arrêt est tenu pour `radicalite` et `antisemitisme`. Pour `medias`, il n'y a jamais eu deux tours de suite sans A : la question lui est posée avant tout le reste.
+- **Écarts et omissions, dits tels quels** :
+  - au tour 1, deux sous-agents ont écrit des fichiers dans le dossier de travail de la session, contre leur consigne : le camp d'en face de `medias` et un sous-agent de `radicalite`. Rien n'est entré dans le dépôt ni dans `private/`. Depuis le tour 2, le camp d'en face a un dossier de travail à lui. Ces fichiers sont effacés à la fin du lot ;
+  - l'anti-fuite ne tourne pas dans la copie jetable, qui n'a pas `private/` : la session l'a lancée elle-même sur les textes, le dossier et les données du lot. Elle a trouvé quatre passages de neuf mots ou plus du livre, tous réécrits. L'un était le nom complet de l'Arcom, dans un extrait de l'avis du Conseil d'État, que le livre écrit aussi. L'extrait raccourci a changé l'empreinte de `medias`, sans changer un mot de la page, et le vérificateur est repassé ;
+  - comme aux lots précédents, aucune question « avec charge » n'entre dans le jeu d'essai de « Demander » : les formes chargées du lot sont essayées hors du dépôt (`TEXTES-OBJECTIONS.md`, partie D, §4, points 16 et 17).
+- **Les portes, sur une copie jetable hors du dépôt où les trois réponses sont acceptées** :
+  - `contrast`, les trois builds, `typecheck` et `lint` : sans erreur ;
+  - `a11y` : 320 vérifications, 32 pages dont `/r/medias/`, la page au bloc le plus long, aucune en échec ;
+  - `e2e` : 50, 47 et 47 vérifications ; `e2e:words` : 40, 33 et 33 ; `e2e:ask` : 110, 103 et 103 ; `e2e:game -- --no-lab` : 303, 286 et 286 ;
+  - `e2e:sheet`, sur une build d'essai refaite après les tests (ils réécrivent `design/contrast-matrix.json`, comme aux lots B et C) : 129, 121 et 121 ;
+  - les tests du dépôt : 774 passent, 12 sont sautés (sans `private/`), 2 échouent comme attendu : la ligne de décision du jour, et le cas `robots.txt` du test du retrait, qui passe dans le dépôt ;
+  - toutes rejouées sur la version 10 de `medias`, sauf le jeu, joué sur la version 9 : la retouche ne change qu'une phrase du bloc de `medias`, que le jeu ne lit pas ;
+  - les poids en gzip -9 : accueil 19 809 octets pour 20 480, premier usage 133 875 pour 137 216, script de la feuille 16 874 pour 17 408.
+- **« Demander »**, essayé hors navigateur sur les règles telles qu'elles sont : chacune des vingt-huit réponses, telle qu'écrite, est reconnue comme elle-même et montrée comme notre réponse, sur ses mesures. Les 190 questions d'avant du jeu d'essai sont reconnues comme avant ; les six nouvelles le sont comme elles-mêmes.
+- **Montré à l'éditeur** : `TEXTES-OBJECTIONS.md`, partie D (non commité avant sa réponse), quatre captures à 390 px — les trois pages et les puces de l'accueil —, puis deux dialogues de questions.
+
+### 8 décembre 2026, au soir — ses réponses sur le lot D (D22.28 à D22.30)
+- **Ses réponses, toutes sur l'option recommandée** :
+  - pour `medias`, « 4e tour, puis je valide » : le camp d'en face relit le texte final ; s'il ne trouve aucun A, la réponse entre telle qu'il la valide ; s'il en trouve un, elle sort du lot ;
+  - `radicalite` et `antisemitisme`, validées mot pour mot (D22.28) ;
+  - les 48 mots tels que jugés, les deux lignes du bas et « Vingt-huit » (D22.29) ;
+  - les vingt-huit puces, telles quelles ; les cinq questions chargées qui reçoivent nos phrases et l'écart des dates, tels quels pendant le chantier et au registre (R75) ; un rappel le 1er mars 2027 pour relire l'état du droit sous deux faits ; les autres points du §4, comme recommandé, dont les dix formes chargées en porte (D22.30).
+- **Le quatrième tour sur `medias`** (Sonnet 5.5, sur le texte final) : aucun A. La réponse entre donc dans le lot, validée (D22.28). Il relève trois B, que la session classe C. Ils lui sont soumis avec l'accord du push (`TEXTES-OBJECTIONS.md`, partie D, §4, point 19) :
+  - les sondages : il cite un arrêt de 2001 qu'il n'a lu qu'en résumé, et qu'il classe lui-même C tant qu'il n'est pas vérifié ;
+  - la réserve d'interprétation de 1984 : « pour les rachats à venir » la rend ;
+  - l'élection par le Parlement : c'est le point 9, déjà tranché.
+- **La sixième passe du vérificateur sur `medias`**, sur l'extrait raccourci : « ok », sur l'empreinte `debde95c4dd9…`.
+- **Écrit sur sa parole** :
+  - « accepted », par Baoleka, le 08/12/2026, pour `rip-27`, `rip-28` et `rip-29` ; `verified` à l'empreinte de chaque texte final ;
+  - le kit de chaînes 0.21.0 (`about.ai_reviewed` : « Vingt-huit » ; `concept.authorship.courts` et `concept.authorship.reports_courts`) ;
+  - `/r/medias/` dans la porte d'accessibilité ; `radicalite` dans la liste littérale de `scripts/game-page.test.ts` (elle s'appuie sur une section dont le jeu ne tire aucun mot ; `DOOR_THEMES` ne bouge pas) ;
+  - la porte des dix formes chargées du lot (`scripts/chat-local.test.ts`), sans toucher aux règles. Elle échoue bien quand on y glisse l'une des cinq questions qui reçoivent nos phrases (essayé, puis retiré) ;
+  - R75 étendu au registre des risques ;
+  - le rappel : `recheck_on` au 1er mars 2027 sur l'extrait qui porte chacun des deux faits, la note `recheck` de `eval/riposte-sources.json`, et `scripts/riposte-recall.ts`, dont le ticket nomme désormais la série et l'état du droit (son test, `.github/workflows/watch.yml`, `scripts/README.md`) ;
+  - les mentions « à valider » retirées de `20-objections.md` et `TEXTES-OBJECTIONS.md`.
+- **Les portes sur l'arbre du dépôt, indexé, avant le commit** : toutes vertes :
+  - les quatre builds ;
+  - `tsc` ; contraste ; `typecheck` ; `lint` ;
+  - les tests du dépôt : 787 sur 788, un sauté. La build d'essai de la feuille est faite avant eux, puis refaite après : ils la lisent, et ils réécrivent un fichier qu'elle doit précéder ;
+  - `publish:2026 -- --check` ; les preuves hors ligne, 241 extraits sur 241 retrouvés (237 mot pour mot, 4 au niveau squelette), dont les 37 du lot D ;
+  - `a11y` : 320 vérifications sur 32 pages ;
+  - dans trois moteurs : `e2e` 50, 47 et 47 ; `e2e:words` 40, 33 et 33 ; `e2e:ask` 110, 103 et 103 ; `e2e:game` 303, 286 et 286, sans les mesures du labo, comme la CI ; `e2e:sheet` 129, 121 et 121 ;
+  - l'anti-fuite, 9 sur 9.
+
+  Poids : accueil 19 809 octets gzip pour 20 480 ; données du premier usage 133 875 pour 137 216 ; script de la feuille 16 874 pour 17 408, inchangé.
+- **Ensuite** : un seul commit `feat(riposte)`. Le push, l'aperçu et la production restent ses accords du moment.

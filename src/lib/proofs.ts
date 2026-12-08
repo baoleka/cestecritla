@@ -59,13 +59,17 @@ export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
 
 /**
  * The key of the sentence under a page that says what was checked, by the set of kinds the page
- * cites — one sentence per set, since a sentence is the editor's to validate whole.
+ * cites — one sentence per set, since a sentence is the editor's to validate whole. A page that
+ * cites only judges, or public reports and judges, came with lot D (8/12/2026): its sentence came
+ * with it, his to validate (D22.9).
  */
 export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   study: 'concept.authorship.studies',
   report: 'concept.authorship.reports',
+  court: 'concept.authorship.courts',
   'study+report': 'concept.authorship.studies_reports',
   'statistic+report': 'concept.authorship.statistics_reports',
+  'report+court': 'concept.authorship.reports_courts',
   'study+report+court': 'concept.authorship.studies_reports_courts',
 };
 

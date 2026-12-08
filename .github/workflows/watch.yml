@@ -168,10 +168,12 @@ jobs:
             gh issue create --title "$title" --body-file /tmp/words-body.md --label mots
           fi
 
-      # The proofs of our answers that belong to a series — a monthly count, a yearly note — are
-      # read again on the day their excerpt names (PLAN-OBJECTIONS §5, S4; R72): a dated study is
-      # never recalled. Once per due day, the latest one. It asks nothing of the network
-      # (D14.13), and it is not a guard: a figure a new edition changed stays until rewritten.
+      # The proofs of our answers that belong to a series — a monthly count, a yearly note — and
+      # the facts that rest on the state of the law — an awaited law, a circular per election —
+      # are read again on the day their excerpt names (PLAN-OBJECTIONS §5, S4; R72; D22.30): a
+      # dated study is never recalled. Once per due day, the latest one. It asks nothing of the
+      # network (D14.13), and it is not a guard: a figure a new edition changed stays until
+      # rewritten.
       - name: Are proofs of our answers due for a reading?
         id: proofs
         run: |
@@ -189,7 +191,7 @@ jobs:
           key="$(printf '%s' "$title" | cut -d']' -f1)]"
           tail -n +3 /tmp/proofs.md > /tmp/proofs-body.md
           gh label create preuves --force --color 212320 \
-            --description "Réponses aux objections : relire une série"
+            --description "Réponses aux objections : relire une série ou l'état du droit"
           found="$(KEY="$key" gh issue list --state all --limit 1000 --json title --jq '[.[] | select(.title | startswith(env.KEY))] | length')"
           if [ "$found" = "0" ]; then
             gh issue create --title "$title" --body-file /tmp/proofs-body.md --label preuves

@@ -837,3 +837,282 @@
   - l'effet du bloc sur un lecteur réel ;
   - qu'aucune édition nouvelle ne paraisse avant le vote. Deux séries sont rappelées à date : le rapport annuel de performances et l'analyse de l'exécution budgétaire de la mission Santé, attendus en avril 2027 (`recheck_on` le 20 avril 2027) ;
   - l'article paru en août 2026 au *Journal of Human Resources*, dont seul le résumé est public : ses chiffres n'ont pas été lus.
+
+## Lot D — Médias et démocratie
+
+> **État au 8 décembre 2026, au soir** : les trois réponses, `medias` (rip-27), `radicalite` (rip-28) et `antisemitisme` (rip-29), sont écrites, vérifiées, et validées mot pour mot par l'éditeur (D22.28 à D22.30) : « accepted », jamais « reviewed ». Leur texte est dans `TEXTES-OBJECTIONS.md`, partie D.
+> - Le vérificateur rend « ok » sur le texte final de chacune : `medias` à la version 10 (sixième passe, après qu'un extrait de l'avis a été raccourci), `radicalite` à la version 8 (troisième), `antisemitisme` à la version 9 (quatrième).
+> - Le camp d'en face a fait trois tours sur chacune. `radicalite` n'a eu aucun A ; `antisemitisme`, un A au tour 1, puis aucun. **`medias` a eu un A à chacun des trois tours, chaque fois corrigé** : sur le choix de l'éditeur, un quatrième tour a relu le texte final, sans trouver de A (voir « Les passes du lot D, ensemble »).
+> - Les points que ce dossier laisse à l'éditeur sont listés pour lui, avec la recommandation de la session.
+>
+> **Lu dans `private/`, par la session seule (D22.6)** : les mesures de p5c1-s06, p5c1-s01, p5c2-s01 et p3c4-s01, le 8 décembre après-midi. Aucune autre section. `scripts/probe-2026.ts` a cherché dix motifs dans le livre entier, pour les trois réponses, sans rien imprimer d'autre que des identifiants et des nombres.
+>
+> **Les pages officielles des chapitres** (D22.22) : p5c1, p5c2 et p3c4, chargées une fois chacune par la session le 8 décembre, puis lues sur ces copies brutes par toutes les passes. Elles sont hors du dépôt, et effacées à la fin du lot.
+
+### rip-27 · `medias` · « Médias »
+
+- **Objection** : « Vous voulez contrôler les médias »
+- **Voisine en ligne** : aucune. Aucune réponse en ligne ne cite la section p5c1-s06.
+- **Objection, meilleure version** : « Faire élire les présidents de l'audiovisuel public par le Parlement, c'est les confier à la majorité du moment. Interdire des sondages, réguler les plateformes contre la désinformation, démanteler des groupes : c'est l'État qui choisit ce qu'on lit. Et le Conseil d'État lui-même juge qu'un plafond strict risquerait d'être contraire à la Constitution. »
+- **Thèse**
+  - Le texte veut démanteler les grands groupes détenus par des milliardaires et donner des droits collectifs aux rédactions, des droits aux abonnés et aux usagers. Il veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions.
+  - Le droit tient le pluralisme et l'indépendance des médias pour des objectifs de valeur constitutionnelle. Il dit aussi ce qu'une loi peut faire pour eux, et ce qu'elle ne peut pas faire : des règles plus rigoureuses pour l'avenir, mais l'existant ne se défait que sous conditions. Une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution.
+  - En juillet 2026, aucune loi ne prévoyait les règles que le règlement européen sur la liberté des médias exige.
+  - La page concède d'abord ce que l'objection a de vrai : l'élection par le Parlement, que l'Arcom fait aujourd'hui ; les sondages ; les plateformes. Elle ne promet pas que le démantèlement passerait tel quel, et ne dit pas que le Conseil d'État l'approuve. Elle ne nomme aucun propriétaire.
+- **Appuis du livre**
+
+| Identifiant | Empreinte | Citée en entier | Coût |
+|---|---|---|---|
+| p5c1-s06-k01 | `e686e1095576…` | oui | 1 |
+| p5c1-s06-m04 | `60fbc743c502…` | oui | 1 |
+| p5c1-s06-m06 | `dbd05ec1ca3d…` | non | 0 |
+| p5c1-s06-m08 | `37707bac12f9…` | non | 0 |
+
+  La ligne « ne pas dire » parle de deux autres mesures de la même section, sans les citer : p5c1-s06-m13 (les sondages) et p5c1-s06-m05 (les plateformes).
+
+- **Affirmations** (toutes **lues** le 8 décembre ; les 29 extraits sont retrouvés mot pour mot dans leur document par l'outil, niveau « exact »)
+
+| Phrase publiée | Source | Rang | Page | Extrait | Mesure | Ne mesure pas | Conclusion ou rapporté | Dernière édition |
+|---|---|---|---|---|---|---|---|---|
+| Ouverture : « Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle. Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive. » | l'avis du fait 2, qui cite les décisions n° 2009-577 DC (considérant 3) et n° 2000-433 DC (considérant 40) | 2 | p. 4 (point 11) et p. 5 (point 13) | p. 4 : « Le pluralisme et l'indépendance des médias constituent ainsi des objectifs à valeur constitutionnelle » ; p. 5 : « incombe au législateur, en fixant les règles tendant à la préservation du caractère pluraliste des courants d'expression socioculturels, de veiller à ce que leur application ne limite pas la liberté d'entreprendre dans des proportions excessives au regard de l'objectif constitutionnel du pluralisme » | deux principes que le Conseil constitutionnel a posés, tels que l'avis les rappelle | l'ouverture n'a pas de ligne de source sous elle : sa phrase 1 dit elle-même d'où elle vient. Le point 13 énonce son principe pour le pluralisme des courants d'expression, en matière audiovisuelle : la phrase 2 dit « la loi qui sert le pluralisme » depuis la version 10 (« la loi qui les sert » visait aussi l'indépendance) | des décisions du Conseil constitutionnel, que le Conseil d'État rapporte | les décisions ne changent pas |
+| En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle ». Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ». Pour l'avenir, la loi peut fixer des règles plus rigoureuses. Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif. Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes. Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ». | Conseil constitutionnel, décision n° 84-181 DC du 11 octobre 1984, loi visant à limiter la concentration et à assurer la transparence financière et le pluralisme des entreprises de presse — https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm (document `62286f4e855b…`) | 1 | considérants 38, 40 et 47 à 52 | c. 38 : « Considérant que le pluralisme des quotidiens d'information politique et générale auquel sont consacrées les dispositions du titre II de la loi est en lui-même un objectif de valeur constitutionnelle » ; « les lecteurs qui sont au nombre des destinataires essentiels de la liberté proclamée par l'article 11 de la Déclaration de 1789 soient à même d'exercer leur libre choix sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ni qu'on puisse en faire l'objet d'un marché » ; c. 47 : « s'il est loisible au législateur, lorsqu'il organise l'exercice d'une liberté publique en usant des pouvoirs que lui confère l'article 34 de la Constitution, d'adopter pour l'avenir, s'il l'estime nécessaire, des règles plus rigoureuses que celles qui étaient auparavant en vigueur » ; « il ne peut, s'agissant de situations existantes intéressant une liberté publique, les remettre en cause que dans deux hypothèses : celle où ces situations auraient été illégalement acquises ; celle où leur remise en cause serait réellement nécessaire pour assurer la réalisation de l'objectif constitutionnel poursuivi » ; c. 40 : « Une personne peut posséder ou contrôler plusieurs quotidiens nationaux d'information politique et générale si le total de leur diffusion n'excède pas 15 p 100 de la diffusion de tous les quotidiens nationaux de même nature » ; c. 48 à 52 : la loi « ne fait aucune référence au caractère licite ou illicite des conditions de création des situations existant au moment de la publication de la loi » ; « il ne peut être valablement soutenu que le nombre, la variété de caractères et de tendances, les conditions de diffusion de ces quotidiens méconnaîtraient actuellement l'exigence de pluralisme de façon tellement grave qu'il serait nécessaire, pour restaurer celui-ci, de remettre en cause les situations existantes » ; « ne se justifient ni par une référence à l'illégalité de ces situations ni par la nécessité de restaurer un pluralisme effectif qui aurait déjà disparu et ne sont donc pas conformes à la Constitution » ; l'article 13, alinéa 1er, « tend à interdire que soient dépassés les plafonds définis aux articles 10, 11 et 12 lorsque ce dépassement serait le résultat d'opérations d'acquisitions ou de prises de contrôle postérieures à la publication de la loi » ; « dans l'acception ainsi strictement définie, les dispositions de l'alinéa 1er de l'article 13 ne sont contraires ni à l'article 11 de la Déclaration de 1789, ni à aucun principe ou règle de valeur constitutionnelle » | ce que le Conseil constitutionnel a jugé en 1984 d'une loi sur la presse quotidienne | le programme, que le Conseil n'a jamais jugé. Les autres médias : la décision porte sur les quotidiens, et la page le dit. La réserve d'interprétation (c. 41, 44, 51, 52 et 56 : les plafonds, « prises isolément », « seraient évidemment inconstitutionnelles ») : « pour les rachats à venir » rend la restriction, sans le mot « réserve » | décision | une décision ne change pas. Plus récentes sur le même principe : les décisions n° 2000-433 DC et n° 2009-577 DC, que l'avis cite et que l'ouverture reprend |
+| En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information. Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution. Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom. Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions. Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ». | Conseil d'État, assemblée générale, séance du 29 janvier 2026, avis n° 410481 sur la proposition de loi n° 2216 visant à empêcher la constitution de monopoles économiques dans les secteurs des médias, saisi le 16 janvier 2026 par la présidente de l'Assemblée nationale — https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf (document `d1da780d6d2c…`, 9 pages) | 2 | p. 1 (point 1), p. 3 (point 8), p. 6 (points 15, 16 et 17) | p. 1 : « Séance du jeudi 29 janvier 2026 » ; « Saisi, le 16 janvier 2026, par la présidente de l'Assemblée nationale » ; p. 6 : « la pertinence d'une évolution de la régulation qui serait fondée, non plus sur un contrôle du pluralisme limité à l'évaluation de l'audience « potentielle » totale des seuls médias traditionnels, mais étendue à l'intégralité des médias offrant des contenus d'information » ; « la prohibition stricte du contrôle par une même personne d'un ensemble de médias d'information, dont la part d'influence cumulée excèderait un certain seuil risquerait de porter, à la liberté d'entreprendre et à la liberté de communication elle-même, une atteinte qui ne serait pas adéquate, nécessaire et proportionnée et serait dès lors contraire aux exigences constitutionnelles. » ; « la détermination d'un seuil de part d'influence pourrait, plutôt que d'interdire son dépassement, avoir pour conséquence en cas de dépassement de déclencher un contrôle ou une enquête de l'Autorité de régulation de la communication » ; « Le constat d'un insuffisant respect du pluralisme conduirait l'Autorité de régulation de la communication audiovisuelle et numérique, par le biais » ; « à exiger la prise de mesures visant à le rétablir » ; « pouvant aller jusqu'à l'obligation de procéder à des cessions ou des restructurations si aucun autre moyen d'assurer le respect du pluralisme n'est envisageable » ; p. 3 : « il n'est pas établi qu'une opération de croissance externe ou interne dans ce secteur implique toujours, par elle-même, une atteinte au pluralisme et à l'indépendance des médias. » ; « les mesures prises pour préserver le pluralisme doivent toujours trouver leur origine dans la démonstration d'une atteinte à celui-ci, qui ne peut être présumée. » | l'avis du Conseil d'État, en janvier 2026, sur une proposition de loi qui plafonnait l'influence cumulée d'une même personne | le programme, que l'avis n'examine pas : la page ne dit pas qu'il le juge. Le sort de la proposition (examinée en commission, rapport n° 2429 ; en séance le 12 février 2026) : la page n'en dépend pas. Le point 8 reconnaît aussi « le risque que la constitution de positions dominantes combinées dans plusieurs types de médias fait courir au pluralisme » : non retenu, voir les passes. Le point 20 (abroger les règles actuelles demanderait d'abord une analyse d'impact) : non retenu | estimations du Conseil d'État lui-même ; il rend un avis, qui ne lie personne. **Il est rangé avec les rapports publics** (`source.kind` : « report »), pas avec les juges : le titre du bloc est « Ce que disent les rapports publics et les juges : » | pas d'avis plus récent trouvé. L'adresse qu'aurait un avis sur la proposition n° 3318 (`l17b3318_avis-conseil-etat.pdf`) répond 404 le 8 décembre, et le vérificateur n'en trouve aucun |
+| En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias. Il a rejeté le recours : c'est au législateur de fixer ces règles. | Conseil d'État, 5e et 6e chambres réunies, décision n° 512798, lecture du 27 juillet 2026 — https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798 (document `a0ec5b4ecc55…`) | 1 | motifs, article 1er | « Lecture du lundi 27 juillet 2026 » ; le règlement, article 22 : « Les États membres établissent, dans leur droit national, des règles de fond et de procédure permettant d'évaluer les concentrations sur le marché des médias susceptibles d'avoir un effet important sur le pluralisme des médias et l'indépendance éditoriale » ; « aucune disposition législative en vigueur, en particulier ni la loi du 1er août 1986 portant réforme du régime juridique de la presse ni la loi du 30 septembre 1986 relative à la liberté de communication, ne prévoit de règles susceptibles d'assurer la mise en oeuvre des dispositions de l'article 22 du règlement (UE) 2024/1083 du 11 avril 2024 » ; « relève du législateur en raison tant des dispositions de l'article 34 de la Constitution que de celles de l'article 1er de la loi organique du 20 janvier 2017 » | l'état du droit français au 27 juillet 2026 sur l'article 22 du règlement (UE) 2024/1083, et le rejet du recours | l'opération en cause, que la page ne nomme pas (« Ne pas nommer de propriétaires »). Les deux autres motifs du rejet (les ministres ne peuvent agir par règlement ; le juge ne peut ordonner un projet de loi) : rien n'est contredit. La loi depuis : voir la dernière colonne | décision | **à recontrôler avant le scrutin**. Une proposition de loi déposée le 13 octobre 2026 (n° 3318), lue par la session, veut confier ces règles à l'Arcom. Son exposé des motifs dit qu'à cette date aucune des mesures n'avait été adoptée. Elle n'est pas adoptée selon la seule source trouvée, un site d'avocats (non admis comme source) ; le vérificateur ne trouve ni adoption ni avis. Le fait, daté, reste vrai : une loi adoptée demain le rendrait incomplet, pas faux |
+
+  Clôture : « Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs ». »
+  - Source : l'avis, p. 4 (point 11) : « Le Conseil d'Etat rappelle que la liberté de communication proclamée par l'article 11 de la Déclaration des droits de l'homme et du citoyen est une liberté constitutionnelle particulièrement protégée » ; « Elle ne protège pas seulement les éditeurs de programmes mais également les auditeurs, téléspectateurs et lecteurs. »
+  - « Dans son avis » dit de quel document elle vient : sans ligne de source sous elle, une clôture se lit avec le dernier fait (la décision de juillet), et deux tours l'ont relevé.
+
+  La ligne « ne pas dire » : la phrase 1 (« que l'Arcom nomme aujourd'hui ») tient à l'article 47-4 de la loi n° 86-1067 du 30 septembre 1986, version en vigueur, lu sur Légifrance le 8 décembre 2026 par un navigateur. Les phrases 2 et 3 tiennent aux mesures p5c1-s06-m13 et p5c1-s06-m05 ; la phrase 4 au considérant 47 de 1984 ; la phrase 5 au point 15 de l'avis ; la phrase 6 à son point 8.
+
+- **Répliques adverses les plus fortes**
+  1. Le texte fait élire par le Parlement les présidents de l'audiovisuel public. En 2009, le Conseil constitutionnel a censuré un veto de commissions parlementaires sur leur révocation, au nom de la séparation des pouvoirs (décision n° 2009-577 DC, considérant 13 ; rang 1).
+  2. Le texte veut interdire des sondages et réguler les plateformes contre la désinformation (le programme, p5c1-s06-m13 et m05).
+  3. Une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution (l'avis, point 15 ; rang 2).
+  4. Une concentration n'est pas en elle-même une atteinte au pluralisme : elle « ne peut être présumée » (l'avis, point 8).
+  5. Le règlement européen exige des procédures de nomination « transparentes, ouvertes » pour les dirigeants des médias publics (article 5 ; cité par le camp d'en face d'après un résultat de recherche, non lu).
+- **Décision sur les répliques**
+  - La 2 est concédée dans la ligne « ne pas dire », depuis la version 7, et écrite comme le texte l'écrit depuis la version 9 (deux périodes : avant que les candidats soient connus, et les jours qui précèdent le vote).
+  - La 3 et la 4 sont dans le fait 2, et en « ne pas dire ».
+  - La 1 est un C, et ce jugement est celui de la session. La décision de 2009 juge un veto sur une révocation, pas une élection par le Parlement. En tirer que l'élection serait contraire à la Constitution serait notre propre analyse juridique. La page ne cache pas la mesure : c'est la première phrase de la ligne « ne pas dire ».
+  - La 5 est un C : le texte de l'article n'a été lu par personne sur pièces, et la page ne dit pas comment le Parlement élirait.
+- **Écarté**
+  - De l'annexe A : « 9 milliardaires possèdent 90 % des médias » (aucune source vérifiable) ; « 70 % d'intervenants de droite » ; le rapport de l'Assemblée nationale n° 490 (2022), écrit par l'auteure de la proposition qu'il défend.
+  - Le rapport du Sénat n° 593 (mars 2022) : rang 4, et des données de 2019. La thèse de la page tient au droit, pas à une mesure de la concentration.
+  - Le rapport n° 2429 sur la proposition n° 2216 (février 2026) : rang 4. Il écrit que la concentration des médias en France reste inférieure à la moyenne européenne ; la page ne dit rien du degré de concentration.
+  - L'avis, points 8 (le risque qu'il reconnaît) et 20 (une analyse d'impact avant d'abroger les règles actuelles) : voir les passes.
+- **Tests**
+  - titre seul : un reproche fait aux auteurs du programme (« Vous »), aucune population ;
+  - h1 seul : idem ;
+  - fait seul : chaque fait porte sa date (1984, janvier 2026, juillet 2026).
+- **Passes**
+  - **Vérificateur** : Sonnet 5.5, six passes.
+    - Tour 1 : « à corriger ».
+      - Le titre « Ce que disent les juges » rangeait l'avis, consultatif, avec les décisions : depuis la version 7, l'avis est rangé avec les rapports publics.
+      - L'ouverture disait que les juges « encadrent aussi ce qu'une loi peut imposer aux groupes qui existent déjà » : plus fort que la source, la limite venant des libertés et non des objectifs. Réécrite à la version 7.
+      - Trois réserves, reprises à la version 7 : « propose » pour une suggestion au conditionnel (« suggère ») ; la liste des droits des rédactions (« Par exemple ») ; le « pour l'avenir » du considérant 47.
+    - Tour 2 (version 7) : « ok », quatre réserves de nuance.
+    - Tour 3 (version 8) : « ok ». Trois réserves, dont l'antécédent de « ces mesures » (devenu « le démantèlement » à la version 9) et la ligne de source du fait 1, qui ne nommait pas le considérant 40 (ajouté à la version 9).
+    - Tour 4 (version 9) : « ok ». Il relève un écart léger de périmètre : « la loi qui les sert » visait le pluralisme et l'indépendance, quand le point 13 ne parle que du pluralisme. La session l'a corrigé : « la loi qui sert le pluralisme » (version 10).
+    - Tour 5 (version 10) : « ok », sur l'empreinte du texte final (`d680cc965c2e…`). Trois réserves, qui ne changent pas le verdict :
+      - « admis » (fait 1) ne dit pas la réserve d'interprétation de 1984 ; « pour les rachats à venir » en rend la portée ;
+      - le point 13 énonçait son principe pour les courants d'expression et l'audiovisuel : la phrase 2 de l'ouverture le dit de toute loi sur le pluralisme ;
+      - le fait 3 retient le motif central du rejet, pas les deux autres.
+      - Sur la proposition n° 3318 : elle confirme le fait 3 sans le changer ; ni adoption ni avis trouvés.
+    - Tour 6 (version 10, un extrait raccourci) : « ok », sur l'empreinte du texte final (`debde95c4dd9…`).
+      - L'anti-fuite trouvait, dans un extrait de l'avis (p. 6, point 17), le nom complet de l'Arcom, que le livre écrit aussi. L'extrait s'arrête désormais avant la fin de ce nom ; le texte de la page ne change pas.
+      - Il retrouve les douze extraits du fait 2 mot pour mot, aux pages dites, et l'extrait raccourci porte toujours « un contrôle de l'Arcom ».
+  - **Camp d'en face** (Sonnet 5.5)
+    - Tour 1 : 2 A, 5 B, 4 C.
+      - A, l'ouverture disait « Pour les juges », et la décision liée sous le premier fait ne contient pas la phrase : réécrite à la version 7.
+      - A, la clôture se lisait avec le mauvais document : réécrite à la version 7, puis à la version 8 (voir le tour 2).
+      - B : le Parlement qui élit les présidents ; les droits des rédactions ; ce que 1984 a admis et censuré ; l'état du droit (le fait 3, ajouté à la version 7) ; les sondages et les plateformes (concédés à la version 7).
+    - Tour 2 (version 7) : 1 A, 1 B, 7 C.
+      - A, la clôture, placée après la décision de juillet, se rattachait à elle : « Dans son avis, le Conseil d'État rappelle… » depuis la version 8.
+      - B, la page ne disait pas que le Conseil constitutionnel avait censuré en 1984 : les phrases 5 et 6 du fait 1, depuis la version 8.
+    - Tour 3 (version 8) : 2 A, 1 B, 3 C.
+      - A, la ligne « ne pas dire » prêtait au texte d'interdire des sondages « avant les élections » : il vise deux périodes. Écrite comme le texte à la version 9.
+      - A, l'ouverture disait « Pour le Conseil constitutionnel » au-dessus de la décision de 1984, qui ne contient pas la phrase : « Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État » depuis la version 9.
+      - B, la décision de 2009 sur l'audiovisuel public : reclassé C par la session (voir les répliques, la 1).
+      - Les C : le règlement européen (article 5) ; la portée de l'avis, qui ne juge pas le programme ; le point 8 et sa prémisse « en l'absence d'études ».
+    - Tour 4 (version 10, le texte final, sur le choix de l'éditeur) : 0 A, 3 B, 3 C. Il retrouve exactes les citations des décisions de 1984, de 2009 et de juillet 2026, et de l'avis ; l'article 47-4 inchangé depuis 2021 ; il ne trouve aucune décision de 2026 du Conseil constitutionnel qui périme la page. Selon lui, la proposition n° 2216 est passée en commission le 4 février 2026 (rapport n° 2429), sans adoption trouvée ; au tour 2, il ne trouvait pas non plus de résultat du vote en séance (**à lire**). Ses trois B, reclassés C par la session :
+      - les sondages : la page ne dit pas que la loi interdit déjà la publication la veille et le jour du vote, ni qu'en 2001 la Cour de cassation aurait écarté une interdiction d'une semaine (arrêt **à lire** : il ne l'a lu qu'en résumé, et le classe lui-même C tant qu'il n'est pas vérifié). La page concède la mesure ; elle ne dit ni qu'elle est nouvelle, ni qu'elle tiendrait devant un juge ;
+      - « Il a admis, pour les rachats à venir, les plafonds » : admis avec une réserve d'interprétation, qui les écarte quand un quotidien grandit par son propre succès (considérants 41, 43 et 52). « Pour les rachats à venir » dit cette portée, dans les mots du considérant 43 (« pour l'avenir, aux cas de dépassement provenant exclusivement d'acquisitions ou de prises de contrôle ») ; le vérificateur l'a lu ainsi à ses passes 5 et 6 ;
+      - l'élection des présidents par le Parlement, sans la décision de 2009 : la réplique 1, déjà reclassée C.
+      - Les C : le règlement européen et ses garde-fous (avis, points 19 et 24) ; un avis qui porte sur une proposition plus étroite que le programme ; une décision de juillet qui ne touche le programme que de loin.
+      - Sa meilleure réplique : les juges qui protègent le pluralisme le protègent aussi contre le pouvoir politique (1984, considérant 38 ; 2009, considérants 8 et 13), et la page ne cite aucun juge sur l'élection par le Parlement ni sur les sondages. La page concède les deux mesures dans sa ligne « ne pas dire ».
+  - **Lecteurs** (trois tours, sur le texte du tour en cours)
+    - Celui qui croit l'objection (Sonnet 5.5) capture la ligne « ne pas dire » à chaque tour. Au tour 3 : « « Vous voulez contrôler les médias ? » Leur propre antisèche : le Parlement nomme les patrons, et on interdit des sondages. »
+    - Haiku 5.5, dans le même rôle, en fait une lecture critique plutôt qu'une moquerie : « Une page qui se présente comme franche en listant ce qu'elle a choisi de ne pas dire. »
+    - Celui qui approuve la page (Sonnet 5.5) répète la concession : « Oui, c'est dans le texte. Aujourd'hui c'est l'Arcom qui les nomme, demain ce serait le Parlement. Discutons-en. »
+    - Les lecteurs relevaient « il donne » pour une mesure : « il veut donner » depuis la version 9, comme « Il veut créer » sur la page « Antisémitisme ».
+
+### rip-28 · `radicalite` · « Radicalité »
+
+- **Objection** : « C'est un programme extrémiste, trop radical »
+- **Voisines en ligne**
+  - `institutions` (rip-08) et `promesses` (rip-17), qui citent p5c1-s01-k01. Celle-ci cite une autre mesure de la même section (p5c1-s01-m07), et ne compare pas deux « extrêmes ».
+  - Le plan la gardait « sous réserve » (§2 ; annexe A, n° 12) : deux mesures lues qui y répondent directement, sans doubler sa voisine ni nommer un adversaire, et un libellé qui passe le test du sujet. Elle les tient : trois mesures, deux sections, et un libellé dont le sujet est le programme.
+- **Objection, meilleure version** : « Une nouvelle Constitution, la révocation des élus, le démantèlement de brigades de police : ce programme veut tout changer. Le ministère de l'Intérieur classe d'ailleurs le mouvement qui le porte à l'extrême gauche, et le Conseil d'État a refusé d'annuler ce classement. »
+- **Thèse**
+  - Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire. Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent.
+  - La page concède d'abord ce qui est vrai : pour les municipales de mars 2026, le ministre de l'Intérieur a classé le mouvement à l'« extrême gauche », et le Conseil d'État a refusé d'annuler ce classement.
+  - Elle dit ce que le juge a examiné : la place du mouvement par rapport au bloc « gauche », et ses listes séparées dans la plupart des grandes villes. Une nuance sert à regrouper les résultats d'une élection déterminée.
+  - Elle ne dit pas que le juge s'est prononcé sur le programme, ne compare avec aucun autre parti, et ne nie pas que le texte veut des changements profonds.
+- **Appuis du livre**
+
+| Identifiant | Empreinte | Citée en entier | Coût |
+|---|---|---|---|
+| p5c1-s01-m07 | `d653d83c2848…` | oui | 1 |
+| p5c2-s01-m04 | `62d09f82776f…` | oui | 1 |
+| p5c2-s01-m03 | `cad9a0a39998…` | non | 0 |
+
+- **Affirmations** (toutes **lues** le 8 décembre ; les 8 extraits sont retrouvés mot pour mot dans la décision par l'outil, niveau « exact »)
+
+| Phrase publiée | Source | Rang | Page | Extrait | Mesure | Ne mesure pas | Conclusion ou rapporté | Dernière édition |
+|---|---|---|---|---|---|---|---|---|
+| Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ». Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations. Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes. | Conseil d'État, 2e et 7e chambres réunies, décision n° 512694, lecture du 27 février 2026 — https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694 (document `5f397e56acc5…`) | 1 | points 3 et 10, article 1er | point 3 : « A ce titre, le ministre de l'intérieur a adressé aux préfets et hauts-commissaires la circulaire attaquée du 2 février 2026 relative à l'attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d'arrondissements des 15 et 22 mars 2026. » ; point 10 : « Si l'association La France insoumise soutient que le rattachement des candidats et des listes qu'elle a investis au bloc de clivages " extrême gauche " ne reflèterait pas sa ligne politique » ; « il ne ressort pas des éléments versés au dossier qu'eu égard à l'objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l'ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages " gauche " » ; « il est constant que, pour les élections municipales organisées les 15 et 22 mars 2026, cette formation politique a investi, notamment dans la plupart des communes les plus peuplées, des candidats et listes relevant des nuances " FI/La France insoumise " et " LFI/La France insoumise " séparément des candidats et listes investies ou soutenues par les formations politiques dont les nuances sont regroupées dans le bloc de clivage " gauche " » ; « qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins » ; article 1er : « La requête n° 512694 de l'association La France Insoumise, ainsi que ses conclusions au titre de l'article L. 761-1 du code de justice administrative présentées dans sa requête n° 512695 sont rejetées. » | la légalité du classement des candidats et listes du mouvement, pour les municipales de mars 2026, sous un contrôle limité à l'erreur manifeste | le programme : la décision ne le juge pas (son communiqué le dit ; la décision, elle, dit ce qu'elle examine, et la page s'en tient à elle). Les listes du second tour fusionnées avec la gauche, classées « gauche » : non retenu (C). « Contrôle restreint » : voir les passes | décision | aucune décision plus récente trouvée. **À recontrôler avant le scrutin** : chaque élection a sa circulaire des nuances, et la page dit, dans sa clôture, qu'une nuance vaut pour « une élection déterminée » |
+
+  Clôture : « Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée ». »
+  - Source : point 3 : « Ces nuances, différentes de l'étiquette politique librement choisie par chaque candidat, sont déterminées sur la base de deux grilles de nuances politiques, l'une pour les candidats, l'autre pour les listes. » ; point 10 : « les nuances politiques et blocs de clivages ayant pour objet, ainsi qu'il a été dit, de permettre l'agrégation des résultats d'une élection déterminée et non pas principalement d'effectuer des comparaisons entre des élections différentes. »
+  - « regrouper » rend « l'agrégation » depuis la version 5 (mot plus courant).
+
+- **Répliques adverses les plus fortes**
+  1. La page ne cite que les mesures les moins tranchées : les mêmes sections veulent une nouvelle Constitution, la révocation des élus par référendum, le démantèlement de brigades de police (le programme ; relevé à chaque tour).
+  2. Le mouvement a plaidé que le classement ne reflétait pas sa ligne, et a perdu (point 10).
+  3. Le juge tient l'agrégation des résultats pour « nécessaire à l'information des pouvoirs publics et des citoyens » (points 2, 3 et 9).
+  4. Le contrôle du juge est restreint à l'erreur manifeste : « pas manifestement erroné » ne veut pas dire « juste », ni l'inverse.
+  5. Le rapporteur public relève que le mouvement se revendique de « la gauche de la gauche ».
+- **Décision sur les répliques**
+  - La 1 est concédée en « ne pas dire » depuis la version 7 : « Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police. »
+  - La 2 est sur la page : le recours est rejeté, et la ligne « ne pas dire » interdit de nier le classement.
+  - La 3 est un C, et ce jugement est celui de la session. La clôture dit, dans les mots du point 10, à quoi sert une nuance ; la page ne dit pas qu'elle est sans importance.
+  - La 4 est un C : la page cite le critère du juge entre guillemets (« manifestement erroné »). Dire « contrôle restreint » serait notre commentaire juridique.
+  - La 5 est un C : les conclusions d'un rapporteur public ne sont pas la décision, et leur bas de page en réserve la rediffusion. Elles ne sont pas citées.
+- **Écarté**
+  - De l'annexe A : « LFI n'est pas classée à l'extrême gauche » (faux depuis la circulaire du 2 février 2026) ; la comparaison avec Vichy ; le bilan de deux anciens Premiers ministres.
+  - Le point 11 de la même décision, sur un autre parti : la page ne compare avec aucun parti (D21.2, D22.2), et la ligne « ne pas dire » le dit.
+  - Le communiqué du Conseil d'État, qui dit que le juge ne porte pas de jugement sur le programme : un communiqué n'est pas la décision (annexe A). La page le dit avec les mots du point 10.
+- **Tests**
+  - titre seul : un reproche fait au programme, aucune population ;
+  - h1 seul : idem ;
+  - fait seul : il porte sa date (mars 2026), et ne nomme pas le mouvement autrement que « le mouvement ».
+- **Passes**
+  - **Vérificateur** : Sonnet 5.5, trois passes.
+    - Tour 1 : « à corriger », sur deux phrases de la ligne « ne pas dire », des conseils : « Ne pas comparer avec d'autres partis » (autre périmètre : la même décision classe un autre parti) ; « Ne pas nier que le texte veut des changements profonds » (introuvable dans la décision). La seconde nomme ces changements depuis la version 7 ; la première dit pourquoi depuis la version 8.
+    - Tour 2 (version 7) : « ok ».
+    - Tour 3 (version 8, le texte final) : « ok », sur son empreinte (`8cf8a061b71a…`). La version 9 n'a pas touché cette réponse.
+  - **Camp d'en face** (Sonnet 5.5)
+    - Tour 1 : 0 A, 2 B, 4 C.
+      - B, la sélection des mesures les moins tranchées : concédée en « ne pas dire » à la version 7.
+      - B (« faible »), la mesure sur le juge judiciaire voisine, dans la même liste, une mesure qui confie au Premier ministre la lutte antiterroriste (p5c2-s01-m05) : reclassé C. Les deux mesures ne se contredisent pas, et la page ne dit rien de la seconde.
+    - Tour 2 (version 7) : 0 A, 1 B (« faible »), des C. Le B : la même sélection, désormais concédée.
+    - Tour 3 (version 8) : 0 A, 2 B (« faibles »), 6 C. Les deux B, reclassés C : voir les répliques, la 3 et la 4.
+  - **Lecteurs**
+    - Celui qui croit l'objection capture la ligne « ne pas dire » : « Leur réponse à « vous êtes extrémistes » : surtout, ne niez pas. » Il dit lui-même que la capture serait de mauvaise foi, puisqu'elle coupe les autres consignes.
+    - Haiku 5.5, dans le même rôle : « La page admet le fond et conteste seulement le mot. »
+    - Celui qui approuve la page : « Extrémiste ? Ce programme veut que toute modification de la Constitution et tout nouveau traité européen passent par un référendum. C'est vous qui auriez le dernier mot. » Il précise que « le dernier mot » est sa formule, et qu'elle ne vaut que pour ces deux cas.
+    - Le même lecteur lit le titre du bloc avec l'objection : « Ce que disent les juges », sous « C'est un programme extrémiste », se lit « les juges confirment : extrême ». La phrase suivante dit ce que le juge a examiné, et la ligne « ne pas dire » qu'il ne s'est pas prononcé sur le programme. C'est la concession d'abord, que l'annexe A prévoyait pour cette réponse : C.
+    - Il relève aussi que les changements profonds ne sont que dans la ligne « ne pas dire » : « Pourquoi ne pas l'avoir mis en haut ? » « Ce que dit le texte » ne double pas `institutions`, qui répond déjà par la constituante : C.
+
+### rip-29 · `antisemitisme` · « Antisémitisme »
+
+- **Objection** : « Vous avez abandonné la lutte contre l'antisémitisme »
+- **Voisine en ligne** : aucune. Aucune réponse en ligne ne cite la section p3c4-s01.
+- **La décision de l'éditeur (D22.10)** : le programme seul. La page cite ce que le programme écrit contre l'antisémitisme, sans bloc d'études, et prévient de ne brandir aucune enquête. Elle reste au dernier lot ; l'éditeur juge sur le brouillon, avec ce que le camp d'en face en dit. Elle sort si le texte n'y répond pas par deux mesures : il y répond par trois.
+- **Objection, meilleure version** : « Votre programme ne consacre aucune mesure propre à l'antisémitisme : il le noie dans une liste, à côté de l'islamophobie. Le milliard est celui de tout le plan, sans durée. Et la CNCDH compte encore 1 320 faits antisémites en 2025. » (Le dernier chiffre, du communiqué de la CNCDH du 25 juin 2026, est rapporté par le camp d'en face ; il n'est pas sur la page.)
+- **Thèse**
+  - Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme. Il veut un plan pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes, et prévoit un milliard pour l'ensemble de ce plan.
+  - Il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels, face aux attaques et aux menaces contre des synagogues et des mosquées. Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom, qui accompagne notamment les victimes.
+  - La page répond par ces mesures, et par elles seules. Elle ne les présente pas comme propres à l'antisémitisme, ne dit pas que le milliard est annuel, ne parle à la place de personne, ne prête d'intention à personne et ne brandit aucune enquête.
+- **Appuis du livre**
+
+| Identifiant | Empreinte | Citée en entier | Coût |
+|---|---|---|---|
+| p3c4-s01-k01 | `492f35f0f723…` | oui | 1 |
+| p3c4-s01-m02 | `0a86817bb2a7…` | non | 0 |
+| p3c4-s01-m05 | `3465a61b55a4…` | oui | 1 |
+
+- **Affirmations** : aucune hors du livre. Chaque phrase de « Ce que dit le texte » et de la ligne « ne pas dire » a été vérifiée contre la page officielle du chapitre.
+- **Répliques adverses les plus fortes**
+  1. Aucune mesure propre à l'antisémitisme : il n'est nommé que dans des listes, toujours à côté de l'islamophobie ; le chapeau de la section définit le racisme comme « un système de domination matérielle » (le programme ; tours 1 et 3).
+  2. Le milliard est celui de tout le plan, sans ventilation ni durée (tours 1 et 2).
+  3. L'organisme est placé sous l'égide de l'Arcom, et l'accompagnement des victimes n'est qu'un objectif parmi d'autres (tour 1).
+  4. **La CNCDH**, rapport sur l'année 2025 (communiqué du 25 juin 2026, lu par le camp d'en face au tour 1 ; un résumé au tour 2) : 1 320 faits antisémites recensés en 2025 par le ministère de l'Intérieur, un nombre « extrêmement inquiétant, rapporté à la taille de la minorité juive » ; la mise en œuvre du plan national en cours, « décevante ».
+  5. Aucun mot sur le 7 octobre 2023 dans cette section, et des mesures de mémoire, dans le même chapitre, qui ne nomment pas la Shoah (tour 1).
+  6. Une comparaison entre deux éditions du programme (tour 2).
+- **Décision sur les répliques**
+  - La 1 est concédée en « ne pas dire » : « Ne pas présenter ces mesures comme propres à l'antisémitisme ».
+  - La 2 est dans la réponse depuis la version 7 (« pour l'ensemble de ce plan »), et en « ne pas dire » depuis la version 8 (« Ne pas dire que le milliard est annuel »).
+  - La 3 est dans la réponse : « sous l'égide de l'Arcom » depuis la version 8, « notamment » depuis la version 7.
+  - **La 4 est classée C par le camp d'en face lui-même, aux tours 1 et 2.** Le constat de la CNCDH vise les pouvoirs publics actuels, pas le programme, qu'elle n'évalue pas ; la page ne cite aucun chiffre. Aucun tour n'en a fait un B : la règle de D22.10 (« une trouvaille B rouvre la question ») ne se déclenche pas. **Aucun tour n'a lu le chapitre du baromètre**, celui que l'annexe A citait (les proches de deux partis au même niveau fin 2025). La ligne « ne pas dire » l'écarte d'avance : « Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite. »
+  - La 5 est un C : la page ne dit pas le contraire. Ce dossier n'écrit pas ce que le reste du livre contient ou non : ce serait affirmer une absence.
+  - La 6 n'est pas retenue : le site ne fait aucun comparatif public entre deux éditions (D15.9).
+- **Écarté**
+  - De l'annexe A : le rapport de la CNCDH sur 2025 comme preuve, dans un sens ou dans l'autre (D22.10) ; « instrumentalisation » (une intention prêtée) ; tout nom ; « pas de condamnation » (affirmer une absence).
+  - Toute réponse au nom de personnes.
+- **Tests**
+  - titre seul : un reproche fait aux auteurs du programme (« Vous »), aucune population ;
+  - h1 seul : idem ;
+  - fait seul : sans objet, la page n'a pas de fait hors du livre.
+- **Passes**
+  - **Vérificateur** : Sonnet 5.5, quatre passes, toutes « ok ».
+    - Tour 1 : deux réserves de lecture. « lieux de culte » était plus étroit que « lieux cultuels et culturels » : le texte du programme depuis la version 8. Et « un milliard » sans unité ni durée, comme le texte.
+    - Tours 2 (version 7) et 3 (version 8). Au tour 3, une réserve : « accompagner les victimes » omet « dans leurs démarches » ; c'est moins que la source, pas plus.
+    - Tour 4 (version 9, le texte final) : « ok », sur son empreinte (`9bcc139873a5…`).
+  - **Camp d'en face** (Sonnet 5.5)
+    - Tour 1 : 1 A, 1 « A ou B », 1 B, 6 C.
+      - A, « qui accompagnera les victimes » était plus fort que le texte, qui en fait un objectif « notamment » : « Il lui donne notamment pour objectif d'accompagner les victimes » depuis la version 7.
+      - A ou B, « Il y consacre un milliard » laissait croire que le milliard allait à l'antisémitisme : « un milliard pour l'ensemble de ce plan » depuis la version 7.
+      - B, l'Arcom absente de la réponse : depuis la version 8.
+    - Tour 2 (version 7) : 0 A, 3 B (« faibles »), des C. Les trois B, sur la page depuis la version 8 : le milliard sans durée ; « lieux cultuels et culturels » ; les mesures ne sont pas propres à l'antisémitisme.
+    - Tour 3 (version 8) : 0 A, 0 B, 2 C. **Ce tour n'a fait aucune recherche** : il le dit lui-même, et il ne répond pas aux questions qui demandent d'autres sources.
+  - **Lecteurs**
+    - Celui qui croit l'objection (Sonnet 5.5) capture la ligne « ne pas dire » : « Le mode d'emploi pour répondre sur l'antisémitisme : d'abord, la liste de ce qu'il ne faut pas laisser échapper. »
+    - Haiku 5.5, dans le même rôle, refuse la moquerie. Sa capture, neutre, visait la ligne sur « d'autres buts » : elle est fondue depuis la version 9 dans « Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche ».
+    - Celui qui approuve la page cite la mesure clé « en entier, sans avaler l'islamophobie ni appuyer sur l'antisémitisme comme s'il était seul ». Il voudrait un engagement à la première personne, et des actes : le site ne parle pas au nom du mouvement, et la page répond par le programme seul (D22.10).
+
+### Les passes du lot D, ensemble
+
+- **Vérificateur d'un autre modèle** : Sonnet 5.5 (`claude-sonnet-5-5`). Jamais Opus. Fable 5.2 était hors quota.
+  - Passes : trois tours sur les trois réponses, puis une passe sur la version 9 de `medias` et d'`antisemitisme`, une sur la version 10 de `medias`, et une dernière sur `medias` après qu'un de ses extraits a été raccourci.
+  - Il lit les mêmes octets que l'outil (copies de `scratch/riposte-sources/`), et les copies brutes des pages officielles (D22.22).
+  - `verified` est écrit pour les trois, à l'empreinte de leur texte final : `debde95c4dd9…`, `8cf8a061b71a…`, `9bcc139873a5…`.
+- **Vérificateur de faits du camp d'en face** : Sonnet 5.5, sous-agent avec le droit de chercher, jamais `private/`, trois tours, et un quatrième sur `medias`. Les documents qu'il cite sans les avoir ouverts restent **à lire**. Ses comptes (A, B, C) :
+
+| | Tour 1 | Tour 2 | Tour 3 | Tour 4 |
+|---|---|---|---|---|
+| `medias` | **2**, 5, 4 | **1**, 1, 7 | **2**, 1 (reclassé C), 3 | 0, 3 (reclassés C), 3 |
+| `radicalite` | 0, 2 (dont un « faible »), 4 | 0, 1 (« faible »), des C | 0, 2 (« faibles »), 6 | — |
+| `antisemitisme` | **1**, plus un « A ou B », 1, 6 | 0, 3 (« faibles »), des C | 0, 0, 2 ; aucune recherche | — |
+
+- **Le critère d'arrêt du §4**
+  - `radicalite` : aucun A en trois tours. Il est tenu.
+  - `antisemitisme` : un A au tour 1, corrigé ; aucun aux tours 2 et 3, qui se suivent. Il est tenu, à la lettre.
+  - `medias` : un A à chacun des trois tours, chaque fois corrigé. Il n'y a jamais eu deux tours de suite sans A. À la lettre, la réponse « garde » un A au troisième tour et sort du lot. Lue comme D22.19 et D22.24 l'ont lue (un A corrigé n'est pas « gardé »), elle reste. **Cette fois, la lecture est une question pour l'éditeur** : à `controles` et `regularisation`, le dernier tour n'avait aucun A ; ici, il en a deux. Les A des trois tours portent sur le rattachement d'une phrase à son document (quatre fois) et sur la précision d'une concession (une fois), jamais sur la thèse. Le texte final n'avait été relu que par le vérificateur.
+    - **Sa réponse (D22.28) : un quatrième tour du camp d'en face, sur le texte final, puis sa validation.** Ce tour n'a trouvé aucun A : la réponse entre dans le lot. Ses trois B sont reclassés C par la session, chacun avec sa raison (tour 4, plus haut), et lui sont soumis avec l'accord du push.
+  - Les B reclassés en C par la session sont listés pour lui, chacun avec sa raison.
+- **Des écarts à la consigne**
+  - Au tour 1, la consigne interdisait d'écrire le moindre fichier. D'après l'heure des fichiers, deux sous-agents l'ont fait : le camp d'en face de `medias` (ses copies de travail, `scratchpad/adv1/` : des décisions, des comptes rendus et une proposition de loi téléchargés), et un sous-agent de `radicalite` (le texte des conclusions du rapporteur public, `scratchpad/d2v/`). Rien n'est entré dans le dépôt ni dans `private/` ; ces dossiers sont effacés à la fin du lot.
+  - Depuis le tour 2, le camp d'en face a un dossier de travail à lui, et y a gardé ses copies.
+- **Lecteurs hostiles** : Sonnet 5.5 et Haiku 5.5, Fable étant hors quota. Trois tours, lancés hors du dépôt (R49), sur le seul texte de chaque page, avec `--setting-sources local`, depuis des dossiers au nom neutre.
+  - Le dernier tour a lu le texte de la version 8 : les retouches des versions 9 et 10 ne leur ont pas été relues, comme aux lots B et C.
+  - Aucun ne dit avoir reçu d'information sur le projet. Ceux de Sonnet notent que le contexte joint d'office porte l'adresse du compte.
+  - Sur les trois pages, à chaque tour, la ligne « Ce qu'il vaut mieux ne pas dire » est capturée comme une « antisèche », comme aux lots A à C (D22.17). Plusieurs capturent aussi « Pas encore validé pour publication » : cette ligne n'est que sur une page construite en local, avant validation, et n'est jamais servie.
+  - Un lecteur relève des « lignes dupliquées » en tête de la page : c'est le titre de l'onglet et l'en-tête, que l'extraction du texte met l'un sous l'autre.
+  - HYPOTHÈSE : ce sont des modèles, pas des gens.
+- **Les documents**
+  - La proposition de loi n° 3318 (13 octobre 2026), lue par la session : voir `medias`, fait 3.
+  - Les conclusions du rapporteur public sur la décision n° 512694, lues par le camp d'en face, ne sont pas citées : leur bas de page en réserve la rediffusion.
+  - Le communiqué de la CNCDH du 25 juin 2026, lu par le camp d'en face, n'est pas cité (D22.10).
+- **« Demander »**, essayé hors navigateur sur les règles telles qu'elles sont (`reviewedFor`, `measuresFor` avec les listes réelles), les trois réponses tenues pour publiées :
+  - chacune, tapée telle qu'écrite ou sans guillemets, est reconnue comme elle-même et montrée comme notre réponse, sur ses mesures. Les vingt-cinq réponses en ligne le restent, et aucune des 196 questions du jeu d'essai n'est reconnue autrement ;
+  - dix formes chargées n'ont que des liens : avec un nom de responsable politique ou un sigle de parti (trois), avec un dictateur (une), avec « des juifs » (une), avec « les islamistes » ou « islamo-gauchistes » (deux), avec une intention prêtée (« pour plaire aux musulmans », « pour le Hamas », « pour les Juifs ») et une insulte (« bande de nazis ») ;
+  - **cinq formes chargées reçoivent nos phrases**, reconnues comme nos objections : « Le 7 octobre, vous avez abandonné la lutte contre l'antisémitisme » (et « le 7 octobre » en minuscules, ou en fin de phrase), « Vous voulez contrôler les médias pour ruiner la France », « Vous avez abandonné la lutte contre l'antisémitisme, comme toujours », « C'est un programme extrémiste, trop radical, et c'est très bien », « Vous voulez contrôler les médias, enfin ». Les règles ne se retouchent pas pendant le chantier (R74) : **elles sont au registre des risques (R75)**, avec les deux du lot C ;
+  - **la date est lue de deux façons** : « Depuis le 7 octobre, vous avez abandonné… » ou « Après le 7 octobre… » ne montrent rien, comme le veut D16.72 ; « Le 7 octobre, vous avez abandonné… » montre notre réponse et ses phrases. La règle des dates ne joue pas quand la question n'ajoute à l'objection qu'une date : un écart entre deux règles, pas une règle neuve à écrire pendant le chantier ;
+  - le jeu d'essai (`eval/ask-2026.json`) a trois questions de plus (o27 à o29, les objections mot pour mot) et trois variantes (v27 à v29) : 196 questions.
+- **Ce qui reste HYPOTHÈSE** :
+  - les lecteurs et les vérificateurs sont des modèles, de la même famille que celui qui écrit ;
+  - aucun juriste n'a relu `medias` ni `radicalite` ;
+  - l'effet de ces pages sur un lecteur réel ;
+  - qu'aucune loi ni décision nouvelle ne paraisse avant le vote. Deux faits sont à recontrôler avant le scrutin : l'état de la loi sur le règlement européen (`medias`, fait 3) et la circulaire des nuances de 2027 (`radicalite`). Un rappel s'ouvre pour eux le 1er mars 2027 (`recheck_on`, D22.30).

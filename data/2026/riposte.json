@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Vingt-cinq objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
+    "note_fr": "Vingt-huit objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -1183,6 +1183,153 @@
         ],
         "close": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens. Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux."
       },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-27",
+      "slug": "medias",
+      "theme": "Médias",
+      "objection": "« Vous voulez contrôler les médias »",
+      "answer": "Le texte veut démanteler les grands groupes de médias détenus par des milliardaires. Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées. Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance. Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance. Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions.",
+      "avoid": "Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui. Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote. Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation. Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale. Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution. Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée. Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes.",
+      "supports": [
+        {
+          "id": "p5c1-s06-k01",
+          "sha256": "e686e10955766b86e704f18128327b3cd66d838f889c3f60a55619b277d96309",
+          "quote": true
+        },
+        {
+          "id": "p5c1-s06-m04",
+          "sha256": "60fbc743c50283a86516123eb6984aa695d37199f8637a9efe80815d914a0fb4",
+          "quote": true
+        },
+        {
+          "id": "p5c1-s06-m06",
+          "sha256": "dbd05ec1ca3d7ded49d785bf562366598cbdc0f984dfc9fac61b717ca32536f0"
+        },
+        {
+          "id": "p5c1-s06-m08",
+          "sha256": "37707bac12f96e717b348528ce7a9434c0b46f26f8b2b71afe4968a9034761e5"
+        }
+      ],
+      "studies": {
+        "lead": "Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle. Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive.",
+        "items": [
+          {
+            "text": "En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle ». Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ». Pour l'avenir, la loi peut fixer des règles plus rigoureuses. Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif. Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes. Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ».",
+            "source": {
+              "kind": "court",
+              "by": "Conseil constitutionnel",
+              "title": "Décision n° 84-181 DC, loi visant à limiter la concentration et à assurer la transparence financière et le pluralisme des entreprises de presse",
+              "on": "1984-10-11",
+              "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+              "where": "considérants 38, 40 et 47 à 52"
+            }
+          },
+          {
+            "text": "En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information. Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution. Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom. Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions. Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ».",
+            "source": {
+              "kind": "report",
+              "by": "Conseil d'État",
+              "title": "Avis sur une proposition de loi visant à empêcher la constitution de monopoles économiques dans les secteurs des médias, assemblée générale",
+              "on": "2026-01-29",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+              "where": "p. 3 à 6 (points 8, 11, 13, 15, 16 et 17)"
+            }
+          },
+          {
+            "text": "En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias. Il a rejeté le recours : c'est au législateur de fixer ces règles.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 512798",
+              "on": "2026-07-27",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798",
+              "where": "motifs, article 1er"
+            }
+          }
+        ],
+        "close": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-28",
+      "slug": "radicalite",
+      "theme": "Radicalité",
+      "objection": "« C'est un programme extrémiste, trop radical »",
+      "answer": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire. Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent.",
+      "avoid": "Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement. Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche ». Ne pas comparer avec d'autres partis : l'objection porte sur ce programme. Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police.",
+      "supports": [
+        {
+          "id": "p5c1-s01-m07",
+          "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572",
+          "quote": true
+        },
+        {
+          "id": "p5c2-s01-m04",
+          "sha256": "62d09f82776f41567ddb0ea6615b1ae5e1e3f1ccd18f8f413c156756b2c8286e",
+          "quote": true
+        },
+        {
+          "id": "p5c2-s01-m03",
+          "sha256": "cad9a0a3999829435717378fa8b235ee475ca20cac11225fd6434ffb1688945d"
+        }
+      ],
+      "studies": {
+        "lead": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme. Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné.",
+        "items": [
+          {
+            "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ». Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations. Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 512694",
+              "on": "2026-02-27",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+              "where": "points 3 et 10, article 1er"
+            }
+          }
+        ],
+        "close": "Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée »."
+      },
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-08"
+      }
+    },
+    {
+      "id": "rip-29",
+      "slug": "antisemitisme",
+      "theme": "Antisémitisme",
+      "objection": "« Vous avez abandonné la lutte contre l'antisémitisme »",
+      "answer": "Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme. Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes. Il prévoit un milliard pour l'ensemble de ce plan. Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels. Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom. Il lui donne notamment pour objectif d'accompagner les victimes.",
+      "avoid": "Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan. Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée. Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures. Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite.",
+      "supports": [
+        {
+          "id": "p3c4-s01-k01",
+          "sha256": "492f35f0f723456436dd0d877126c0c88806b2c0621209515e6ddcb3ff26016b",
+          "quote": true
+        },
+        {
+          "id": "p3c4-s01-m02",
+          "sha256": "0a86817bb2a783f4850cfaab8619173fe32b3ddc7180bc5c3c261effdc04945e"
+        },
+        {
+          "id": "p3c4-s01-m05",
+          "sha256": "3465a61b55a41e86a86429ae115483922477a638f101ef1a1e26c0cb8d46f91b",
+          "quote": true
+        }
+      ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",

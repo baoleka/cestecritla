@@ -1,7 +1,7 @@
 {
   "meta": {
     "note_fr": "Les extraits des documents publics d'où viennent les faits de nos blocs de preuves — « Ce que disent les études », « … les juges » (D21.1, D22.8 ; data/2026/riposte.json, `studies`). Un extrait est recopié tel que le document l'écrit, avec sa page ; « for » nomme ce qu'il appuie (« items.0 », le premier fait ; « close », la citation de la clôture). La porte (scripts/editorial.test.ts) exige que chaque chiffre — entier, décimales comprises — et chaque nombre en lettres d'un de nos faits soit écrit dans un extrait de ce fait, et que toute citation d'un fait ou de la clôture soit mot pour mot dans un extrait. « attested » est écrit par scripts/riposte-sources.ts, qui a retrouvé l'extrait dans le document téléchargé : le jour du téléchargement, l'empreinte du document, la page, le niveau (exact, césures recollées, squelette) et l'empreinte de l'extrait tel qu'il est écrit — un extrait retouché n'est plus attesté, et la porte le refuse. « verified » dit qui, d'un autre modèle que celui qui a écrit, a relu chaque extrait et chaque phrase sur le document lui-même, le jour, son verdict, et l'empreinte du texte qu'il a jugé (« judged_sha256 » : `npx tsx scripts/riposte-sources.ts --judged --only rip-NN`) — toute retouche de l'objection, de la réponse, de ses appuis, de son bloc ou de ses extraits l'annule, et la porte le refuse. Ce ne sont pas des textes du programme.",
-    "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml)."
+    "recheck": "Un document daté — une étude, une décision, un rapport — ne change pas : une édition plus récente ne le rend pas faux, elle se cite à part. Un document d'une série — un comptage mensuel, une note annuelle — porte « recheck_on », le jour où chercher sa dernière édition : scripts/riposte-recall.ts en ouvre le rappel (.github/workflows/watch.yml). Un fait qui dépend de l'état du droit — une loi attendue, une circulaire par élection — porte aussi « recheck_on », sur l'extrait qui le porte : le jour où relire l'état du droit (D22.30)."
   },
   "entries": {
     "rip-16": [
@@ -3123,6 +3123,567 @@
           "excerpt_sha256": "b8adbc5505eae9ed2f58cc23e214730d22ac6506aa04437d6bbcb80e2487b84f"
         }
       }
+    ],
+    "rip-27": [
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "en-tête",
+        "excerpt": "Décision n° 84-181 DC du 11 octobre 1984",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "45e620afc9544abb25fb7028a19456149553e0f12df5b57b6b4e6cc5b88fb52e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 38",
+        "excerpt": "Considérant que le pluralisme des quotidiens d’information politique et générale auquel sont consacrées les dispositions du titre II de la loi est en lui-même un objectif de valeur constitutionnelle",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b2bc18c39bf56839c1c5da0cbd207ac137a544426303a09014c4c39d7d443f23"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 38",
+        "excerpt": "les lecteurs qui sont au nombre des destinataires essentiels de la liberté proclamée par l’article 11 de la Déclaration de 1789 soient à même d’exercer leur libre choix sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ni qu’on puisse en faire l’objet d’un marché",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "1669c64b648c8dd9f8fe72bd3d6f4405fc70079c06c805a1b4a6d993d02e1a0f"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 47",
+        "excerpt": "il ne peut, s’agissant de situations existantes intéressant une liberté publique, les remettre en cause que dans deux hypothèses : celle où ces situations auraient été illégalement acquises ; celle où leur remise en cause serait réellement nécessaire pour assurer la réalisation de l’objectif constitutionnel poursuivi",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "96d61543d1476ee7d63e8f8b820da3849eee85fbe90e1367dc72b174981b3803"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 47",
+        "excerpt": "s'il est loisible au législateur, lorsqu'il organise l'exercice d'une liberté publique en usant des pouvoirs que lui confère l'article 34 de la Constitution, d'adopter pour l'avenir, s'il l'estime nécessaire, des règles plus rigoureuses que celles qui étaient auparavant en vigueur",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a0f9b577345b1aeef802a6f9f55a85a3d51cc45d12a5ae3e859146cf3cf6851a"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 40",
+        "excerpt": "Une personne peut posséder ou contrôler plusieurs quotidiens nationaux d'information politique et générale si le total de leur diffusion n'excède pas 15 p 100 de la diffusion de tous les quotidiens nationaux de même nature",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "2bb08f8a41391ffbe835e9808f108ace6aadd74da08c9a49b52a52e1eab469ba"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 48",
+        "excerpt": "ne fait aucune référence au caractère licite ou illicite des conditions de création des situations existant au moment de la publication de la loi",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "0dc5efdc485140dd9fe6ccc94023c27123e9b057d9d90851d21df24231778582"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 49",
+        "excerpt": "en ce qui concerne les quotidiens nationaux, qu'il ne peut être valablement soutenu que le nombre, la variété de caractères et de tendances, les conditions de diffusion de ces quotidiens méconnaîtraient actuellement l'exigence de pluralisme de façon tellement grave qu'il serait nécessaire, pour restaurer celui-ci, de remettre en cause les situations existantes",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a2b3243056aa09c1a5d96a5c98a983d5de4921f6ea3e720b78b314967526aa79"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 50",
+        "excerpt": "ne se justifient ni par une référence à l'illégalité de ces situations ni par la nécessité de restaurer un pluralisme effectif qui aurait déjà disparu et ne sont donc pas conformes à la Constitution",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "23c8de7c3b4f72e6fd16380249c75dc3a76e8f5f25eafc3a55fe9c97aa412028"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 51",
+        "excerpt": "tend à interdire que soient dépassés les plafonds définis aux articles 10, 11 et 12 lorsque ce dépassement serait le résultat d'opérations d'acquisitions ou de prises de contrôle postérieures à la publication de la loi",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "58b3ae5873ae0d0f6bec226b4eb613d848eae66dd7db598a23f6dfac5f74da14"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1984/84181DC.htm",
+        "where": "considérant 52",
+        "excerpt": "dans l'acception ainsi strictement définie, les dispositions de l'alinéa 1er de l'article 13 ne sont contraires ni à l'article 11 de la Déclaration de 1789, ni à aucun principe ou règle de valeur constitutionnelle",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "62286f4e855bf5bf3ac63ba87943f29912df71489351c68a7fd6fc2656c4f8a6",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "3bdb1bd3bca3940cc9a746ac546f73fa38b30d165f4ea43ac585b1ff579c587a"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 1",
+        "excerpt": "Séance du jeudi 29 janvier 2026",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "8fb1da317df225f7376a153b653112626d9443748f2e415018ac7eb3eb0e44a1"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 1 (point 1)",
+        "excerpt": "Saisi, le 16 janvier 2026, par la présidente de l’Assemblée nationale",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c7f0a716f72df8aa815dba47d7234e5b065bed7df98f5760795a37e577914115"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 3 (point 8)",
+        "excerpt": "il n’est pas établi qu’une opération de croissance externe ou interne dans ce secteur implique toujours, par elle-même, une atteinte au pluralisme et à l’indépendance des médias.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "6e23b90bda1f239f48ff1236ba6ffae7451e4af85897f1e44a1d9f88cee7538d"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 3 (point 8)",
+        "excerpt": "les mesures prises pour préserver le pluralisme doivent toujours trouver leur origine dans la démonstration d’une atteinte à celui-ci, qui ne peut être présumée.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "f228079b216c51807a10f2b70fac3494f35ecece0ea3e095778d4776568b6c1f"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 4 (point 11)",
+        "excerpt": "Le pluralisme et l’indépendance des médias constituent ainsi des objectifs à valeur constitutionnelle",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "f807a3e02323eafe94acb8277ee2972a220863cf7c2e985b61cb5636720b3dc4"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 15)",
+        "excerpt": "la prohibition stricte du contrôle par une même personne d’un ensemble de médias d’information, dont la part d’influence cumulée excèderait un certain seuil risquerait de porter, à la liberté d’entreprendre et à la liberté de communication elle-même, une atteinte qui ne serait pas adéquate, nécessaire et proportionnée et serait dès lors contraire aux exigences constitutionnelles.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "f37adbbfa36435ee04ff4708429ee028a28ac16748c1b0d7b13eddb0cb242575"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 16)",
+        "excerpt": "la pertinence d’une évolution de la régulation qui serait fondée, non plus sur un contrôle du pluralisme limité à l’évaluation de l’audience « potentielle » totale des seuls médias traditionnels, mais étendue à l’intégralité des médias offrant des contenus d’information",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "aefa7fda923bd1d5ae9085956f5df938d0b169c766ec30d1d1888952e68cbaee"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 17)",
+        "excerpt": "la détermination d’un seuil de part d’influence pourrait, plutôt que d’interdire son dépassement, avoir pour conséquence en cas de dépassement de déclencher un contrôle ou une enquête de l’Autorité de régulation de la communication",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "ee8f33fa4025d8a8fb7cc26bffebfb3efe6cca846f5fd60be0008be257a3e1ac"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 17)",
+        "excerpt": "pouvant aller jusqu’à l’obligation de procéder à des cessions ou des restructurations si aucun autre moyen d’assurer le respect du pluralisme n’est envisageable",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "059b2cf001dff84ddc572b3dc41908db15aab29f6de043127520517a072252a8"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 5 (point 13)",
+        "excerpt": "incombe au législateur, en fixant les règles tendant à la préservation du caractère pluraliste des courants d’expression socioculturels, de veiller à ce que leur application ne limite pas la liberté d’entreprendre dans des proportions excessives au regard de l’objectif constitutionnel du pluralisme",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "f97cbdce739e67b62698ff9f9953aeb5054203a628a5b0d687a1d7f37e262b17"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 17)",
+        "excerpt": "Le constat d’un insuffisant respect du pluralisme conduirait l’Autorité de régulation de la communication audiovisuelle et numérique, par le biais",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "fae125563b129232695f5106eadd119b2121b11501a7dfcff62701ad5e444ac0"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6 (point 17)",
+        "excerpt": "à exiger la prise de mesures visant à le rétablir",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "ec40af960abd200949a5c193c51c7294f20a100d80a43bdc21221192ac2feac0"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798",
+        "where": "en-tête",
+        "excerpt": "Lecture du lundi 27 juillet 2026",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "a0ec5b4ecc55aada33a147b49fcd24e8a7171c18e3d6c2be953a422d62bda826",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "ddbda148816e3618f585c90bc6883da1e75c67bd30afa670c575b13a948d3679"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798",
+        "where": "motifs (article 22 du règlement)",
+        "excerpt": "Les États membres établissent, dans leur droit national, des règles de fond et de procédure permettant d’évaluer les concentrations sur le marché des médias susceptibles d’avoir un effet important sur le pluralisme des médias et l’indépendance éditoriale",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "a0ec5b4ecc55aada33a147b49fcd24e8a7171c18e3d6c2be953a422d62bda826",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "7b21d5daa6cd1ee57aecd1aa56f0deca413d51e3080d1a010fb8afff9374c93a"
+        },
+        "recheck_on": "2027-03-01"
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798",
+        "where": "motifs (en premier lieu)",
+        "excerpt": "aucune disposition législative en vigueur, en particulier ni la loi du 1er août 1986 portant réforme du régime juridique de la presse ni la loi du 30 septembre 1986 relative à la liberté de communication, ne prévoit de règles susceptibles d’assurer la mise en oeuvre des dispositions de l’article 22 du règlement (UE) 2024/1083 du 11 avril 2024",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "a0ec5b4ecc55aada33a147b49fcd24e8a7171c18e3d6c2be953a422d62bda826",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "3bcc526156ceb9eecbfe7a483979d564c115dfa6ce0ebb4a2b9164d525d9e551"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-27/512798",
+        "where": "motifs",
+        "excerpt": "relève du législateur en raison tant des dispositions de l’article 34 de la Constitution que de celles de l’article 1er de la loi organique du 20 janvier 2017",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "a0ec5b4ecc55aada33a147b49fcd24e8a7171c18e3d6c2be953a422d62bda826",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4cc9fed35d457f4a06959fd08c55637b07d5c6b67e4bbb23e6541cdc7074e30b"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 4 (point 11)",
+        "excerpt": "Elle ne protège pas seulement les éditeurs de programmes mais également les auditeurs, téléspectateurs et lecteurs.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "6e3df3e42d28aecbe47f3dd9549a7fa14394504d5027b4d01cea50b3f77c72b1"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 4 (point 11)",
+        "excerpt": "Le Conseil d’Etat rappelle que la liberté de communication proclamée par l’article 11 de la Déclaration des droits de l’homme et du citoyen est une liberté constitutionnelle particulièrement protégée",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "63abc0e60a318102d56f51a5ffa4235becbb80e90e086b05bad17fff555a064e"
+        }
+      }
+    ],
+    "rip-28": [
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 3",
+        "excerpt": "A ce titre, le ministre de l’intérieur a adressé aux préfets et hauts-commissaires la circulaire attaquée du 2 février 2026 relative à l’attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d’arrondissements des 15 et 22 mars 2026.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "ec625f911fe5808456f2ca87b57fcea0252402ee62cca0916bb52140bf207dd9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "Si l’association La France insoumise soutient que le rattachement des candidats et des listes qu’elle a investis au bloc de clivages \" extrême gauche \" ne reflèterait pas sa ligne politique",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b116b038b553f3366095f5723891baeb804b3f592375f5bc72e2d4901a22014e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f3a143a933fe63ba2622dc464461afee68f6f9adc65992ea54ffb8f9d7ab8bd9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "il est constant que, pour les élections municipales organisées les 15 et 22 mars 2026, cette formation politique a investi, notamment dans la plupart des communes les plus peuplées, des candidats et listes relevant des nuances \" FI/La France insoumise \" et \" LFI/La France insoumise \" séparément des candidats et listes investies ou soutenues par les formations politiques dont les nuances sont regroupées dans le bloc de clivage \" gauche \"",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a4803e0b59fbf689dd182a47c94f4efb811513dc42f518623e71bde0faceb1c4"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "article 1er",
+        "excerpt": "Article 1er : La requête n° 512694 de l’association La France Insoumise, ainsi que ses conclusions au titre de l’article L. 761-1 du code de justice administrative présentées dans sa requête n° 512695 sont rejetées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "28dd5b5a2bc369a709044485085d3836213a28b81e3130699b5b948d828ff434"
+        },
+        "recheck_on": "2027-03-01"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 3",
+        "excerpt": "Ces nuances, différentes de l’étiquette politique librement choisie par chaque candidat, sont déterminées sur la base de deux grilles de nuances politiques, l’une pour les candidats, l’autre pour les listes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f9829845ed6b0fca278a2e43061cb41bed4a8f518df72b65f2cb2983331a844d"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+        }
+      }
     ]
   },
   "verified": {
@@ -3185,6 +3746,24 @@
       "on": "2026-12-08",
       "verdict": "ok",
       "judged_sha256": "f06527fb10c0d5eec77df4590b3cb4a5f0fa8b10b6c6d012002dd529df3fb389"
+    },
+    "rip-27": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "debde95c4dd967b05f5745de57ad51e206f56909e532b99cc39adf8042c65ee1"
+    },
+    "rip-28": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "8cf8a061b71ade5591e26d704cde769a7771a4b4c261d42c349362a6f3a10fa3"
+    },
+    "rip-29": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-08",
+      "verdict": "ok",
+      "judged_sha256": "9bcc139873a5a2370cab1ecb7bf89655ebdb803f7624d7a8426cbc90757829cd"
     }
   }
 }

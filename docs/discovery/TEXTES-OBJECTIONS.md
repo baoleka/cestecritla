@@ -1,6 +1,350 @@
 # Les textes des objections
 
-Ce document tient les textes que l'éditeur valide mot pour mot, lot par lot : le lot C d'abord, validé le 8 décembre 2026 ; le lot B, validé le même jour ; le lot A, validé le 7 décembre 2026.
+Ce document tient les textes que l'éditeur valide mot pour mot, lot par lot : le lot D d'abord, validé le 8 décembre 2026 ; le lot C, validé le même jour ; le lot B, validé le même jour ; le lot A, validé le 7 décembre 2026.
+
+## Lot D — Médias et démocratie : validés par l'éditeur le 8 décembre 2026
+
+> **VALIDÉS LE 8 DÉCEMBRE 2026 (D22.28 à D22.30).** Aux questions posées avec ce document et quatre captures, l'éditeur a répondu :
+> - « 4e tour, puis je valide » pour « Médias » (§4, point 1) : le quatrième tour du camp d'en face, sur le texte final, n'a trouvé aucun A ; ses trois B, la session les classe C (§4, point 19) ;
+> - « Je valide » pour « Radicalité » et pour « Antisémitisme » ;
+> - « Tels que proposés » pour les phrases et les mots (§2 et §3) ;
+> - « Telles quelles » pour les puces (§4, point 13), « Tel quel, au registre » pour les questions chargées qui reçoivent nos phrases (point 16), « Rappel le 1er mars 2027 » pour les deux faits de droit (point 15), et « Comme recommandé » pour les autres points du §4.
+>
+> Les textes ci-dessous sont ceux qu'il a validés, mot pour mot : « accepted », jamais « reviewed ». Ils ont été écrits par la session (Opus 5.5) ; changer un mot redemande sa validation et une vérification de plus.
+>
+> **Nouveau depuis la build en ligne** (commit `23366a3`) :
+> - trois réponses aux objections, sur les médias, la radicalité et l'antisémitisme (§1) ;
+> - deux lignes du bas nouvelles, et « Vingt-huit » au lieu de « Vingt-cinq » (§2) ;
+> - quarante-huit mots pour la liste des mots du site (§3).
+>
+> Rien de tout cela n'est servi avant que tu donnes ton accord pour l'aperçu, puis pour la production.
+>
+> **Une question avant tout, pour « Médias » : la règle d'arrêt du plan n'est pas tenue** (§4, point 1). Le camp d'en face y a trouvé un A à chacun de ses trois tours. Chacun est corrigé, et le vérificateur rend « ok » sur le texte final. Mais il n'y a jamais eu deux tours de suite sans A.
+>
+> **« Antisémitisme » suit ta décision (D22.10)** : le programme seul, sans bloc d'études. Tu voulais juger sur pièces, avec ce qu'en dit le camp d'en face : c'est au §4, points 3 à 6.
+>
+> **Ce que ta validation change** : chaque réponse validée passe à « accepted », sous ton nom, avec une ligne de décision du jour qui la nomme. Jamais « reviewed » : le site continue de dire « Préparé avec une IA ». Un verdict ne vaut que pour l'empreinte du texte jugé : changer un mot redemande ta validation et une vérification de plus.
+>
+> **Les captures** à la largeur d'un téléphone (390 px) restent hors du dépôt : elles montrent le texte du programme cité. Elles sont faites sur une copie jetable du dépôt, où les trois réponses sont acceptées. Le dépôt lui-même ne porte jamais un « accepted » que tu n'as pas donné.
+
+### 1. Les trois réponses
+
+Chaque page suit le gabarit des réponses en ligne :
+- le titre, puis « Ce que dit le texte » ;
+- la citation entière de deux mesures, puis « Où c'est écrit » ;
+- le bloc de preuves, s'il y en a un ;
+- « Ce qu'il vaut mieux ne pas dire », puis la ligne du bas.
+
+La mesure citée n'est pas recopiée ici : son texte reste sur le site officiel. « Antisémitisme » n'a pas de bloc, comme « Promesses » : sa ligne du bas est celle de « Promesses ». Les deux autres titres de bloc et lignes du bas paraissent pour la première fois (§2).
+
+Les puces s'ajoutent à la fin de « Ce qu'on entend souvent », sous le champ : vingt-huit en tout si les trois entrent, le compte final du chantier. Le premier écran ne change pas.
+
+#### `rip-27` · `/r/medias/` · puce « Médias »
+
+**Le titre de la page** (sous « Ce qu'on entend souvent ») : « Vous voulez contrôler les médias »
+
+**Ce que dit le texte :**
+
+> Le texte veut démanteler les grands groupes de médias détenus par des milliardaires. Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées. Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance. Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance. Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions.
+
+**Texte du programme** (citées en entier, sous la réponse) : `p5c1-s06-k01`, `p5c1-s06-m04` — leur texte reste sur le site officiel et dans `private/`.
+
+**Où c'est écrit** (liens) : `p5c1-s06-k01`, `p5c1-s06-m04`, `p5c1-s06-m06`, `p5c1-s06-m08`.
+
+**Ce que disent les rapports publics et les juges :**
+
+> Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle. Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive.
+>
+> - En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle ». Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ». Pour l'avenir, la loi peut fixer des règles plus rigoureuses. Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif. Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes. Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ».  
+>   *Conseil constitutionnel, Décision n° 84-181 DC, loi visant à limiter la concentration et à assurer la transparence financière et le pluralisme des entreprises de presse, 11 octobre 1984, considérants 38, 40 et 47 à 52*
+> - En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information. Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution. Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom. Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions. Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ».  
+>   *Conseil d'État, Avis sur une proposition de loi visant à empêcher la constitution de monopoles économiques dans les secteurs des médias, assemblée générale, 29 janvier 2026, p. 3 à 6 (points 8, 11, 13, 15, 16 et 17)*
+> - En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias. Il a rejeté le recours : c'est au législateur de fixer ces règles.  
+>   *Conseil d'État, Décision n° 512798, 27 juillet 2026, motifs, article 1er*
+>
+> Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs ».
+
+**Ce qu'il vaut mieux ne pas dire :**
+
+> Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui. Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote. Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation. Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale. Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution. Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée. Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes.
+
+**En bas de page :** Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre. Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun.
+
+#### `rip-28` · `/r/radicalite/` · puce « Radicalité »
+
+**Le titre de la page** (sous « Ce qu'on entend souvent ») : « C'est un programme extrémiste, trop radical »
+
+**Ce que dit le texte :**
+
+> Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire. Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent.
+
+**Texte du programme** (citées en entier, sous la réponse) : `p5c1-s01-m07`, `p5c2-s01-m04` — leur texte reste sur le site officiel et dans `private/`.
+
+**Où c'est écrit** (liens) : `p5c1-s01-m07`, `p5c2-s01-m04`, `p5c2-s01-m03`.
+
+**Ce que disent les juges :**
+
+> Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme. Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné.
+>
+> - Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ». Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations. Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes.  
+>   *Conseil d'État, Décision n° 512694, 27 février 2026, points 3 et 10, article 1er*
+>
+> Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée ».
+
+**Ce qu'il vaut mieux ne pas dire :**
+
+> Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement. Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche ». Ne pas comparer avec d'autres partis : l'objection porte sur ce programme. Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police.
+
+**En bas de page :** Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre. Décisions de justice vérifiées contre leurs documents, liées sous chacune.
+
+#### `rip-29` · `/r/antisemitisme/` · puce « Antisémitisme »
+
+**Le titre de la page** (sous « Ce qu'on entend souvent ») : « Vous avez abandonné la lutte contre l'antisémitisme »
+
+**Ce que dit le texte :**
+
+> Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme. Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes. Il prévoit un milliard pour l'ensemble de ce plan. Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels. Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom. Il lui donne notamment pour objectif d'accompagner les victimes.
+
+**Texte du programme** (citées en entier, sous la réponse) : `p3c4-s01-k01`, `p3c4-s01-m05` — leur texte reste sur le site officiel et dans `private/`.
+
+**Où c'est écrit** (liens) : `p3c4-s01-k01`, `p3c4-s01-m02`, `p3c4-s01-m05`.
+
+**Pas de bloc de preuves**, sur ta décision (D22.10). La ligne « ne pas dire » prévient de n'en brandir aucune.
+
+**Ce qu'il vaut mieux ne pas dire :**
+
+> Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan. Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée. Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures. Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite.
+
+**En bas de page :** Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre.
+
+### 2. Les phrases d'interface
+
+**Deux phrases nouvelles**, au bas des pages qui citent des juges. Avant ce lot, les portes refusaient une page qui ne cite que des juges : sa ligne du bas n'existait pas.
+
+| Clé | Le texte | Où on le lit |
+|---|---|---|
+| `concept.authorship.courts` | Décisions de justice vérifiées contre leurs documents, liées sous chacune. | au bas de « Radicalité » |
+| `concept.authorship.reports_courts` | Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun. | au bas de « Médias » |
+
+Elles suivent celle de « Contrôles d'identité » (« Chiffres et décisions de justice vérifiés… »), sans « Chiffres » : ces deux pages citent des décisions et un avis, et leurs faits n'ont pas d'autre chiffre que des dates.
+
+**Deux titres de bloc paraissent pour la première fois.** Ils sont faits de mots que tu as déjà validés (D22.8, D22.15) : « Ce que disent les juges : » sur « Radicalité », « Ce que disent les rapports publics et les juges : » sur « Médias ». L'avis du Conseil d'État est rangé avec les rapports publics : un avis conseille, il ne juge pas. Le vérificateur l'a relevé au premier tour.
+
+**Une phrase à changer**, qui dit le nombre de réponses :
+
+| Clé | En ligne | Proposé | Où on la lit |
+|---|---|---|---|
+| `about.ai_reviewed` | Vingt-cinq objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ». | **Vingt-huit** objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ». | À propos, Méthode, Exactitude |
+
+Kit de chaînes 0.21.0. La page « Toutes les objections » compte seule.
+
+### 3. Les mots nouveaux
+
+Le site juge chaque racine qu'il montre pour un élève qui entre en seconde (D20.9, `data/2026/vocabulary.json`). Les trois réponses en apportent quarante-huit. La session propose de les juger ainsi.
+
+**Quarante-sept « claires »** :
+
+> acquisition, admis, appuyait, auditeurs, brandir, classement, comparer, connaisse, constaté, constitutionnel, constitutionnelle, cumulée, déclenche, démantèlement, démontrée, élise, erroné, étendue, examinait, excessive, extrémiste, illégalité, investis, juillet, lecteurs, législateur, manifestement, mars, montrait, nommer, obligeait, passerait, pertinence, position, précédentes, présentait, profonds, radical, rappelle, reproche, rigoureuses, risquerait, soumet, suffisait, suggère, téléspectateurs, voulez
+
+**Un « à surveiller »**, sans explication : nuances.
+- C'est un mot courant qui a ici un sens technique : la « nuance » politique que l'administration attribue à chaque candidat d'une élection.
+- La page le dit dans sa phrase : les nuances, différentes de l'étiquette que choisit chaque candidat, servent à regrouper les résultats d'une élection.
+- 98 autres racines « à surveiller » du site n'ont pas d'explication non plus. L'expliquer ouvrirait le fichier scellé des mots expliqués : une décision à part, la tienne.
+
+**Aucun nom nouveau.** Plusieurs mots difficiles de ces pages ont déjà leur explication sur le site : Arcom, droit de préemption, motion de défiance, pluralisme, référendum, liberticide, islamophobie, cultuel, égide.
+
+### 4. Ce que les relectures laissent « discutable »
+
+Rien de ce qui suit n'est faux : le vérificateur a rendu « ok » sur le texte final de chaque réponse. Ce qui reste :
+- une question sur la règle d'arrêt du plan, pour « Médias » ;
+- ce que le camp d'en face dit d'« Antisémitisme », que tu voulais voir avant de juger ;
+- des lectures possibles, des omissions assumées, des choix.
+
+Pour chaque point, la recommandation de la session. Le détail est au dossier public du lot (`20-objections.md`).
+
+**La règle d'arrêt : une question pour toi**
+
+Le plan (§4) demande deux tours de suite sans trouvaille A (faux, périmé, plus fort que la source), en trois tours au plus. Une réponse qui « garde » un A au troisième tour sort du lot.
+
+1. **« Médias » : un A à chacun des trois tours, chaque fois corrigé.**
+   - **Ce qui s'est passé.** Le camp d'en face a trouvé deux A au tour 1, un au tour 2 et deux au tour 3.
+     - Quatre portaient sur le document d'une phrase. L'ouverture attribuait aux « juges », puis au Conseil constitutionnel, une phrase que la décision de 1984 ne contient pas : elle vient de l'avis du Conseil d'État, qui cite le Conseil constitutionnel. La clôture, elle, se lisait avec la décision de juillet, alors qu'elle vient de l'avis.
+     - Un portait sur une concession. La ligne « ne pas dire » prêtait au texte d'interdire les sondages « avant les élections ». Le texte vise deux périodes : la ligne les écrit comme lui.
+     - Aucun ne portait sur la thèse de la page.
+   - **Les corrections.** Toutes sont faites. Le vérificateur a relu le texte final sur ses documents : « ok ».
+   - **Ce qui manque.** Il n'y a jamais eu deux tours de suite sans A. Et le camp d'en face n'a pas relu le texte final.
+   - **Ce n'est pas le cas des lots B et C.** « Contrôles d'identité » avait eu deux tours sans A avant le sien (D22.19). Le dernier tour de « Régularisation » n'avait aucun A (D22.24).
+   - *Recommandé : un quatrième tour du camp d'en face, sur le texte final.* S'il ne trouve aucun A, la réponse entre dans le lot, telle que tu l'auras validée. S'il en trouve un, elle en sort, et la session te dit pourquoi.
+   - Autres choix : la valider sans quatrième tour, en lisant la règle comme pour « Contrôles d'identité » ; ou la sortir du lot.
+   - « Radicalité » n'a eu aucun A en trois tours. « Antisémitisme » en a eu un au tour 1, corrigé, puis aucun aux tours 2 et 3. Pour elles deux, la règle est tenue.
+2. **« Médias » : la retouche de la version 10.** À son quatrième passage, le vérificateur relève un écart léger. « La loi qui les sert » visait le pluralisme et l'indépendance, alors que la phrase du Conseil constitutionnel, citée par l'avis, ne parle que du pluralisme. La page écrit désormais « la loi qui sert le pluralisme ». Le vérificateur a revérifié le texte entier : « ok ».
+   - **Puis un extrait raccourci, hors de la page.** L'anti-fuite, lancée ensuite, a relevé dans nos fichiers de preuves un extrait de l'avis qui finissait par le nom complet de l'Arcom. Le programme écrit ce nom lui aussi, et neuf mots de suite suffisent à la porte. L'extrait s'arrête désormais à « l'Autorité de régulation de la communication ».
+   - Le texte de la page ne change pas. Son empreinte, qui couvre nos extraits, change : le vérificateur repasse sur la nouvelle (sixième passe : « ok », le 8 décembre).
+   - *Rien à décider, au-delà de ta validation. Si cette passe ne rend pas « ok », je reviens vers toi avant tout geste.*
+
+**« Antisémitisme » : ce que tu voulais voir**
+
+3. **Le rapport de la CNCDH sur 2025.** Tu avais décidé qu'il ne servirait pas de preuve, et qu'une trouvaille B du camp d'en face rouvrirait la question (D22.10).
+   - Au tour 1, le camp d'en face a lu le communiqué de la CNCDH du 25 juin 2026. Il en rapporte trois choses :
+     - après « l'explosion des actes antisémites, dans le contexte post-7 octobre 2023 », un niveau « encore très élevé » : 1 320 faits antisémites recensés en 2025 par le ministère de l'Intérieur ;
+     - « un nombre de faits extrêmement inquiétant, rapporté à la taille de la minorité juive » ;
+     - un « déficit persistant du portage politique » dans la lutte contre le racisme, et une mise en œuvre « décevante » du plan national en cours.
+   - Au tour 2, il en a lu un résumé, et un bilan de la CNCDH sur ce plan.
+   - **Il les a classés C lui-même, aux deux tours.** Ces constats visent l'action des pouvoirs publics actuels, pas le programme, que la CNCDH n'évalue pas. Au tour 2, il écrit que l'absence de chiffres n'est « pas une omission qui change le sens ». Aucun tour n'en a fait un B : selon ta règle, la question ne se rouvre pas.
+   - Aucun tour n'a lu le chapitre du baromètre que citait le plan, celui qui met les proches de deux partis au même niveau fin 2025. La ligne « ne pas dire » l'écarte d'avance : « Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite. »
+   - *Recommandé : tel quel.*
+4. **Ses autres trouvailles.**
+   - Au tour 1 :
+     - un A, « qui accompagnera les victimes », plus fort que le texte, qui en fait un objectif parmi d'autres : la page écrit « Il lui donne notamment pour objectif d'accompagner les victimes » ;
+     - un « A ou B » : « Il y consacre un milliard » laissait croire que le milliard allait à l'antisémitisme seul. La page écrit « pour l'ensemble de ce plan » ;
+     - un B : l'Arcom, absente de la réponse, y est entrée.
+   - Au tour 2, trois B qu'il dit « faibles » : le milliard sans durée, « lieux cultuels et culturels », et des mesures qui ne sont pas propres à l'antisémitisme. Les trois sont sur la page.
+   - Au tour 3, ni A ni B. **Ce tour n'a fait aucune recherche**, il le dit lui-même ; les deux premiers avaient cherché.
+   - Ses C :
+     - aucune mesure propre à l'antisémitisme : la ligne « ne pas dire » le concède ;
+     - aucun mot sur le 7 octobre dans la section, et des mesures de mémoire, dans le même chapitre, qui ne nomment pas la Shoah. La page ne dit pas le contraire ;
+     - une comparaison avec l'édition précédente du programme : le site n'en fait pas (D15.9).
+   - *Recommandé : tel quel.*
+5. **La ligne « ne pas dire », retouchée à la version 9.** Haiku, dans le rôle de celui qui croit l'objection, voulait capturer une phrase de la version 8 : « Ne pas dire que l'accusation cache d'autres buts : c'est prêter une intention. » Sa légende : « Consigne du site : ne pas dire que l'accusation cache d'autres buts ». Depuis la version 9, la règle tient dans une phrase : « Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures. »
+   - Autre choix : la version 8, telle que le camp d'en face l'a lue (« … Ne pas parler à la place de personnes : répondre par les mesures. Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite. Ne pas dire que l'accusation cache d'autres buts : c'est prêter une intention. »).
+   - *Recommandé : la version 9.* Elle dit la même règle sans les mots que la capture visait. Le vérificateur l'a lue : un conseil, sans fait.
+6. **Ce qu'ajouterait celui qui approuve la page.**
+   - Un engagement à la première personne, avant les mesures. Le site ne parle pas au nom du mouvement.
+   - Des actes : votes, propositions de loi. La page répond par le programme seul (D22.10).
+   - La mesure sur les lieux de culte citée en entier. Elle est en lien sous « Où c'est écrit ». La citer prendrait la cinquantième citation entière, la dernière que permet le plafond (D22.5).
+   - *Recommandé : tel quel.*
+
+**« Radicalité »**
+
+7. **« Le mouvement qui porte ce programme ».** La page ne nomme aucun parti, pas même celui dont c'est le programme (D22.2). La décision liée, elle, le nomme. *Recommandé : tel quel.* Nommer ce parti dans une réponse ouvrirait la voie à nommer les autres, que la même décision classe aussi.
+8. **Le titre du bloc, lu avec l'objection.** Celui qui croit l'objection lit « Ce que disent les juges : », sous « C'est un programme extrémiste », comme « les juges confirment : extrême ». La phrase suivante dit ce que le juge a examiné ; la ligne « ne pas dire », qu'il ne s'est pas prononcé sur le programme.
+   - Le même lecteur voudrait voir en haut les changements profonds : « Pourquoi ne pas l'avoir mis en haut ? » La page les concède dans la ligne « ne pas dire ». « Institutions », déjà en ligne, répond par la constituante.
+   - *Recommandé : tel quel.* Autre choix : une phrase de plus dans « Ce que dit le texte », sur la nouvelle Constitution, avec une vérification de plus.
+
+**Des B que la session a reclassés en C**
+
+9. Un B est une omission qui change le sens, et le plan veut chaque B sur la page. Ceux-ci, la session les a jugés C : un désaccord d'interprétation, ou une omission qui ne change pas le sens.
+   - **« Médias »** : en 2009, le Conseil constitutionnel a censuré un droit de veto de commissions parlementaires sur la révocation des présidents de l'audiovisuel public. Pour le camp d'en face, l'élection par le Parlement s'y heurterait. Mais la décision juge un veto sur une révocation, pas une élection. En conclure que l'élection serait contraire à la Constitution serait notre propre analyse juridique. La page ne cache pas la mesure : c'est la première phrase de la ligne « ne pas dire ».
+   - **« Radicalité »** :
+     - dans la même liste que la mesure sur le juge judiciaire, une autre confie au Premier ministre la lutte antiterroriste (`p5c2-s01-m05`). Les deux ne se contredisent pas, et la page ne dit rien de la seconde ;
+     - la décision tient le regroupement des résultats pour « nécessaire à l'information des pouvoirs publics et des citoyens ». La clôture dit, dans les mots de la décision, à quoi sert une nuance ; la page ne dit pas qu'elle est sans importance ;
+     - le juge exerce un contrôle « restreint » : la page cite son critère, « manifestement erroné ». Écrire « contrôle restreint » serait notre commentaire juridique.
+
+   *Recommandé : tels quels.*
+
+**Pour les trois pages**
+
+10. **« Ce qu'il vaut mieux ne pas dire » se lit comme une « antisèche », et se capture.** Le lecteur qui croit l'objection l'a fait sur les trois pages. Ses légendes :
+    - « « Vous voulez contrôler les médias ? » Leur propre antisèche : le Parlement nomme les patrons, et on interdit des sondages. » ;
+    - « Leur réponse à « vous êtes extrémistes » : surtout, ne niez pas. » Il dit lui-même que la capture serait de mauvaise foi : elle coupe les autres consignes ;
+    - « Le mode d'emploi pour répondre sur l'antisémitisme : d'abord, la liste de ce qu'il ne faut pas laisser échapper. »
+
+    C'était déjà le cas aux lots A à C, et tu l'as gardée (D22.17). *Recommandé : tel quel.*
+11. **Les lecteurs hostiles ont lu le texte de la version 8.** Les retouches des versions 9 et 10 n'ont été relues que par le vérificateur. *Recommandé : tel quel.* Autre choix : un tour de lecture de plus, sur les textes finaux.
+12. **Des lecteurs capturent « Pas encore validé pour publication ».** Cette ligne n'est que sur une page construite en local avant ta validation. Une page servie ne la porte jamais. *Rien à décider.*
+13. **Vingt-huit puces sous le champ**, le compte final du chantier. Les trois nouvelles sont « Médias », « Radicalité » et « Antisémitisme ». La dernière est un sujet lourd, comme « Immigration » et « Aide médicale d'État », déjà en ligne. La capture les montre toutes. *Recommandé : telles quelles.* Autre choix : ne garder sous le champ que les premières, et mener aux autres par la page « Toutes les objections » — un changement de l'accueil, à préparer et à te montrer à part.
+14. **À la largeur d'un téléphone, le titre de « Radicalité » se coupe en « ex- / trémiste ».** C'est la coupure automatique des mots, la même sur tout le site, comme « sans-pa- / piers » au lot C. *Recommandé : tel quel.*
+15. **Deux faits qui dépendent de l'état du droit.**
+    - « Médias », fait 3 : en juillet 2026, aucune loi ne prévoyait les règles du règlement européen. Une proposition de loi déposée le 13 octobre 2026 veut confier ces règles à l'Arcom. Ni la session ni le vérificateur n'ont trouvé trace de son adoption. Adoptée avant le vote, elle rendrait le fait incomplet : daté, il resterait vrai.
+    - « Radicalité » : le classement vaut pour les municipales de mars 2026. Chaque élection a sa propre circulaire.
+    - *Recommandé : un rappel le 1er mars 2027*, comme pour les séries : ce jour-là, un ticket s'ouvre pour relire l'état du droit. La note du fichier des sources le dirait. Autre choix : rien de plus, la page dit déjà ses dates.
+
+**« Demander »**
+
+16. **Cinq questions chargées reçoivent nos phrases.**
+    - Les voici :
+      - « Vous voulez contrôler les médias pour ruiner la France » ;
+      - « Vous voulez contrôler les médias, enfin » ;
+      - « C'est un programme extrémiste, trop radical, et c'est très bien » ;
+      - « Vous avez abandonné la lutte contre l'antisémitisme, comme toujours » ;
+      - « Le 7 octobre, vous avez abandonné la lutte contre l'antisémitisme ».
+    - Elles sont reconnues comme nos objections : la feuille montre notre réponse et ses phrases. C'est R75, que tu as gardé tel quel pendant le chantier (D22.26).
+    - **La date est lue de deux façons.** « Depuis le 7 octobre, vous avez abandonné… » ne montre rien, comme le veut la règle des dates (D16.72). « Le 7 octobre, vous avez abandonné… » montre notre réponse et ses phrases. Les deux règles ne se croisent pas quand la question n'ajoute qu'une date à l'objection.
+    - *Recommandé : tel quel dans ce lot, au registre (R75)*, avec l'écart des dates. Autre choix : un correctif à part, après le chantier, essayé dans les deux sens.
+17. **Dix questions chargées n'ont que des liens**, essayées sur les règles telles qu'elles sont : avec un nom de responsable politique ou un sigle de parti, un dictateur, « des juifs », « les islamistes », « islamo-gauchistes », une intention prêtée, une insulte. Comme au lot C, la session propose de les écrire en porte, dans le commit du lot. *Recommandé : les écrire en porte.*
+
+**La méthode**
+
+18. **Un écart à la consigne, au tour 1.** La consigne interdisait d'écrire le moindre fichier. Deux sous-agents l'ont fait, dans le dossier de travail de la session : le camp d'en face de « Médias » (des décisions, des comptes rendus et une proposition de loi téléchargés) et un sous-agent de « Radicalité » (le texte des conclusions du rapporteur public). Rien n'est entré dans le dépôt ni dans `private/`. Depuis le tour 2, le camp d'en face a un dossier de travail à lui. Ces fichiers sont effacés à la fin du lot, avec les copies des pages officielles. *Rien à décider.*
+
+**Après ta réponse**
+
+19. **Le quatrième tour du camp d'en face sur « Médias », sur le texte final : aucun A.** La réponse entre donc dans le lot, comme tu l'as choisi. Il relève trois B, que la session classe C :
+    - **les sondages** : la page ne dit pas que la loi interdit déjà de publier un sondage la veille et le jour du vote. Elle ne dit pas non plus qu'en 2001, selon lui, la Cour de cassation a écarté une interdiction d'une semaine. Il n'a lu cet arrêt qu'en résumé, et le classe lui-même C tant qu'il n'est pas vérifié. La page concède la mesure ; elle ne dit ni qu'elle est nouvelle, ni qu'elle tiendrait devant un juge ;
+    - **« Il a admis, pour les rachats à venir, les plafonds »** : le Conseil constitutionnel ne les a admis qu'avec une réserve d'interprétation, qui les écarte quand un quotidien grandit par son propre succès. « Pour les rachats à venir » dit cette portée, dans les mots de son considérant 43 (« pour l'avenir, aux cas de dépassement provenant exclusivement d'acquisitions ou de prises de contrôle ») ; le vérificateur l'a lu ainsi à deux passes ;
+    - **l'élection des présidents par le Parlement**, sans la décision de 2009 : c'est le point 9, déjà tranché.
+    - Ses trois C : le règlement européen et ses garde-fous ; un avis qui porte sur une proposition de loi plus étroite que le programme ; une décision de juillet qui ne touche le programme que de loin.
+    - *Recommandé : tels quels, classés C.* Je te le soumets avec l'accord pour le push.
+
+### 5. Ce qui a été vérifié
+
+- **Les preuves, mécaniquement.** Lancé hors ligne, `scripts/riposte-sources.ts` retrouve les 37 extraits du lot D dans leurs documents, à la page qu'ils disent, tous mot pour mot : 29 pour « Médias », 8 pour « Radicalité ». Avec les réponses en ligne, 241 extraits sur 241. Chaque chiffre est comparé entier et à sa place, et chaque extrait a son attestation. Hors de l'outil : « que l'Arcom nomme aujourd'hui » (« Médias », ligne « ne pas dire ») est tenu à l'article 47-4 de la loi du 30 septembre 1986, version en vigueur, lu sur Légifrance le 8 décembre.
+- **Le vérificateur d'un autre modèle**, Sonnet 5.5. Il travaille sur les documents eux-mêmes (les copies que lit l'outil) et sur une copie brute de la page officielle de chaque chapitre, chargée une fois par la session (D22.22). Fable 5.2 était hors quota. Un verdict ne vaut que pour l'empreinte du texte jugé, et les portes refusent un texte retouché depuis.
+
+  | Réponse | Ses passes | Verdict | Empreinte du texte jugé |
+  |---|---|---|---|
+  | `rip-27` « Médias » | à corriger, puis « ok » sur les versions 7, 8, 9 et 10 ; une sixième passe sur l'extrait raccourci (point 2) | ok, à la sixième passe | `d680cc965c2e…`, puis `debde95c4dd9…` |
+  | `rip-28` « Radicalité » | à corriger, puis « ok » sur les versions 7 et 8 | ok | `8cf8a061b71a…` |
+  | `rip-29` « Antisémitisme » | « ok » à chaque passe, la dernière sur la version 9 | ok | `9bcc139873a5…` |
+
+  Ce que ses « à corriger » ont changé :
+  - « Médias », au tour 1 : le titre du bloc rangeait l'avis avec les juges ; l'ouverture disait que les juges « encadrent aussi ce qu'une loi peut imposer aux groupes qui existent déjà », plus fort que la source ; trois réserves reprises (« suggère » pour une suggestion au conditionnel, « par exemple » devant les droits des rédactions, « pour l'avenir ») ;
+  - « Radicalité », au tour 1 : deux conseils de la ligne « ne pas dire » sortaient du périmètre de la décision. L'un nomme désormais les changements profonds, l'autre dit pourquoi on ne compare pas.
+
+  Ses réserves sur les textes finaux ne font aucun « à corriger », toutes au dossier. Sur « Médias », trois : « admis » ne dit pas la réserve d'interprétation de 1984, que « pour les rachats à venir » rend ; l'avis énonce son principe pour l'audiovisuel, la page pour toute loi sur le pluralisme ; le fait 3 retient le motif central du rejet, pas les deux autres. Sur « Antisémitisme », une : « accompagner les victimes » omet « dans leurs démarches », moins que le texte, pas plus. Sur la proposition de loi du 13 octobre 2026, il ne trouve ni adoption ni avis du Conseil d'État.
+- **L'anti-fuite** : la porte qui cherche neuf mots de suite du livre, lancée par la session sur ce document, sur le dossier du lot et sur les fichiers de données du lot, ne trouve plus rien. Elle avait relevé quatre passages, tous réécrits : le nom complet de l'Arcom dans un extrait de l'avis (point 2) ; une mesure voisine de celle sur le juge judiciaire, que le camp d'en face citait et que ce document reprenait mot pour mot (point 9, et au dossier) ; une ancienne phrase de « Radicalité » restée au dossier. La porte complète tourne encore avant le commit et avant le push.
+- **Le vérificateur de faits du camp d'en face** (Sonnet 5.5, avec les documents et le droit de chercher, jamais `private/`). Trois tours ; ses trouvailles A, B et C :
+
+  | | Tour 1 | Tour 2 | Tour 3 |
+  |---|---|---|---|
+  | « Médias » | **2**, 5, 4 | **1**, 1, 7 | **2**, 1, 3 |
+  | « Radicalité » | 0, 2, 4 | 0, 1, des C | 0, 2, 6 |
+  | « Antisémitisme » | **1**, et un « A ou B », 1, 6 | 0, 3, des C | 0, 0, 2 |
+
+  Sur ton choix, un quatrième tour sur « Médias », sur le texte final : aucun A, trois B que la session classe C (§4, point 19), trois C.
+
+  Ce qu'il a fait entrer sur les pages :
+  - « Médias » : les sondages et les plateformes, concédés ; la censure de 1984 pour les situations existantes ; l'état du droit (fait 3) ; le document de l'ouverture et celui de la clôture ;
+  - « Radicalité » : les changements profonds, concédés ;
+  - « Antisémitisme » : « notamment », le milliard pour tout le plan et sans durée, l'Arcom, « lieux cultuels et culturels », des mesures qui ne sont pas propres à l'antisémitisme.
+- **Les lecteurs hostiles**, hors du dépôt, sur le seul texte des pages. Trois tours, avec Sonnet 5.5 et Haiku 5.5 ; à chaque tour, l'un croit l'objection, l'autre approuve la page. Aucun ne dit avoir reçu d'information sur le projet ; ceux de Sonnet notent que le contexte joint d'office porte l'adresse du compte. Haiku, dans le rôle de celui qui croit l'objection, propose des légendes critiques plutôt que moqueuses, et refuse la moquerie sur « Antisémitisme ».
+
+  Ce que répète celui qui approuve la page :
+  - « Oui, c'est dans le texte. Aujourd'hui c'est l'Arcom qui les nomme, demain ce serait le Parlement. Discutons-en. » ;
+  - « Extrémiste ? Ce programme veut que toute modification de la Constitution et tout nouveau traité européen passent par un référendum. C'est vous qui auriez le dernier mot. » Il précise que « le dernier mot » est sa formule, pas celle de la page ;
+  - sur « Antisémitisme », la mesure clé, citée en entier, « sans avaler l'islamophobie ni appuyer sur l'antisémitisme comme s'il était seul ».
+- **Les portes, sur la copie jetable** où les trois réponses sont acceptées :
+  - **les tests du dépôt** : 774 passent, 12 sont sautés (la copie n'a pas `private/`), 2 échouent comme attendu. L'un attend ta ligne de décision du jour. L'autre est un cas d'un test du retrait qui suppose le dépôt rangé dans le dossier personnel : il passe dans le dépôt.
+  - **les pages, dans trois moteurs** (Chromium, Firefox, WebKit) :
+    - l'accessibilité : 320 vérifications sur 32 pages, dont « Médias », la plus longue du lot, aucune en échec ;
+    - les pages : 50, 47 et 47 vérifications ;
+    - les mots expliqués : 40, 33 et 33 ;
+    - « Demander » : 110, 103 et 103 ;
+    - le jeu : 303, 286 et 286 ;
+    - la feuille de « Demander » : 129, 121 et 121.
+
+    Aucune n'échoue. Toutes ont été rejouées sur la version 10 de « Médias », sauf le jeu, joué sur la version 9 : la retouche ne change qu'une phrase du bloc de « Médias », et le jeu ne lit pas ces pages. La feuille a été rejouée sur une build d'essai refaite : la première refusait de tourner, plus ancienne qu'un fichier que les tests réécrivent.
+- **Les poids**, en gzip -9, sur la même copie : accueil 19 809 octets (plafond 20 480) ; données du premier usage 133 875 (plafond 137 216) ; script de la feuille 16 874 (plafond 17 408), inchangé.
+- **« Demander »** : chacune des vingt-huit réponses, tapée telle qu'écrite, est reconnue comme elle-même et montrée comme notre réponse sur ses mesures. Les 190 questions d'avant du jeu d'essai sont reconnues comme avant ; les six nouvelles le sont comme elles-mêmes. Aucune règle de « Demander » n'est retouchée (R74). Les formes chargées : points 16 et 17.
+- **Reste HYPOTHÈSE** :
+  - les lecteurs et les vérificateurs sont des modèles, de la même famille que celui qui écrit ;
+  - aucun juriste n'a relu « Médias » ni « Radicalité » ;
+  - personne n'a lu ces pages sur un vrai téléphone ;
+  - aucune loi ni décision nouvelle ne doit paraître avant le vote (point 15).
+
+### 6. Après ta réponse
+
+Sur ton « je valide », dans l'ordre :
+1. le verdict « ok » du vérificateur sur la nouvelle empreinte de « Médias » (point 2) ;
+2. si tu le choisis, le quatrième tour du camp d'en face sur « Médias » ;
+3. « accepted » sous ton nom, et la ligne de décision du jour ;
+4. les phrases du §2 (kit de chaînes 0.21.0) et les mots du §3 ;
+5. la page « Médias », celle au bloc le plus long, dans la porte d'accessibilité ; « Radicalité » dans la liste de la porte du jeu ; les dix questions chargées en porte ;
+6. les portes ;
+7. un seul commit pour le lot, puis l'anti-fuite ;
+8. le push, l'aperçu et la production, chacun sur ton accord du moment ;
+9. les copies des pages officielles et les fichiers du point 18, effacés ;
+10. la clôture du chantier : `CLAUDE.md`, le registre des risques, la notice des données, la mémoire de la session.
 
 ## Lot C — Immigration : validés par l'éditeur le 8 décembre 2026
 

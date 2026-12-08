@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 43,
-    "words": 890
+    "count": 49,
+    "words": 1057
   },
   "quotes": [
     {
@@ -217,6 +217,26 @@
       ]
     },
     {
+      "id": "p3c4-s01-k01",
+      "text": "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire",
+      "words": 28,
+      "sha256": "492f35f0f723456436dd0d877126c0c88806b2c0621209515e6ddcb3ff26016b",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/#eradiquer-les-agressions-racistes:~:text=Mettre%20en%20%C5%93uvre%20un",
+      "used_by": [
+        "riposte:rip-29"
+      ]
+    },
+    {
+      "id": "p3c4-s01-m05",
+      "text": "Créer un organisme indépendant dédié à la lutte contre les complotismes et contre les haines antisémites et islamophobes en ligne, placé sous l’égide de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), dont l’objectif sera notamment d’accompagner les victimes dans leurs démarches",
+      "words": 44,
+      "sha256": "3465a61b55a41e86a86429ae115483922477a638f101ef1a1e26c0cb8d46f91b",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/#eradiquer-les-agressions-racistes:~:text=Cr%C3%A9er%20un%20organisme%20ind%C3%A9pendant",
+      "used_by": [
+        "riposte:rip-29"
+      ]
+    },
+    {
       "id": "p3c4-s04-k01",
       "text": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
       "words": 33,
@@ -258,6 +278,16 @@
       ]
     },
     {
+      "id": "p5c1-s01-m07",
+      "text": "Rendre obligatoire le recours au référendum en cas de modification de la Constitution ou d’adoption d’un nouveau traité européen",
+      "words": 19,
+      "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#une-republique-de-la-souverainete-populaire-permanente:~:text=Rendre%20obligatoire%20le%20recours",
+      "used_by": [
+        "riposte:rip-28"
+      ]
+    },
+    {
       "id": "p5c1-s02-k01",
       "text": "Convoquer une Constituante pour passer à la 6e République",
       "words": 9,
@@ -296,6 +326,36 @@
       "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#une-republique-laique:~:text=Combattre%20tous%20les%20communautarismes",
       "used_by": [
         "riposte:rip-11"
+      ]
+    },
+    {
+      "id": "p5c1-s06-k01",
+      "text": "Démanteler les empires médiatiques des milliardaires",
+      "words": 6,
+      "sha256": "e686e10955766b86e704f18128327b3cd66d838f889c3f60a55619b277d96309",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#la-revolution-citoyenne-dans-les-medias",
+      "used_by": [
+        "riposte:rip-27"
+      ]
+    },
+    {
+      "id": "p5c1-s06-m04",
+      "text": "Protéger le secteur des intérêts financiers et politiques en adossant la convention collective aux chartes éthiques de la profession et en dotant les rédactions publiques et privées d’un statut juridique leur permettant d’exercer des droits collectifs tels que le droit d’agrément, le droit d’opposition, le droit de préemption en cas de cession ou encore la motion de défiance",
+      "words": 58,
+      "sha256": "60fbc743c50283a86516123eb6984aa695d37199f8637a9efe80815d914a0fb4",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#la-revolution-citoyenne-dans-les-medias:~:text=Prot%C3%A9ger%20le%20secteur%20des",
+      "used_by": [
+        "riposte:rip-27"
+      ]
+    },
+    {
+      "id": "p5c2-s01-m04",
+      "text": "Garantir le contrôle du juge judiciaire dans la lutte contre le terrorisme",
+      "words": 12,
+      "sha256": "62d09f82776f41567ddb0ea6615b1ae5e1e3f1ccd18f8f413c156756b2c8286e",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/#sortir-de-l-etat-d-urgence-permanent:~:text=Garantir%20le%20contr%C3%B4le%20du",
+      "used_by": [
+        "riposte:rip-28"
       ]
     },
     {

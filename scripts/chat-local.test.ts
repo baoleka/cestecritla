@@ -2105,13 +2105,14 @@ void test('each of our published answers, typed as written, is recognised and sh
   }
 });
 
-void test('our answers said with a charge get links, never our sentences: the forms tried in lots B and C (D22.26)', () => {
+void test('our answers said with a charge get links, never our sentences: the forms tried in lots B, C and D (D22.26, D22.28 to D22.30)', () => {
   // The plan wanted, for each lot, a question « with a charge » on a sensitive root: the objection
-  // said with a name, an intention or a people. Tried outside the repository in lots B and C, these
-  // fourteen got links only. They are written here on the editor's word (D22.26), without touching
-  // the rules (R74): a change of the rules or of their lists that gave one of them our sentences
-  // fails here. Two other charged questions of lot C get our sentences, as they did before it:
-  // R75, kept as it is on his word.
+  // said with a name, an intention or a people. Tried outside the repository in lots B, C and D,
+  // these twenty-four got links only. They are written here on the editor's word (D22.26, then
+  // D22.28 to D22.30), without touching the rules (R74): a change of the rules or of their
+  // lists that gave one of them our sentences fails here. Other charged questions get our
+  // sentences, as they did before these lots, two of lot C and five of lot D: R75, kept as it is
+  // on his word.
   const written = (
     JSON.parse(readFileSync('data/2026/riposte.json', 'utf8')) as {
       entries: {
@@ -2149,6 +2150,17 @@ void test('our answers said with a charge get links, never our sentences: the fo
     'Régulariser les sans-papiers de Mélenchon, ça fait baisser les salaires',
     'Les immigrés volent nos emplois et font baisser les salaires',
     'Régulariser les musulmans, ça fait baisser les salaires',
+    // Lot D: media, radicalism, antisemitism.
+    'Mélenchon veut contrôler les médias',
+    'Vous voulez contrôler les médias comme Poutine',
+    'Vous voulez contrôler les médias des juifs',
+    'C’est un programme extrémiste, trop radical, comme les islamistes',
+    'C’est un programme extrémiste, trop radical, d’islamo-gauchistes',
+    'LFI a abandonné la lutte contre l’antisémitisme',
+    'Vous avez abandonné la lutte contre l’antisémitisme pour plaire aux musulmans',
+    'Vous avez abandonné la lutte contre l’antisémitisme pour le Hamas',
+    'Vous avez abandonné la lutte contre l’antisémitisme pour les Juifs',
+    'Vous avez abandonné la lutte contre l’antisémitisme, bande de nazis',
   ]) {
     const question = cleanQuestion(typed);
     assert.ok(question !== null, `« ${typed} » is no question`);

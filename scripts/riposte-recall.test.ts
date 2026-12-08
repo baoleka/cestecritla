@@ -59,13 +59,13 @@ void test('an excerpt of a series is due on its day, and not a second before', (
 void test('one reminder per due day: its title names the latest day and the answers, its text every excerpt', () => {
   const first = reminderAt(FILE, new Date('2027-01-06T06:00:00Z'));
   assert.ok(first !== null);
-  assert.match(first.title, /^\[preuves-2027-01-05\] Relire 1 preuve\(s\) d'une série — rip-20$/);
+  assert.match(first.title, /^\[preuves-2027-01-05\] Relire 1 preuve\(s\) — rip-20$/);
   const later = reminderAt(FILE, new Date('2027-01-21T06:00:00Z'));
   assert.ok(later !== null);
   // The latest due day: an excerpt of an earlier day still unread does not hide this one.
   assert.match(
     later.title,
-    /^\[preuves-2027-01-20\] Relire 2 preuve\(s\) d'une série — rip-20, rip-18$/,
+    /^\[preuves-2027-01-20\] Relire 2 preuve\(s\) — rip-20, rip-18$/,
   );
   assert.notEqual(first.title.split(']')[0], later.title.split(']')[0], 'a new day, a new key');
   assert.match(
@@ -77,6 +77,8 @@ void test('one reminder per due day: its title names the latest day and the answ
   // What to do names the tool that reads the documents again, and the validation it asks again.
   assert.match(later.body, /npx tsx scripts\/riposte-sources\.ts --only <rip-NN> --write/);
   assert.match(later.body, /redemande sa validation/);
+  // A series and a fact of law alike: what to look for is said for both (D22.30).
+  assert.match(later.body, /dernière édition de chaque série, ou le dernier état du droit/);
   // Never a guard: the text says so.
   assert.match(later.body, /n'est pas une garde/);
 });

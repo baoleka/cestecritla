@@ -1,11 +1,14 @@
 /**
- * The recall of the proofs that belong to a series (PLAN-OBJECTIONS §5, S4; 14-risques.md R72).
+ * The recall of the proofs that can change after they were read (PLAN-OBJECTIONS §5, S4;
+ * 14-risques.md R72).
  *
  * A dated document — a study, a decision, a report — does not change: a newer one does not make
  * it false, it is cited apart. A document of a series does: a monthly count of prisoners, a
  * yearly note on fraud. Its excerpt in eval/riposte-sources.json then carries `recheck_on`, the
- * day to read the series again — its latest edition. Nothing on the site can do it: this script
- * only says when.
+ * day to read the series again — its latest edition. So does the excerpt that carries a fact
+ * resting on the state of the law — a law that is awaited, a circular that each election renews
+ * (D22.30): the day to read the law again. Nothing on the site can do it: this script only says
+ * when.
  *
  *   npx tsx scripts/riposte-recall.ts [--now 2027-02-01T06:00:00Z]
  *
@@ -51,7 +54,7 @@ export interface Reminder {
   body: string;
 }
 
-/** The excerpts whose series was due to be read again on `now`'s day (UTC) or before. */
+/** The excerpts due to be read again on `now`'s day (UTC) or before: a series, or a fact of law. */
 export function dueProofs(file: SourcesFile, now: Date): DueProof[] {
   const today = now.toISOString().slice(0, 10);
   const out: DueProof[] = [];
@@ -87,13 +90,13 @@ export function reminderAt(file: SourcesFile, now: Date): Reminder | null {
       `- \`${proof.id}\` ${proof.for} (« ${proof.where} ») — lue le ${proof.read_on}, à relire le ${proof.due_on} : ${proof.url}`,
   );
   return {
-    title: `[preuves-${latest.due_on}] Relire ${String(due.length)} preuve(s) d'une série — ${ids.join(', ')}`,
+    title: `[preuves-${latest.due_on}] Relire ${String(due.length)} preuve(s) — ${ids.join(', ')}`,
     body: [
-      `Ces preuves de nos réponses aux objections viennent d'une série — un comptage mensuel, une note annuelle — dont une édition nouvelle a pu paraître (\`${SOURCES_PATH}\`) :`,
+      `Ces preuves de nos réponses aux objections ont pu changer depuis leur lecture : une série — un comptage mensuel, une note annuelle — par une édition nouvelle ; un fait qui dépend de l'état du droit — une loi attendue, une circulaire par élection — par un texte nouveau (\`${SOURCES_PATH}\`) :`,
       '',
       ...lines,
       '',
-      `À faire : chercher la dernière édition de chaque série. Si le chiffre publié tient, relire le document (\`npx tsx scripts/riposte-sources.ts --only <rip-NN> --write\`), puis mettre à jour \`consulted_on\` et \`recheck_on\`. S'il a changé : réécrire le fait et son extrait, le faire vérifier par un vérificateur d'un autre modèle, et le soumettre à l'éditeur — un texte changé redemande sa validation.`,
+      `À faire : chercher la dernière édition de chaque série, ou le dernier état du droit. Si le chiffre ou le fait publié tient, relire le document (\`npx tsx scripts/riposte-sources.ts --only <rip-NN> --write\`), puis mettre à jour \`consulted_on\` et \`recheck_on\`. S'il a changé : réécrire le fait et son extrait, le faire vérifier par un vérificateur d'un autre modèle, et le soumettre à l'éditeur — un texte changé redemande sa validation.`,
       '',
       "Ce rappel n'est pas une garde : un chiffre périmé reste en ligne tant que personne ne l'a corrigé (`14-risques.md`, R72).",
     ].join('\n'),
