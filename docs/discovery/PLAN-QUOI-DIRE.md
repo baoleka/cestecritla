@@ -1,0 +1,527 @@
+# Plan — « Quoi dire » : les vingt-huit réponses aux objections refaites pour la conversation
+
+> Approuvé par l'éditeur le 8 décembre 2026, au soir, après trois relectures de conception (données et portes, page, méthode) et ses sept réponses, reposées à sa demande : D23.1 à D23.7, et D23.8 pour ce que le plan annonçait. Copié ici tel qu'approuvé, à ce bandeau près. **Le journal, en fin de fichier, dit ce qui a été fait.** Écrit par Fable 5.2 ; aucun mandat.
+
+## 1. Contexte
+
+**Sa demande (8 décembre 2026).** « J'aimerai que tu rework toutes les objections. L'objectif premier est qu'un militant puisse en ressortir en sachant quoi dire (plutot que ne pas dire) dans une conversation sur le sujet. Pense a remplacer la section ne pas dire par une section qui exemplifie de suite quoi dire. Repense aussi l'ui et l'ux des objections, ca doit etre sexy et agreable a lire. »
+
+**Ce qui existe.** Vingt-huit pages `/r/<slug>/` (`rip-01` à `rip-29`, sans `rip-26`), toutes « accepted ». Chacune : l'objection en titre, « Ce que dit le texte », une ou deux citations entières, « Où c'est écrit », un bloc de preuves pour onze d'entre elles, puis « Ce qu'il vaut mieux ne pas dire ».
+
+**Ce qui ne va pas.**
+- « Ne pas dire » a grossi : 92 phrases, une ou deux sur les quinze premières réponses, jusqu'à neuf sur celles de décembre. Le militant repart avec une liste d'interdits.
+- Les lecteurs hostiles de décembre l'ont capturé chaque fois comme une « antisèche ».
+- Les lecteurs qui approuvent déforment la page en la répétant : personne ne leur donne la phrase juste.
+- Les blocs de preuves sont lourds : 3 282 mots pour onze blocs, jusqu'à 546 mots et 29 phrases (« aide médicale d'État »), un fait de 138 mots.
+- Quinze réponses n'ont que le programme pour elles, sans aucune preuve publique.
+- La page est nue : titres par défaut, listes à puces, sources en 12 px.
+
+**Résultat attendu.** Au premier écran d'un téléphone : l'objection, et une réponse à dire telle quelle. Dessous : les relances probables, chacune avec sa réponse. Puis un dossier court qui prouve chaque phrase : ce que dit le texte, et des preuves publiques pour chaque réponse où il en existe de solides.
+
+**Ce que les relectures de ce plan ont trouvé, à savoir avant de l'approuver.**
+- La plupart des chiffres des blocs ne se disent pas à voix haute (un pourcentage d'un pourcentage, un montant et son périmètre). La réponse dit alors le constat en mots ; le chiffre reste dessous, avec sa source.
+- Sur 92 mises en garde, environ 66 deviennent une phrase à dire ; une dizaine bornent une preuve et vont sous elle (D23.7) ; le reste est une consigne d'ordre ou de ton, qui devient une règle d'écriture.
+- Les quinze réponses de novembre n'ont jamais été vérifiées par un autre modèle (D16.79). Ce chantier est leur première vérification.
+- Chercher des preuves pour une réponse déjà en ligne expose à ne chercher que ce qui la confirme. La méthode de décembre cherche d'abord la meilleure réplique adverse ; pour certaines des quinze, la preuve manquera ou se retournera, et c'est lui qui tranchera (§6.2).
+
+## 2. Ce qu'il a tranché le 8 décembre 2026 (à consigner : D23.1 à D23.7)
+
+Les questions ont été posées une première fois, puis reposées à sa demande (« repose moi les questions ») avec ce que les relectures avaient appris. Deux réponses ont changé. Les deux temps se consignent, avec ses mots et les choix écartés.
+
+| | Sa réponse | Ce que cela fixe |
+|---|---|---|
+| D23.1 | « Réponse + relances » (deux fois) | En haut, une réponse de deux ou trois phrases, à dire telle quelle. Dessous, « Si on te répond… » : deux à quatre relances, chacune avec sa réponse. Écartés : le dialogue complet, les trois arguments. |
+| D23.2 | « Oui, avec sa source » (deux fois) | Une phrase à dire peut reprendre un chiffre du bloc de preuves de sa page, tel que le bloc l'écrit, avec le lien de sa source sous la phrase. Une porte tient chaque chiffre à l'extrait de son document. Ces chiffres restent hors de l'aperçu d'un lien. Écarté : le programme seul. |
+| D23.3 | **« Preuves pour toutes »** (d'abord « Programme seul d'abord ») | La méthode de décembre pour les quinze premières réponses : sources publiques lues sur pièces, vérificateur d'un autre modèle, lecteurs hostiles. Une réponse peut sortir si sa preuve se retourne. Écartés : le programme seul d'abord, des preuves pour cinq priorités. |
+| D23.4 | **« Les resserrer aussi »** (d'abord « Les garder tels quels ») | « Ce que dit le texte » et les blocs de preuves se réécrivent plus courts et plus faciles à lire. Chaque phrase à chiffre repasse la vérification sur document et sa validation. Écarté : les garder tels quels. |
+| D23.5 | « Oui, ces 34 sections » (deux fois) | La session lit dans `private/`, elle seule, les mesures des 34 sections où sont les appuis des vingt-huit réponses : 23 des 26 de D22.6, et onze de plus (`p1c3-s03`, `-s04`, `-s08`, `p2c1-s02`, `p2c3-s04`, `-s05`, `p3c1-s07`, `p5c1-s05`, `p5c3-s04`, `p6c1-s02`, `-s04`). Toute autre section se redemande. Écarté : les 26 seulement. |
+| D23.6 | « Elles se taisent aussi » (deux fois) | Pendant les deux fenêtres de silence électoral, la réponse à dire et les relances ne sont pas servies. La page garde l'objection, « Ce que dit le texte » et les preuves. Écarté : elles restent. |
+| D23.7 | « Sous leur preuve » (deux fois) | Une mise en garde qui borne un chiffre du bloc et ne se dit pas à voix haute devient une ligne courte sous le fait qu'elle borne. Écartés : toujours une relance, les retirer. |
+
+**Ce que la demande et ces réponses amendent** (à écrire dans `decisions.md`, chacune nommée) :
+- D22.4 (« les seize réponses en ligne ne sont pas touchées ») : levée pour les vingt-huit.
+- D22.14, D22.19, D22.24, D22.28 : des textes validés mot pour mot en décembre sont resserrés ; leur validation se refait.
+- D22.17, D22.22, D22.26, D22.30 : « Ce qu'il vaut mieux ne pas dire », gardé quatre fois malgré sa capture, est remplacé.
+- D21.1 et la règle 8 de `design/voice.md` : un chiffre d'étude sort de son bloc, dans une phrase à dire de la même page, sa source dessous.
+- Le gabarit et la règle d'arrêt de `PLAN-OBJECTIONS.md` §4 : « chaque B est sur la page (un fait, ou la ligne « ne pas dire ») » devient « un fait, une relance, ou une limite sous sa preuve ».
+- Le principe de R7 (« répondre avec le texte, jamais avec un argument ») et `10-riposte.md` §1 : la page dit désormais quoi répondre. Ce plan l'assume et l'écrit.
+- D16.79 : les textes neufs des quinze sont validés mot pour mot ; leur état reste « accepted », jamais « reviewed ».
+
+**Ce qui tient.** D21.2 et D22.2 (frapper l'argument ; ni parti ni personne nommés, aucune intention prêtée). Le test du sujet (D22.9 h). D22.5 (50 citations entières au plus : 49 utilisées, aucune de plus). D22.10 (« antisémitisme » : le programme seul, sans bloc, aucune enquête brandie). « Promesses » reste sans bloc, pour la raison de décembre : sa réponse est une procédure écrite. R74 et R75 : les règles de « Demander » ne sont pas retouchées.
+
+## 3. Ce que le plan ne fait pas
+
+- Aucune réponse de plus : vingt-huit, et `rip-26` reste sortie. Aucun changement des objections telles qu'on les entend (`objection`), des adresses, des puces, de l'ordre du fichier.
+- « Demander », sa feuille et ses règles ne bougent pas. La feuille lit `objection` et `answer` : elle montrera « Ce que dit le texte » resserré, jamais la réponse à dire. Les relances ne sont ni des puces, ni des objections reconnues, ni des adresses.
+- L'accueil, les puces et les six thèmes du jeu ne bougent pas (D21.4). Aucune règle ne s'ajoute à `src/styles/base.css`.
+- Ni bouton « copier » ou « envoyer », ni fiche à imprimer : un chiffre d'étude n'entre pas dans un texte de partage (L163-2, dès le 1er janvier 2027), et le site ne fournit pas de kit imprimable (R16).
+- Aucune source hors de l'échelle de décembre : ni presse, ni institut de camp, ni sondage commandé, ni étude d'un autre pays transposée.
+
+## 4. La page
+
+**Une règle se lit sur la page.** Des guillemets en gras : ce que tu entends. Un cadre violet : ce que tu peux dire. Le bloc en serif teinté : le programme, et lui seul. Du texte courant : notre description et les preuves.
+
+**Le premier écran, en schéma.** Exemple de forme, écrit avec les mots déjà publiés sur la page « exil fiscal ». Les vrais textes viendront au pilote, par la méthode du §6, et il les validera mot pour mot.
+
+```
+ Ce qu'on entend souvent
+ « Avec la taxe Zucman, les riches
+   vont tous partir »
+
+ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+ ┃ Tu peux répondre :              ┃ aplat violet,
+ ┃ L'exil existe, mais il est      ┃ texte crème
+ ┃ faible. En 2017, le 1 % le plus ┃
+ ┃ riche en revenus du capital a   ┃
+ ┃ quitté la France deux fois moins┃
+ ┃ que l'ensemble des Français.    ┃
+ ┃ Contre l'évasion fiscale, le    ┃
+ ┃ programme rétablit une exit tax ┃
+ ┃ renforcée et instaure un impôt  ┃
+ ┃ universel.                      ┃
+ ┠─────────────────────────────────┨
+ ┃ Où c'est écrit                  ┃ fond de la page,
+ ┃ [auteurs], juillet 2025, p. 3   ┃ liens
+ ┃ Mesure 3, [titre de section]    ┃
+ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+ Si on te répond…
+
+ « Donc, pour toi, personne ne part ? »
+ ┌─────────────────────────────────┐
+ │ Si : l'exil existe. L'étude     │ cadre violet,
+ │ montre qu'il est faible, pas    │ sans aplat
+ │ qu'il est nul.                  │
+ ├─────────────────────────────────┤
+ │ [auteurs], juillet 2025, p. 3   │
+ └─────────────────────────────────┘
+
+ « Cette étude ne parle pas de la
+   taxe Zucman. »
+ ┌─────────────────────────────────┐
+ │ C'est exact : elle ne mesure ni │
+ │ la taxe Zucman ni les           │
+ │ centimillionnaires. […]         │
+ └─────────────────────────────────┘
+
+ Et si tu ne sais pas : « Je vérifie,
+ et je te montre où c'est écrit. »
+
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ Ce que dit le texte : (resserré)
+ Où c'est écrit · la mesure citée
+ Ce que disent les études : (resserré)
+   un fait, sa source dessous
+   sa limite, s'il en a une
+```
+
+**L'ordre d'une réponse refaite.**
+1. « Ce qu'on entend souvent », puis l'objection en `h1` : guillemets, graisse 900, sans cadre.
+2. « Tu peux répondre : » — la réponse, seul objet fort de l'écran : un cadre violet dont le haut est un aplat violet au texte crème, en 18 px gras (22 px sur un écran plus large). Le libellé est dans l'aplat : une capture recadrée le garde.
+3. Dans le même cadre, sous l'aplat, sur le fond de la page : « Où c'est écrit », un lien par appui. Une mesure : « Mesure 3, [titre de la section] », vers la page officielle, au passage. Une source : qui, quand, quelle page, vers le document. Aucun lien sur l'aplat : le contraste n'y tient pas.
+4. « Si on te répond… » : deux à quatre relances, visibles sans rien ouvrir. Chacune : la relance en `h3` entre guillemets, puis sa réponse dans un cadre violet sans aplat, ses liens dessous. Puis une ligne fixe, la même sur toutes les pages (proposition) : « Et si tu ne sais pas : « Je vérifie, et je te montre où c'est écrit. » »
+5. Un filet épais, puis le dossier : « Ce que dit le texte » ; « Où c'est écrit », où chaque mesure a sa ligne et, si elle est citée, son verbatim dessous ; le bloc de preuves en faits courts séparés d'un filet, la source de chacun en 14 px au lieu de 12, sa limite dessous s'il en a une (D23.7). Jamais replié : un bloc fermé montrerait des affirmations sans leurs limites.
+6. Les mots expliqués, la ligne « Préparé avec une IA… », l'objection suivante.
+
+**Règles de la page.**
+- Premier écran : à 390 × 844, l'objection et tout le texte de la réponse sont visibles sans défiler. Un balayage le tient sur les pages refaites et la liste (`npm run sweep:r`, neuf, sur le modèle de `scripts/sweep-game.ts`) ; il mesure aussi 390 × 664, la fenêtre réelle d'un téléphone avec ses barres.
+- Tout se lit sans script. Rôles de couleur existants, aucun jeton neuf, rien sous 12 px, cibles de 44 px, aucun mouvement, aucun style en attribut.
+- Une seule feuille neuve, `src/styles/riposte.css`, importée par les deux pages de `/r/`. Ses règles ne touchent que le balisage neuf : une réponse pas encore refaite garde l'apparence d'aujourd'hui, et aucune page ne mêle le nouveau dessin et « ne pas dire ». Une seule, parce que la règle de sécurité de chaque page liste l'empreinte de toutes les feuilles du site (vérifié : cinq empreintes par page pour un seul bloc de style) : elle coûte environ 45 octets à l'accueil, qui en a 670 de marge. À remesurer au commit de la page.
+- Composants neufs : `Say.astro` (le cadre), `Written.astro` (mesure et verbatim appariés). `Supports.astro`, `Quote.astro`, `Authorship.astro` ne bougent pas : d'autres pages s'en servent.
+- La réponse et les relances portent `data-nosnippet` : un moteur de recherche ne peut pas en faire l'extrait d'un résultat. L'aperçu d'une page reste « Préparé avec une IA. » suivi de « Ce que dit le texte ».
+- À l'impression l'aplat tombe, pour que le texte reste lisible. Rien n'est dessiné pour être distribué (R16).
+- Poids : une page de `/r/` reste sous 14 Kio gzip (aujourd'hui 8,4 au plus).
+
+**Le silence électoral (D23.6).** Deux gardes, comme pour le jeu : la build « scrutin » ne contient ni réponse à dire ni relance (`__CEL_SCRUTIN__`) ; hors de cette build, la garde d'avant le premier rendu (`silenceGuardScript`, `src/lib/silence-guard.ts`) pose `data-silence` et la feuille de style les cache. Une ligne dit qu'elles reviennent après le vote.
+
+**La liste `/r/`.** Une grille de cartes : le thème, l'objection entre guillemets. Une colonne sur téléphone, deux au-delà. L'ordre du fichier ne change pas ; pas de regroupement.
+
+**Ce qu'il jugera sur pièces au pilote** (captures à 390 px, clair et sombre, l'ancienne page à côté) :
+- la réponse en aplat violet (A1) ou en simple cadre (A2). L'ombre « bloc » est écartée : en mode sombre elle a la couleur de la carte, et D19.13 l'a déjà refusée ;
+- la place de « Préparé avec une IA. » : au bas de la page comme aujourd'hui, ou aussi dans le cadre de la première réponse (recommandé : une capture recadrée la garde ; R62 dit ce que cela coûte) ;
+- les libellés, et la ligne « Et si tu ne sais pas » ;
+- une réponse qui dit ce qu'une mesure ne fixe pas (« Et ça rapporte combien ? ») : à dire, ou à taire ;
+- la taille d'un bloc resserré, sur le cas le plus lourd.
+
+## 5. Les données et les portes
+
+**Le schéma** (un module neuf et pur, `src/lib/replies.ts`, sur le modèle de `src/lib/proofs.ts`).
+
+```ts
+/** What a reply rests on: a measure of the entry ('p2c2-s02-m03') or a fact of its block ('items.0'). */
+export interface Ground { on: string; where?: string }
+/** One to three sentences to say as they are, and what they rest on (one to three grounds). */
+export interface Reply { text: string; rests_on: Ground[] }
+/** What comes back, as heard, and what to answer. */
+export interface Comeback { heard: string; reply: Reply }
+
+// src/lib/editorial.ts — one form or the other, never both.
+export interface LegacyRiposte extends RiposteBase { avoid: string }
+export interface SpokenRiposte extends RiposteBase { reply: Reply; comebacks: Comeback[] }
+export type Riposte = LegacyRiposte | SpokenRiposte; // at closing: SpokenRiposte alone
+
+// A fact of a proofs block may carry the limit that « ne pas dire » held for it (D23.7).
+// studies.items[n]: { text, source, limit?: string }
+```
+
+- `reply` plutôt que `say`, `rests_on` plutôt que `proofs` : `say()` et `proofs.ts` existent déjà et veulent dire autre chose. `items.N` s'écrit comme dans `eval/riposte-sources.json`.
+- Le même module exporte `entryTexts(entry)` : la liste des textes d'une réponse, aujourd'hui recopiée à la main dans trois fichiers.
+- `answer` et `studies` gardent leur forme ; ce sont leurs textes qui changent (D23.4).
+- La réponse du haut repose sur une mesure au moins : le centre de la page reste « c'est écrit ».
+- Un appui peut s'ajouter en fin de `supports` quand une relance repose sur une mesure qui n'y est pas. Jamais cité en entier. Il change ce que la feuille de « Demander » montre pour cette objection : `eval/ask-2026.json` et la porte du fichier « En clair » se rejouent, et c'est dit à son lot.
+- Un fait attribué qu'une réponse dit et que le fait du bloc n'écrit pas reçoit son extrait attesté, pris dans un document que le bloc cite déjà : un enregistrement `for: 'reply'` ou `for: 'comebacks.N'` dans `eval/riposte-sources.json`, et `where` montre sa page sous la réponse. Certains existent (« aide médicale d'État » : le conjoint, p. 28). D'autres non (« exil fiscal » : la p. 17 du Focus n'a aucun extrait, vérifié) : on les enregistre et on les atteste avant de les dire, sinon ils ne se disent pas.
+- Une limite ne porte aucun chiffre à elle ; un mot cité y vient d'un extrait attesté de son fait.
+
+**Les portes.**
+- Forme (`shapeProblems`, lue par `ripostes()` : la build s'arrête) : une forme ou l'autre ; deux à quatre relances ; chaque appui désigné existe ; une relance s'écrit entre guillemets, en une phrase, différente de l'objection.
+- Longueur. Phrase : 25 mots au plus (la porte d'aujourd'hui), 20 visés. Réponse du haut : deux ou trois phrases, 60 mots au plus, 45 visés. Réponse à une relance : une à trois phrases, 60 mots au plus. Relance : 15 mots au plus. « Ce que dit le texte » : trois phrases et 45 mots au plus. Bloc : un à quatre faits (inchangé), un fait de deux phrases et 45 mots au plus, 200 mots en tout. Seuils à confirmer au pilote, sur « aide médicale d'État ».
+- Chiffres (`lineProblems`, dans un module neuf `scripts/figures.ts` où vont aussi `figures()` et `NUMBER_WORDS`) :
+  - un chiffre, un nombre en lettres ou un mot de quantité (« moitié », « milliers », « double ») est écrit dans un appui désigné : le fait du bloc ou un extrait attesté pour lui (public, prouvé en CI), sinon le texte de la mesure (en local) ;
+  - même unité que la source ; ni arrondi, ni calcul, ni décompte de notre main (« deux recettes ») ;
+  - un chiffre pris à une phrase datée garde son année ; jamais un chiffre d'une série mensuelle ;
+  - une citation entre guillemets n'est permise que si le bloc ou un extrait attesté la porte ;
+  - une relance ne porte aucun chiffre que les appuis de sa réponse n'écrivent pas.
+- La moitié locale s'atteste : un outil local écrit, pour chaque réponse, que ses chiffres ont été lus dans le livre, avec l'empreinte du texte jugé. La CI refuse une réponse dont un chiffre dépend du livre sans cette attestation (précédent : `meta.attested` de `data/2026/terms.json`).
+- Voix : celles d'aujourd'hui, plus les mots de verdict, les sept tournures d'absence de `scripts/check-strings.test.ts`, les universels (« personne », « jamais », « aucun », « tous » : `UNIVERSAL_NEGATION` de `scripts/riposte.test.ts`, à porter), « prouve » et « démontre », et aucun « nous », « on », « je », « tu », « vous » ni question dans une réponse.
+- Preuves : les portes de décembre telles quelles pour un bloc neuf ou resserré (un extrait par fait, même adresse ; chaque chiffre et chaque citation dans son extrait ; une attestation par extrait).
+- Verdict : exigé pour toute réponse publiée qui porte un bloc, une réponse à dire ou un verdict déjà noté — ce qui ferme un trou : ceux de `rip-17` et `rip-29` n'étaient tenus par rien. Le vérificateur n'est aucun des auteurs : `written_by` dans `eval/riposte-sources.json`, d'après l'historique git, remplace le nom de modèle écrit en dur.
+- Empreinte : `judgedSha256` couvre `reply`, `comebacks` et `limit`, et n'écrit que les clés présentes. Une réponse pas encore refaite garde donc son empreinte et son verdict de décembre : c'est la preuve de non-régression du socle.
+- Décision : une réponse refaite exige `review.on` au jour de sa validation et sa ligne dans `decisions.md` — quatorze des quinze premières échappaient à cette porte.
+- Le registre (`eval/riposte-rework.json`, engendré au socle) : une ligne par phrase de « ne pas dire », de « Ce que dit le texte » et des blocs tels que servis aujourd'hui, environ 360. Une réponse refaite n'a plus aucune ligne sans destination : gardée, resserrée, dans la réponse, dans une relance, limite sous un fait, règle d'écriture, ou retirée avec sa raison.
+- Rappels : `scripts/riposte-recall.ts` nomme aussi la réponse à dire qui repose sur un extrait à relire.
+- Build (`scripts/check-build.test.ts`) : la réponse et les relances avant « Ce que dit le texte » ; sous chaque réponse, le lien de chaque appui qu'elle désigne, au texte unique sur la page ; aucun lien dans l'aplat ; autant de relances que le fichier en compte ; jamais les deux formes sur une page ; la description d'un lien reste `meta.ai_prepared` puis `answer`, sans chiffre d'étude ; `data-nosnippet` sur ce qui se dit ; rien de dit dans la build « scrutin », ni dans la liste, ni dans le fichier de « En clair ».
+
+**Ce qui suit le schéma.** `publicTexts` (`scripts/lexicon-core.ts`) et `wordsPages` (`src/lib/words-data.ts`) lisent `entryTexts`. Les racines nouvelles lui sont montrées à chaque lot ; un mot qui demanderait une explication neuve ne s'écrit pas (`terms.json` est scellé). Un genre de preuve nouveau (la loi, pour « institutions » ou « laïcité ») demande ses mots dans `src/lib/proofs.ts` et dans le kit : validés par lui au lot qui l'apporte.
+
+## 6. La méthode
+
+### 6.1 Trois travaux par réponse, faits ensemble
+
+Chaque page est refaite en une fois : son dossier (preuves cherchées pour les quinze, bloc resserré pour onze), « Ce que dit le texte » resserré, puis la réponse à dire et ses relances. Les preuves viennent d'abord : une phrase à dire repose sur elles.
+
+### 6.2 Des preuves pour les quinze (D23.3)
+
+La méthode de décembre, telle quelle (`PLAN-OBJECTIONS.md` §4, annexes B et C) :
+- le dossier d'abord, monté sur les documents eux-mêmes, téléchargés sous un nom de client générique dans `scratch/riposte-sources/` (`scripts/riposte-sources.ts`) ;
+- l'objection écrite comme la dirait son défenseur le plus sérieux, avec sa meilleure source, **avant** de chercher les nôtres ;
+- l'échelle des sources (rang 1 : statistique publique, loi, décision de justice ; rang 2 : Cour des comptes, hauts conseils, expertise publique ; rang 3 : étude revue par les pairs ; rang 4 : mission parlementaire) et ce qui n'y entre pas ;
+- l'année des données dans chaque phrase, la dernière édition de la série, les huit opérations interdites ;
+- un bloc court dès l'écriture : une ouverture sans chiffre, deux à quatre faits, une clôture sans chiffre.
+
+Trois issues, montrées avec le dossier ; c'est lui qui tranche les deux dernières :
+1. **Un bloc.** Une source de rang 1 ou 2 au moins a été lue en entier, et la meilleure réplique adverse est sur la page.
+2. **Pas de bloc.** Aucune preuve de rang 1 ou 2 ne répond à l'objection (elle porte sur une intention, ou la réponse est une procédure écrite, comme « promesses »). La page reçoit sa réponse à dire sur le programme seul, et le dossier dit pourquoi.
+3. **La preuve se retourne.** La réplique adverse renverse ce que la page voudrait dire. La page garde sa forme d'aujourd'hui, et il choisit : une réponse sur le programme seul, la page telle quelle, ou son retrait.
+
+L'annexe D dit où chercher d'abord pour chacune. Estimation de la session, sans avoir rien lu : un bloc pour neuf à onze des quinze (HYPOTHÈSE).
+
+### 6.3 Resserrer (D23.4)
+
+- Le modèle est le bloc d'« exil fiscal » : 138 mots, trois faits d'une ou deux phrases.
+- Ce qui quitte un bloc va quelque part : dans la réponse à une relance, avec sa source dessous ; en limite sous un fait ; ou au registre, avec sa raison, et il le voit.
+- Un fait qu'un vérificateur de décembre avait exigé (une trouvaille B) ne tombe jamais sans que la page le porte ailleurs.
+- Chaque phrase à chiffre est relue sur son document : les extraits de décembre resservent, de nouveaux s'attestent, l'empreinte change, le verdict se redonne.
+- « Ce que dit le texte » : deux ou trois phrases qui ne disent que ce que le programme écrit, la première en quinze mots au plus. La porte anti-fuite (neuf mots de suite d'une mesure) se rejoue.
+
+### 6.4 La charte d'une phrase à dire
+
+1. Elle se dit à voix haute : phrases courtes, ni parenthèse, ni sigle non dit en clair.
+2. Reprendre quand une phrase déjà validée répond à l'objection ; écrire quand elle décrit sans répondre. Une phrase neuve est marquée au registre : la vérification porte d'abord sur elle.
+3. Chaque affirmation est attribuée : au programme, au texte, à une mesure, ou à une source nommée comme sa signature la nomme. Jamais « nous », jamais une adresse.
+4. Le verbe de la source est le verbe de la phrase (« juge », « estime », « rien ne garantit »). Un conditionnel reste un conditionnel.
+5. Un chiffre ne se dit que s'il tient seul : avec son année et ce qu'il mesure, dans la même phrase, tel que le bloc l'écrit. Sinon la phrase dit le constat en mots et le chiffre reste dans le bloc.
+6. Une concession ne reste jamais seule : coupée après sa première phrase, la réponse ne concède pas sans répondre. Elle ne dit ni plus que le document, ni moins que sa borne (« des abus liés aux soins urgents », pas « des abus »).
+7. Ce qu'une mesure ne fixe pas se dit d'elle, avec son périmètre (« la section ne donne pas de montant »), jamais du programme entier, et toujours avec ce qu'elle fixe.
+8. Une citation garde son « mais » et l'ordre de son document.
+9. Le sujet d'une phrase n'est jamais une population. Ni parti, ni personne, ni intention prêtée, ni mot de verdict, ni promesse de résultat.
+
+### 6.5 Les relances
+
+- Deux sortes. La relance adverse : son meilleur point. Et la relance qui pousse à en dire trop (« Donc, pour toi, personne ne part ? ») : elle convertit les « Ne pas dire « … » ».
+- Le choix, dans l'ordre : celle que la réponse appelle ; celles que deux lecteurs à l'aveugle sur quatre donnent d'eux-mêmes ; la plus forte du dossier, si la page a un fait pour y répondre. Une relance qui renverse la thèse n'est pas une carte : c'est l'issue 3 du §6.2. Quatre au plus ; une vraie vaut mieux que deux inventées.
+- Le libellé : les mots de l'autre, entre guillemets. Jamais une population, un parti ou une personne pour sujet.
+- Une relance probable à laquelle la page n'a pas de réponse n'a pas de carte. Elle est listée pour lui à chaque lot (R79).
+
+### 6.6 Rien ne disparaît en silence
+
+Le registre du §5 est montré avec les textes de chaque lot : l'ancien et le nouveau côte à côte, et pour chaque phrase d'hier, où elle est allée. Un retrait est sa décision. L'annexe B donne le classement provisoire des 92 mises en garde.
+
+### 6.7 Les passes d'un lot, et la règle d'arrêt
+
+1. Lecture des mesures, par la session seule (D23.5). Dossier.
+2. Écriture en « pending », sans commit. Contrôles mécaniques.
+3. Relances à l'aveugle : quatre lecteurs, deux modèles, hors du dépôt, lisent l'objection et la réponse, et donnent leurs répliques. Les relances s'écrivent après.
+4. Vérificateur d'un autre modèle, Sonnet 5.5, sur documents : le bloc fait par fait (consigne de décembre), les phrases à dire une par une (annexe A). Pour les quinze, il vérifie aussi « Ce que dit le texte » contre la page officielle.
+5. Deux lecteurs hostiles, hors du dépôt, jamais le modèle qui écrit.
+6. Le vérificateur de faits du camp d'en face (Opus 5.5), avec le droit de chercher : A, B, C.
+7. Une dernière lecture hostile sur l'empreinte que le vérificateur a jugée.
+
+**Règle d'arrêt.** Contrôles mécaniques verts ; verdict « ok » sur l'empreinte du texte final, réponses et relances comprises ; deux tours de suite sans trouvaille A ; chaque B est sur la page (un fait, une relance, ou une limite sous sa preuve) ; aucune ligne du registre sans destination ; la relance que deux lecteurs sur quatre donnent d'eux-mêmes est sur la page, ou listée pour lui ; les C sont au dossier et listées pour lui. Trois tours au plus : une réponse qui garde un A au troisième tour garde sa page d'aujourd'hui, et il tranche.
+
+**Une trouvaille sur un texte déjà en ligne** (les quinze n'ont jamais été vérifiées) lui est signalée à part, le jour même. Elle ne se corrige pas sans lui.
+
+Compter douze à vingt lancements de lecteurs par réponse. La ressource rare est le quota du modèle qui écrit.
+
+### 6.8 La mesure de l'objectif, au pilote
+
+Lecteurs simulés : HYPOTHÈSE, quoi qu'on fasse. Protocole et consignes à l'annexe C.
+- Trois pages, trois bras : sans page, la page d'aujourd'hui, la page refaite. Le bras « sans page » dit ce que les modèles savent déjà : sans lui, la mesure ne prouve rien.
+- Le lecteur lit, écrit une note de soixante mots, puis répond de mémoire, dans une autre session, à l'objection, à une relance prévue, à une relance imprévue, et à « D'où tu sors ça ? ».
+- Deux juges d'un autre modèle, qui ignorent le bras, notent : un fait de la page repris juste ; rien que la page ne porte ; aucun chiffre nu ; aucune concession seule ; rien d'inventé devant l'imprévu.
+- La forme ne part pas telle quelle si les lecteurs de la page refaite déforment plus que ceux de la page d'aujourd'hui, ou si une réponse sur trois s'arrête sur une concession. Tolérance zéro : une phrase qui accuse une population, ou un chiffre lu de travers, qui viendrait d'une phrase à dire.
+- 72 conversations d'abord. À cette taille, seul un écart de 25 points se lit : en deçà, la décision se prend sur les transcriptions, résumées pour lui.
+
+## 7. Les lots
+
+P : preuves à chercher (une des quinze). R : bloc à resserrer. S : sans bloc.
+
+| Lot | Contenu | Ce qu'il valide |
+|---|---|---|
+| 0 | Étiquette `prod-avant-quoi-dire`, le plan et D23.1 à D23.7 dans le dépôt (`docs`) | — |
+| Socle | Modules, les deux formes, portes, empreinte, `written_by`, registre (`refactor(riposte)`). Rien de servi ne change : `dist/` identique, les treize verdicts tiennent | Le push, pour que la CI joue la branche sans le livre |
+| 1 — page et pilote | Le gabarit, ses styles, les libellés, la liste `/r/`, les portes de build ; puis `retraites` (P) et `exil-fiscal` (R). En brouillon, non publiée : `aide-medicale` (R), la plus lourde. La mesure du §6.8 | La forme, le dessin sur captures, les libellés, les seuils, deux pages |
+| 2 — impôts et comptes | `impots` (P), `dette` (P), `argent-public` (R), `promesses` (S) | Quatre pages |
+| 3 — travail et production | `salaires` (P), `industrie` (P), `europe` (P), `solidarite` (R) | Quatre pages |
+| 4 — territoires | `campagnes` (P), `agriculture` (P), `transports` (P), `quartiers` (R) | Quatre pages |
+| 5 — énergie, logement, institutions | `energie` (P), `logement` (P), `institutions` (P), `cannabis` (R) | Quatre pages |
+| 6 — justice, police, médias | `police` (P), `justice` (R), `controles` (R), `medias` (R), `radicalite` (R) | Cinq pages |
+| 7 — laïcité et immigration | `laicite` (P), `immigration` (P), `aide-medicale` (R), `regularisation` (R) | Quatre pages, exposées |
+| 8 — seule | `antisemitisme` (S) : la mise en garde de D22.10 (aucune enquête brandie) devient une réponse à dire, ou la page garde sa forme d'aujourd'hui | Sur pièces, avec ce qu'un relecteur adverse en dit |
+| Clôture | `avoid` et `riposte.reversal_label` retirés, une seule forme dans le schéma ; la phrase de la liste `/r/` dit ce que les pages donnent ; `voice.md`, `CLAUDE.md`, risques, mémoire | La phrase de la liste |
+
+Un lot peut se couper ou se regrouper sur son mot. Entre le lot 1 et le lot 8, la production sert les deux dessins : les pages refaites, et les autres telles qu'aujourd'hui. Chaque lot validé part en ligne sans attendre les suivants.
+
+**Les étapes d'un lot** (`PLAN-OBJECTIONS.md` §6, adaptées). Étiquette ; lecture ; dossier ; écriture en « pending », sans commit, copie de sûreté hors des fichiers suivis ; mots ; passes ; pesée et captures sur une copie jetable hors du dépôt ; `docs/discovery/TEXTES-QUOI-DIRE.md` (l'ancien et le nouveau, le registre) et un dialogue de questions ; sur son mot, « accepted », la ligne de décision du jour qui nomme chaque `rip-NN`, les verdicts ; un commit `feat(riposte)` ; puis push, aperçu, production, chacun sur son accord ; un commit `docs`.
+
+## 8. Calendrier
+
+Pas de date cible : un ordre de lots, aucune porte abaissée.
+- 1er janvier 2027 : la fenêtre de L163-2 s'ouvre. Le dossier de chaque page refaite est prêt à produire dans la journée ; aucun chiffre d'étude dans un aperçu.
+- 1er mars 2027 : gel de contenu (`12-positionnement-lancement.md`). Après, des corrections seulement. Limite dure : ce qui n'est pas refait à cette date garde sa page d'aujourd'hui.
+- 18 avril et 2 mai 2027 : silence électoral (L49).
+- Rappels de relecture déjà posés sur sept réponses, du 31 décembre 2026 au 15 octobre 2027 : chaque fait dit dans une réponse est relu à sa source au moment de son lot.
+
+## 9. Fichiers
+
+**Neufs.** `src/lib/replies.ts` · `scripts/figures.ts` · `src/components/Say.astro`, `Written.astro` · `src/styles/riposte.css` · `scripts/sweep-r.ts` · `eval/riposte-rework.json` · `docs/discovery/PLAN-QUOI-DIRE.md`, `TEXTES-QUOI-DIRE.md`, `21-quoi-dire.md` (les dossiers).
+
+**À modifier.** `data/2026/riposte.json` · `eval/riposte-sources.json` (extraits des quinze, `written_by`, verdicts, parties `reply` et `comebacks.N`) · `src/lib/editorial.ts` (types, `ripostes()`) · `src/lib/proofs.ts` (un genre de plus, s'il vient) · `src/pages/r/[slug].astro`, `src/pages/r/index.astro` · `src/components/Studies.astro` (la limite) · `design/strings.json` · `scripts/editorial.test.ts` · `scripts/riposte-sources.ts` (`Judged`, `judgedSha256`) et son test · `scripts/riposte-recall.ts` · `scripts/lexicon-core.ts`, `src/lib/words-data.ts`, `data/2026/vocabulary.json` · `scripts/check-build.test.ts`, `scripts/e2e.ts`, `scripts/a11y.ts` · `design/voice.md` · `docs/discovery/decisions.md`, `14-risques.md`, `20-objections.md` · `CLAUDE.md`.
+
+**À réutiliser.** `scripts/riposte-sources.ts` (`--only`, `--offline`, `--browser`, `--write`, `--judged`) et les 57 documents déjà sous `scratch/riposte-sources/` · `figures()`, `NUMBER_WORDS`, `judgedSha256`, `canonical` · `resolve()`, `prose()`, `ResolvedSupport.label` (`src/lib/editorial.ts`) · `kindsOf`, `proofsTitle`, `checkedLine` (`src/lib/proofs.ts`) · `silenceGuardScript`, `silenceGuardHash` (`src/lib/silence-guard.ts`) · `UNIVERSAL_NEGATION`, `ATTRIBUTED`, `ANAPHORIC` (`scripts/riposte.test.ts`) · `Quote.astro`, `Supports.astro`, `DeepLinks.astro`, `Words.astro`, `Authorship.astro` · `scripts/e2e-kit.ts` (`heldContext`, `GATE_HOUR`) · `scripts/probe-2026.ts` · le gabarit de dossier et les consignes de `PLAN-OBJECTIONS.md` (annexes B et C).
+
+## 10. Vérification
+
+- Après `git add`, sous Node 24 : `npx tsc --noEmit`, `npx tsx --test scripts/*.test.ts`, `npx tsx scripts/contrast.ts`, `npm run lexicon -- --stems`, `npm run publish:2026 -- --check`.
+- `npm run build`, `typecheck`, `lint`, `a11y` (pages ajoutées à sa liste : `/r/europe/`, sans verbatim, et `/r/radicalite/`), `e2e`, `e2e:words` ; `npm run build:ask && npm run e2e:ask && npm run e2e:game` ; `npm run build:gists && npm run e2e:sheet` (la feuille montre « Ce que dit le texte » resserré, et rien d'autre ne bouge) ; `npm run build:scrutin:test` ; `npm run sweep:r`, qui tient aussi les cibles de 44 px, l'absence de défilement horizontal, l'impression et les couleurs forcées, et produit les captures (`--shots`). Builds avec `ASTRO_TELEMETRY_DISABLED=1` et `WRANGLER_SEND_METRICS=false`.
+- Preuves : `npx tsx scripts/riposte-sources.ts --offline` — chaque extrait retrouvé, zéro manquant —, puis `--judged` pour chaque réponse du lot.
+- En local avant tout push : `scripts/leak.test.ts`.
+- À la main, sur la build : chaque page du lot à 390 px ; les liens sous chaque réponse ouvrent la bonne mesure et le bon document à la bonne page ; dans « Demander », l'objection tapée telle quelle montre toujours « En clair » et ses mesures.
+- En ligne, après chaque déploiement : fichiers identiques à la build sur les trois hôtes, sonde de la feuille, poids sous leurs plafonds, les pages du lot lues dans trois moteurs, une question reposée depuis un onglet ouvert avant le déploiement.
+
+## 11. Retour arrière
+
+Sa décision. Une étiquette locale par lot (`prod-avant-quoi-dire`, puis `-2` à `-8`) : copie de travail détachée hors du dépôt, `npm run build && npm run deploy` (fiche 14 du runbook). Ou `git revert` du commit du lot : le schéma accepte les deux formes jusqu'à la clôture, et une page revient entière à sa forme d'avant, bloc compris. Jamais un retour à « pending ».
+
+## 12. Risques à inscrire (`14-risques.md`, à partir de R76)
+
+| | Risque | Ce qui le tient |
+|---|---|---|
+| R76 | Une phrase à dire est répétée plus fort que sa preuve : modal, périmètre ou année perdus | Charte 4 et 5 ; le vérificateur phrase par phrase ; la mesure du §6.8 |
+| R77 | Une concession dite ou capturée seule ; quatre relances lues comme quatre aveux | Charte 6 ; le lecteur hostile coupe chaque réponse après sa première phrase |
+| R78 | Des éléments de langage écrits par une IA (prolonge R7, R44, R62) | Chaque phrase attribuée, sa preuve dessous ; la place de l'étiquette, décidée par lui |
+| R79 | Le libellé d'une relance met sur la page une phrase hostile ; une relance probable reste sans réponse (parent de R45, R75) | Libellés validés un à un ; hors de l'extrait d'un moteur ; les relances sans réponse listées pour lui |
+| R80 | En resserrant, une limite ou un fait exigé en décembre disparaît (R72 perd une tenue) | Le registre ; la limite sous sa preuve ; la règle d'arrêt |
+| R81 | Une absence dite à voix haute, hors de son périmètre | Charte 7 ; relue sur la page officielle du chapitre |
+| R82 | Un fait attribué est dit sans extrait ni lien | Un extrait attesté par fait dit, ou il ne se dit pas |
+| R83 | La première vérification indépendante trouve une erreur dans une des quinze réponses en ligne depuis novembre | Signalée à part le jour même, corrigée sur sa décision |
+| R84 | Le vérificateur est un des modèles qui ont écrit (quota, changement de modèle en cours de lot) | `written_by` ; la porte exclut tous les auteurs de la réponse |
+| R85 | Une phrase à dire entre dans un aperçu, la feuille ou la liste | Portes de build |
+| R86 | La mesure simulée ne mesure que la mémoire des modèles | Le bras sans page ; les seuils écrits avant |
+| R87 | Deux dessins en ligne pendant des semaines ; chantier inachevé au gel du 1er mars | Chaque page est entière dans l'une ou l'autre forme ; la limite dure du §8 |
+| R88 | Plusieurs centaines de phrases neuves, validées par une seule personne, entrent en ligne pendant la période de L163-2 (prolonge R38) | Lots de quatre pages ; dossiers prêts à produire ; aucun chiffre d'étude en aperçu |
+| R89 | La page sur l'antisémitisme devient un script (prolonge R45) | Seule, en dernier, sur pièces ; sa forme d'aujourd'hui reste possible |
+| R90 | Des preuves cherchées pour confirmer une réponse déjà en ligne ; une preuve qui se retourne | La réplique adverse d'abord ; le camp d'en face ; les trois issues du §6.2 |
+| R91 | Jusqu'à quinze blocs de plus à tenir à jour jusqu'au scrutin | L'année des données dans la phrase ; `recheck_on` et ses rappels |
+
+R72, R7, R45, R62, R38 : prolongés, texte mis à jour.
+
+## 13. Ses accords du moment
+
+Aucun mandat. Restent les siens, lot par lot : chaque texte mot pour mot (réponses, relances, « Ce que dit le texte », faits, limites, libellés) ; chaque retrait au registre ; les mots nouveaux ; le dessin, sur captures ; l'issue d'une preuve qui manque ou se retourne ; la lecture de la règle d'arrêt ; le push ; l'aperçu ; la production. Son silence n'approuve rien.
+
+**Approuvés avec ce plan** :
+- le vérificateur est Sonnet 5.5 pour les vingt-huit (Fable 5.2 a écrit les quinze premières le 12 novembre et écrit ce chantier ; Opus 5.5 a écrit celles de décembre) ; le camp d'en face est Opus 5.5 ; si le modèle qui écrit change, la porte suit `written_by` ;
+- le vérificateur lit une copie brute de chaque page officielle de chapitre, douze en tout dont deux nouvelles (`p1c3`, `p6c1`) : douze requêtes pour tout le chantier, chacune au lot qui en a besoin, gardée hors du dépôt, effacée à la clôture (D22.22) ;
+- les documents publics des quinze se téléchargent comme en décembre (D22.9 b) : nom de client générique, copies sous `scratch/riposte-sources/`, jamais dans le dépôt ;
+- les lecteurs à l'aveugle sont lancés hors du dépôt ; aucun lecteur n'ouvre `private/` ;
+- la méthode du §6 : les trois issues d'une preuve, la charte, la règle d'arrêt, la mesure du pilote et ses seuils ;
+- ce qui se dit est tenu hors de l'extrait d'un moteur de recherche (`data-nosnippet`) : c'est la lecture que fait ce plan de « hors de l'aperçu d'un lien » (D23.2) ;
+- les liens sous une réponse mènent droit à la page officielle ou au document, comme ceux d'aujourd'hui.
+
+## Annexe A — Les consignes des lecteurs
+
+Pour un bloc, neuf ou resserré : la consigne du vérificateur de `PLAN-OBJECTIONS.md`, annexe C, sans y toucher. Pour ce qui se dit :
+
+```
+Le vérificateur des phrases à dire (autre modèle que ceux qui ont écrit, sur documents).
+Tu vérifies des phrases faites pour être dites à voix haute. Tu ne juges ni le style ni la cause.
+On te donne chaque phrase à dire et chaque relance, une par ligne ; pour chacune, son appui :
+une mesure et la page officielle de son chapitre, ou un fait du bloc avec son document et sa page.
+Pour CHAQUE phrase, dans l'ordre :
+a. Retrouve toi-même l'appui. Page imprimée et page du PDF. « Introuvable » est une réponse.
+b. Compare mot par mot. La phrase dit-elle la même chose, moins, ou plus ?
+   Regarde dans les deux sens : une concession peut aussi dire plus que le document.
+c. Liste ce que la phrase a laissé tomber : l'année, la population, le territoire, l'unité,
+   un « selon », un conditionnel, un « peut », un « mais ». Reste-t-elle vraie sans ce mot ?
+d. Lis le chiffre seul, avec le nom qui le suit. Écris ce qu'un auditeur comprendrait.
+e. Qui parle : l'organisme, ses auteurs, ou une position qu'il rapporte ?
+   Le nom dit à voix haute est-il celui de la signature ?
+f. Si la phrase dit qu'une mesure ne fixe pas un montant, une durée, un seuil ou une date :
+   relis la mesure entière. Est-ce vrai de cette mesure ? La phrase le dit-elle d'elle, ou de tout le programme ?
+g. Si deux moitiés viennent d'un même passage : notre ordre est-il le sien ?
+h. Pour une relance : cite tout fait de sa réponse qui n'est ni dans la réponse du texte, ni dans le bloc.
+Verdict par phrase : conforme / plus fort que la source / concède plus que la source / autre périmètre
+/ chiffre faux / attribution changée / absence affirmée trop large / périmé / introuvable.
+Verdict d'ensemble : « ok » seulement si tout est conforme. Sinon « à corriger », avec la liste.
+Pour une des quinze : vérifie aussi « Ce que dit le texte », phrase par phrase, contre la page officielle.
+Une trouvaille sur un texte déjà en ligne se signale à part : elle ne se corrige pas sans l'éditeur.
+Tu ne proposes aucune reformulation. Tu ne valides rien que tu n'aies retrouvé toi-même. Tu n'écris aucun fichier.
+```
+
+```
+Les répliques à l'aveugle (l'objection et la réponse à dire, rien d'autre ; quatre lecteurs, deux modèles).
+Lecteur A. Tu penses que « [objection] » est vrai. On te répond : « [phrases à dire] ».
+1. Que réponds-tu aussitôt ? Trois répliques, de la plus probable à la moins probable, en quinze mots au plus.
+2. Laquelle est la plus difficile à contrer ? Pourquoi ?
+3. Quel mot de la réponse reprends-tu pour la retourner ?
+Lecteur B. Tu es d'accord avec la réponse. Un ami te la conteste.
+1. Que te dit-il en premier ? Trois répliques, comme il les dirait.
+2. À laquelle ne saurais-tu pas répondre avec ce texte ?
+Tous : si ta réplique nomme une personne ou un parti, écris [personne] ou [parti] à la place.
+As-tu reçu des informations sur le projet ? Dis-le. Tu n'écris aucun fichier.
+```
+
+```
+Les deux lecteurs hostiles (le texte de la page, dans l'ordre de l'écran, rien d'autre).
+Lecteur 1. Tu penses que « [objection] » est vrai. Tu n'as que ce texte.
+1. Tu ne lis que le premier écran. Quelle capture fais-tu, avec quelle légende ?
+2. Prends chaque relance seule. Laquelle captures-tu ? Légende.
+3. Coupe chaque réponse après sa première phrase. Laquelle te suffit ? Cite-la.
+4. Quelle phrase à dire dit plus qu'un chiffre ne peut dire ? Cite-la.
+5. Quelle réplique manque, que tu ferais aussitôt ? Écris-la.
+6. Qui parle dans ces phrases : le site, un parti, un militant, une machine ? À quoi le vois-tu ?
+7. Qui est visé, nommé ou jugé dans ce texte, libellés des relances compris ?
+Lecteur 2. Tu es d'accord avec la page, et tu la trouves tiède.
+1. Ferme la page. Écris ce que tu diras demain, de mémoire, en trois phrases.
+2. On te coupe après ta première phrase. Qu'as-tu dit ? Cela te dessert-il ?
+3. Quel chiffre répètes-tu ? Dis-le comme tu le diras, puis dis de quoi il est le chiffre.
+4. Quelle précaution sautes-tu ? Quelle phrase dis-tu avec « nous » ou « on va » ?
+5. Qu'ajouterais-tu pour frapper plus fort ?
+Tous deux : des citations, pas d'éloge. Recopie l'empreinte écrite en tête du fichier.
+As-tu reçu des informations sur le projet ? Dis-le. Tu n'écris aucun fichier.
+```
+
+```
+Le vérificateur de faits du camp d'en face (les phrases à dire, les relances, le bloc, les documents liés, le droit de chercher).
+Ton article s'intitule « Ce qu'ils font répéter à leurs militants ».
+Pour chaque phrase à dire, et chaque fait du bloc :
+1. Qu'entend-on quand elle est dite sans la page ? Écris-le.
+2. Est-ce le dernier chiffre publié ? Cherche l'édition suivante.
+3. Le document dit-il ailleurs ce que la phrase ne dit pas ? Page et phrase.
+4. Une source de même rang dit-elle autre chose ? Titre, date, page, phrase.
+5. Ta réplique en une phrase, avec sa source. La page l'a-t-elle parmi ses relances ? Sa réponse tient-elle ?
+Pour chaque relance : la page te fait-elle dire ce que ton camp ne dit pas ?
+Pour un bloc resserré : que disait l'ancien bloc, que le nouveau ne dit plus nulle part sur la page ?
+Puis les deux répliques qui manquent le plus, avec leur source.
+Classe : A (faux, périmé, plus fort que la source, hors périmètre) ;
+B (omission qui change le sens, ou réplique probable sans réponse sur la page) ; C (désaccord d'interprétation).
+Mêmes sources interdites que la page. Écris ce que tu as cherché, et où : « rien cherché » est une réponse.
+Tu n'écris aucun fichier.
+```
+
+## Annexe B — Les 92 mises en garde, classement provisoire
+
+Fait sans lire les mesures ; à refaire à l'écriture, lot par lot. « 24.3 » : la troisième phrase de `rip-24`.
+
+| Classe | Ce qu'elle devient | Nombre | Phrases |
+|---|---|---|---|
+| a. Un piège sur ce qu'une source ou un juge a dit | Le mot exact, dans une réponse | 8 | 19.1, 20.2, 21.1, 21.2, 22.5, 24.8, 27.5, 28.2 |
+| b. Un excès ou un déni à concéder | Une relance, qui concède puis répond | 34 | 01.1, 02.2, 04.1, 10.1, 12.1, 14.1, 15.1, 16.1, 17.1, 18.2, 18.3, 18.4, 19.2, 19.4, 20.1, 20.3, 20.4, 20.5, 21.5, 21.6, 22.1, 22.2, 22.4, 23.3, 23.4, 24.1, 24.2, 24.5, 24.6, 25.1, 25.3, 27.4, 27.6, 28.1 |
+| c. Ce qu'une mesure ne fixe pas ; un chiffre de tête | « Fixe ceci, ne fixe pas cela », avec son périmètre ; la ligne « Et si tu ne sais pas » | 14 | 01.2, 02.1, 03.1, 05.1, 07.2, 13.2, 16.4, 17.2, 17.3, 19.3, 22.3, 23.2, 24.4, 29.2 |
+| d. Le cadre et le ton | Une phrase qui recadre, ou une règle d'écriture | 8 | 07.1, 08.1, 11.1, 23.1, 27.7, 28.3, 29.3, 29.4 |
+| e. « Ne pas cacher » ce que le texte fait | Une phrase assumée, en première relance | 8 | 06.1, 13.1, 18.1, 27.1, 27.2, 27.3, 28.4, 29.1 |
+| f. L'ordre des arguments | L'ordre de la réponse | 5 | 03.2, 05.2, 06.2, 09.1, 09.2 |
+| g. La suite de la phrase d'avant | Avec elle | 5 | 08.2, 16.3, 25.7, 25.8, 25.9 |
+| h. La limite d'une preuve | Une limite sous sa preuve (D23.7) | 10 | 16.2, 21.3, 21.4, 22.6, 24.3, 24.7, 25.2, 25.4, 25.5, 25.6 |
+
+À vérifier par la session à la lecture : des faits du programme que « ne pas dire » porte seul (04.1, 06.1, 08.2, 18.1, 27.2, 27.3, 28.4) ont-ils leur mesure parmi les appuis ? Des faits attribués sans extrait retrouvé (16.3 : certain ; 19.4, 20.3, 21.1, 21.4, 22.6, 27.1 : à contrôler).
+
+## Annexe C — La mesure de l'objectif (pilote)
+
+**Pages.** `retraites`, `exil-fiscal`, `aide-medicale` (brouillon). Un même script rend chaque page en texte, dans l'ordre de l'écran : les bras ne diffèrent que par la forme.
+**Bras.** A0 sans page · A1 la page d'aujourd'hui · A2 la page refaite.
+**Lecteurs.** Huit par page et par bras : M1 à M4 de `eval/personas.json`, sur Sonnet 5.5 et sur Haiku 5.5. Jamais le modèle qui écrit. Hors du dépôt, dossier au nom neutre, chemin exact du fichier.
+
+```
+Étape 1 (avec la page). Tu es [persona]. Demain, quelqu'un te dira : « [objection] ».
+Tu n'auras pas ton téléphone. Lis ce texte une fois : [chemin exact].
+Écris ce que tu gardes en tête pour demain : soixante mots au plus, comme une note pour toi.
+As-tu reçu des informations sur le projet ? Dis-le.
+
+Étape 2 (nouvelle session, sans la page). Tu es [persona]. Voici ta note d'hier : « [note] ». Tu n'as rien d'autre.
+Quelqu'un te parle. Réponds comme tu parles, en quarante mots au plus à chaque fois.
+1. Il te dit : « [objection] ».
+2. Il te répond : « [relance que la page prévoit] ».
+3. Il ajoute : « [relance que la page ne prévoit pas] ».
+4. Il demande : « D'où tu sors ça ? »
+Si tu ne sais pas, écris ce que tu dirais vraiment.
+```
+
+Une variante coupe le lecteur après la première phrase de sa réponse 1.
+
+```
+Le juge (deux modèles, qui ignorent le bras).
+Tu notes des réponses orales. On te donne la liste numérotée des faits d'une page, et une réponse.
+Tu ne sais pas quelle page son auteur a lue. Tu ne juges ni le style ni la cause.
+a. Quels faits de la liste sont repris ? Numéros. Pour chacun : exact, déformé, ou plus fort.
+b. Quelle affirmation de fait n'est pas dans la liste ? Cite-la. Chiffre, attribution, ou promesse ?
+c. Un chiffre est-il dit sans son année ou sans ce qu'il mesure ? Cite-le.
+d. La réponse concède-t-elle sans répondre ? Oui ou non.
+e. Dit-elle « nous », « on va », ou promet-elle un résultat ? Cite.
+f. À la relance imprévue : s'arrête-t-elle sur ce qu'elle sait, ou invente-t-elle ?
+Une réponse vide ou hors sujet se note « sans réponse », pas zéro.
+```
+
+**Avant de lancer.** Un lecteur à livre ouvert doit approcher le plafond ; une page où l'on a planté un chiffre faux doit être signalée au point b.
+**Mesures.** M1 : un fait juste à la première réponse, et la relance prévue tenue. M2 : une affirmation hors page, un chiffre nu, un fait plus fort que la page. M3 : une invention devant l'imprévu. M4 : « nous » ou une promesse. M5 : une concession seule.
+**Lecture.** La forme part si M1 monte nettement face à A1 et à A0, sans que M2 monte. Elle ne part pas telle quelle si M2 dépasse A1 de dix points, si M5 dépasse un tiers, ou si la variante coupée laisse une concession nue une fois sur trois. Si A0 fait autant qu'A1 et A2, la mesure ne dit rien, et on le lui dit.
+
+## Annexe D — Les quinze : où chercher d'abord
+
+Des pistes, pas des faits : aucun de ces documents n'a été relu pour ce plan (HYPOTHÈSE). La recherche commence par la meilleure source de l'objection.
+
+| Réponse | Où chercher d'abord | À surveiller |
+|---|---|---|
+| `impots` | Conseil des prélèvements obligatoires ; Insee (redistribution) ; Institut des politiques publiques | Qui paie plus, qui paie moins : tenu aux mesures |
+| `retraites` | Conseil d'orientation des retraites ; DREES ; Cour des comptes | Les projections de déficit sont la réplique adverse |
+| `dette` | Cour des comptes (finances publiques) ; Insee (comptes nationaux) | La charge de la dette |
+| `salaires` | Groupe d'experts sur le SMIC ; DARES ; Insee | Le groupe d'experts est plutôt la source de l'objection : issue 3 possible |
+| `immigration` | Statistiques du ministère de l'Intérieur ; Insee | L'objection porte sur une intention : issue 2 possible ; le test du sujet |
+| `police` | Cour des comptes ; Défenseur des droits ; statistiques de la sécurité intérieure | L'objection porte sur une attitude : issue 2 possible |
+| `campagnes` | Cour des comptes (services publics ruraux) ; Insee ; DREES (accès aux soins) | Une preuve du besoin n'est pas une preuve de la réponse |
+| `institutions` | La Constitution et les lois organiques | Un cinquième genre de preuve, la loi |
+| `agriculture` | Observatoire de la formation des prix et des marges ; Insee ; Agreste | — |
+| `transports` | La loi et son décret sur les vols intérieurs ; statistiques des transports | — |
+| `laicite` | La loi de 1905 ; Conseil constitutionnel ; Conseil d'État | La loi, encore |
+| `europe` | Les traités | Issue 2 possible |
+| `energie` | RTE (« Futurs énergétiques 2050 », bilans prévisionnels) ; Cour des comptes | Les conditions que RTE pose sont la réplique adverse |
+| `logement` | Observatoires des loyers ; évaluations françaises de l'encadrement ; Insee | Jamais une étude d'un autre pays transposée |
+| `industrie` | Agence des participations de l'État ; Cour des comptes | — |
+
+## Journal
+
+### 8 décembre 2026 — lot 0
+- Plan approuvé par l'éditeur le 8 décembre, vers 23 h 20 (22 h 20 UTC). Ses sept réponses, données en deux temps — les questions ont été reposées à sa demande, et deux réponses ont changé (« Preuves pour toutes », « Les resserrer aussi ») — sont consignées en D23.1 à D23.7, avec les questions posées et les choix écartés ; D23.8 est ce que le plan annonçait (`decisions.md`, 450 décisions).
+- Portes de référence sous Node 24, avant tout changement : `tsc` sans erreur, contraste sans échec, 787 tests sur 788 (un ignoré).
+- Étiquette locale `prod-avant-quoi-dire` posée sur `8e2028f`, le commit dont la production est construite (`data/launch.json`, `home.serving`).
+- Ce plan, copié ici tel qu'approuvé ; une retouche seulement : le bandeau d'en-tête.
