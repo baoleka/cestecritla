@@ -411,6 +411,8 @@ const AI_EXEMPT = new Set([
   'about.no_ai',
   'about.writing_method',
   'concept.authorship.accepted',
+  // The same line, under a reworked page that writes no figure (D23.15).
+  'concept.authorship.accepted_no_figures',
   'accuracy.review.accepted',
   // The same fact, at the head of the description of our texts (D21.23).
   'meta.ai_prepared',
@@ -567,7 +569,11 @@ void test('no string says a person re-read our own texts, but the two kept for t
   }
   for (const key of FOR_REVIEWED_ONLY) assert.ok(strings.has(key), key);
   // What an accepted text shows says what it is: prepared with an AI, and no reader is named.
-  for (const key of ['concept.authorship.accepted', 'accuracy.review.accepted']) {
+  for (const key of [
+    'concept.authorship.accepted',
+    'concept.authorship.accepted_no_figures',
+    'accuracy.review.accepted',
+  ]) {
     const value = strings.get(key) ?? '';
     assert.match(value, /avec une IA/, key);
     assert.ok(!value.includes(PSEUDONYM), `${key} names a reader`);

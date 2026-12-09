@@ -71,6 +71,9 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   'statistic+report': 'concept.authorship.statistics_reports',
   'report+court': 'concept.authorship.reports_courts',
   'study+report+court': 'concept.authorship.studies_reports_courts',
+  // Statistics and decisions of justice: the same validated sentence (D23.42, 9/12/2026 —
+  // « industrie », Insee and the Conseil constitutionnel).
+  'statistic+court': 'concept.authorship.studies_reports_courts',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */

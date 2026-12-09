@@ -101,8 +101,62 @@
       "slug": "salaires",
       "theme": "Salaires",
       "objection": "« Augmenter le SMIC, ça tue les petites entreprises »",
-      "answer": "Le texte porte le SMIC à 1 700 euros net et indexe les salaires sur l'inflation. Il prévoit aussi une caisse de péréquation entre entreprises, pour les TPE-PME. Et l'égalité devant l'impôt entre PME et grands groupes.",
-      "avoid": "Ne pas nier que le coût du travail augmente : montrer la caisse de péréquation et les sanctions contre les retards de paiement.",
+      "reply": {
+        "text": "Le programme porte immédiatement le SMIC à 1 700 euros net par mois, et consacre une section aux petites entreprises. Elle renforce les sanctions quand un grand groupe paie en retard une très petite, petite ou moyenne entreprise. Elle ouvre à ces entreprises le droit à un escompte à taux zéro, par le pôle public bancaire.",
+        "rests_on": [
+          {
+            "on": "p2c2-s03-k01"
+          },
+          {
+            "on": "p2c3-s05-k01"
+          },
+          {
+            "on": "p2c3-s05-m08"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« 1 700 euros net, ça coûte combien à une entreprise ? »",
+          "reply": {
+            "text": "La section du programme pour les petites entreprises rétablit des prix de l'énergie encadrés pour les entreprises et plafonne les frais bancaires. La mesure sur le SMIC indexe aussi les salaires sur l'inflation ; elle ne chiffre pas ce que cela coûte à une entreprise.",
+            "rests_on": [
+              {
+                "on": "p2c3-s05-m07"
+              },
+              {
+                "on": "p2c3-s05-m09"
+              },
+              {
+                "on": "p2c2-s03-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Une boulangerie n'a aucun grand groupe comme client. »",
+          "reply": {
+            "text": "Le programme crée une caisse qui aide les très petites, petites et moyennes entreprises à surmonter des difficultés temporaires de trésorerie. C'est une caisse de péréquation entre entreprises, financée grâce à un barème progressif.",
+            "rests_on": [
+              {
+                "on": "p2c3-s05-m01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Une aide temporaire ne paie pas une hausse de salaire permanente. »",
+          "reply": {
+            "text": "Le programme refonde l'impôt sur les sociétés : égalité devant l'impôt entre petites et moyennes entreprises et grands groupes, barème progressif, modulation selon l'usage des bénéfices. La mesure ne fixe pas ce barème.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m01"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte porte immédiatement le SMIC à 1 700 euros net par mois. Il indexe les salaires sur l'inflation. Pour les TPE-PME, il renforce les sanctions contre les retards de paiement des grands groupes et crée une caisse de péréquation.",
       "supports": [
         {
           "id": "p2c2-s03-k01",
@@ -121,12 +175,24 @@
         {
           "id": "p2c3-s05-k01",
           "sha256": "aa44967e09d09b9e0baf34bb630288870526db919b7653bd7d0526691cafdc51"
+        },
+        {
+          "id": "p2c3-s05-m07",
+          "sha256": "c79dd25ed715a2951cb60e39e62b92f55a2fff5a2b1accb4927e3e6042914713"
+        },
+        {
+          "id": "p2c3-s05-m09",
+          "sha256": "8c2f3de70de709b2b280d7274b4353d2f4c156336b30044d0145ba8d85545e52"
+        },
+        {
+          "id": "p2c3-s05-m08",
+          "sha256": "6d3fe0e60281b4b91b30b5e6f14e1f0366e38917db4c1242737fd1dba25ee96d"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {
@@ -199,8 +265,79 @@
       "slug": "campagnes",
       "theme": "Campagnes",
       "objection": "« Vous n'avez rien pour les campagnes »",
-      "answer": "Le programme garantit une distance maximale, de 15 à 30 minutes, entre chaque habitation et les services publics essentiels. Il rouvre des lignes de train du quotidien. Il crée un fonds de soutien pour les communes rurales.",
-      "avoid": "Ne pas opposer villes et campagnes. Ne pas promettre une gare ou une maternité précise : citer la règle de distance du texte.",
+      "reply": {
+        "text": "Le programme veut garantir à chaque habitation un accès aux services publics essentiels en 15 à 30 minutes, en transport collectif ou en voiture. Il instaure un moratoire sur les fermetures de services publics de proximité, maternités et gares comprises. Et il crée un fonds de soutien communal, pour augmenter le budget des communes rurales.",
+        "rests_on": [
+          {
+            "on": "p5c3-s03-k01"
+          },
+          {
+            "on": "p5c3-s03-m07"
+          },
+          {
+            "on": "p5c3-s01-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et avec quel argent ? »",
+          "reply": {
+            "text": "Pour redonner des moyens aux communes, le texte rétablit une taxe d'habitation progressive, dont 80 % des ménages seraient exonérés. Il indexe aussi leur dotation globale de fonctionnement sur l'inflation. Le fonds de soutien communal sert notamment à recruter des agents et à les revaloriser.",
+            "rests_on": [
+              {
+                "on": "p5c3-s01-m09"
+              },
+              {
+                "on": "p5c3-s01-m02"
+              },
+              {
+                "on": "p5c3-s01-m04"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Un moratoire, ça ne rouvre rien. »",
+          "reply": {
+            "text": "Le texte prévoit de rouvrir progressivement des services d'urgence et des maternités. Il renforce et rouvre aussi des accueils physiques dans les services publics.",
+            "rests_on": [
+              {
+                "on": "p4c4-s04-m04"
+              },
+              {
+                "on": "p5c3-s03-m03"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et sans voiture ? »",
+          "reply": {
+            "text": "Là où le réseau de transport public est peu dense, le texte développe des transports publics à la demande. Il rouvre aussi des lignes de train du quotidien.",
+            "rests_on": [
+              {
+                "on": "p1c3-s03-m07"
+              },
+              {
+                "on": "p1c3-s03-m03"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Donc la maternité de chez moi va rouvrir ? »",
+          "reply": {
+            "text": "Le texte prévoit de rouvrir progressivement des maternités, pour un service public de santé de proximité situé à moins de 30 minutes de chaque Français.",
+            "rests_on": [
+              {
+                "on": "p4c4-s04-m04"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte veut garantir une distance maximale entre chaque habitation et les services publics essentiels. Elle est de 15 à 30 minutes, en transport collectif ou en voiture. Il instaure un moratoire sur les fermetures de services publics de proximité.",
       "supports": [
         {
           "id": "p5c3-s03-k01",
@@ -218,12 +355,32 @@
         {
           "id": "p4c4-s04-m04",
           "sha256": "4a30bbc15d4cb5b14a8fe55b1042c451e6df9ed634ce4fa4e1feae83040435d4"
+        },
+        {
+          "id": "p5c3-s03-m07",
+          "sha256": "c8e7910f50d3372247b7573adc0a8edb205ad71a7ac563bfbe4ef7351fc9a0dd"
+        },
+        {
+          "id": "p5c3-s01-m02",
+          "sha256": "2c4478ebd9f2ff02f249568472b3f4426ec39ea765e44d5b80861e464775fa36"
+        },
+        {
+          "id": "p5c3-s03-m03",
+          "sha256": "acaebc77c341ab0e03ecf31a68690b76cca403fe14c610c28fb67ded9d40ddfc"
+        },
+        {
+          "id": "p1c3-s03-m07",
+          "sha256": "d07776f6169957ab008ab3504e83c0bf5ed9660957907bb78e53befef54d3498"
+        },
+        {
+          "id": "p5c3-s01-m09",
+          "sha256": "9c9f899375d9db28f1fe1056d95f9741ea1ca976644fb4683d148f9e854f0332"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {
@@ -231,8 +388,45 @@
       "slug": "institutions",
       "theme": "Institutions",
       "objection": "« La 6e République, c'est Mélenchon président à vie »",
-      "answer": "La nouvelle Constitution est écrite par une Assemblée constituante, puis soumise à référendum. Le programme instaure aussi le référendum d'initiative citoyenne, qui permet de révoquer des élus.",
-      "avoid": "Ne pas personnaliser : répondre par la procédure. Un référendum ouvre le processus, un autre le conclut.",
+      "reply": {
+        "text": "Le programme instaure un référendum d'initiative citoyenne : avec suffisamment de signatures, les citoyens peuvent notamment révoquer des élus. La nouvelle Constitution est proposée par une Assemblée constituante, puis soumise à référendum.",
+        "rests_on": [
+          {
+            "on": "p5c1-s01-k01"
+          },
+          {
+            "on": "p5c1-s02-m02"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Qui décidera de la composition de la Constituante ? »",
+          "reply": {
+            "text": "Le texte fait décider les modalités de sa composition par un premier référendum. Puis le projet de Constitution que propose l'Assemblée constituante est soumis à un second référendum.",
+            "rests_on": [
+              {
+                "on": "p5c1-s02-m01"
+              },
+              {
+                "on": "p5c1-s02-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et rien n'empêchera de changer la Constitution ensuite. »",
+          "reply": {
+            "text": "Le texte rend le référendum obligatoire pour modifier la Constitution, comme pour adopter un nouveau traité européen.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-m07"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte convoque une Assemblée constituante pour passer à la 6e République. Un premier référendum décide comment elle est composée, un second porte sur la Constitution qu'elle propose. Il instaure le référendum d'initiative citoyenne : avec suffisamment de signatures, il permet notamment de révoquer des élus.",
       "supports": [
         {
           "id": "p5c1-s02-k01",
@@ -251,12 +445,16 @@
           "id": "p5c1-s01-k01",
           "sha256": "1ab56a0a89197563108197c9003fdafa394798fbff985305613b6c3e790e36a3",
           "quote": true
+        },
+        {
+          "id": "p5c1-s01-m07",
+          "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {
@@ -297,8 +495,66 @@
       "slug": "transports",
       "theme": "Transports",
       "objection": "« Avec vous, on ne pourra plus prendre l'avion »",
-      "answer": "Le texte supprime les lignes aériennes intérieures quand le train fait le trajet en moins de quatre heures. Il rouvre des lignes de train du quotidien. Il développe les transports à la demande hors des zones denses.",
-      "avoid": "Ne pas dire « on ne touche pas à l'avion » : la suppression des lignes courtes est écrite.",
+      "reply": {
+        "text": "Le programme supprime les lignes aériennes intérieures quand le train fait le trajet en moins de quatre heures, et il ajoute des trains. Il augmente leur fréquence et réduit le prix des billets de train.",
+        "rests_on": [
+          {
+            "on": "p1c3-s03-m08"
+          },
+          {
+            "on": "p1c3-s03-m03"
+          },
+          {
+            "on": "p1c3-s03-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et les vols vers l'étranger ? »",
+          "reply": {
+            "text": "Les lignes supprimées sont intérieures, mais dans tous les aéroports français, le texte interdit les vols de nuit, de 23 h à 6 h. Le reste du temps, il réduit le nombre de créneaux de décollage.",
+            "rests_on": [
+              {
+                "on": "p1c3-s03-m08"
+              },
+              {
+                "on": "p1c3-s03-m15"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les trains sont déjà pleins, en retard et chers. »",
+          "reply": {
+            "text": "Le texte augmente le nombre et la fréquence des trains, et rouvre des lignes du quotidien. Il réduit le prix des billets de train, notamment en arrêtant la gestion algorithmique des prix. Il renationalise la SNCF et refuse la mise en concurrence des lignes.",
+            "rests_on": [
+              {
+                "on": "p1c3-s03-m03"
+              },
+              {
+                "on": "p1c3-s03-m04"
+              },
+              {
+                "on": "p1c3-s03-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« 4 heures de train, c'est long. »",
+          "reply": {
+            "text": "En 2023, la Cour des comptes estimait le gain de temps de l'avion « marginal voire nul » sur certaines liaisons, comme Brest-Orly. Elle retenait une attente moyenne de 60 ou 90 minutes à l'aéroport. Elle notait aussi que l'avion est plus rapide quand la ville est mal desservie par le train.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 53"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte supprime les lignes aériennes intérieures quand le train met moins de quatre heures. Il interdit les vols de nuit, entre 23 h et 6 h, dans tous les aéroports français. Il rouvre des lignes de train du quotidien.",
       "supports": [
         {
           "id": "p1c3-s03-m08",
@@ -310,14 +566,56 @@
           "sha256": "c52772b5874022ec608eac09ba46b9092d98731817e0cccc27fd901d43537623"
         },
         {
-          "id": "p1c3-s03-m07",
-          "sha256": "d07776f6169957ab008ab3504e83c0bf5ed9660957907bb78e53befef54d3498"
+          "id": "p1c3-s03-m15",
+          "sha256": "860fa84de2ec8ec7e2f143b47c091f5a35167fe89ac5f438c814ebc2cd0fe9ce"
+        },
+        {
+          "id": "p1c3-s03-m04",
+          "sha256": "f4a2e02e0e3c3aa8b1f01c546ef60598fac921025e17ef733a9ecbbd6dfa21cf"
+        },
+        {
+          "id": "p1c3-s03-m02",
+          "sha256": "bbee963a1d915b9034ae506427c81ad957c881098cbb6336e7d7d44af50dac42"
         }
       ],
+      "studies": {
+        "lead": "Des documents publics comptent les passagers aériens et examinent l'interdiction de vols intérieurs.",
+        "items": [
+          {
+            "text": "En 2025, les vols intérieurs à la métropole ont transporté 19,63 millions de passagers ; ceux entre la métropole et l'étranger, 153,51 millions.",
+            "limit": "Dans cette statistique, un voyageur Toulouse-New York qui change de numéro de vol à Paris compte comme passager intérieur, puis comme passager international.",
+            "source": {
+              "kind": "statistic",
+              "by": "Direction générale de l'aviation civile",
+              "title": "Bulletin statistique, trafic aérien commercial, année 2025",
+              "on": "2026-05",
+              "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+              "where": "p. 3 et 5"
+            }
+          },
+          {
+            "text": "Sur le trafic de 2019, un seuil de 4 heures aurait interdit 30 liaisons intérieures de plus de 10 000 passagers annuels. Elles totalisaient 7,4 millions de passagers annuels, dont près de 50 % en correspondance.",
+            "limit": "Pour la Cour, une telle restriction est « un risque majeur pour nombre d'aéroports ».",
+            "source": {
+              "kind": "report",
+              "by": "Cour des comptes",
+              "title": "Le maillage aéroportuaire français",
+              "on": "2023-06",
+              "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+              "where": "p. 52 et 119"
+            }
+          }
+        ],
+        "close": "Pour la Cour des comptes, le bilan écologique de ces interdictions « doit être examiné de manière approfondie ». Mais la concurrence du train sur les lignes intérieures « pourrait être considérablement amplifiée selon les critères retenus ».",
+        "close_rests_on": {
+          "on": "items.1",
+          "where": "p. 52"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {
@@ -389,8 +687,74 @@
       "slug": "energie",
       "theme": "Énergie",
       "objection": "« Sans nucléaire, on aura des coupures de courant »",
-      "answer": "Le texte planifie une énergie 100 % renouvelable, au plus tard en 2060. Il déploie des technologies de stockage pour équilibrer le système. Il ferme progressivement les centrales nucléaires, sans les prolonger au-delà de 60 ans.",
-      "avoid": "Ne pas cacher la sortie du nucléaire : elle est écrite, avec sa limite de 60 ans. Ne pas promettre une date de fermeture par centrale.",
+      "reply": {
+        "text": "Le programme planifie le stockage de l'énergie et les mécanismes qui équilibrent un système énergétique 100 % renouvelable. Le gestionnaire du réseau, RTE, a étudié une sortie rapide du nucléaire. Selon lui, il faut alors des conditions strictes et cumulatives pour rester neutre en carbone et aussi fiable qu'aujourd'hui.",
+        "rests_on": [
+          {
+            "on": "p1c3-s04-m06"
+          },
+          {
+            "on": "items.0",
+            "where": "p. 58"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et ces conditions ne sont pas réunies. »",
+          "reply": {
+            "text": "RTE en nomme quatre, avec l'Agence internationale de l'énergie : la stabilité, le stockage de long terme, le réseau et les réserves opérationnelles. Pour lui, certaines ont progressé, mais aucune n'est définitivement réglée ni passée à l'échelle. Le texte vise le 100 % renouvelable au plus tard en 2060.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 58"
+              },
+              {
+                "on": "p1c3-s04-m01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Du stockage pour des semaines de froid sans vent, ça n'existe pas. »",
+          "reply": {
+            "text": "Pour ces vagues de froid, la seule solution éprouvée à ce jour, selon RTE : des centrales thermiques adossées à des stocks suffisants de combustibles bas-carbone. Sur des durées plus courtes, dans la journée ou la semaine, le système peut aussi compter sur les batteries et les stations de pompage. Selon RTE, elles ne remplacent pas complètement les centrales thermiques.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 52 et 53"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Donc il faudra des centrales à gaz. »",
+          "reply": {
+            "text": "Dans son scénario sans nucléaire, RTE juge nécessaires des centrales thermiques, alimentées en combustibles décarbonés : méthane de synthèse, biométhane, hydrogène pour une part limitée. Et selon lui, une consommation plus sobre réduit le besoin d'en construire. Le programme fait de la sobriété et de l'efficacité énergétiques son double mot d'ordre.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 45 et 58"
+              },
+              {
+                "on": "p1c3-s04-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Donc, toutes les centrales nucléaires vont fermer ? »",
+          "reply": {
+            "text": "Le texte planifie leur fermeture progressive, sans les prolonger au-delà de 60 ans. Il arrête aussi le programme de nouveau nucléaire, l'EPR2.",
+            "rests_on": [
+              {
+                "on": "p1c3-s04-m03"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte planifie un système 100 % renouvelable, au plus tard en 2060. Il planifie aussi le stockage et les mécanismes qui équilibrent ce système. Il planifie la fermeture progressive des centrales nucléaires, sans les prolonger au-delà de 60 ans, et arrête le programme EPR2.",
       "supports": [
         {
           "id": "p1c3-s04-k01",
@@ -411,10 +775,53 @@
           "quote": true
         }
       ],
+      "studies": {
+        "lead": "RTE, le gestionnaire du réseau, a étudié plusieurs systèmes, dont un sans nucléaire.",
+        "items": [
+          {
+            "text": "Le scénario sans nucléaire de RTE, actualisé en décembre 2026, ferme les réacteurs existants d'ici 2050. Avec l'Agence internationale de l'énergie, RTE y avait identifié quatre conditions strictes et cumulatives : stabilité, stockage de long terme, réseau, réserves opérationnelles.",
+            "limit": "Pour RTE, certaines ont progressé, mais aucune n'est définitivement réglée ni passée à l'échelle. Selon lui, le black-out ibérique a montré qu'il faut déployer plus vite règles et solutions techniques.",
+            "source": {
+              "by": "RTE",
+              "title": "Actualisation des Futurs énergétiques, point d'étape",
+              "on": "2026-12",
+              "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+              "where": "p. 6, 42 et 58"
+            }
+          },
+          {
+            "text": "Dans ce scénario sans nucléaire, il faut selon RTE de l'ordre de 43 GW de centrales thermiques en 2050, au gaz décarboné. C'est avec une consommation médiane : une consommation plus sobre réduit ce besoin.",
+            "limit": "RTE ajoute que produire assez de combustibles bas-carbone pour ces centrales est un défi majeur.",
+            "source": {
+              "by": "RTE",
+              "title": "Actualisation des Futurs énergétiques, point d'étape",
+              "on": "2026-12",
+              "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+              "where": "p. 45, 52 et 58"
+            }
+          },
+          {
+            "text": "Les périodes les plus à risque restent les vagues de froid à faible production bas-carbone, longues de plusieurs jours à plusieurs semaines. Pour RTE, en 2026, la seule solution éprouvée est de développer des centrales thermiques adossées à des stocks suffisants de combustibles bas-carbone.",
+            "limit": "Selon lui, le nucléaire et l'hydraulique pilotable restent aussi des solutions pour ces périodes.",
+            "source": {
+              "by": "RTE",
+              "title": "Actualisation des Futurs énergétiques, point d'étape",
+              "on": "2026-12",
+              "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+              "where": "p. 6 et 52"
+            }
+          }
+        ],
+        "close": "Son étude complète présentera son diagnostic sur l'avancement de ces conditions.",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 58"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-25"
+        "on": "2026-12-09"
       }
     },
     {
@@ -451,8 +858,63 @@
       "slug": "industrie",
       "theme": "Entreprises publiques",
       "objection": "« Ils veulent tout nationaliser, c'est le communisme »",
-      "answer": "Le programme revient sur des privatisations qu'il nomme : aéroports, autoroutes, Française des jeux. Il crée des pôles publics dans des secteurs listés. Il inscrit dans la Constitution la liste des biens communs.",
-      "avoid": "Ne dire ni « rien ne sera nationalisé » ni « tout » : citer la liste.",
+      "reply": {
+        "text": "Le programme revient sur les privatisations, comme celles des aéroports, des autoroutes et de la Française des jeux. Il constitue des pôles publics dans les secteurs qu'il dit stratégiques. Sa liste : le médicament, les transports et la mobilité, la banque et l'assurance, l'énergie, l'armement, les mines, le satellite.",
+        "rests_on": [
+          {
+            "on": "p2c1-s01-k01"
+          },
+          {
+            "on": "p2c1-s01-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Banque, énergie, transports : c'est le retour des grandes nationalisations. »",
+          "reply": {
+            "text": "Fin 1984, après les nationalisations de 1982, l'Insee comptait plus de 10 % de l'emploi salarié dans les entreprises publiques, leur point le plus haut. La mesure ne chiffre pas ce que pèseraient ses pôles publics.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 3"
+              },
+              {
+                "on": "p2c1-s01-m04"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Leur chapitre parle d'un nouveau collectivisme : c'est bien du communisme. »",
+          "reply": {
+            "text": "Le chapitre écrit que l'eau et l'air doivent être collectivisés, dans sa section sur les biens communs. Il fait inscrire la liste des biens communs et des services essentiels à gérer collectivement dans la Constitution de la 6e République. Son titre est bien L'ère d'un nouveau collectivisme.",
+            "rests_on": [
+              {
+                "on": "p2c1-s02-p01"
+              },
+              {
+                "on": "p2c1-s02-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Racheter tout ça, ça coûte une fortune : qui paie ? »",
+          "reply": {
+            "text": "Le Conseil constitutionnel l'a jugé en 1982 : la privation du droit de propriété pour cause de nécessité publique « requiert une juste et préalable indemnité ». La mesure sur les privatisations ne chiffre pas cette indemnité.",
+            "rests_on": [
+              {
+                "on": "items.2"
+              },
+              {
+                "on": "p2c1-s01-k01"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte revient sur les privatisations et constitue des pôles publics. Il fait inscrire dans la Constitution de la 6e République les biens communs et les services essentiels à gérer collectivement. Il rend effectif le droit de réquisition des usines et des entreprises d'intérêt général.",
       "supports": [
         {
           "id": "p2c1-s01-k01",
@@ -467,12 +929,76 @@
         {
           "id": "p2c1-s02-m02",
           "sha256": "14afc3e886651c2ab2240a8547e3006cfb1adea1258910e432300ab283b1e175"
+        },
+        {
+          "id": "p2c1-s01-m01",
+          "sha256": "8915cea92906a6bba2fd138a7579344b95a08fef462feff160f5564dbd28e426"
+        },
+        {
+          "id": "p2c1-s02-p01",
+          "sha256": "752bd4ca4a7bb34e9411aabaa588a6acafb672588414d632e4ac1bc54a23168f"
         }
       ],
+      "studies": {
+        "lead": "L'Insee mesure le poids des sociétés que l'État contrôle majoritairement. Le Conseil constitutionnel a jugé des lois de nationalisation.",
+        "items": [
+          {
+            "text": "Fin 2024, les sociétés contrôlées majoritairement par l'État représentaient 2,2 % de l'emploi salarié total en France. Cette proportion était de 7,3 % en 1995.",
+            "limit": "Ce chiffre est compté « hors filiales et participations à l'étranger », écrit l'Insee.",
+            "source": {
+              "kind": "statistic",
+              "by": "Insee",
+              "title": "Les sociétés contrôlées majoritairement par l'État en 2024",
+              "on": "2026-11-12",
+              "url": "https://www.insee.fr/fr/statistiques/9118605",
+              "where": "premier paragraphe et figure 1"
+            }
+          },
+          {
+            "text": "Fin 1984, après les nationalisations de 1982, le secteur public d'entreprises atteignait « son point le plus haut » : plus de 10 % de l'emploi salarié. En 1985, sa valeur ajoutée atteignait presque 20 % de celle des activités hors agriculture.",
+            "source": {
+              "kind": "statistic",
+              "by": "Insee",
+              "title": "Insee Première n° 440, Nationalisations et privatisations depuis 50 ans",
+              "on": "1996-04",
+              "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+              "where": "p. 3"
+            }
+          },
+          {
+            "text": "Selon le Conseil constitutionnel, « la privation du droit de propriété pour cause de nécessité publique requiert une juste et préalable indemnité ». Le 16 janvier 1982, il a censuré plusieurs dispositions d'une loi de nationalisation, dont le calcul de l'indemnité, contraire à la Déclaration de 1789.",
+            "limit": "Il n'était pas établi que ces nationalisations restreindraient « le champ de la propriété privée et de la liberté d'entreprendre au point de méconnaître » cette Déclaration.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil constitutionnel",
+              "title": "Décision n° 81-132 DC, loi de nationalisation",
+              "on": "1982-01-16",
+              "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+              "where": "considérants 20, 44 et 61, article premier"
+            }
+          },
+          {
+            "text": "Saisi le 5 février 1982 d'une nouvelle loi, le Conseil l'a déclarée, le 11 février, conforme à la Constitution en vigueur.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil constitutionnel",
+              "title": "Décision n° 82-139 DC, loi de nationalisation",
+              "on": "1982-02-11",
+              "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+              "where": "saisine, visas et article premier"
+            }
+          }
+        ],
+        "close": "« En l'état actuel du droit, il n'existe pas de définition unique de l'entreprise publique », écrivait alors l'Insee.",
+        "close_rests_on": {
+          "on": "items.1",
+          "where": "p. 4"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {
@@ -480,8 +1006,77 @@
       "slug": "exil-fiscal",
       "theme": "Exil fiscal",
       "objection": "« Avec la taxe Zucman, les riches vont tous partir »",
+      "reply": {
+        "text": "L'exil fiscal a été mesuré en France, dans une étude publiée par le Conseil d'analyse économique. Sous un impôt sur le patrimoine, les départs, retours déduits, étaient chaque année de l'ordre de 0,1 à 0,2 % des hauts patrimoines. Contre l'évasion fiscale, le programme prévoit une exit tax renforcée et un impôt universel.",
+        "rests_on": [
+          {
+            "on": "items.0"
+          },
+          {
+            "on": "p2c2-s02-m03"
+          },
+          {
+            "on": "p2c2-s02-m09"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Ton chiffre, c'est sous l'ancien impôt, pas sous la taxe Zucman. »",
+          "reply": {
+            "text": "Au Danemark, où l'impôt incluait les biens professionnels, les estimations sont « remarquablement similaires » à celles obtenues en France, note l'étude. Pour ses auteurs, le taux effectif de l'impôt compte donc sans doute plus que ce qu'il inclut. Ils jugent pourtant difficile d'étendre ces estimations à une réforme très différente, touchant de très hauts patrimoines peu affectés par les réformes étudiées.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 17"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Plus tu les taxes, plus ils partent. »",
+          "reply": {
+            "text": "Selon l'étude, les hauts patrimoines sont relativement sensibles à l'impôt, mais la part de ceux qui partent reste très faible. La hausse de la fiscalité du capital en 2013 a augmenté les départs. L'étude juge cet effet faible en nombre, mais « non négligeable ».",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 5"
+              },
+              {
+                "on": "items.1"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Même rares, si ce sont les plus gros qui partent, ça coûte cher. »",
+          "reply": {
+            "text": "Selon l'étude, les départs mesurés n'ont qu'un « effet marginal sur l'économie française », même en comptant le poids des hauts patrimoines dans l'activité. Une entreprise dont l'actionnaire part perd nettement en activité ; rachats et marché du travail en limitent les conséquences, estiment ses auteurs d'après des données suédoises. Cela vaut pour l'exil seul, précisent-ils, pas pour les effets totaux d'une réforme.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 12, 13 et 16"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Une exit tax renforcée, ça ne suffira pas à les retenir. »",
+          "reply": {
+            "text": "Selon l'étude, une exit tax ou un bouclier anti-abus sur le modèle d'une règle suédoise « peuvent potentiellement réduire » les départs pour motifs fiscaux. La mesure prévoit une exit tax renforcée contre l'évasion fiscale, sans en détailler les règles.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 18"
+              },
+              {
+                "on": "p2c2-s02-m03"
+              }
+            ]
+          }
+        }
+      ],
       "answer": "Le programme crée la taxe Zucman : un impôt plancher de 2 % du patrimoine pour chaque centimillionnaire. Il rétablit et renforce l'ISF. Contre l'évasion fiscale, il rétablit aussi une exit tax renforcée et instaure un impôt universel, sur les entreprises comme sur les revenus des particuliers.",
-      "avoid": "Ne pas dire « personne ne part » : l'exil existe, il est faible. Ne pas dire que ces études mesurent la taxe Zucman ou les centimillionnaires. Leurs auteurs jugent difficile d'étendre leurs résultats à une réforme très différente, visant les très hauts patrimoines. Ne pas avancer de recette : la mesure n'en chiffre pas.",
       "supports": [
         {
           "id": "p2c2-s02-m03",
@@ -498,44 +1093,65 @@
         }
       ],
       "studies": {
-        "lead": "L'étude ne montre aucun départ massif : l'exil existe, mais il est faible.",
+        "lead": "Les résultats de l'étude suggèrent que la fiscalité du patrimoine a bien un effet significatif sur l'exil des plus hauts patrimoines, mais relativement modeste.",
         "items": [
           {
-            "text": "En 2017, 0,2 % du 1 % le plus riche en revenus du capital a quitté la France : deux fois moins que l'ensemble des Français (0,38 %).",
+            "text": "Sous un impôt sur le patrimoine, les départs, retours déduits, étaient chaque année de l'ordre de 0,1 à 0,2 % des hauts patrimoines.",
             "source": {
               "by": "Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres",
-              "title": "Focus n° 118 du Conseil d'analyse économique",
+              "title": "Focus n° 118 du Conseil d'analyse économique",
               "on": "2025-07",
               "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-              "where": "p. 3"
+              "where": "p. 16 et 17",
+              "cite": "title"
             }
           },
           {
-            "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour ce 1 %. Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %.",
+            "text": "La hausse de la fiscalité du capital en 2013 a augmenté les départs nets des hauts patrimoines concernés de 0,04 à 0,09 point de pourcentage. L'étude juge cet effet faible en valeur absolue, mais « non négligeable » : 32 à 79 % de départs nets en plus.",
             "source": {
               "by": "Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres",
-              "title": "Focus n° 118 du Conseil d'analyse économique",
+              "title": "Focus n° 118 du Conseil d'analyse économique",
               "on": "2025-07",
               "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-              "where": "p. 14 et 15"
+              "where": "p. 9 et 10",
+              "cite": "title"
             }
           },
           {
-            "text": "De l'ordre de 50 à 60 % de ceux qui quittent la France y reviennent après cinq à six ans ; les données françaises restent rares.",
+            "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour le 1 % aux plus hauts revenus du capital. Au bout de 15 à 20 ans, l'exil fiscal entraînerait au plus une baisse de 0,05 % de la valeur ajoutée du pays.",
+            "limit": "L'étude ne mesure ni la taxe Zucman ni les centimillionnaires. Ses auteurs jugent difficile d'étendre leurs résultats à une réforme très différente.",
             "source": {
-              "by": "Camille Landais, économiste",
-              "title": "audition devant la commission d'enquête de l'Assemblée nationale",
-              "on": "2026-04-08",
-              "url": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO878968N011.html"
+              "by": "Laurent Bach, Antoine Bozio, Nicolas Grimprel, Arthur Guillouzouic, Camille Landais et Clément Malgouyres",
+              "title": "Focus n° 118 du Conseil d'analyse économique",
+              "on": "2025-07",
+              "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+              "where": "p. 14, 15 et 17",
+              "cite": "title"
+            }
+          },
+          {
+            "text": "Un chiffrage d'octobre 2025, publié par le même Conseil, applique à la taxe Zucman les réactions estimées au Danemark et en Suède. Son rendement serait ramené d'environ 18,26 à environ 4,75 milliards d'euros ; ses auteurs jugent « ambitieux d'espérer un rendement supérieur à 5 Md€ ».",
+            "limit": "Pour ses auteurs, le caractère inédit de cette taxe rend tout chiffrage « particulièrement incertain ». Face à elle, l'optimisation ou l'exil pourraient être plus élevés, ou plus faibles, que lors des réformes passées.",
+            "source": {
+              "by": "Adrien Auclert, Marie-Apolline Barbara, Xavier Jaravel, Emma Laveissière, Oskar Lasterra, Antoine Lopes, Xavier Ragot et Diego Renaud",
+              "title": "Focus n° 124 du Conseil d'analyse économique",
+              "on": "2025-10",
+              "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+              "where": "p. 15 et 16",
+              "cite": "title"
             }
           }
         ],
-        "close": "Pour les auteurs de l'étude, le débat sur l'exil « se trompe donc sans doute de cible ». Ils jugent essentiel de porter aussi le débat sur les stratégies pour échapper à l'impôt."
+        "close": "En Scandinavie, selon un calcul que cite l'étude sur l'exil, les autres réponses à l'impôt, comme l'optimisation, pèsent plus que lui sur les recettes. Pour ses auteurs, le débat public, en se focalisant sur l'exil, « se trompe donc sans doute de cible ».",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 16"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-07"
+        "on": "2026-12-09"
       }
     },
     {
@@ -543,8 +1159,76 @@
       "slug": "promesses",
       "theme": "Promesses",
       "objection": "« Tous pareils, ils ne tiendront pas leurs promesses »",
-      "answer": "Le texte permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures. C'est le référendum d'initiative citoyenne. Le texte rend aussi effectif le non-cumul des mandats, y compris dans le temps. Et il fait appliquer la loi qui rend inéligible une personne condamnée pour corruption.",
-      "avoid": "Ne pas promettre que tout sera tenu : montrer comment les citoyens pourront sanctionner un élu. Ne pas avancer de délai ni de nombre de signatures pour révoquer : la mesure n'en fixe pas. Ne pas dire « à vie » pour les condamnés : la mesure ne fixe aucune durée.",
+      "reply": {
+        "text": "Le programme permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures : c'est le référendum d'initiative citoyenne. Il rend effectif le non-cumul des mandats, y compris dans le temps. Et il fait appliquer la loi sur l'inéligibilité des personnes condamnées pour corruption.",
+        "rests_on": [
+          {
+            "on": "p5c1-s01-k01"
+          },
+          {
+            "on": "p5c1-s01-m12"
+          },
+          {
+            "on": "p5c1-s04-m02"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Ça aussi, c'est une promesse. »",
+          "reply": {
+            "text": "Oui, c'est une mesure du programme : elle donne aux citoyens le moyen de sanctionner un élu. Avec assez de signatures, ils peuvent le révoquer par référendum.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Il faut combien de signatures ? »",
+          "reply": {
+            "text": "La mesure fixe ce que ce référendum permet : révoquer des élus, proposer une loi ou en abroger une, modifier la Constitution. Elle ne fixe ni le nombre de signatures ni un délai.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Des élus qui votent leur propre révocation, tu y crois ? »",
+          "reply": {
+            "text": "La mesure sur la révocation ne précise pas sa voie d'adoption ; pour changer de Constitution, le chapitre passe par le vote des citoyens. Un référendum convoqué au titre de l'article 11 engage le processus, et le projet de Constitution est soumis à référendum.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-k01"
+              },
+              {
+                "on": "p5c1-s02-m01"
+              },
+              {
+                "on": "p5c1-s02-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Le non-cumul et l'inéligibilité, ça existe déjà. »",
+          "reply": {
+            "text": "Ces mesures partent de ce qui existe : l'une rend le non-cumul effectif, l'autre fait appliquer la loi sur l'inéligibilité. La première vaut pour les mandats et les indemnités, y compris dans le temps, sans fixer ni nombre, ni durée, ni date. La seconde ne précise pas par quel moyen, et n'ajoute pas de durée à la loi.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-m12"
+              },
+              {
+                "on": "p5c1-s04-m02"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte instaure le référendum d'initiative citoyenne. Avec assez de signatures, les citoyens peuvent révoquer un élu, proposer ou abroger une loi, modifier la Constitution. Il rend aussi effectif le non-cumul des mandats, et fait appliquer la loi sur l'inéligibilité des personnes condamnées pour corruption.",
       "supports": [
         {
           "id": "p5c1-s01-k01",
@@ -558,12 +1242,20 @@
         {
           "id": "p5c1-s04-m02",
           "sha256": "60530e60fbe4ede2b3e7789176a851a1e49835fe083622cba100181c88759302"
+        },
+        {
+          "id": "p5c1-s02-m01",
+          "sha256": "c27c1a2a0f7abc1fa5fd95e7464eaf277375a043516e93653a91642860dc7767"
+        },
+        {
+          "id": "p5c1-s02-m02",
+          "sha256": "68ed2d74e8dd364719b50b6b667158d78ed370da16b0d8da25225808822491bd"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-07"
+        "on": "2026-12-09"
       }
     },
     {
@@ -571,8 +1263,85 @@
       "slug": "solidarite",
       "theme": "Solidarité",
       "objection": "« La gauche, c'est l'assistanat »",
-      "answer": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée, sur la base du volontariat. Chacun d'eux pourra se voir proposer un poste dans un secteur d'urgence, payé au moins au SMIC revalorisé. Le texte crée aussi une garantie d'autonomie : nul ne vivra sous le seuil de pauvreté.",
-      "avoid": "Ne pas cacher ce que le texte supprime : les 15 heures d'activité obligatoires, l'obligation d'accepter une offre raisonnable d'emploi, la radiation au premier rendez-vous manqué. Ne pas dire « un emploi pour tous » : la garantie vise les chômeurs de longue durée. Ne pas dire que la fraude au RSA est marginale : son taux dépasse la moyenne de la branche famille. Ne pas dire que le RSA suffit à ramener vers l'emploi : la Cour des comptes juge cet accès difficile.",
+      "reply": {
+        "text": "Le programme propose un poste aux chômeurs de longue durée volontaires : c'est sa garantie d'emploi. Ce poste, dans un secteur d'urgence, est payé au moins au SMIC revalorisé. Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas, selon la DREES.",
+        "rests_on": [
+          {
+            "on": "p3c1-s02-k01"
+          },
+          {
+            "on": "p3c1-s02-p01"
+          },
+          {
+            "on": "items.0",
+            "where": "p. 1"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Qui paie ces postes ? »",
+          "reply": {
+            "text": "La section sur la garantie d'emploi écrit que la collectivité doit intervenir. Elle fixe un plancher de salaire, le SMIC revalorisé, et des secteurs d'urgence : la bifurcation écologique ou l'action sociale. Elle ne chiffre ni le nombre de postes ni leur coût.",
+            "rests_on": [
+              {
+                "on": "p3c1-s02-p01"
+              },
+              {
+                "on": "p3c1-s02-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Un revenu garanti, et plus aucune obligation : qui ira encore travailler ? »",
+          "reply": {
+            "text": "Le programme propose aux chômeurs de longue durée volontaires un poste payé au moins au SMIC revalorisé : c'est sa garantie d'emploi. Sa garantie d'autonomie porte le revenu de chacun au seuil de pauvreté : 1 337 euros par mois pour une personne seule. Il abroge la loi dite France Travail et l'obligation de 15 heures d'activité par semaine contre une allocation.",
+            "rests_on": [
+              {
+                "on": "p3c1-s02-k01"
+              },
+              {
+                "on": "p3c1-s01-k01"
+              },
+              {
+                "on": "p3c1-s05-m01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et la fraude au RSA, alors ? »",
+          "reply": {
+            "text": "Le Haut Conseil du financement de la protection sociale ne constate pas un système « miné par la fraude », même si le RSA est plus fraudé. Sur les prestations servies par la branche famille, le taux de fraude était de 5 % en moyenne en 2023, mais d'environ 15 % sur le RSA.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 8 et 9"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Le non-recours, ça prouve quoi ? »",
+          "reply": {
+            "text": "Pour la DREES, un foyer peut avoir droit au RSA sans le percevoir : son versement « n'est pas automatique ». Sans non-recours fin 2021, 345 000 ménages pauvres verraient leur niveau de vie augmenter, mais seuls 58 000 franchiraient le seuil de pauvreté monétaire, estime-t-elle. Le programme propose l'automatisation des prestations sociales, et rouvre des accueils physiques contre le non-recours.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 1 et 7"
+              },
+              {
+                "on": "p3c1-s01-m06"
+              },
+              {
+                "on": "p3c1-s01-m07"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée volontaires. Le poste proposé est payé au moins au SMIC revalorisé. Sa garantie d'autonomie porte le revenu de chacun au seuil de pauvreté : 1 337 euros par mois pour une personne seule.",
       "supports": [
         {
           "id": "p3c1-s02-k01",
@@ -598,60 +1367,75 @@
         {
           "id": "p3c1-s05-m05",
           "sha256": "262ad5248d1f70990c247e73571ae9cd09a63b91e24d2c82d37418cf52bb6f60"
+        },
+        {
+          "id": "p3c1-s01-m06",
+          "sha256": "da74d0b516e3257d6faaace57c817be86a75d971fc5d9a599f9b169f91886424"
+        },
+        {
+          "id": "p3c1-s01-m07",
+          "sha256": "b0a6278944a237652e800e5908b741fea106cd8d643f9f872218efb14afa0f83"
         }
       ],
       "studies": {
-        "lead": "Pour le RSA, les organismes publics décrivent un droit souvent non perçu, un accès à l'emploi difficile, et évaluent la fraude.",
+        "lead": "Des organismes publics évaluent le non-recours, l'accès à l'emploi et la fraude.",
         "items": [
           {
-            "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas.",
+            "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas. Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent.",
+            "limit": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi.",
             "source": {
               "by": "DREES",
-              "title": "Études et Résultats n° 1370",
+              "title": "Études et Résultats n° 1370",
               "on": "2026-05",
               "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
-              "where": "p. 1"
+              "where": "p. 1 et 6"
             }
           },
           {
-            "text": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi. Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent.",
-            "source": {
-              "by": "DREES",
-              "title": "Études et Résultats n° 1370",
-              "on": "2026-05",
-              "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
-              "where": "p. 1 et 6"
-            }
-          },
-          {
-            "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers ». L'accès à l'emploi, lui, « reste difficile ».",
+            "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers ». L'accès à l'emploi « reste difficile ».",
+            "limit": "La Cour demande aussi « un suivi réel des obligations » et la sanction systématique des manquements avérés.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
               "title": "Le revenu de solidarité active, évaluation de politique publique",
               "on": "2022-01",
               "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
-              "where": "p. 102"
+              "where": "p. 25 et 102"
             }
           },
           {
-            "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros. Plus de la moitié porte sur les cotisations. Sur le RSA, le taux de fraude était d'environ 15 % en 2023, contre 5 % en moyenne pour l'ensemble de la branche famille, RSA compris. Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude ».",
+            "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros. Plus de la moitié porte sur les cotisations.",
             "source": {
               "kind": "report",
               "by": "Haut Conseil du financement de la protection sociale",
               "title": "Note annuelle de suivi et d'évaluation des fraudes sociales",
               "on": "2026-01",
               "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
-              "where": "p. 8 à 11"
+              "where": "p. 9 à 11"
+            }
+          },
+          {
+            "text": "Sur les prestations servies par la branche famille, le taux de fraude était de 5 % en moyenne en 2023, mais d'environ 15 % sur le RSA. Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude ».",
+            "source": {
+              "kind": "report",
+              "by": "Haut Conseil du financement de la protection sociale",
+              "title": "Note annuelle de suivi et d'évaluation des fraudes sociales",
+              "on": "2026-01",
+              "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+              "where": "p. 8 et 9"
             }
           }
         ],
-        "close": "Pour la DREES, on peut avoir droit au RSA sans le percevoir, parce que son versement « n'est pas automatique »."
+        "close": "Pour la DREES, le versement du RSA « n'est pas automatique ».",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 1"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-07"
+        "on": "2026-12-09"
       }
     },
     {
@@ -659,8 +1443,51 @@
       "slug": "argent-public",
       "theme": "Argent public",
       "objection": "« Les caisses sont vides, il n'y a plus d'argent »",
-      "answer": "Le texte rend public le montant des aides que reçoivent les plus grandes entreprises. Une commission d'enquête évaluera leur efficacité, pour les conditionner à des objectifs fixés par le Plan. Le texte supprime aussi la flat tax : les revenus du capital seront imposés comme ceux du travail. Et il instaure une taxe réelle sur les transactions financières.",
-      "avoid": "Ne pas parler de « cadeaux » : le périmètre élargi compte surtout des allègements de cotisations et des taux réduits de TVA. Ne pas dire qu'on peut tout supprimer : le texte veut évaluer et conditionner. Ne pas avancer de recette pour la fin de la flat tax ni pour la taxe sur les transactions : les mesures n'en donnent pas. Ne pas nier le déficit : dire où va l'argent, pas qu'il est sans limite.",
+      "reply": {
+        "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises, dans le périmètre « socle » de son rapport. Ce rapport ne donne pas la part des plus grandes : le programme rend obligatoire la publication du montant des aides qu'elles perçoivent. Il crée une commission d'enquête pour évaluer l'efficacité de ces aides et les conditionner aux objectifs du Plan.",
+        "rests_on": [
+          {
+            "on": "items.0"
+          },
+          {
+            "on": "p2c2-s02-m17"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Cet argent n'est pas disponible : tu en récupères combien ? »",
+          "reply": {
+            "text": "La mesure oblige à publier le montant des aides perçues par les plus grandes entreprises, et fait évaluer ces aides par une commission d'enquête. Elle les conditionne à des objectifs fixés par le Plan, sans chiffrer de recette. Les mesures sur la flat tax et sur les transactions financières ne donnent pas non plus de recette chiffrée.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m17"
+              },
+              {
+                "on": "p2c2-s02-m04"
+              },
+              {
+                "on": "p2c3-s01-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« On parle même de 211 milliards de cadeaux, non ? »",
+          "reply": {
+            "text": "Ce chiffre vient d'une commission d'enquête du Sénat : pour 2023, 108 milliards d'euros au sens strict, 211 au sens large. Ce sens large compte des prêts et garanties de Bpifrance, y compris aux conditions de marché, écrit le gouvernement. Pour 2024, son rapport recense 60 milliards dans un périmètre « socle », et 166 dans un périmètre « élargi ».",
+            "rests_on": [
+              {
+                "on": "items.2"
+              },
+              {
+                "on": "items.0"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte oblige à publier le montant des aides perçues par les plus grandes entreprises. Il crée une commission d'enquête pour évaluer leur efficacité et les conditionner aux objectifs du Plan. Il supprime la flat tax et instaure une taxe réelle sur les transactions financières.",
       "supports": [
         {
           "id": "p2c2-s02-m17",
@@ -680,14 +1507,15 @@
         "lead": "Pour la première fois, une annexe au projet de budget est consacrée aux aides publiques aux entreprises.",
         "items": [
           {
-            "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle ». Son périmètre « élargi » en compte 166 milliards. Les aides des collectivités et de l'Union européenne n'y sont pas comptées. Sur les 60 milliards du socle, 3,9 sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État ».",
+            "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle », et 166 dans un périmètre « élargi ». Dans le socle, 3,9 milliards sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État ».",
+            "limit": "Selon le rapport, le soutien public à l'activité « ne prend son sens qu'au regard du niveau global des prélèvements supportés par les entreprises ». Les aides des collectivités et de l'Union européenne ne sont pas comptées dans ce recensement.",
             "source": {
               "kind": "report",
               "by": "Gouvernement",
               "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
               "on": "2026-10",
               "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-              "where": "p. 5 et 6"
+              "where": "p. 5, 6 et 24"
             }
           },
           {
@@ -698,27 +1526,31 @@
               "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
               "on": "2026-10",
               "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-              "where": "p. 6 et 34"
+              "where": "p. 6 et 34"
             }
           },
           {
-            "text": "Pour 2023, d'autres estimations allaient de 82 à 211 milliards d'euros, selon ce qu'on y comptait.",
+            "text": "Pour 2023, une commission d'enquête du Sénat estimait ces aides à 108 milliards d'euros au sens strict, 211 au sens large. Ce sens large compte 41 milliards d'interventions de Bpifrance, « y compris les opérations réalisées aux conditions de marché », écrit le gouvernement.",
             "source": {
               "kind": "report",
               "by": "Gouvernement",
               "title": "Rapport relatif aux aides publiques aux entreprises, annexe au projet de loi de finances pour 2027",
               "on": "2026-10",
               "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-              "where": "p. 9"
+              "where": "p. 46"
             }
           }
         ],
-        "close": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides."
+        "close": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides.",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 5"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-07"
+        "on": "2026-12-09"
       }
     },
     {
@@ -889,8 +1721,80 @@
       "slug": "cannabis",
       "theme": "Cannabis",
       "objection": "« Légaliser le cannabis, c'est encourager la drogue »",
-      "answer": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente. Les recettes de ses taxes financent la lutte contre les addictions, notamment à l'école, la prévention et l'aide à la désintoxication. Le pilotage de la lutte contre les drogues passe de l'Intérieur à la Santé. La police et les douanes reçoivent plus de moyens pour remonter les filières du crime organisé.",
-      "avoid": "Ne pas promettre que la consommation baissera : selon les auteurs de la note, elle augmente chez les consommateurs réguliers. Ne pas promettre la fin des trafics : selon les auteurs de la note, sans offre légale suffisante, le marché noir se maintient. Ne pas détailler l'âge ou le prix de vente : ces mesures ne les fixent pas. Ne pas dire que l'interdiction échoue chez les lycéens : leur usage baisse. Ne pas dire que le Conseil économique, social et environnemental défend un monopole d'État : il propose des points de vente sous licence. Ne pas transposer les résultats du Canada, de l'Uruguay ou de l'Allemagne : leurs règles ne sont pas celles du texte.",
+      "reply": {
+        "text": "Le programme affecte l'argent des taxes sur le cannabis à la lutte contre les addictions, notamment à l'école, et à la prévention. Et il confie la politique des drogues au ministère de la Santé, plutôt qu'à l'Intérieur.",
+        "rests_on": [
+          {
+            "on": "p4c4-s06-m01"
+          },
+          {
+            "on": "p4c4-s06-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« L'État aura intérêt à vendre plus. »",
+          "reply": {
+            "text": "Le texte encadre la production et la vente par un monopole d'État, dans des conditions qui doivent permettre de lutter contre l'addiction. Les auteurs d'une note du Conseil d'analyse économique voient un risque : un État dépendant des recettes fiscales. Ils proposent une autorité indépendante pour gérer le monopole.",
+            "rests_on": [
+              {
+                "on": "p4c4-s06-k01"
+              },
+              {
+                "on": "items.3",
+                "where": "p. 8"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Légaliser, ça fera consommer plus. »",
+          "reply": {
+            "text": "Selon les auteurs d'une note de 2019 du Conseil d'analyse économique, les études sont partagées sur la hausse de la demande. Ils relèvent, après des légalisations à l'étranger, plus d'usage chez les consommateurs réguliers, moins chez les jeunes quand l'interdit de vente aux mineurs est respecté. Le texte finance avec les taxes la réduction des risques et la désintoxication.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 4 et 5"
+              },
+              {
+                "on": "p4c4-s06-m01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Changer de ministère, ça ne changera rien. »",
+          "reply": {
+            "text": "Le texte réoriente le rôle du ministère de l'Intérieur vers la lutte contre le crime organisé. Les auteurs d'une note du Conseil d'analyse économique soulignent aussi l'importance de reporter les forces de police vers les gros trafiquants.",
+            "rests_on": [
+              {
+                "on": "p4c4-s06-m04"
+              },
+              {
+                "on": "items.3",
+                "where": "p. 1"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Le marché noir continuera. »",
+          "reply": {
+            "text": "Le texte donne plus de moyens à la police et aux douanes pour remonter les filières du crime organisé liées aux drogues. Selon les auteurs d'une note du Conseil d'analyse économique, l'État doit prévoir un approvisionnement suffisant, pour éviter le maintien du marché noir. Ils recommandent aussi des prix d'abord modérés, pour assécher le marché illégal.",
+            "rests_on": [
+              {
+                "on": "p4c4-s06-m05"
+              },
+              {
+                "on": "items.3",
+                "where": "p. 8 et 9"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente. Ses taxes financent prévention et réduction des risques, et la Santé pilote la politique des drogues. Police et douanes reçoivent plus de moyens contre le crime organisé lié aux drogues.",
       "supports": [
         {
           "id": "p4c4-s06-k01",
@@ -911,10 +1815,11 @@
         }
       ],
       "studies": {
-        "lead": "Chez les lycéens, l'usage du cannabis baisse. Chez les jeunes adultes, la France figure parmi les pays de l'Union européenne où il est le plus élevé.",
+        "lead": "Chez les lycéens, l'usage du cannabis baisse. Chez les jeunes adultes, il est parmi les plus élevés de l'Union.",
         "items": [
           {
-            "text": "En 2024, 16,1 % des lycéens de France hexagonale avaient déjà essayé le cannabis, contre 22,5 % en 2022. Depuis 2011, tous les indicateurs d'usage du cannabis baissent chez eux. Parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance. Cette part est stable depuis 2011.",
+            "text": "Depuis 2011, les indicateurs d'usage du cannabis baissent chez les lycéens de France hexagonale. En 2024, parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance.",
+            "limit": "Cette part est stable ; l'usage régulier n'a pas statistiquement évolué depuis l'enquête précédente.",
             "source": {
               "by": "Observatoire français des drogues et des tendances addictives",
               "title": "Les usages de substances psychoactives chez les collégiens et les lycéens, résultats EnCLASS 2024",
@@ -924,7 +1829,7 @@
             }
           },
           {
-            "text": "Chez les 15 à 34 ans, l'usage du cannabis dans l'année est le plus élevé en Italie, en Espagne, en France et en Tchéquie. Il y concerne 18 % d'entre eux ou plus, contre environ 15 % dans l'ensemble de l'Union européenne. Selon les pays, les enquêtes nationales, rassemblées par l'Agence de l'Union européenne sur les drogues, datent de 2017 à 2024.",
+            "text": "Chez les 15 à 34 ans, l'usage dans l'année est le plus élevé en Italie, Espagne, France et Tchéquie. Les enquêtes datent, selon les pays, de 2017 à 2024.",
             "source": {
               "by": "OCDE et Commission européenne",
               "title": "Health at a Glance: Europe 2026, Use of drugs among adolescents and adults",
@@ -933,33 +1838,39 @@
             }
           },
           {
-            "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée » : 88 voix pour, 26 contre, 17 abstentions. Il y préconisait la vente aux seuls majeurs, dans des points de vente sous licence. Il voulait aussi « protéger en priorité les mineurs ».",
+            "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée ». Il préconisait la vente aux seuls majeurs, sous licence.",
+            "limit": "Il ne défend pas un monopole d'État.",
             "source": {
               "kind": "report",
               "by": "Conseil économique, social et environnemental",
               "title": "Cannabis : sortir du statu quo, vers une légalisation encadrée, avis",
               "on": "2023-01",
               "url": "https://www.lecese.fr/sites/default/files/pdf/Avis/2023/2023_02_cannabis.pdf",
-              "where": "p. 9, 10 et 76"
+              "where": "p. 10 et 76"
             }
           },
           {
-            "text": "En 2019, une note du Conseil d'analyse économique recommandait « un monopole public de la production et de la distribution du cannabis récréatif ». Elle n'engage que ses auteurs. Ils plaçaient ce monopole sous le contrôle d'une autorité de régulation indépendante. Selon eux, une légalisation s'accompagne d'une hausse de l'usage chez les consommateurs réguliers. Chez les jeunes, ils relèvent une baisse de la consommation quand l'interdit de vente aux mineurs est respecté.",
+            "text": "En 2019, les auteurs d'une note du Conseil d'analyse économique recommandaient un monopole public, sous une autorité indépendante. Après des légalisations à l'étranger, ils relevaient plus d'usage chez les consommateurs réguliers, moins chez les jeunes quand l'interdit de vente aux mineurs est respecté.",
+            "limit": "Selon eux, les études sont partagées sur la hausse de la demande.",
             "source": {
               "by": "Emmanuelle Auriol et Pierre-Yves Geoffard",
               "title": "Note n° 52 du Conseil d'analyse économique",
               "on": "2019-06",
               "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
-              "where": "p. 1, 5 et 8"
+              "where": "p. 1, 4, 5 et 8"
             }
           }
         ],
-        "close": "Pour les auteurs de cette note, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics »."
+        "close": "Pour eux, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics ».",
+        "close_rests_on": {
+          "on": "items.3",
+          "where": "p. 1"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-09"
       }
     },
     {
@@ -967,8 +1878,77 @@
       "slug": "quartiers",
       "theme": "Quartiers populaires",
       "objection": "« Avec vous, tout l'argent ira aux banlieues »",
-      "answer": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux. Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition, celle de territoires délaissés. Il renforce les dotations de l'État aux collectivités selon leurs inégalités sociales et économiques. Il rééquilibre la dotation globale de fonctionnement des communes, contre les inégalités territoriales, et l'indexe sur l'inflation.",
-      "avoid": "Ne pas opposer banlieues et campagnes : le texte les range ensemble parmi les territoires délaissés. Ne pas promettre de montant, ni aux quartiers ni aux campagnes : les mesures citées n'en fixent aucun. Ne pas dire que ces quartiers ne reçoivent presque rien : pour la Cour des comptes, leurs moyens spécifiques sont importants, mais éparpillés. Ne pas dire que la politique de la ville a réussi : la Cour des comptes en doute.",
+      "reply": {
+        "text": "Le programme rééquilibre la dotation globale de fonctionnement des communes contre les inégalités territoriales, et crée un fonds de soutien pour les communes rurales. Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition : celle de territoires délaissés.",
+        "rests_on": [
+          {
+            "on": "p5c3-s01-m02"
+          },
+          {
+            "on": "p5c3-s01-m04"
+          },
+          {
+            "on": "p5c3-s03-p01"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Rééquilibrer, c'est prendre aux uns pour donner aux autres. »",
+          "reply": {
+            "text": "Le texte renforce aussi les dotations de l'État, en tenant compte des inégalités sociales et économiques des collectivités. Et il indexe la dotation globale de fonctionnement sur l'inflation.",
+            "rests_on": [
+              {
+                "on": "p5c3-s03-m05"
+              },
+              {
+                "on": "p5c3-s01-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les quartiers et les campagnes, ce n'est pas la même chose. »",
+          "reply": {
+            "text": "Le texte organise des états généraux des quartiers populaires, et d'autres des espaces ruraux. Les uns comme les autres visent l'égalité territoriale, notamment dans les services publics.",
+            "rests_on": [
+              {
+                "on": "p5c3-s03-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« On a déjà beaucoup dépensé dans ces quartiers. »",
+          "reply": {
+            "text": "Selon la Cour des comptes, les moyens de la politique de la ville sont « importants, mais éparpillés ». Le texte, lui, rééquilibre la dotation globale de fonctionnement des communes contre les inégalités territoriales.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 409"
+              },
+              {
+                "on": "p5c3-s01-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Combien ira aux banlieues, et combien aux campagnes ? »",
+          "reply": {
+            "text": "La mesure sur les dotations fixe un critère, pas une part : elles tiennent compte des inégalités sociales et économiques des collectivités. Pour les communes rurales, le texte crée en plus un fonds de soutien communal.",
+            "rests_on": [
+              {
+                "on": "p5c3-s03-m05"
+              },
+              {
+                "on": "p5c3-s01-m04"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux. Il renforce les dotations de l'État, en tenant compte des inégalités sociales et économiques des collectivités. Il rééquilibre la dotation globale de fonctionnement des communes et l'indexe sur l'inflation.",
       "supports": [
         {
           "id": "p5c3-s03-m02",
@@ -986,20 +1966,24 @@
         {
           "id": "p5c3-s01-m02",
           "sha256": "2c4478ebd9f2ff02f249568472b3f4426ec39ea765e44d5b80861e464775fa36"
+        },
+        {
+          "id": "p5c3-s01-m04",
+          "sha256": "28edf1fe8ace565118d8e374ffb92102822c72d2c6938b2883024a95713372e8"
         }
       ],
       "studies": {
-        "lead": "La Cour des comptes a cherché ce que l'État dépense dans les quartiers prioritaires.",
+        "lead": "La Cour des comptes consacre un chapitre à l'articulation entre politique de la ville et politiques de droit commun dans les quartiers prioritaires.",
         "items": [
           {
-            "text": "En 2025, 1 362 quartiers prioritaires en métropole et 247 en outre-mer regroupaient 8,7 % de la population française. En 2024, l'État leur a consacré 524 millions d'euros de crédits spécifiques, qui complètent « en principe » ceux du droit commun. S'y ajoutaient 245 millions d'euros de dépenses fiscales et 117 millions d'euros d'une dotation de l'État à certaines des communes concernées.",
+            "text": "En 2024, l'État a consacré 524 millions d'euros de crédits spécifiques aux quartiers prioritaires. La même année, les dépenses fiscales en leur faveur s'élevaient à 245 millions d'euros.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
               "title": "Rapport public annuel 2026, Articuler davantage la politique de la ville et les politiques de droit commun dans les quartiers prioritaires de la ville",
               "on": "2026-03",
               "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
-              "where": "p. 386, 394, 397 et 454"
+              "where": "p. 386 et 397"
             }
           },
           {
@@ -1014,7 +1998,8 @@
             }
           },
           {
-            "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires. À Pau, la cité éducative paie dans le quartier une action contre le décrochage que la commune finance elle-même dans trois écoles hors quartier. L'ampleur de cette substitution est « difficilement évaluable ».",
+            "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires.",
+            "limit": "L'ampleur de cette substitution est « difficilement évaluable ».",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
@@ -1025,7 +2010,8 @@
             }
           },
           {
-            "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030. Action Logement en apporte 10 milliards, les bailleurs sociaux 2,7 milliards et l'État 1,2 milliard. Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés ».",
+            "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030, dont 1,2 milliard de l'État. Fin 2024, les paiements s'élevaient à 2,7 milliards d'euros.",
+            "limit": "Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés ».",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
@@ -1036,12 +2022,16 @@
             }
           }
         ],
-        "close": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers."
+        "close": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers.",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 409"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-09"
       }
     },
     {

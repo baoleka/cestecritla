@@ -5,20 +5,45 @@
  * Three voices, never mixed (design/voice.md §0): the objection is someone else's, in quotation
  * marks; the answer is ours, and says only what its supports carry; the programme speaks in its
  * own block, attributed and linked. Where an answer needs them, public studies speak in a block
- * of their own, under the measures, each figure linked to its document (D21.1). What it is
- * better not to say is part of the answer: an honest answer knows where it stops.
+ * of their own, under the measures, each figure linked to its document (D21.1).
+ *
+ * A page has one of two forms, never both (src/lib/replies.ts; D23.1, 8/12/2026):
+ *
+ *   as before    what the text says, where it is written, the proofs, then « Ce qu'il vaut mieux
+ *                ne pas dire » — every page until it is reworked, mark for mark;
+ *   to say       the objection, then what to say — a reply in a frame, what it rests on right
+ *                under it —, what comes back, each with its reply; and under a thick rule the
+ *                file that proves each sentence (PLAN-QUOI-DIRE §4).
+ *
+ * What is said is silent during the two windows of electoral silence (D23.6), by the two guards
+ * the game has: the « scrutin » build holds neither a reply nor a comeback; any other build sets
+ * `data-silence` before the first paint when the clock of the device is in a window, and the
+ * stylesheet hides them (src/lib/silence-guard.ts, src/styles/riposte.css). It is kept out of
+ * the excerpt a search engine shows (`data-nosnippet`: D23.2, D23.8 f).
  *
  * `/r/rip-01/` — the identifiers the September prototype used in the links it sent — answers
  * too, with a signpost to the page that replaced it.
  */
 import Authorship from '../../components/Authorship.astro';
 import Base from '../../layouts/Base.astro';
+import Say from '../../components/Say.astro';
 import Studies from '../../components/Studies.astro';
 import Supports from '../../components/Supports.astro';
-import { prose, resolve, ripostes, spoken, type Riposte } from '../../lib/editorial.ts';
+import Written from '../../components/Written.astro';
+import {
+  groundsOf,
+  prose,
+  resolve,
+  ripostes,
+  spoken,
+  type Riposte,
+} from '../../lib/editorial.ts';
 import { kindsOf } from '../../lib/proofs.ts';
+import { writesFigures } from '../../lib/replies.ts';
+import { silenceGuardHash, silenceGuardScript } from '../../lib/silence-guard.ts';
 import { t } from '../../lib/strings.ts';
 import { pageWordsFile } from '../../lib/words-built.ts';
+import '../../styles/riposte.css';
 
 export function getStaticPaths() {
   const entries = ripostes();
@@ -43,17 +68,21 @@ export function getStaticPaths() {
   ];
 }
 
-const { entry, next, moved } = Astro.props;
-/**
- * An answer reworked for conversation says what to say and what comes back (D23.1, 8/12/2026):
- * its page is drawn at lot 1 of PLAN-QUOI-DIRE (§4). Until then such an answer stops the build —
- * printed with this template it would lose what it says, and a page is whole in one form or the
- * other.
- */
-if (spoken(entry)) {
-  throw new Error(`riposte:${entry.id}: an answer to say, and no page drawn for it yet`);
+interface Props {
+  entry: Riposte;
+  next: Riposte | undefined;
+  moved: boolean;
 }
+const { entry, next, moved } = Astro.props;
 const supports = moved ? [] : resolve(`riposte:${entry.id}`, entry.supports);
+// Electoral silence (D23.6). A page that says what to say hides it before its first paint when
+// the clock of the device is in a window: a few synchronous lines in the <head>, allowed by
+// their hash and by nothing wider. The « scrutin » build has nothing to hide.
+const guard = !moved && spoken(entry) && !__CEL_SCRUTIN__ ? silenceGuardScript() : null;
+if (guard !== null) Astro.csp.insertScriptHash(silenceGuardHash());
+/* Two sentences of the kit, joined here: a space between two expressions of the template is not
+   kept by the build. */
+const paused = `${t('silence.replies')} ${t('silence.reason')}`;
 // The explained words of the answer (PLAN-MOTS, lot 4), where the build shows them on its pages.
 const Words = __CEL_WORDS_PAGES__ ? (await import('../../components/Words.astro')).default : null;
 const wordsFile = Words === null || moved ? null : pageWordsFile('r', entry.slug);
@@ -69,6 +98,80 @@ const wordsFile = Words === null || moved ? null : pageWordsFile('r', entry.slug
           <a href={`/r/${entry.slug}/`}>{prose(entry.objection)}</a>
         </li>
       </ul>
+    </Base>
+  ) : spoken(entry) ? (
+    <Base
+      title={`${t('riposte.heard_label')}\u00a0: ${prose(entry.objection)} — ${t('app.name')}`}
+      description={`${t('meta.ai_prepared')} ${prose(entry.answer)}`}
+      verbatim={supports.some((s) => s.quote !== null)}
+    >
+      {guard !== null && <script is:inline slot="head" set:html={guard} />}
+      <p class="r-kicker">{t('riposte.heard_label')}</p>
+      <h1 class="r-heard">{prose(entry.objection)}</h1>
+
+      {
+        /* What is said. The « scrutin » build holds none of it, and says it comes back; any
+           other build holds the same line, shown by the stylesheet during a window only. */
+        __CEL_SCRUTIN__ ? (
+          <p class="r-paused r-paused-on">{paused}</p>
+        ) : (
+          <Fragment>
+            <p class="r-paused">{paused}</p>
+            <div class="r-said" data-nosnippet>
+              <Say text={entry.reply.text} grounds={groundsOf(entry, supports, entry.reply)} top />
+
+              <h2 class="r-backs">{t('riposte.comebacks_label')}</h2>
+              {entry.comebacks.map((comeback) => (
+                <Fragment>
+                  <h3 class="r-back">{prose(comeback.heard)}</h3>
+                  <Say
+                    text={comeback.reply.text}
+                    grounds={groundsOf(entry, supports, comeback.reply)}
+                  />
+                </Fragment>
+              ))}
+
+              <h3 class="r-unsure">{t('riposte.unsure_label')}</h3>
+              <div class="say">
+                <div class="say-fill">
+                  <p class="say-text">{t('riposte.unsure_say')}</p>
+                </div>
+              </div>
+            </div>
+          </Fragment>
+        )
+      }
+
+      <div class="r-file">
+        <h2>{t('riposte.answer_label')}</h2>
+        <p>{prose(entry.answer)}</p>
+
+        <Written supports={supports} />
+
+        {entry.studies !== undefined && <Studies studies={entry.studies} tight />}
+      </div>
+
+      {Words !== null && wordsFile !== null && <Words file={wordsFile} title="words.page.title" />}
+
+      <Authorship
+        review={entry.review}
+        proofs={entry.studies === undefined ? [] : kindsOf(entry.studies)}
+        figures={writesFigures(entry)}
+      />
+
+      <nav class="around" aria-label={t('riposte.all')}>
+        <ul>
+          {next && (
+            <li>
+              <span class="ref">{t('riposte.next')}</span>
+              <a href={`/r/${next.slug}/`}>{prose(next.objection)}</a>
+            </li>
+          )}
+          <li>
+            <a href="/r/">{t('riposte.all')}</a>
+          </li>
+        </ul>
+      </nav>
     </Base>
   ) : (
     <Base

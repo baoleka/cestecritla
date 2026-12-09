@@ -14,6 +14,18 @@
  * (src/lib/proofs.ts). A kind whose words are not written yet stops the build.
  *
  * A source that repeats the one above it is « Même étude », with its own page.
+ *
+ * On the page of an answer reworked for conversation the block is tightened (D23.4, 8/12/2026):
+ * short facts parted by a rule, and under a fact, before its source, the line that bounds it
+ * when it has one (D23.7) — what « ne pas dire » held for it and cannot be said aloud. A limit
+ * is only ever written on such a page (src/lib/replies.ts, `shapeProblems`); the pages that are
+ * not reworked yet keep the block they had, mark for mark — which is why the limit stands on one
+ * line with its fact below: an expression on a line of its own leaves a space in the build.
+ *
+ * A close that quotes its document has a source line of its own (`close_rests_on`, 9/12/2026):
+ * the document, and the page the close is read on. Without it, in a block that cites two
+ * documents, a reader gives the quotation to the last source line above it — what a verifier
+ * and a reader outside the project both did on the first block that had two.
  */
 import { prose, type StudySource, type Studies } from '../lib/editorial.ts';
 import { kindOf, kindsOf, proofsTitle, sameName } from '../lib/proofs.ts';
@@ -21,8 +33,10 @@ import { frWhen, say } from '../lib/strings.ts';
 
 interface Props {
   studies: Studies;
+  /** The block of a reworked page: its facts parted by a rule, their limits shown. */
+  tight?: boolean;
 }
-const { studies } = Astro.props;
+const { studies, tight = false } = Astro.props;
 
 const nameOf = (source: StudySource, before: StudySource | undefined): string => {
   const where = source.where === undefined ? [] : [source.where];
@@ -38,16 +52,29 @@ const sameOf = (source: StudySource, before: StudySource | undefined): string | 
   before?.url === source.url
     ? `, ${[source.by, source.title, frWhen(source.on)].map(prose).join(', ')}`
     : null;
+
+/** The document the close quotes, with the close's own page: a source line as a fact has one. */
+const closing = ((): StudySource | null => {
+  const ground = studies.close_rests_on;
+  if (ground === undefined) return null;
+  const source = studies.items[Number(/^items\.(\d+)$/.exec(ground.on)?.[1])]?.source;
+  if (source === undefined) {
+    throw new Error(`studies: the close rests on « ${ground.on} », which is no fact`);
+  }
+  const where = ground.where ?? source.where;
+  return { ...source, ...(where === undefined ? {} : { where }) };
+})();
+const last = studies.items.at(-1)?.source;
 ---
 
-<section class="studies" aria-labelledby="studies-title">
+<section class:list={['studies', tight && 'studies-tight']} aria-labelledby="studies-title">
   <h2 id="studies-title">{proofsTitle(kindsOf(studies), say)}</h2>
   <p>{prose(studies.lead)}</p>
   <ul>
     {
       studies.items.map((item, index) => (
         <li>
-          <p>{prose(item.text)}</p>
+          <p>{prose(item.text)}</p>{item.limit !== undefined && <p class="limit">{prose(item.limit)}</p>}
           <p class="ref">
             <a href={item.source.url} rel="noopener noreferrer">
               {nameOf(item.source, studies.items[index - 1]?.source)}
@@ -60,5 +87,12 @@ const sameOf = (source: StudySource, before: StudySource | undefined): string | 
       ))
     }
   </ul>
-  <p>{prose(studies.close)}</p>
+  <p>{prose(studies.close)}</p>{closing !== null && (
+    <p class="ref">
+      <a href={closing.url} rel="noopener noreferrer">
+        {nameOf(closing, last)}
+        {sameOf(closing, last) !== null && <span class="sr-only">{sameOf(closing, last)}</span>}
+      </a>
+    </p>
+  )}
 </section>

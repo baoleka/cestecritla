@@ -27,7 +27,8 @@
  *                         delete the sentence that tells the truth.
  *   about.writing_method  the OFFLINE writing tool, which stays true and must survive. D6.10
  *                         constrains execution, never fabrication (D9.15, D14.4).
- *   concept.authorship.accepted, accuracy.review.accepted
+ *   concept.authorship.accepted (and its twin under a reworked page without a figure,
+ *   concept.authorship.accepted_no_figures, D23.15), accuracy.review.accepted
  *                         the same fact, said where it is owed since D16.79: at the foot of
  *                         each of our twenty texts and on the accuracy page — « prepared with
  *                         an AI », because no person re-read them and the site no longer
@@ -62,6 +63,8 @@ const EXEMPT = new Set([
   'about.no_ai',
   'about.writing_method',
   'concept.authorship.accepted',
+  // The same line, under a reworked page that writes no figure (D23.15).
+  'concept.authorship.accepted_no_figures',
   'accuracy.review.accepted',
   // The same fact, at the head of the description and preview of our texts (D21.23).
   'meta.ai_prepared',
@@ -503,8 +506,13 @@ void test('the four exemptions still exist and still say what they are exempt fo
   assert.match(String(strings['about.writing_method']), /outil d.IA|d'IA/i);
   // How our own texts were prepared — offline, by a tool: never a model at work on the page.
   assert.match(String(strings['concept.authorship.accepted']), /^Préparé avec une IA\./);
+  assert.match(String(strings['concept.authorship.accepted_no_figures']), /^Préparé avec une IA\./);
   assert.match(String(strings['accuracy.review.accepted']), /préparés avec une IA/);
-  for (const key of ['concept.authorship.accepted', 'accuracy.review.accepted']) {
+  for (const key of [
+    'concept.authorship.accepted',
+    'concept.authorship.accepted_no_figures',
+    'accuracy.review.accepted',
+  ]) {
     assert.doesNotMatch(
       String(strings[key]),
       /répond|explique|Mistral|Llama|Gemma|\{model\}/i,

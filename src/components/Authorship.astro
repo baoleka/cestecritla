@@ -14,6 +14,10 @@
  * documents, linked under each — not against the book (D21.1). What it says is chosen by the
  * kinds of proof the page cites (D22.8, src/lib/proofs.ts): a page that cites judges has a
  * sentence of its own to come, the editor's to validate — until then the build stops.
+ *
+ * A reworked answer that writes no figure at all says only that its measures were checked
+ * (D23.15, 9/12/2026): « chiffres vérifiés » under a page with none to check was caught by two
+ * hostile readers. Every other text keeps the line it has.
  */
 import type { Review } from '../lib/editorial.ts';
 import { checkedLine, type ProofKind } from '../lib/proofs.ts';
@@ -23,13 +27,15 @@ interface Props {
   review: Review;
   /** The kinds of proof the page cites, in the order of its title (D21.1, D22.8). */
   proofs?: readonly ProofKind[];
+  /** Whether the text writes a figure (src/lib/replies.ts, `writesFigures`); a card always says so. */
+  figures?: boolean;
 }
-const { review, proofs = [] } = Astro.props;
+const { review, proofs = [], figures = true } = Astro.props;
 const status =
   review.status === 'reviewed'
     ? t('concept.authorship.reviewed')
     : review.status === 'accepted'
-      ? t('concept.authorship.accepted')
+      ? t(figures ? 'concept.authorship.accepted' : 'concept.authorship.accepted_no_figures')
       : t('concept.authorship.pending');
 // Two sentences, each ended: the line of a re-read text has no full stop of its own, and the
 // sentence on the studies would run into it (review of 24/11/2026, K23).

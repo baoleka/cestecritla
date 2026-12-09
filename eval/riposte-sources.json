@@ -8,52 +8,7 @@
   "entries": {
     "rip-16": [
       {
-        "for": "items.0",
-        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-        "where": "p. 3",
-        "excerpt": "seulement 0,2 % du top 1 % français s’expatrie chaque année, soit deux fois moins que lorsqu’on considère l’ensemble de la population française (0,38 %).",
-        "consulted_on": "2026-11-23",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
-          "page": "3",
-          "level": "exact",
-          "excerpt_sha256": "bd528cbb751b8bd16fd3b335bdb313dc5878190daf8268a5842bf486a66ac71f"
-        }
-      },
-      {
-        "for": "items.0",
-        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-        "where": "p. 3",
-        "excerpt": "Figure 1. Taux moyen de départs par centile de distribution du revenu du capital en France, top 10 % (2017)",
-        "consulted_on": "2026-12-07",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
-          "page": "3",
-          "level": "exact",
-          "excerpt_sha256": "1ab4c6d7adc67013ddccc54b59941a2e43a22116bffc0bfbb27fefd0bcc2ba1e"
-        }
-      },
-      {
-        "for": "items.0",
-        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
-        "where": "p. 3",
-        "excerpt": "Lecture : 0,28 % du top 0,1 % des revenus du capital déclaré se sont expatriés fiscalement de France en 2017.",
-        "consulted_on": "2026-12-07",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
-          "page": "3",
-          "level": "exact",
-          "excerpt_sha256": "85418ec319f23b00afba4780512acd42023580a745278882a24c6acf9fa8ddc5"
-        }
-      },
-      {
-        "for": "items.1",
+        "for": "items.2",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 14",
         "excerpt": "Dans le second scénario, les recettes sont augmentées de 4 milliards d’euros par an, soit une hausse de 5,2 points de pourcentage du taux effectif.",
@@ -68,7 +23,7 @@
         }
       },
       {
-        "for": "items.1",
+        "for": "items.2",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "Une réforme qui augmenterait le taux effectif d’imposition du top 1 % des revenus du capital de 5,2 points de pourcentage, et générerait un surplus de recettes fiscales de 4 milliards d’euros",
@@ -83,7 +38,7 @@
         }
       },
       {
-        "for": "items.1",
+        "for": "items.2",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "en considérant une réforme fiscale de +4 milliards de recettes (0,15 % du PIB), les effets agrégés sur l’activité économique à long terme restent faibles : l’exil fiscal entraînerait au plus une baisse de -0,03 % de chiffre d’affaires, -0,05 % de valeur ajoutée totale de l’économie française, et -0,04 % de l’emploi total.",
@@ -98,7 +53,7 @@
         }
       },
       {
-        "for": "items.1",
+        "for": "items.2",
         "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
         "where": "p. 15",
         "excerpt": "il faut donc interpréter le Tableau 1 de la façon suivante : les effets attendus de l’exil fiscal à la suite de la réforme se situent entre 0 et le résultat indiqué dans le tableau. Enfin, il faut rappeler que les effets reportés sont des effets à moyen, voire à long terme (au bout d’environ 15 à 20 ans). Les effets immédiats sont beaucoup plus faibles.",
@@ -110,21 +65,6 @@
           "page": "15",
           "level": "exact",
           "excerpt_sha256": "2a706d04d18f0cba5be83f5e4a074396bcfb87437a6f6cd3f0e223d7382287d5"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO878968N011.html",
-        "where": "compte rendu n° 011, mercredi 8 avril 2026",
-        "excerpt": "Il nous est assez difficile de répondre précisément à cette question, faute de données. Sur la base des données scandinaves et des données françaises disponibles, lesquelles sont très parcellaires, je vous répondrais toutefois positivement. En effet, beaucoup de ceux qui s’expatrient finissent par revenir. Ainsi, les expatriations sont rarement définitives. Les taux de retour associés sont de l’ordre de 50 à 60 % après cinq à six ans, tant en France qu’en Scandinavie.",
-        "consulted_on": "2026-11-23",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "html",
-          "document_sha256": "0f3a482b4dfcee8729ccfdbcafe7a678b7c58e7824cbd0ff233d7932804a9fbc",
-          "page": "1",
-          "level": "exact",
-          "excerpt_sha256": "251643d53a8bed9ceec7ce6444e8d5c086a373e6f4b3d068a7c9f2b7f2bfbb4c"
         }
       },
       {
@@ -140,6 +80,456 @@
           "page": "16",
           "level": "exact",
           "excerpt_sha256": "027333820293f0837f00ce23164f3cb20adad24f943cf579e1eb1afbbf78b977"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Ceci tient avant tout au fait que les flux annuels de départs nets sont quantitativement faibles, de l’ordre de 0,1 % à 0,2 % de la population totale des hauts patrimoines.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "dde428f4d2daa6fd9e2fd91bcc614cada45eb7262a2475cbd6abfb0f779f0706"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 17",
+        "excerpt": "Tout d’abord, les flux de départs nets des hauts patrimoines, mesurés lorsque ces hauts patrimoines étaient soumis à une forme d’imposition du stock du patrimoine, sont extrêmement comparables (et très modestes) en Scandinavie et en France, de l’ordre de 0,1 à 0,2 % maximum.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "f6e5a233c810c152db6272ffe0a9680bec464f9efe0e23ad91fe7072b12eec76"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 9",
+        "excerpt": "Les départs des ménages à hauts revenus du capital, bien que relativement faibles par rapport au reste de la population, sont sensibles à la fiscalité du capital. En 2013, l’augmentation de la fiscalité des revenus du capital a ainsi entraîné une hausse 0,04 à 0,09 pp du taux de départ pour les individus les plus affectés par la réforme.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "cdd818c97fbe5c86f01f4503b1e3544a91b48d10ea3aa1014ea0bd046b0dfea7"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 9",
+        "excerpt": "Ces effets, quoique faibles en valeur absolue, représentent une variation non négligeable des flux : la hausse de la fiscalité de 2013 a ainsi augmenté les flux de départs nets de 32 à 79 %.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "60a27fcc8a20e056d1a5eb680b3a51c4c1b57a4826e3e7d752590910b3c14470"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 10",
+        "excerpt": "la hausse de la fiscalité du capital en 2013 a entraîné une augmentation des flux de départs, nets de retour, des hauts patrimoines concernés de 0,04 à 0,09 point de pourcentage",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "79894ba10e640234063b2c433103ac565a4e1e098dd2e20df114c8cc621796d9"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 18",
+        "excerpt": "Notons pour terminer que nos estimations considèrent les réponses d’exil fiscal dans le contexte institutionnel existant. Le cadre institutionnel lui-même peut être adapté par l’instauration d’exit taxes ou de bouclier anti-abus sur le modèle de la « five year rule » suédoise",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "7f9214fedf52cdca27d62e9bf5709f75361ffb4bd60f15c23ebe8e8275697feb"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 18",
+        "excerpt": "qui peuvent potentiellement réduire les comportements d’expatriation pour motifs fiscaux.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "55f2a0bdbd726b0b3aa98343aa8be9a834cdff8ad35754fe0ee994b72ffe3059"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 17",
+        "excerpt": "Il reste néanmoins difficile d’extrapoler les réactions d’exil fiscal à des réformes très différentes de la fiscalité du capital, qui toucheraient des ménages à très hauts patrimoines peu affectés par les réformes exploitées dans notre étude.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "d397d7d81c6ca86069931e187f51193418cbcec739157909b6994250628ef7af"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 17",
+        "excerpt": "Nos estimations permettent de prédire précisément les effets sur l’exil fiscal de mesures d’augmentation de la fiscalité du patrimoine qui sont globalement comparables aux mesures existantes ou aux formes d’imposition du stock du patrimoine qu’a connues la France au cours des quarante dernières années avec l’ISF. Mais ces estimations et la littérature permettent aussi, en partie, d’éclairer les effets qu’auraient certaines réformes qui diffèrent des modes de taxation du stock du patrimoine mises en œuvre précédemment sur trois dimensions importantes : (i) l’inclusion des biens professionnels dans la base taxable, (ii) le ciblage du groupe des très hauts patrimoines plus restreint que celui ciblé par l’ISF, et (iii) des hausses significatives des taux effectifs sur les contribuables considérés.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "fc50437ab6162ef2d96a0c768288dc1066dc1ef202e688d36d10583911766f80"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 17",
+        "excerpt": "En ce qui concerne l’inclusion des biens professionnels dans la base taxable, il est crucial de noter que si la Suède et la France ne la pratiquaient pas dans leur impôt sur le patrimoine, le Danemark, au contraire, incluait tous les biens professionnels dans la base de leur « wealth tax ». Or les estimations de l’élasticité des départs nets aux taux effectifs d’imposition de l’ensemble du patrimoine détenu, obtenues au Danemark, sont remarquablement similaires à celle obtenues en France et en Suède. Ceci suggère que le taux effectif d’imposition est sans doute plus important que la composition de la base taxable pour appréhender des effets de la fiscalité du patrimoine sur les expatriations.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "f785c2ba230a69868d3732ea2e1f49c39e350942b04ce8ccb28d832721ed97f9"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 17",
+        "excerpt": "Il reste néanmoins difficile d’extrapoler les réactions d’exil fiscal à des réformes très différentes de la fiscalité du capital, qui toucheraient des ménages à très hauts patrimoines peu affectés par les réformes exploitées dans notre étude.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "d397d7d81c6ca86069931e187f51193418cbcec739157909b6994250628ef7af"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 5",
+        "excerpt": "L’analyse des évolutions de départs en France montre que les hauts patrimoines français sont relativement sensibles à la fiscalité, mais que les flux totaux d’expatriations restent très faibles en part de la population.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "602cb3a37c6ead581c66237902cc6be703ef49c94c462b912541fa5d81b20b21"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Si une partie non négligeable de ces expatriations est motivée par des raisons fiscales, ces flux restent suffisamment faibles pour n’avoir qu’un effet marginal sur l’économie française, même en tenant compte du poids important des hauts patrimoines dans l’activité économique et entrepreneuriale.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "50493fa1893409b71bea0fa69ea2040243c02c44ba650ac8d5445bb2fd9ab403"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "La deuxième raison qui explique la faiblesse des effets de ruissellement de l’exil fiscal tient au fait que si les hauts patrimoines restructurent souvent leur patrimoine professionnel lorsqu’ils quittent le pays, divers mécanismes de réallocation (fusions, rachats, etc.) et d’équilibre (par exemple sur le marché du travail) minimisent fortement les conséquences négatives de ces départs.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "9077b3d369e69e7985650ddf36c3d0991e9ba5a0d1d75038c9ebbab9a8542e98"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Cela ne saurait toutefois présumer des effets totaux d’une réforme de la fiscalité du patrimoine. En effet, on ne s’est préoccupé ici que des effets de l’exil fiscal",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "77cc9b00d273129dc5cfb9c09b9923e626585e42f0c93712f0802f067c8e26cb"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 12",
+        "excerpt": "L’expatriation d’un actionnaire contrôlant au moins partiellement une entreprise a un effet brut significatif sur l’activité économique de celle-ci. En France, ces effets s’observent à la fois en termes d’évolution du chiffre d’affaires (-15 %), de la masse salariale (-31 %) et de la valeur ajoutée (-24 %)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "12",
+          "level": "exact",
+          "excerpt_sha256": "e308bfa8eb295735bb3c3fba54712551dedbc2c18a1f10a41f05cc30b53dd6c9"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Cela ne saurait toutefois présumer des effets totaux d’une réforme de la fiscalité du patrimoine. En effet, on ne s’est préoccupé ici que des effets de l’exil fiscal",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "77cc9b00d273129dc5cfb9c09b9923e626585e42f0c93712f0802f067c8e26cb"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Or les réponses comportementales à la marge dite intensive (épargne, accumulation patrimoniale, entrepreneuriat, optimisation et évasion fiscales, etc.) sont également cruciales pour appréhender les effets des réformes fiscales sur les recettes et l’activité économique.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "7a41858710944c0dd1021097066f327b3a23923e80ed771f8973c15e4733cdb1"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Les réponses à la marge intensive sont donc 2,5 fois plus importantes que celles à la marge extensive pour apprécier l’effet des réformes sur les recettes fiscales et sur les distorsions imposées à l’activité économique.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "b772d1b1fa268bc9693c9360e4664d18f32e105cbe18de69fafce9c860a742e6"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 15",
+        "excerpt": "Sur données danoises et suédoises, Jakobsen et al. estiment que, à long terme, 0,74 €",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "e249bb37ce8d5001497b4a33d1e1a5369be2b8ff1bb0bbab65051cd374d1aa4a"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 15",
+        "excerpt": "S’agissant de la proposition d’un impôt de 2 % sur les patrimoines supérieurs à 100 M€ — biens professionnels compris —, dite taxe Zucman, son caractère inédit rend tout chiffrage particulièrement incertain. Les données de la World Inequality Database permettent d’évaluer un rendement mécanique d’environ 18,26 Md€",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "aa113d53e0f8b850edc8e744a03292720b8c1c7753de5b1e1ac1774f37053221"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 15",
+        "excerpt": "L’enjeu est alors d’intégrer la réponse comportementale des contribuables : en appliquant le ratio de 0,74 (marges intensive et extensive confondues) estimé par Jakobsen et al., le rendement effectif serait ramené à environ 4,75 Md€. Cette transposition demeure toutefois incertaine.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "3a1fa2d6fa6a4c75c52ee5c561609604f2e8c43769c43bda04c82dacd1049510"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 15",
+        "excerpt": "D’une part, on ne peut exclure que les comportements d’optimisation ou d’exil face à un tel dispositif diffèrent de ceux observés lors de réformes passées : ils pourraient être plus élevés (du fait du niveau plus élevé des taux d’imposition, de la définition de l’assiette qui inclurait les biens professionnels et de la dépréciation potentielle des actifs concernés) ou plus faibles (avec l’éventuelle mise en place de nouveaux dispositifs anti-optimisation).",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "ed2df2dd0f618f643c5c660b4c4ef923149490496454c2222ef54b3a3f766b24"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 16",
+        "excerpt": "Focus, no 124, octobre 2025",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "b23e3aa0355f05a14a370352a68a62085bb448e971b96957f10f5372f0e3fa24"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf",
+        "where": "p. 16",
+        "excerpt": "Ces éléments suggèrent qu’il serait ambitieux d’espérer un rendement supérieur à 5 Md€ pour des mesure de taxation du patrimoine.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "5a622e45b1fbee3f570d4fbbb624f2634244b6ebff473a54d5eba43f38608713",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "f38df15c191b02c25c6bb2a4926e9a68d1a74b6d1589b3e5cd1f39bed1508d6b"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 13",
+        "excerpt": "Globalement, il semble ainsi que les effets de la réallocation de l’activité des entreprises ainsi que celle des employés limitent plutôt qu’ils n’amplifient l’impact économique réel de la disparition d’une entreprise à la suite du départ de ses dirigeants.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "13",
+          "level": "exact",
+          "excerpt_sha256": "b67ee32bd63ccf848799d657ac9b6e20803d6205f1633920fca3196c494eefd6"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 13",
+        "excerpt": "S’agissant de la France, les données disponibles ne nous permettent pas d’estimer l’effet net des départs sur l’activité économique des entreprises. Mais sous l’hypothèse qu’une part équivalente de l’effet direct observé en Suède est compensée par des mécanismes de réallocation, nous pouvons estimer que le départ d’un actionnaire a pour effet net une réduction de 12,4 % du chiffre d’affaires, de 13,3 % de la masse salariale et de 21,3 % de la valeur ajoutée.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "13",
+          "level": "exact",
+          "excerpt_sha256": "fcbe3213c8c78ac3bab22cf97ac50c13c26b4ddbb1accf80d3c9f0a15ab43387"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 13",
+        "excerpt": "Bien que les effets bruts des départs d’actionnaires sur l’activité des entreprises détenues soient significatifs, les effets nets sont largement inférieurs, du fait notamment d’importants effets de réallocation.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "13",
+          "level": "exact",
+          "excerpt_sha256": "f709728cce73fe35d5c66d6852ab1f7489ac7819a2399e751294a6093adb8e60"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Dans le contexte scandinave, Jakobsen et al. (2024) calculent que pour chaque euro de recette mécaniquement prélevé par une hausse de la fiscalité sur les hauts patrimoines, 54 centimes disparaissent du fait des réponses comportementales à la marge intensive, contre 20 centimes à la marge extensive.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "764767e33f1bf4c8e739d31b873c0c28dabc522d9b205a94b5d29d3f01811335"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+        "where": "p. 16",
+        "excerpt": "Le débat public, en se focalisant sur l’exil fiscal, se trompe donc sans doute de cible.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "bfb2b7a752cfaea8e390a91bb088c0e955f63eca5a0846607dc81bd03668bc18",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "18cbd6019dc57556eb6b9446b32a5e79d2f8d9663a1ed6ab69f4f030c924de1e"
         }
       }
     ],
@@ -160,7 +550,7 @@
         }
       },
       {
-        "for": "items.1",
+        "for": "items.0",
         "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
         "where": "p. 1",
         "excerpt": "Les foyers non-recourants au RSA ont, en moyenne, un statut socio-économique moins défavorisé que les recourants : plus souvent propriétaires de leur logement, ils appartiennent à des ménages au niveau de vie plus élevé, sont plus diplômés et plus proches de l’emploi.",
@@ -175,7 +565,7 @@
         }
       },
       {
-        "for": "items.1",
+        "for": "items.0",
         "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
         "where": "p. 6",
         "excerpt": "hors RSA plus élevé que les foyers recourants : 58 % appartiennent à des ménages du premier dixième, soit les 10 % de ménages les plus pauvres (contre 83 % des foyers recourants)",
@@ -190,7 +580,7 @@
         }
       },
       {
-        "for": "items.2",
+        "for": "items.1",
         "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
         "where": "p. 102",
         "excerpt": "II - L’accès à l’emploi reste difficile pour les bénéficiaires du RSA Les incitations monétaires étant globalement assurées, sauf dans des cas particuliers et avec les précautions qui ont été rappelées, reste la question de l’accès effectif à l’emploi.",
@@ -205,7 +595,7 @@
         }
       },
       {
-        "for": "items.2",
+        "for": "items.1",
         "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
         "where": "p. 1",
         "excerpt": "Rapport public thématique Évaluation de politique publique Janvier 2022",
@@ -220,11 +610,26 @@
         }
       },
       {
-        "for": "items.3",
+        "for": "close",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "On peut avoir droit au RSA et ne pas le percevoir, parce que le versement du RSA n’est pas automatique.",
+        "consulted_on": "2026-12-07",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "70a74ce39d43ed248984915542949840fc4e4c895a8f0cc9a0ce063a2fe177ff"
+        }
+      },
+      {
+        "for": "items.2",
         "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
         "where": "p. 9",
         "excerpt": "Plusieurs réévaluations opérées en 2025",
-        "consulted_on": "2026-12-07",
+        "consulted_on": "2026-12-09",
         "attested": {
           "on": "2026-12-07",
           "type": "pdf",
@@ -232,15 +637,14 @@
           "page": "9",
           "level": "exact",
           "excerpt_sha256": "79b425cc52245db310763d29b7e3d61e051396df7ac681435c32a18eddd542f1"
-        },
-        "recheck_on": "2027-01-20"
+        }
       },
       {
-        "for": "items.3",
+        "for": "items.2",
         "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
         "where": "p. 10",
         "excerpt": "L’évaluation financière correspondante est de 14 Md€ (contre 13 Md€ dans le rapport du HCFiPS de 2024).",
-        "consulted_on": "2026-12-07",
+        "consulted_on": "2026-12-09",
         "attested": {
           "on": "2026-12-07",
           "type": "pdf",
@@ -248,15 +652,14 @@
           "page": "10",
           "level": "exact",
           "excerpt_sha256": "b9c18514cf6009861235769b7d2a649a44bfa2149f5295e20fa9dbade61131a7"
-        },
-        "recheck_on": "2027-01-20"
+        }
       },
       {
-        "for": "items.3",
+        "for": "items.2",
         "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
         "where": "p. 11",
         "excerpt": "L’essentiel de la fraude demeure concentré sur le recouvrement des cotisations (plus de 52 % de la fraude évaluée).",
-        "consulted_on": "2026-12-07",
+        "consulted_on": "2026-12-09",
         "attested": {
           "on": "2026-12-07",
           "type": "pdf",
@@ -264,8 +667,7 @@
           "page": "11",
           "level": "exact",
           "excerpt_sha256": "01ea5dc648ec810c00b2d0331f597bade731227c6dab97086932080ca4feb5be"
-        },
-        "recheck_on": "2027-01-20"
+        }
       },
       {
         "for": "items.3",
@@ -316,27 +718,86 @@
         "recheck_on": "2027-01-20"
       },
       {
-        "for": "items.3",
+        "for": "reply",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "réunies dans 560 000 foyers sociaux éligibles, ne perçoivent pas la prestation au dernier trimestre 2021. Le taux de non-recours au RSA, soit la part des foyers éligibles au RSA qui ne le perçoivent pas, est estimé entre 33 % et 37 %.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f3f34dd9f42bf6438d96148401fc49bd79c88f21f826296b9f5b21ae4e0cf99e"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/283258.pdf",
+        "where": "p. 25",
+        "excerpt": "mais aussi par un suivi réel des obligations. La formalisation des engagements de l’organisme d’accompagnement et du bénéficiaire doit être systématique, tout comme la sanction des manquements avérés.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "f9bb9576abccf55c9de90d61f8631baff8afdd38389a2c7aa37e92e6b889a785",
+          "page": "25",
+          "level": "exact",
+          "excerpt_sha256": "558c8014c23d3989db90b2ef909099f1f496510ce652c723d4c2c00763cb8460"
+        }
+      },
+      {
+        "for": "comebacks.2",
         "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
-        "where": "p. 10",
-        "excerpt": "Pour les données d’évaluation, le RSA, la prime d’activité, les allocations logement et l’AAH représentent 90% des fraudes estimées.",
-        "consulted_on": "2026-12-07",
+        "where": "p. 8",
+        "excerpt": "ceux constatés sur les prestations servies par la branche famille s’élèvent à 5 % en moyenne (mais à environ 15 % sur le RSA)",
+        "consulted_on": "2026-12-09",
         "attested": {
           "on": "2026-12-07",
           "type": "pdf",
           "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
-          "page": "10",
+          "page": "8",
           "level": "exact",
-          "excerpt_sha256": "a300cad8fd33170c3c47420203e0030a2c1c22a63b3700e1aefeb426d1494e28"
-        },
-        "recheck_on": "2027-01-20"
+          "excerpt_sha256": "27643dbbb90b4d7219810dc2e74234d3d22c13b0b458a23926cdf1752ce8a867"
+        }
       },
       {
-        "for": "close",
+        "for": "comebacks.2",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 9",
+        "excerpt": "La dernière évaluation date de 2025, portant sur l’année 2023, la précédente portait sur l’année 2022.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "1fb747799e9935f0a80748215b297da05fe25631e152fc6c597b4452aefc87f6"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-01-13%20-%20HCFiPS%20-%20note%20annuelle%20fraude%20sociale/Note%20annuelle%20de%20suivi%20et%20d%27%C3%A9valuation%20des%20fraudes%20sociales%20VF.pdf",
+        "where": "p. 8",
+        "excerpt": "Les travaux d’évaluation, présentés ci-après, sont loin de montrer un système de protection sociale miné par la fraude même si certains secteurs ou certaines prestations sont sensiblement plus fraudogènes que d’autres",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6a0dfb529c79f0fd5147dabb0e200c482b40ae542280c654c93f2f00e306a25b",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "a18c26e22b8a19cbfc8d8413598b0557f2fd7c9617eae9bbfcb5dc0c8c0ee5d9"
+        }
+      },
+      {
+        "for": "comebacks.3",
         "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
         "where": "p. 1",
         "excerpt": "On peut avoir droit au RSA et ne pas le percevoir, parce que le versement du RSA n’est pas automatique.",
-        "consulted_on": "2026-12-07",
+        "consulted_on": "2026-12-09",
         "attested": {
           "on": "2026-12-07",
           "type": "pdf",
@@ -344,6 +805,36 @@
           "page": "1",
           "level": "exact",
           "excerpt_sha256": "70a74ce39d43ed248984915542949840fc4e4c895a8f0cc9a0ce063a2fe177ff"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 1",
+        "excerpt": "En l’absence de non-recours au RSA au dernier trimestre 2021, 345 000 ménages pauvres, comprenant 400 000 foyers sociaux, verraient leur niveau de vie augmenter, en moyenne de 280 euros par mois.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4f32edf1bc55ba135cfc07072bc4d7c4355333a093cd27eca6373b9a5aa0300e"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf",
+        "where": "p. 7",
+        "excerpt": "En l’absence de non-recours, 345 000 ménages pauvres verraient leur niveau de vie augmenter, mais seuls 58 000 franchiraient le seuil de pauvreté monétaire",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "dd2f52dbb12cf6f278126b79a48dddec4eb913a8e2605969ab6dd32b7e919f6e",
+          "page": "7",
+          "level": "exact",
+          "excerpt_sha256": "49c32f95dd7e10a6d2035958f0cb55f0deafde38d943c6c4a89b7d9a68775370"
         }
       }
     ],
@@ -443,54 +934,6 @@
         }
       },
       {
-        "for": "items.2",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-        "where": "p. 9",
-        "excerpt": "Les travaux les plus récents situent le montant annuel des aides publiques aux entreprises entre 82 Md€ et 211 Md€, des périmètres intermédiaires conduisant à des ordres de grandeur de 108, 112 ou 170 Md€.",
-        "consulted_on": "2026-12-07",
-        "recheck_on": "2027-10-15",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
-          "page": "9",
-          "level": "exact",
-          "excerpt_sha256": "7cef0865fd7f690ad629a411c362e2588f7f08f9c9ab32b9222144ab753548f4"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-        "where": "p. 9",
-        "excerpt": "Appliqués aux données du budget exécuté 2023, ils conduisent à des montants respectifs de 82 Md€ et 187 Md€.",
-        "consulted_on": "2026-12-07",
-        "recheck_on": "2027-10-15",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
-          "page": "9",
-          "level": "exact",
-          "excerpt_sha256": "086c2226b74e0430f27590d762fab00200a013dacd84dbb59ad567d86d9ab402"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
-        "where": "p. 9",
-        "excerpt": "a proposé une estimation agrégée des aides publiques, dite « au sens large » de 211 Md€ pour l’année 2023",
-        "consulted_on": "2026-12-07",
-        "recheck_on": "2027-10-15",
-        "attested": {
-          "on": "2026-12-07",
-          "type": "pdf",
-          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
-          "page": "9",
-          "level": "exact",
-          "excerpt_sha256": "c237212e44b65d4ef44ba163b52afc45c49eb565982094b8d182eb514cf164a1"
-        }
-      },
-      {
         "for": "close",
         "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
         "where": "p. 5",
@@ -504,6 +947,51 @@
           "page": "5",
           "level": "exact",
           "excerpt_sha256": "6d7e8a92aacabea1cab317df12eeea4aa4b205224d8e7ea6dcfda1c7504a222a"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 24",
+        "excerpt": "Cette limite rappelle que les aides publiques aux entreprises ne rendent compte que d’une partie du soutien public à l’activité, qui ne prend son sens qu’au regard du niveau global des prélèvements supportés par les entreprises.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "24",
+          "level": "exact",
+          "excerpt_sha256": "bef58046f3e92f6e62285947e444825c8aea4a694aa9275fd5ae08211a134af7"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 46",
+        "excerpt": "La commission d’enquête sénatoriale retient deux estimations pour l’année 2023 : 108 Md€ au sens strict et 211 Md€ au sens large.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "46",
+          "level": "exact",
+          "excerpt_sha256": "6f5065811026453f9301ec0bfab25088c8c112117ff98c64fbcf144767abb3e0"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/54f1c35b-e6b0-4b6a-9929-1707e5c981ac/files/e0a8b1fa-faed-4809-9dc7-b06f0d1e2e0f",
+        "where": "p. 46",
+        "excerpt": "les interventions de Bpifrance, que le Sénat retient dans son estimation au sens large pour 41 Md€ de flux d’activité (prêts, garanties, investissements), y compris les opérations réalisées aux conditions de marché.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "8ad5e13260c074b8ffe3c736fd4ff32c5636f4a42d506afe11c75320b40acc88",
+          "page": "46",
+          "level": "exact",
+          "excerpt_sha256": "2df143e974ab5aff8f56028083ccb18ddcf34939172743f75ee45bc94c489ebd"
         }
       }
     ],
@@ -1628,6 +2116,156 @@
           "level": "skeleton",
           "excerpt_sha256": "353ca41dae09a89ae28f48d9cba765ca293d25ee6f33613575179888faf1fdd7"
         }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-03/note-enclass-2026.pdf",
+        "where": "p. 11",
+        "excerpt": "tandis que l’usage régulier n’a pas statistiquement évolué (2,2 % vs 2,9 %)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "5c94f30011da9b22ab579125fb6e0c68c2cb989d6b48ded4aadd6176a6dd4218",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "4afb91cf9422b8c29bdc5ed3c96d5f47bab9beb78d55682dd4c144af253bd311"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 5",
+        "excerpt": "les études sont partagées quant à l’estimation de l’augmentation de la demande à la suite d’une légalisation ou dépénalisation.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "6f936a9f315632176998258014a0e47dbb04d644e4f6e0a29c4e278fa0464224"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 4",
+        "excerpt": "Ils suivent l’Uruguay qui, en 2013, a été le premier pays au monde à l’avoir fait. Le Canada, l’Afrique du Sud et la Géorgie l’ont également légalisé en 2018.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "531f1d89fe1dde0c1716ec740e1bd4073d42b54091f91e376ac365ba66907d2f"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 8",
+        "excerpt": "Une gestion étatique centralisée peut présenter le risque de voir les pouvoirs publics devenir dépendants de l’effet d’aubaine que représenteraient les recettes fiscales de la légalisation. Une solution serait la création d’une autorité administrative indépendante chargée de gérer le monopole d’État.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "8aa8d554ef02449c471cf70b5d94b20670937d5a651085e7bd1ff7bcf2c6aeb9"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 5",
+        "excerpt": "les études sont partagées quant à l’estimation de l’augmentation de la demande à la suite d’une légalisation ou dépénalisation.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "6f936a9f315632176998258014a0e47dbb04d644e4f6e0a29c4e278fa0464224"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 5",
+        "excerpt": "Constat 4. La légalisation s’accompagne d’une hausse de l’usage chez les consommateurs réguliers et d’une diminution de la consommation chez les jeunes quand l’interdit de vente aux mineurs est respecté.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "5",
+          "level": "exact",
+          "excerpt_sha256": "7854d7eefcba53212579e945d6eef5bd22e5610e5174bbcd1f414fca2bbfb539"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 4",
+        "excerpt": "Ils suivent l’Uruguay qui, en 2013, a été le premier pays au monde à l’avoir fait. Le Canada, l’Afrique du Sud et la Géorgie l’ont également légalisé en 2018.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "531f1d89fe1dde0c1716ec740e1bd4073d42b54091f91e376ac365ba66907d2f"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 1",
+        "excerpt": "nous soulignons l’importance d’organiser le report des forces de police vers la lutte contre les gros trafiquants",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "8a6f29b054aa205b09c8353792e5968fd9b1b611530444fe6143cf53c960d7ee"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 9",
+        "excerpt": "Pratiquer initialement des prix modérés afin d’assécher le marché illégal.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "85066b8d3ea46b01feb3411b916cade15cda4431965083a925f6d5d5cc789b48"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf",
+        "where": "p. 8",
+        "excerpt": "L’État doit notamment prévoir un approvisionnement suffisant en amont de la légalisation pour éviter les phénomènes de rationnement et le maintien du marché noir.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "6567848b1be385fa96a9f204f1237f0b8e987ce8e4a70b9cfb9364782aa6f478",
+          "page": "8",
+          "level": "skeleton",
+          "excerpt_sha256": "ab8e93b859e0066097b5d9165f89b1094c7cf97cef0bc29660e58958f2e78a59"
+        }
       }
     ],
     "rip-23": [
@@ -1914,6 +2552,36 @@
           "page": "32",
           "level": "exact",
           "excerpt_sha256": "b6228cf3bdacd0db531d795dfbbda0b2e0e703fddcc45a5f77b5b7e023d739ff"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 409",
+        "excerpt": "Elle va de pair avec des moyens budgétaires importants, mais éparpillés en de multiples actions.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "32",
+          "level": "exact",
+          "excerpt_sha256": "abe7621bdafbe52b4ea3b707a55ef8b5b8f89e793c3617846b57118a451d53b3"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-3e-partie_0.pdf",
+        "where": "p. 397",
+        "excerpt": "Les 2/3 étaient engagés au 31 décembre 2024, les paiements s’élevant à 2,7 Md€.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "b8b0d733e9ff91ec5faec3a1c912bdda84f13e124d15e93e5ced9e2b7f978406",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "b9425635f74421293ec24faf83897e2ff1e2eab50aeeb68283df070fe4a92c1a"
         }
       }
     ],
@@ -3686,44 +4354,1010 @@
           "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
         }
       }
+    ],
+    "rip-15": [
+      {
+        "for": "items.0",
+        "url": "https://www.insee.fr/fr/statistiques/9118605",
+        "where": "premier paragraphe",
+        "excerpt": "Au 31 décembre 2024, le nombre de sociétés contrôlées majoritairement par l’État s’établit à 1 962 unités et avec plus de 600 milliers de salariés, elles englobent 2,2 % de l’emploi salarié total en France",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "531dc6b63ea2a684faa0fb5af8aebf55480520db5757ddeb444f31c9e062a919",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "e70d68b0f8d5638cb874bb7995f7f1839fddc73ddfa955477ae4f4146a0f9e80"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.insee.fr/fr/statistiques/9118605",
+        "where": "figure 1",
+        "excerpt": "Nombre de sociétés Effectifs des sociétés (en milliers) Poids dans l’emploi salarié total (en %) 1995 2 636 1 446 7,3",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "531dc6b63ea2a684faa0fb5af8aebf55480520db5757ddeb444f31c9e062a919",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "06cc95e1294677ffacdbe1ef15e37c0ee7b720e55a60588ae323a48da59a86b9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.insee.fr/fr/statistiques/9118605",
+        "where": "figure 1",
+        "excerpt": "Figure 1 – Poids des sociétés contrôlées majoritairement par l’État (hors filiales et participations à l’étranger) de 1995 à 2024",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "531dc6b63ea2a684faa0fb5af8aebf55480520db5757ddeb444f31c9e062a919",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "787a0a7153225afbb0670f355380f2479d01d1c2593a55f069e85a292d052402"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 3",
+        "excerpt": "Fin 1984, le secteur public d’entreprises atteint son point le plus haut avec près de 1,9 million de personnes, représentant plus de 10 % de l’emploi salarié.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "45e968ef5773522cdf9e5a3e4c021c96c0a5e66a3bb624ad4ddd585bb2baede4"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 3",
+        "excerpt": "La loi de nationalisation de 1982 fait passer 670 000 salariés du secteur privé au secteur public",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "331e165c66e0612d2331b130a73cf9efc0e8ab797517de70de8951a2c993f67f"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 3",
+        "excerpt": "L’investissement des entreprises publiques représente ainsi en 1985 près de 35 % de celui de l’ensemble des activités hors agriculture et leur valeur ajoutée atteint presque 20 % de cet ensemble.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "27969b505c3cfa770164006d3603690d84ffde11a443aa080a820ab73e6e85a4"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+        "where": "titre",
+        "excerpt": "Décision n° 81-132 DC du 16 janvier 1982",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "b6911eff22d8fd05b1583556c142da252eeca832b3331af35386e418fbb219bd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "fdb56035f306fcfbfc772cc5df4498510dfe4c3319d7ebbe58b03e4fcad4c5c4"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+        "where": "considérant 44",
+        "excerpt": "44. Considérant qu’en vertu des dispositions de l’article 17 de la Déclaration des droits de l’homme et du citoyen, la privation du droit de propriété pour cause de nécessité publique requiert une juste et préalable indemnité",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "b6911eff22d8fd05b1583556c142da252eeca832b3331af35386e418fbb219bd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "90081750153f231cd180b28e2be3dee2151e93ef600d6705e605845a4b59731d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+        "where": "considérant 61",
+        "excerpt": "61. Considérant qu’il résulte de ce qui précède que les articles 6, 18 et 32 de la loi soumise à l’examen du Conseil constitutionnel ne sont pas, en ce qui concerne le caractère juste de l’indemnité, conformes aux exigences de l’article 17 de la Déclaration des droits de l’homme et du citoyen",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "b6911eff22d8fd05b1583556c142da252eeca832b3331af35386e418fbb219bd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "8855ff68427056177dc4b1e3f067454e51c80fa92de3909a49b78eeb93893b17"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+        "where": "considérant 20",
+        "excerpt": "20. Considérant que l’appréciation portée par le législateur sur la nécessité des nationalisations décidées par la loi soumise à l’examen du Conseil constitutionnel ne saurait, en l’absence d’erreur manifeste, être récusée par celui-ci dès lors qu’il n’est pas établi que les transferts de biens et d’entreprises présentement opérés restreindraient le champ de la propriété privée et de la liberté d’entreprendre au point de méconnaître les dispositions précitées de la Déclaration de 1789",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "b6911eff22d8fd05b1583556c142da252eeca832b3331af35386e418fbb219bd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "97573458dc73b72840d0d375a8e14e963e8a16127ddce143a088228038a91ff8"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+        "where": "titre",
+        "excerpt": "Décision n° 82-139 DC du 11 février 1982",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "a0a53d9416e3bc4d8d5167556a97d40b66473a136c7f1f79edc001bc2dc09785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "930dbd270dba15f56a2f94a4fc70fae697e0c65083f87238747d41ccd6c3eeff"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+        "where": "article premier",
+        "excerpt": "La loi de nationalisation est déclarée conforme à la Constitution.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "a0a53d9416e3bc4d8d5167556a97d40b66473a136c7f1f79edc001bc2dc09785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "7220fcf11dc4276e8f86be5a0e0d4de2ccc4dd22cd4d22f44437fbfcb3201e67"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 3",
+        "excerpt": "Fin 1984, le secteur public d’entreprises atteint son point le plus haut avec près de 1,9 million de personnes, représentant plus de 10 % de l’emploi salarié.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "45e968ef5773522cdf9e5a3e4c021c96c0a5e66a3bb624ad4ddd585bb2baede4"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 3",
+        "excerpt": "La loi de nationalisation de 1982 fait passer 670 000 salariés du secteur privé au secteur public",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "331e165c66e0612d2331b130a73cf9efc0e8ab797517de70de8951a2c993f67f"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.bnsp.insee.fr/ark:/12148/bc6p0703bt4.pdf",
+        "where": "p. 4",
+        "excerpt": "En l’état actuel du droit, il n’existe pas de définition unique de l’entreprise publique.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "a2adcf269d5fd48ae906c3887cccc3c72faaf152f081f3979bea3567ae10ab65",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "37deb34cb9b667d3b7679c83e2f236497dcd144245d9628cbb0e284030f93e5d"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+        "where": "saisine",
+        "excerpt": "Saisi le 5 février 1982 par MM Claude Labbé",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "a0a53d9416e3bc4d8d5167556a97d40b66473a136c7f1f79edc001bc2dc09785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "037515e134c4fc8a3b7961dfb0acdc0522e546f45faa89ad3de008dc05b14bf5"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+        "where": "saisine",
+        "excerpt": "du texte de la loi de nationalisation, telle qu’elle a été adoptée par le Parlement",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "a0a53d9416e3bc4d8d5167556a97d40b66473a136c7f1f79edc001bc2dc09785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f5e4f6f62e994e38ea133fa1d56b6743f153d33a87567b22a9f9d97b01f0b6e1"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/82139DC.htm",
+        "where": "visas",
+        "excerpt": "Vu la décision n° 81-132 du Conseil constitutionnel en date du 16 janvier 1982",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "a0a53d9416e3bc4d8d5167556a97d40b66473a136c7f1f79edc001bc2dc09785",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "6168018ab6b7be2767c31519bebb4923305539b45779caca7f345e8952db8e71"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1982/81132DC.htm",
+        "where": "article premier",
+        "excerpt": "Sont déclarées non conformes à la Constitution les dispositions des articles 4, 6, 16, 18, 30 et 32 de la loi de nationalisation",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "b6911eff22d8fd05b1583556c142da252eeca832b3331af35386e418fbb219bd",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a07862f7698fbc5778dff68a1587f843cb2107571ede677a3bf9409843bcd530"
+        }
+      }
+    ],
+    "rip-10": [
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 5",
+        "excerpt": "Faisceau (2025) Classement Pax 2025 (millions)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "2451244034fbae69ad1b95e388f69ebc7ae7c06bba18ac42c378cb9fe8aac694"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 5",
+        "excerpt": "Intérieur Métropole (1+2) 19,63",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "6036ed8da553a57df3fb713018ff990f3444b2415f7d19b9b0ffed635ea05f16"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 5",
+        "excerpt": "Métropole - International (3+4) 153,51",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "b0c7f707b2044b9c840a898ca70e07b0d3673fa9bb9ccf83a425ea031d97d01a"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 3",
+        "excerpt": "Le trafic est affecté en s’appuyant sur le numéro de vol de l’exploitant commercial et ne rend pas compte des flux origine/destination lorsqu’il y a une correspondance avec changement de numéro de vol au cours du trajet.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "2467caf2bd93e892d26f814683a3bea4d0f26680ae30e5c583b12b1c76ff266b"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 3",
+        "excerpt": "un voyageur Toulouse-New York avec correspondance à Paris est décompté comme un passager intérieur",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "d2109c288b1619f6043b74dd812ba8ba9a0ab2e2642873d8afc2d0ca1b3a55ab"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Bulletin_Statistiques_transport_aerien_2025.pdf",
+        "where": "p. 3",
+        "excerpt": "Paris puis comme un passager international Paris-New York",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "0378d3d3d8cb14e245daef185f716cb07dbed617df092cfe48edda8125c20837",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "20eec8a900f484f4f55a865b499491688d3f25bd9ee37bda51886021d08bac31"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 52",
+        "excerpt": "hypothèse, 30 liaisons intérieures auraient été interdites pour un total de 7,4 millions de passagers annuels",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "2e09f722e1874c683ce58437735c03f988ac0fb217b2eef35cd1622b25e61b96"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 119",
+        "excerpt": "de plus de 10 000 passagers annuels seraient interdites, pour un total de 7,4 millions de passagers annuels, dont près de 50 % en correspondance",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "119",
+          "level": "exact",
+          "excerpt_sha256": "a47684ceb6efacc199c5e0981ff3fe3645036ba4541b045ea98cad2cb59d73dd"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 119",
+        "excerpt": "Tableau n° 6 : estimation de la perte de trafic en cas d’interdiction des lignes avec une alternative en train à moins de 4h128 Aéroports Trafic 2019",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "119",
+          "level": "exact",
+          "excerpt_sha256": "e92b947914aa442cf348f4dbf9f3bbcf2c6d5827f3fe9d156e138f2db89d9bfa"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 52",
+        "excerpt": "La restriction des liaisons aériennes pour inciter au report des voyageurs vers le train constitue ainsi un risque majeur pour nombre d’aéroports.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "1fe3db61fdc59307d9b9a9005a2a46919ebe59d9d86ece2a837697299b8d7ffa"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 52",
+        "excerpt": "Si le bilan écologique de ces interdictions doit être examiné de manière approfondie46, la concurrence du train sur les lignes intérieures pourrait être considérablement amplifiée selon les critères retenus.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "086c315d7f175b0c0eeaf09f25df25f7f2932fe97abbe40fe3b3cdffd23b6d89"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 53",
+        "excerpt": "Le gain de temps en avion est marginal voire nul pour d’autres liaisons à l’instar d’un Brest-Orly (7 mn plus rapide en train avec 1h30 d’attente, 23 mn gagnées à 1h) ou Montpellier-Orly (temps équivalent ou 30 mn gagnées).",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "53",
+          "level": "exact",
+          "excerpt_sha256": "6fcc40032e9a86578e990097dcef633e2e261e8e76d8e0d9163913bc3d67b7dc"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 53",
+        "excerpt": "un temps d’attente moyen a ainsi été retenu48 selon deux hypothèses de 90 et 60 mn",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "53",
+          "level": "exact",
+          "excerpt_sha256": "36d9f79fbfdab616f497834956a467cbd784cf1ab7c3cf8bd3b58ce15ff75f05"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 53",
+        "excerpt": "l’avion est plus rapide lorsque les villes sont mal desservies par le train (Castres, Rodez).",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "53",
+          "level": "exact",
+          "excerpt_sha256": "6d8832654e73bef366adcb7973c9e670382a23e956b9b3b04b9c69ea0aec7de5"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 53",
+        "excerpt": "5,29 pour les trains intercités. Le maillage aéroportuaire français - juin 2023",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "53",
+          "level": "exact",
+          "excerpt_sha256": "375c29b2858f515730aa6435693cc99d44898903d6e6496e5295e77ceebb0239"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/290085.pdf",
+        "where": "p. 52",
+        "excerpt": "Si le bilan écologique de ces interdictions doit être examiné de manière approfondie46, la concurrence du train sur les lignes intérieures pourrait être considérablement amplifiée selon les critères retenus.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "1ba4d92e207557203a0b8e38da3cf6672d9d7aeb87605ee9815999cb3fa947ed",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "086c315d7f175b0c0eeaf09f25df25f7f2932fe97abbe40fe3b3cdffd23b6d89"
+        }
+      }
+    ],
+    "rip-13": [
+      {
+        "for": "reply",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "Dans les stratégies impliquant la fermeture rapide du nucléaire ou l’arrêt du développement de l’éolien et du solaire, certains de ces défis sont plus prononcés, et des défis intrinsèques sont identifiés.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "47f139d7fffa21788e77c40531aa42707a464aa8673571e5593a5ca79aa17f97"
+        }
+      },
+      {
+        "for": "reply",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "La construction d’un mix électrique respectant les mêmes standards de sécurité d’alimentation qu’aujourd’hui (au sens du critère fixé par les pouvoirs publics) et garantissant le respect de la neutralité carbone n’est possible que si plusieurs conditions strictes et cumulatives sont respectées.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "9f1a8110d49b5426726301ff81cb38d7399c8dde69661aff2f2c77a9f698e143"
+        }
+      },
+      {
+        "for": "reply",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "Cas de M0 (fermeture des réacteurs nucléaires existants d’ici 2050 et accélération forte du rythme de développement de l’éolien et du solaire)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "9ae0b15e212e0822ed455ac6f76a8b7915796a7de4c68aa89512d51cad91a11e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 6",
+        "excerpt": "Cette première partie, publiée le 2 décembre 2026, est consacrée aux trajectoires d’évolution du système électrique à l’horizon 2050-2060 et aux premiers enseignements associés.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "5d85cd25146b44ff0f960b90a4d4babdaba6ddaa363c99e7e490ff25a4618a70"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "Cas de M0 (fermeture des réacteurs nucléaires existants d’ici 2050 et accélération forte du rythme de développement de l’éolien et du solaire)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "9ae0b15e212e0822ed455ac6f76a8b7915796a7de4c68aa89512d51cad91a11e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "parmi les quatre conditions strictes et cumulatives identifiées par RTE en partenariat avec l’Agence internationale de l’énergie (stabilité, stockage de long terme, réseau, réserves opérationnelles), certaines ont fait l’objet d’avancées techniques (grid forming) mais aucune ne peut être considérée comme définitivement réglée ou comme étant passée à l’échelle.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "2c3a60d4c4caa0c18d2171d6f07daa374d4ae82129530203440ef64e5e6a8486"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "Les incidents de grande ampleur comme le black-out ibérique ont montré l’importance que les mesures réglementaires et les solutions techniques soient déployées plus rapidement au fur et à mesure de la transformation du mix de production.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "5bfff5ee27b4ed4c9f7bf3607789f826202fe551f2bc95ebf6770ef9d6d915a5"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 42",
+        "excerpt": "L’analyse des conditions de faisabilité technique spécifiques à ce type de scénarios à forte part en énergies renouvelables, déjà menée en 2021 avec l’Agence internationale de l’énergie et dans les Futurs énergétiques 2050, est actualisée dans la nouvelle étude.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "42",
+          "level": "exact",
+          "excerpt_sha256": "8eebbfb896a8d373025c42cd41b1f4550ac1618478ee4bd6290ee3878ca1fc53"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "Défi spécifique pour assurer l’équilibre offre-demande : fort besoin de développement de flexibilités et de nouvelles capacités thermiques (de l’ordre de 43 GW, soit 80 unités thermiques en 2050) devant être alimentées en gaz décarboné",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "b461fcd6ae178e3ad7823847e70d5d7683c5aa9c1cbd79be1c671f1b00f64d58"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "En cas de besoin plus bas (trajectoires sobriété, décarbonation lente)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "380bbf98f9090a8a15e3bdfad526f2c9475d893f1b259d1a083c3b887f195fc3"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "Les besoins de construction de nouveaux moyens thermiques – et donc de production de gaz décarboné – sont réduits.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "800ad017cbad3737093d7cb303ebb8d3eff0351390d97c347622ddc3f227127d"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "développer un parc thermique de l’ordre de 43 GW de centrales thermiques (soit l’équivalent d’environ 80 unités de type CCG), qui devraient en outre utiliser des combustibles décarbonés (méthane de synthèse, biométhane, hydrogène pour une part limitée)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "91a34920b4f7cb691ffb73be6e56c84154cfed65fa41d1c42a1718d3837891a3"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "Un défi majeur consiste, dans ce type de scénario, à développer des combustibles bas-carbone en quantité suffisante pour alimenter ces centrales thermiques",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "skeleton",
+          "excerpt_sha256": "d27ebc129d32f9181f142d362cd463649140e5d3d394ae99f98659812e47aae2"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 6",
+        "excerpt": "Cette première partie, publiée le 2 décembre 2026, est consacrée aux trajectoires d’évolution du système électrique à l’horizon 2050-2060 et aux premiers enseignements associés.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "5d85cd25146b44ff0f960b90a4d4babdaba6ddaa363c99e7e490ff25a4618a70"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "Dans les scénarios de forte progression de la part de l’éolien et du solaire, développer de nouvelles centrales thermiques est indispensable, avec un défi spécifique pour les alimenter avec des combustibles bas-carbone",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "3d278d0ff8503a898bac16028dd97454d088096bc59c13a66956b3a26f460abb"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "Les périodes les plus à risque pour l’équilibre production-consommation demeurent les vagues de froid accompagnées d’une faible production bas-carbone (par exemple vague de froid anticyclonique en Europe). Elles ne seront plus uniquement corrélées aux températures faibles. Ces périodes peuvent s’étaler sur des durées longues (plusieurs jours à plusieurs semaines), nécessitant de mobiliser des moyens pouvant couvrir ces besoins longs : à date, la seule solution éprouvée pour gérer ces situations consiste à développer des",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "skeleton",
+          "excerpt_sha256": "ba70d96037ca4b596183cd91d3471d0bf1733015e32e018f19608c052ecb148d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "centrales thermiques adossées à des stocks de combustibles bas-carbone suffisants.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "hyphenation",
+          "excerpt_sha256": "79dfc3402aa645a4131bec71db4e892f4bf8438a98ea39419e2770078ec9ee3c"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "Les solutions permettant de garantir la sécurité d’approvisionnement lors de périodes combinant froid (et donc besoins pour le chauffage) et faible production éolienne demeurent le nucléaire, l’hydraulique pilotable (lacs et STEP) et les centrales thermiques.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "exact",
+          "excerpt_sha256": "181cb139292bb77bb86411599efaf5ee0370cbaec759ac5d05727c60b95a48fa"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "parmi les quatre conditions strictes et cumulatives identifiées par RTE en partenariat avec l’Agence internationale de l’énergie (stabilité, stockage de long terme, réseau, réserves opérationnelles), certaines ont fait l’objet d’avancées techniques (grid forming) mais aucune ne peut être considérée comme définitivement réglée ou comme étant passée à l’échelle.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "2c3a60d4c4caa0c18d2171d6f07daa374d4ae82129530203440ef64e5e6a8486"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "Les périodes les plus à risque pour l’équilibre production-consommation demeurent les vagues de froid accompagnées d’une faible production bas-carbone (par exemple vague de froid anticyclonique en Europe). Elles ne seront plus uniquement corrélées aux températures faibles. Ces périodes peuvent s’étaler sur des durées longues (plusieurs jours à plusieurs semaines), nécessitant de mobiliser des moyens pouvant couvrir ces besoins longs : à date, la seule solution éprouvée pour gérer ces situations consiste à développer des",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "skeleton",
+          "excerpt_sha256": "ba70d96037ca4b596183cd91d3471d0bf1733015e32e018f19608c052ecb148d"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 52",
+        "excerpt": "centrales thermiques adossées à des stocks de combustibles bas-carbone suffisants.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "52",
+          "level": "hyphenation",
+          "excerpt_sha256": "79dfc3402aa645a4131bec71db4e892f4bf8438a98ea39419e2770078ec9ee3c"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 53",
+        "excerpt": "du système électrique sur des durées plus courtes (dans la journée, ou dans la semaine), le système peut compter sur de nouvelles flexibilités (flexibilité de la demande, batteries, stations de pompage-turbinage ou STEP)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "53",
+          "level": "skeleton",
+          "excerpt_sha256": "b79a8d37d11e53370b3a10e45533ea9adf72640f6359a08c93fe2bac5e0fd523"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 53",
+        "excerpt": "Au-delà de leur contribution au lissage des pointes sur quelques heures – qui ne se substitue toutefois pas complètement au besoin de centrales",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "53",
+          "level": "exact",
+          "excerpt_sha256": "d89bf7d5242f01193be0c3383d2f2a7a129afe16f98ea3f8a4daf57fd6b03c31"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "même en comptant sur un développement rapide des batteries, assurer l’équilibre offre-demande selon les standards actuels nécessite dans ce scénario de",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "bd3e75d073ef099608d9347d301458f6d3988de208e672487b2ddfd88f436ffa"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "développer un parc thermique de l’ordre de 43 GW de centrales thermiques (soit l’équivalent d’environ 80 unités de type CCG), qui devraient en outre utiliser des combustibles décarbonés (méthane de synthèse, biométhane, hydrogène pour une part limitée)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "91a34920b4f7cb691ffb73be6e56c84154cfed65fa41d1c42a1718d3837891a3"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "Défi spécifique pour assurer l’équilibre offre-demande : fort besoin de développement de flexibilités et de nouvelles capacités thermiques (de l’ordre de 43 GW, soit 80 unités thermiques en 2050) devant être alimentées en gaz décarboné",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "b461fcd6ae178e3ad7823847e70d5d7683c5aa9c1cbd79be1c671f1b00f64d58"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "En cas de besoin plus bas (trajectoires sobriété, décarbonation lente)",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "380bbf98f9090a8a15e3bdfad526f2c9475d893f1b259d1a083c3b887f195fc3"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 45",
+        "excerpt": "Les besoins de construction de nouveaux moyens thermiques – et donc de production de gaz décarboné – sont réduits.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "45",
+          "level": "exact",
+          "excerpt_sha256": "800ad017cbad3737093d7cb303ebb8d3eff0351390d97c347622ddc3f227127d"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
+        "where": "p. 58",
+        "excerpt": "Le diagnostic sur l’avancement des quatre conditions sera présenté dans l’étude complète.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "37884deb03e59b6b141e19486ec3edc1d327cb60ae6c04ee5ae387b8cc440b36",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "6e9563915f41366d76539cfa4ed627b7b52f7e5fe1b11c994c836a7e3d00467c"
+        }
+      }
     ]
   },
   "verified": {
     "rip-16": {
-      "by": "claude-fable-5-2",
-      "on": "2026-12-07",
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "a2f2c5e121c89074b8edaebe3911941b61b50a5e5883f04003d0502f7be0d609"
+      "judged_sha256": "ad41e731eb1e8bec471e5dea9e4b7689a799b96e69f5a8b2aeb28fb7b5461761"
     },
     "rip-17": {
-      "by": "claude-fable-5-2",
-      "on": "2026-12-07",
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "b25f7bd02c80c6dcfea6cab3254945ba9d58ec791a3f326688c50758bc182b1e"
+      "judged_sha256": "0415a7b15b867c5aa4f2ec4bcd56d3b43e6e6510a460f2b3c2dd9afa23902168"
     },
     "rip-18": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-07",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "877dd1e5dd8479930292ce924bab230d8f6080df92330b8836306ea0b7d3ef4a"
+      "judged_sha256": "911203a86585edd3b46b704f60c8d8a350889a910be66be3d2f1069a40021c12"
     },
     "rip-19": {
-      "by": "claude-fable-5-2",
-      "on": "2026-12-07",
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "3d2613d3c48b70ede1f6332089cd51846453247387fdfbe58b1ecb1b9632185e"
+      "judged_sha256": "da11235f6ba7e4f4c7f25964e5448aa4a28c2b9568b512da6f41513e1f80c1da"
     },
     "rip-22": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "afd9f6d5b79edb26a10c3a159ecc07b42682e58ada73e082f76b49be7b3d0642"
+      "judged_sha256": "33c8a75e6f8124219ee573d3329a5170c267c2061e9c13e500da31a7460d7fba"
     },
     "rip-23": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "a16b59812c2b58c140a071609f767ebfb9c0aea8ba2cab694f60383e7d48be82"
+      "judged_sha256": "fb7d6a5646d30720c87a31c3438e9fe3f35173e76b0ad754a4c363e77059b21a"
     },
     "rip-20": {
       "by": "claude-sonnet-5-5",
@@ -3766,6 +5400,42 @@
       "on": "2026-12-08",
       "verdict": "ok",
       "judged_sha256": "9bcc139873a5a2370cab1ecb7bf89655ebdb803f7624d7a8426cbc90757829cd"
+    },
+    "rip-04": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "c43c2230bca24f20dce46588723c36e5f485ac6c1f7b8d2bfdac7259337462a1"
+    },
+    "rip-15": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "fdc14279bb1621a084d550f06951f9433302c5734d474e151e03bc7450c28f1d"
+    },
+    "rip-10": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "f661aeffc3e2fb552f0c0100a9963c2980799bd04fd2943371eb74de75fd09ae"
+    },
+    "rip-07": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "4b8f42378c36a9d25f9a6f47313c019e1b71bd149289c99d99053af314bf2ef2"
+    },
+    "rip-13": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "4246c0acd836eeeabf9b94b2b719f3645b458a299183b32570180d9b1e4adcf3"
+    },
+    "rip-08": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "05328415c29cbe5761eb3297b874b81a4c874dac8b4ac71174cc39e11b153251"
     }
   },
   "written_by": {
@@ -3790,16 +5460,19 @@
       "claude-fable-5-2"
     ],
     "rip-07": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-08": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-09": [
       "claude-fable-5-2"
     ],
     "rip-10": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-11": [
       "claude-fable-5-2",
@@ -3819,16 +5492,20 @@
       "claude-fable-5-2"
     ],
     "rip-16": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-fable-5-2"
     ],
     "rip-17": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-fable-5-2"
     ],
     "rip-18": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-fable-5-2"
     ],
     "rip-19": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-fable-5-2"
     ],
     "rip-20": [
       "claude-opus-5-5"
@@ -3857,5 +5534,55 @@
     "rip-29": [
       "claude-opus-5-5"
     ]
+  },
+  "book": {
+    "rip-04": {
+      "on": "2026-12-09",
+      "judged_sha256": "c43c2230bca24f20dce46588723c36e5f485ac6c1f7b8d2bfdac7259337462a1"
+    },
+    "rip-07": {
+      "on": "2026-12-09",
+      "judged_sha256": "4b8f42378c36a9d25f9a6f47313c019e1b71bd149289c99d99053af314bf2ef2"
+    },
+    "rip-08": {
+      "on": "2026-12-09",
+      "judged_sha256": "05328415c29cbe5761eb3297b874b81a4c874dac8b4ac71174cc39e11b153251"
+    },
+    "rip-10": {
+      "on": "2026-12-09",
+      "judged_sha256": "f661aeffc3e2fb552f0c0100a9963c2980799bd04fd2943371eb74de75fd09ae"
+    },
+    "rip-13": {
+      "on": "2026-12-09",
+      "judged_sha256": "4246c0acd836eeeabf9b94b2b719f3645b458a299183b32570180d9b1e4adcf3"
+    },
+    "rip-15": {
+      "on": "2026-12-09",
+      "judged_sha256": "fdc14279bb1621a084d550f06951f9433302c5734d474e151e03bc7450c28f1d"
+    },
+    "rip-16": {
+      "on": "2026-12-09",
+      "judged_sha256": "ad41e731eb1e8bec471e5dea9e4b7689a799b96e69f5a8b2aeb28fb7b5461761"
+    },
+    "rip-17": {
+      "on": "2026-12-09",
+      "judged_sha256": "0415a7b15b867c5aa4f2ec4bcd56d3b43e6e6510a460f2b3c2dd9afa23902168"
+    },
+    "rip-18": {
+      "on": "2026-12-09",
+      "judged_sha256": "911203a86585edd3b46b704f60c8d8a350889a910be66be3d2f1069a40021c12"
+    },
+    "rip-19": {
+      "on": "2026-12-09",
+      "judged_sha256": "da11235f6ba7e4f4c7f25964e5448aa4a28c2b9568b512da6f41513e1f80c1da"
+    },
+    "rip-22": {
+      "on": "2026-12-09",
+      "judged_sha256": "33c8a75e6f8124219ee573d3329a5170c267c2061e9c13e500da31a7460d7fba"
+    },
+    "rip-23": {
+      "on": "2026-12-09",
+      "judged_sha256": "fb7d6a5646d30720c87a31c3438e9fe3f35173e76b0ad754a4c363e77059b21a"
+    }
   }
 }

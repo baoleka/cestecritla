@@ -14,6 +14,7 @@ import {
   figures,
   isFleeting,
   lineProblems,
+  pagesShown,
   quotations,
   spokenProblems,
   writes,
@@ -99,6 +100,19 @@ const problemsOf = (candidate: Sourced, recs = records, book: typeof BOOK | null
 
 void test('a figure is read whole, a year is a year, a word is a whole word', () => {
   assert.deepEqual(figures(`144,3 % pour 1${NB}069 mesures`), ['144,3', '1069']);
+  // A space inside a figure is a thousands separator, and nothing else. The row of a table — a
+  // year and its three columns — is four figures: read as one, it held none of its cells (lot 3).
+  assert.deepEqual(figures('1995 2 636 1 446 7,3'), ['1995', '2636', '1446', '7,3']);
+  assert.deepEqual(figures('en 2019 89 724 années, soit 1 234 567,5'), [
+    '2019',
+    '89724',
+    '1234567,5',
+  ]);
+  // Four digits after a space are no group of thousands; two numbers apart are never one decimal.
+  assert.deepEqual(figures('12 3456 et 7 12'), ['12', '3456', '7', '12']);
+  assert.ok(!figures('144 détenus et 3 places').includes('144,3'));
+  // What no reader of a flattened row can tell apart stays one figure: the cell is held elsewhere.
+  assert.deepEqual(figures('2024 1 962 600 2,2'), ['2024', '1962600', '2,2']);
   assert.deepEqual(yearsOf(`En 2017, puis en 2031 : 2${NB}017 ponts et 20171 câbles.`), [
     '2017',
     '2031',
@@ -268,19 +282,15 @@ void test('a figure of a series about to be published again is shown under its f
 });
 
 void test('what a reply says of a document beyond its fact has its own attested excerpt', () => {
-  const more: Sourced = {
-    ...entry,
-    comebacks: [
-      {
-        heard: heard('Et les tunnels ?'),
-        reply: {
-          text: `Le rapport écrit que les tunnels «${NB}ne sont pas comptés${NB}». Il compte 12 tunnels fermés en 2031.`,
-          rests_on: [{ on: 'items.0', where: 'p. 17' }],
-        },
-      },
-      ...(entry.comebacks?.slice(1) ?? []),
-    ],
+  const tunnels = {
+    heard: heard('Et les tunnels ?'),
+    reply: {
+      text: `Le rapport écrit que les tunnels «${NB}ne sont pas comptés${NB}». Il compte 12 tunnels fermés en 2031.`,
+      rests_on: [{ on: 'items.0', where: 'p. 17' }],
+    },
   };
+  const others = entry.comebacks?.slice(1) ?? [];
+  const more: Sourced = { ...entry, comebacks: [tunnels, ...others] };
   // Nothing attested for the reply: the quotation, the figure and the page are held by nothing.
   const bare = problemsOf(more);
   assert.match(bare, /comebacks\.0: « p\. 17 » is the page of no excerpt attested for it/);
@@ -299,6 +309,60 @@ void test('what a reply says of a document beyond its fact has its own attested 
     problemsOf(more, [...records, { ...own, url: 'https://example.org/autre.pdf' }]),
     /an excerpt of a document none of its facts cites/,
   );
+  // Two things said of one document: one link shows both pages, and each is held the same way.
+  const both = { ...tunnels.reply, rests_on: [{ on: 'items.0', where: 'p. 3 et 17' }] };
+  const twoPages: Sourced = { ...entry, comebacks: [{ ...tunnels, reply: both }, ...others] };
+  const half = problemsOf(twoPages, [...records, own]);
+  assert.match(half, /comebacks\.0: « p\. 3 » is the page of no excerpt attested for it/);
+  assert.doesNotMatch(half, /« p\. 17 » is the page/);
+  const other: Excerpt = { ...own, where: 'p. 3', excerpt: 'Ce rapport compte les ponts fermés.' };
+  assert.equal(problemsOf(twoPages, [...records, own, other]), '');
+});
+
+void test('the source line under a close names the document and the pages it is read on', () => {
+  const closed = (where: string): Sourced => ({
+    ...entry,
+    studies: {
+      lead: entry.studies?.lead ?? '',
+      items: entry.studies?.items ?? [],
+      close: `Le rapport juge ces fermetures ${heard('peu nombreuses')}.`,
+      close_rests_on: { on: 'items.0', where },
+    },
+  });
+  const quoted: Excerpt = {
+    for: 'close',
+    url: URL_A,
+    where: 'p. 21',
+    excerpt: 'Ces fermetures restent peu nombreuses.',
+    consulted_on: '2032-12-01',
+  };
+  // The page under the close is the page of an excerpt attested for the close, in that document.
+  assert.equal(problemsOf(closed('p. 21'), [...records, quoted]), '');
+  assert.match(
+    problemsOf(closed('p. 22'), [...records, quoted]),
+    /close: « p\. 22 » is the page of no excerpt attested for it/,
+  );
+  assert.match(
+    problemsOf(closed('p. 21 et 22'), [...records, quoted]),
+    /close: « p\. 22 » is the page of no excerpt attested for it/,
+  );
+  // Nothing of the close is read in another document than the one its line names.
+  assert.match(
+    problemsOf(closed('p. 21'), [...records, quoted, { ...quoted, url: URL_B }]),
+    /close: an excerpt of another document than its line names/,
+  );
+});
+
+void test('the places a ground shows are read one by one, and only pages are split', () => {
+  assert.deepEqual(pagesShown('p. 17'), ['p. 17']);
+  assert.deepEqual(pagesShown('p. 1 et 5'), ['p. 1', 'p. 5']);
+  assert.deepEqual(pagesShown('p. 3, 9 et 17'), ['p. 3', 'p. 9', 'p. 17']);
+  // A range is one place, and so is anything that is no list of pages.
+  assert.deepEqual(pagesShown('p. 3 à 6'), ['p. 3 à 6']);
+  assert.deepEqual(pagesShown('considérants 38, 40 et 47'), ['considérants 38, 40 et 47']);
+  assert.deepEqual(pagesShown('compte rendu n° 11, 8 avril 2031'), [
+    'compte rendu n° 11, 8 avril 2031',
+  ]);
 });
 
 void test('a limit states nothing of its own', () => {

@@ -27,8 +27,8 @@ import {
   type Section,
 } from './edition.ts';
 import type { ProofKind } from './proofs.ts';
-import { shapeProblems, type Comeback, type Reply } from './replies.ts';
-import { t } from './strings.ts';
+import { shapeProblems, type Comeback, type Ground, type Reply } from './replies.ts';
+import { frWhen, t } from './strings.ts';
 
 export interface Support {
   id: string;
@@ -62,6 +62,13 @@ export interface StudySource {
    * words of its own to the page, the editor's to validate (D22.9).
    */
   kind?: Exclude<ProofKind, 'study'>;
+  /**
+   * How the document is named in the short line under a reply (PLAN-QUOI-DIRE §4): by who signs
+   * it, unless this says otherwise. « title »: by what it is — a study signed by six people is
+   * « Focus n° 118 du Conseil d'analyse économique ». « both »: who, then what — a hearing is
+   * nothing without the one who is heard. Never a new word: the names the block already prints.
+   */
+  cite?: 'title' | 'both';
 }
 /** One figure of a study, in our words. */
 export interface Study {
@@ -86,6 +93,14 @@ export interface Studies {
   lead: string;
   items: Study[];
   close: string;
+  /**
+   * Where the close is read, on a reworked page (lot 1, 9/12/2026): the fact whose document it
+   * quotes, and its own page there. The block prints it as a source line under the close — a
+   * block may cite two documents, and a quotation left under the source line of the last fact is
+   * read as that document's. Held like a reply's page: an excerpt attested for the close, in
+   * that document, on that page (scripts/figures.ts).
+   */
+  close_rests_on?: Ground;
 }
 interface RiposteBase {
   id: string;
@@ -197,4 +212,96 @@ export function resolve(owner: string, supports: readonly Support[]): ResolvedSu
     }
     throw new Error(`${owner}: ${support.id} is not in the manifest`);
   });
+}
+
+/**
+ * « Où c'est écrit », line by line, on the page of a reworked answer: one line per support — and
+ * two supports whose lines would read the same and lead to the same place are one line. Two
+ * paragraphs of one section are both « Le texte de la section », and a paragraph has no passage of
+ * its own to open: listed twice, the same words led twice to the same address (lot 3, « europe »,
+ * 9/12/2026). A support quoted in full always keeps its line: its words are printed under it.
+ */
+export function writtenLines(supports: readonly ResolvedSupport[]): ResolvedSupport[] {
+  const sameLine = (a: ResolvedSupport, b: ResolvedSupport): boolean =>
+    a.section.id === b.section.id &&
+    a.label === b.label &&
+    (a.item.locator ?? null) === (b.item.locator ?? null);
+  return supports.filter(
+    (support, at) =>
+      support.quote !== null || !supports.slice(0, at).some((before) => sameLine(before, support)),
+  );
+}
+
+/**
+ * What a reply rests on, as its page links it right under the reply (D23.1, D23.2; PLAN-QUOI-DIRE
+ * §4): one link per ground, straight to the official page of the measure or to the public
+ * document (D23.8 g).
+ */
+export interface GroundLink {
+  /** The official page of the measure's section, or the public document. */
+  href: string;
+  /** `text=…`, for a measure the link can land on; null for a document. */
+  fragment: string | null;
+  /** « Mesure 3 », or the document: who signs it, when, and the page the fact is read on. */
+  label: string;
+  /** The title of the measure's section: the programme's words, which the page marks as such. */
+  title: string | null;
+}
+
+/**
+ * The links under a reply, in the order the reply names its grounds. A ground the entry does not
+ * hold stops the build: `shapeProblems` refused it already (src/lib/replies.ts), and a reply is
+ * never printed above a link that leads nowhere.
+ *
+ * A document is named in one short line — who signs it (or what it is: `cite`), when, and the
+ * page: the page of the reply's own fact when the ground gives one (`where`, an excerpt attested
+ * for this reply), the page of the fact of the block otherwise. Its full name is in the block,
+ * lower on the same page.
+ *
+ * Two grounds that make the same link — two facts read on the same page of the same document —
+ * are one link: a reader is not sent twice to the same place.
+ */
+export function groundsOf(
+  entry: SpokenRiposte,
+  supports: readonly ResolvedSupport[],
+  reply: Reply,
+): GroundLink[] {
+  const links = reply.rests_on.map((ground): GroundLink => {
+    const fact = /^items\.(\d+)$/.exec(ground.on);
+    if (fact !== null) {
+      const source = entry.studies?.items[Number(fact[1])]?.source;
+      if (source === undefined) {
+        throw new Error(`riposte:${entry.id}: a reply rests on « ${ground.on} », which is no fact`);
+      }
+      const where = ground.where ?? source.where;
+      return {
+        href: source.url,
+        fragment: null,
+        label: [
+          ...(source.cite === 'title' ? [] : [source.by]),
+          ...(source.cite === undefined ? [] : [source.title]),
+          frWhen(source.on),
+          ...(where === undefined ? [] : [where]),
+        ]
+          .map(prose)
+          .join(', '),
+        title: null,
+      };
+    }
+    const support = supports.find((candidate) => candidate.item.id === ground.on);
+    if (support === undefined) {
+      throw new Error(
+        `riposte:${entry.id}: a reply rests on « ${ground.on} », which is no support`,
+      );
+    }
+    return {
+      href: support.section.url,
+      fragment: support.item.locator ?? null,
+      label: support.label,
+      title: support.section.title,
+    };
+  });
+  const same = (a: GroundLink, b: GroundLink): boolean =>
+    a.href === b.href && a.fragment === b.fragment && a.label === b.label && a.title === b.title;
+  return links.filter((link, at) => links.findIndex((other) => same(other, link)) === at);
 }

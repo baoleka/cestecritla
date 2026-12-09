@@ -1,0 +1,69 @@
+---
+/**
+ * « Tu peux répondre : » — what an activist can say, in a frame, and right under it what the
+ * reply rests on (D23.1, D23.2 — 8/12/2026; PLAN-QUOI-DIRE §4).
+ *
+ * A frame is the one sign of « what you can say » on the page: bold quotation marks are what is
+ * heard, the tinted serif block is the programme, running text is our description. Two frames:
+ *   top     the reply at the top of the page — a flat of violet, its label and the line « Préparé
+ *           avec une IA. » inside the flat, so that a capture cropped to it keeps both;
+ *   plain   the reply to a comeback — the same frame, without the flat.
+ *
+ * A reply never floats (src/lib/replies.ts): under it, in the same frame, one link per ground —
+ * a measure, into the official page, landing on its sentence where the browser can
+ * (src/scripts/deep-links.ts); or a public document, with the page the fact is read on. The
+ * links are under the flat, on the ground of the page: the colour of a link does not hold its
+ * contrast on violet. A build gate holds that every ground a reply names has its link here
+ * (scripts/check-build.test.ts).
+ *
+ * The title of a section is the programme's own words: marked as such, wherever it stands. The
+ * comma that parts it from « Mesure 3 » is written with the label, in one expression: a line
+ * break between two expressions is a space on the page, and it stood before the comma.
+ */
+import DeepLinks from './DeepLinks.astro';
+import { prose, type GroundLink } from '../lib/editorial.ts';
+import { t } from '../lib/strings.ts';
+
+interface Props {
+  /** The sentences to say, as the file writes them. */
+  text: string;
+  /** What they rest on, in the order the reply names it. */
+  grounds: GroundLink[];
+  /** The reply at the top of the page: the one strong object of the first screen. */
+  top?: boolean;
+}
+const { text, grounds, top = false } = Astro.props;
+---
+
+<div class:list={['say', top && 'say-top']}>
+  <div class="say-fill">
+    {top && <h2 class="say-label">{t('riposte.say_label')}</h2>}
+    <p class="say-text">{prose(text)}</p>
+    {top && <p class="say-made">{t('meta.ai_prepared')}</p>}
+  </div>
+  <div class="say-grounds">
+    {
+      top && (
+        <p class="say-where" id="say-where">
+          {t('riposte.where_label')}
+        </p>
+      )
+    }
+    <ul
+      aria-labelledby={top ? 'say-where' : null}
+      aria-label={top ? null : t('riposte.where_label')}
+    >
+      {
+        grounds.map((ground) => (
+          <li>
+            <a href={ground.href} data-fragment={ground.fragment} rel="noopener noreferrer">
+              {ground.title === null ? ground.label : `${ground.label},`}
+              {ground.title !== null && <span data-programme="title">{ground.title}</span>}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</div>
+<DeepLinks />

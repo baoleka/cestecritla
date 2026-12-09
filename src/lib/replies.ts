@@ -57,7 +57,15 @@ interface Fact {
   text: string;
   /** What bounds the fact, in a short line under it (D23.7): never a figure of its own. */
   limit?: string;
+  /**
+   * Its document, as far as the form reads it: `cite` is how the short line under a reply names
+   * it — by what it is (« title ») or by who signs it, then what it is (« both »). Absent: by who
+   * signs it.
+   */
+  source?: { url: string; cite?: string };
 }
+/** The ways a document is named in the short line under a reply, when its signature is too long. */
+export const CITES: readonly string[] = ['title', 'both'];
 /** An answer, as far as this module reads it — either form, as the file holds it. */
 export interface Answer {
   objection: string;
@@ -66,7 +74,17 @@ export interface Answer {
   reply?: Reply;
   comebacks?: readonly Comeback[];
   supports: readonly { id: string }[];
-  studies?: { lead: string; items: readonly Fact[]; close: string };
+  studies?: {
+    lead: string;
+    items: readonly Fact[];
+    close: string;
+    /**
+     * Where the close is read, on a reworked page: the fact whose document it is, and its own
+     * page there. A close that quotes says where — a block may cite two documents, and a
+     * quotation left under the source line of the last fact is read as that document's.
+     */
+    close_rests_on?: Ground;
+  };
 }
 
 /** The thresholds of what is said and of a tightened page (PLAN-QUOI-DIRE §5; pilot: lot 1). */
@@ -88,10 +106,10 @@ export const LIMITS = {
   /** « Ce que dit le texte », tightened (D23.4). */
   answerSentences: 3,
   answerWords: 45,
-  /** A fact of a tightened block, and the block whole. */
+  /** A fact of a tightened block, and the block whole — its limits counted apart (D23.43). */
   factSentences: 2,
   factWords: 45,
-  blockWords: 200,
+  blockWords: 230,
 } as const;
 
 /** The spoken form: a reply and its comebacks. */
@@ -264,8 +282,16 @@ export function lengthProblems(entry: Answer): string[] {
       if (count(fact.text) > LIMITS.factWords)
         problems.push(`${part}: ${String(count(fact.text))} words`);
     });
-    const block = blockTexts(entry.studies).reduce((sum, text) => sum + count(text), 0);
-    if (block > LIMITS.blockWords) problems.push(`the block: ${String(block)} words`);
+    // The opening, the facts and the closing; a limit under its fact is not counted (D23.43):
+    // it bounds a figure, and a block that says where its figures stop is not made shorter.
+    const { lead, items, close } = entry.studies;
+    const block = [lead, ...items.map((item) => item.text), close].reduce(
+      (sum, text) => sum + count(text),
+      0,
+    );
+    if (block > LIMITS.blockWords) {
+      problems.push(`the block: ${String(block)} words, ${String(LIMITS.blockWords)} at most`);
+    }
   }
   return problems;
 }
@@ -312,6 +338,81 @@ export const spokenTexts = (entry: Answer): string[] =>
     heard === null ? [reply.text] : [heard, reply.text],
   );
 
+/** The numbers our sentences write in words: a compound is held by its parts. */
+export const NUMBER_WORDS = [
+  'deux',
+  'trois',
+  'quatre',
+  'cinq',
+  'six',
+  'sept',
+  'huit',
+  'neuf',
+  'dix',
+  'onze',
+  'douze',
+  'treize',
+  'quatorze',
+  'quinze',
+  'seize',
+  'vingt',
+  'trente',
+  'quarante',
+];
+
+/**
+ * The words that state a quantity without a digit. Said aloud, « la moitié » is a figure: a
+ * line writes one only where a ground it designates writes the same word.
+ */
+export const QUANTITY_WORDS = [
+  'cinquante',
+  'soixante',
+  'cent',
+  'cents',
+  'mille',
+  'moitié',
+  'tiers',
+  'quart',
+  'quarts',
+  'double',
+  'doublé',
+  'triple',
+  'triplé',
+  'dizaine',
+  'dizaines',
+  'centaine',
+  'centaines',
+  'millier',
+  'milliers',
+  'million',
+  'millions',
+  'milliard',
+  'milliards',
+];
+
+/** An ordinal written with a digit — « 6e République », « 1er janvier », « 2nde » — is a rank, not a figure. */
+const ORDINAL = /\d+(?:e|er|re|nde?|ème|eme)(?![\p{L}\p{N}])/gu;
+const COUNT_WORD = new RegExp(
+  `(?<![\\p{L}\\p{N}])(?:${[...NUMBER_WORDS, ...QUANTITY_WORDS].join('|')})(?![\\p{L}\\p{N}])`,
+  'iu',
+);
+
+/** Whether a text writes a figure: a digit that is not an ordinal, a number or a quantity in words. */
+export function writesFigure(text: string): boolean {
+  const ranks = text.replace(ORDINAL, ' ');
+  return /\d/.test(ranks) || COUNT_WORD.test(ranks);
+}
+
+/**
+ * Whether a reworked page writes a figure in our own words — what it says, what comes back, the
+ * text, the block. The line at its foot says « chiffres vérifiés contre le livre » only where
+ * there is one to check (D23.15, 9/12/2026: two hostile readers caught it under a page with
+ * none). The objection is set aside: it is what is heard, written before us, and no gate holds
+ * its words to a ground.
+ */
+export const writesFigures = (entry: Answer): boolean =>
+  entryTexts(entry).slice(1).some(writesFigure);
+
 /**
  * What is wrong with the FORM of an answer, in words: empty when nothing is. Read by the build
  * (src/lib/editorial.ts, `ripostes`), which stops on the first answer that has a problem — a
@@ -324,13 +425,56 @@ export function shapeProblems(entry: Answer): string[] {
   if (legacy && spoken) problems.push('both forms: « avoid », and a reply or comebacks');
   if (!legacy && !spoken) problems.push('neither form: no « avoid », no reply');
   const facts = entry.studies?.items ?? [];
+  // « Où c'est écrit » has one line a measure: named twice, it would be listed twice — in either
+  // form, since both pages draw their list from the supports.
+  if (new Set(entry.supports.map((support) => support.id)).size !== entry.supports.length) {
+    problems.push('a support named twice');
+  }
   if (!spoken) {
     // A limit is written with a tightened block (D23.7): the legacy page has no place for it.
     if (facts.some((fact) => fact.limit !== undefined)) {
       problems.push('a limit under a fact, on a page that is not reworked');
     }
+    // …and no line under a reply: a short name there would move a judged text for nothing.
+    if (facts.some((fact) => fact.source?.cite !== undefined)) {
+      problems.push('a short name for a document (« cite »), on a page that is not reworked');
+    }
+    // …nor a source line under the close: the block of such a page is what it was, mark for mark.
+    if (entry.studies?.close_rests_on !== undefined) {
+      problems.push('a source under the close, on a page that is not reworked');
+    }
     return problems;
   }
+  // The words of a document always stand next to their page: a fact has its source line, a reply
+  // its links — and the close, when it quotes, the document and the page it quotes.
+  if (entry.studies !== undefined) {
+    const ground = entry.studies.close_rests_on;
+    if (ground === undefined) {
+      if (/«[^»]*»/.test(entry.studies.close)) {
+        problems.push('the close quotes a document and does not say where (« close_rests_on »)');
+      }
+    } else {
+      const fact = /^items\.(\d+)$/.exec(ground.on);
+      if (fact === null || Number(fact[1]) >= facts.length) {
+        problems.push(`the close: no fact « ${ground.on} »`);
+      }
+      if (ground.where === undefined) problems.push('the close: its own page (« where »)');
+    }
+  }
+  // One document, one name: two facts of the same document are named the same way under a reply,
+  // or two links with two texts would lead to one address.
+  const cited = new Map<string, string>();
+  facts.forEach((fact, i) => {
+    if (fact.source === undefined) return;
+    const { url, cite } = fact.source;
+    if (cite !== undefined && !CITES.includes(cite)) {
+      problems.push(`items.${String(i)}: « cite » is ${CITES.map((c) => `« ${c} »`).join(' or ')}`);
+    }
+    const name = cite ?? 'by';
+    const first = cited.get(url);
+    if (first === undefined) cited.set(url, name);
+    else if (first !== name) problems.push(`items.${String(i)}: one document named two ways`);
+  });
   if (entry.reply === undefined) problems.push('comebacks without a reply at the top');
   const comebacks = entry.comebacks ?? [];
   const [fewest, most] = LIMITS.comebacks;

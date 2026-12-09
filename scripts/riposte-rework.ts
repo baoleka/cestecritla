@@ -39,8 +39,12 @@ import { parisDay } from './launch.js';
 import { canonical, sha256 } from './riposte-sources.js';
 
 export const LEDGER_PATH = 'eval/riposte-rework.json';
-/** The model that writes the rework, as the ledger was frozen with it (D23.8). */
-const REWORK_WRITERS = ['claude-fable-5-2'];
+/**
+ * The models that write the rework (D23.8): Fable 5.2, as the ledger was frozen with it; Opus 5.5
+ * from 9 December 2026 (lot 4 on), at the editor's switch of the session's model. Neither ever
+ * verifies a reworked answer (R84).
+ */
+const REWORK_WRITERS = ['claude-fable-5-2', 'claude-opus-5-5'];
 const RIPOSTE_PATH = 'data/2026/riposte.json';
 const NBSP = String.fromCodePoint(0xa0);
 

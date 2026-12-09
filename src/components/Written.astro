@@ -1,0 +1,52 @@
+---
+/**
+ * « Où c'est écrit », on the page of an answer reworked for conversation (PLAN-QUOI-DIRE §4): one
+ * line per support — the measure, into the official page, then its section, on this site — and,
+ * right under the line of a measure quoted in full, its words.
+ *
+ * Supports.astro prints the quotations first and the list after them: on a page with two
+ * quotations the reader no longer knew which line each belonged to. Here a measure and its words
+ * are one item. Supports.astro stays as it is — the pages that are not reworked yet and the
+ * concept cards use it.
+ *
+ * Two supports that would make the same line make one (`writtenLines`): two paragraphs of one
+ * section are both « Le texte de la section », at the same address.
+ *
+ * The words themselves are printed by Quote.astro and by nothing else (D15.7): the build gates
+ * count what it prints.
+ */
+import DeepLinks from './DeepLinks.astro';
+import Quote from './Quote.astro';
+import { writtenLines, type ResolvedSupport } from '../lib/editorial.ts';
+import { t } from '../lib/strings.ts';
+
+interface Props {
+  supports: ResolvedSupport[];
+}
+const { supports } = Astro.props;
+---
+
+<h2>{t('riposte.where_label')}</h2>
+<ul class="r-written">
+  {
+    writtenLines(supports).map((s) => (
+      <li>
+        <p>
+          <a href={s.section.url} data-fragment={s.item.locator ?? null} rel="noopener noreferrer">{s.label}</a>
+          <span aria-hidden="true"> · </span>
+          <a href={`/s/${s.section.id}/`} data-programme="title">{s.section.title}</a>
+        </p>
+        {s.quote !== null && (
+          <Quote
+            kind="quote"
+            text={s.quote.text}
+            href={s.section.url}
+            fragment={s.item.locator ?? null}
+            sectionTitle={s.section.title}
+          />
+        )}
+      </li>
+    ))
+  }
+</ul>
+<DeepLinks />

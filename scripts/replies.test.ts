@@ -22,6 +22,8 @@ import {
   spokenTexts,
   unquoted,
   voiceProblems,
+  writesFigure,
+  writesFigures,
   type Answer,
 } from '../src/lib/replies.js';
 
@@ -132,6 +134,32 @@ void test('an answer has one form or the other, and each is read in the order of
   assert.deepEqual(spokenTexts(legacy), []);
 });
 
+void test('a figure is a digit that is no rank, or a number in words (D23.15)', () => {
+  // A rank is not a figure: « la 6e République », « le 1er janvier », « la 2nde ».
+  assert.equal(writesFigure('Le texte convoque une Constituante pour la 6e République.'), false);
+  assert.equal(writesFigure('Au 1er janvier, la 2nde lecture commence.'), false);
+  assert.equal(writesFigure('Le texte soumet la Constitution au référendum.'), false);
+  // A digit, a year, a number or a quantity in words is one.
+  assert.equal(writesFigure('En 2031, les ponts étaient fermés.'), true);
+  assert.equal(writesFigure('Il faut 43 GW de centrales.'), true);
+  assert.equal(writesFigure('Deux mandats au plus.'), true);
+  assert.equal(writesFigure('La moitié des ponts.'), true);
+  // Whole words only: « quartier » is no « quart », « Centaure » no « cent ».
+  assert.equal(writesFigure('Un quartier, un Centaure, une sixième.'), false);
+  // A page: our words, never the objection, which is heard, not written by us.
+  assert.equal(writesFigures(spoken), true);
+  const none: Answer = {
+    ...spoken,
+    objection: 'La 6e République, c’est 20 ans de pouvoir',
+    reply: { text: 'Le texte convoque une Constituante.', rests_on: [{ on: 'p1c1-s01-m01' }] },
+    comebacks: [],
+    answer: 'Le texte convoque une Constituante.',
+  };
+  delete none.studies;
+  assert.equal(writesFigures(none), false);
+  assert.equal(writesFigures({ ...none, answer: 'Le texte convoque trois assemblées.' }), true);
+});
+
 void test('a page is never built from half a form: each way of getting it wrong is named', () => {
   const broken: [string, Answer, RegExp][] = [
     ['both forms', { ...spoken, avoid: 'Ne pas dire.' }, /both forms/],
@@ -159,6 +187,11 @@ void test('a page is never built from half a form: each way of getting it wrong 
       'a measure the answer does not rest on',
       { ...spoken, reply: { text: 'x', rests_on: [{ on: 'p1c1-s01-m01' }] } },
       /no support of the answer/,
+    ],
+    [
+      'the same support twice',
+      { ...spoken, supports: [...spoken.supports, ...spoken.supports.slice(0, 1)] },
+      /a support named twice/,
     ],
     [
       'the same ground twice',
@@ -226,6 +259,11 @@ void test('a page is never built from half a form: each way of getting it wrong 
       /same comeback twice/,
     ],
     [
+      'the same support twice, on a page that is not reworked',
+      { ...legacy, supports: [...legacy.supports, ...legacy.supports.slice(0, 1)] },
+      /a support named twice/,
+    ],
+    [
       'a limit on a page that is not reworked',
       {
         ...legacy,
@@ -233,7 +271,135 @@ void test('a page is never built from half a form: each way of getting it wrong 
       },
       /not reworked/,
     ],
+    [
+      'a short name for a document on a page that is not reworked',
+      {
+        ...legacy,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b', source: { url: 'https://example.org/a.pdf', cite: 'title' } }],
+          close: 'd',
+        },
+      },
+      /« cite »\), on a page that is not reworked/,
+    ],
+    [
+      'a short name that is none of the two',
+      {
+        ...spoken,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b', source: { url: 'https://example.org/a.pdf', cite: 'short' } }],
+          close: 'd',
+        },
+      },
+      /items\.0: « cite » is « title » or « both »/,
+    ],
+    [
+      'one document named two ways',
+      {
+        ...spoken,
+        studies: {
+          lead: 'a',
+          items: [
+            { text: 'b', source: { url: 'https://example.org/a.pdf', cite: 'title' } },
+            { text: 'c', source: { url: 'https://example.org/a.pdf' } },
+          ],
+          close: 'd',
+        },
+      },
+      /items\.1: one document named two ways/,
+    ],
+    [
+      'a source under the close of a page that is not reworked',
+      {
+        ...legacy,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b' }],
+          close: 'd',
+          close_rests_on: { on: 'items.0', where: 'p. 9' },
+        },
+      },
+      /a source under the close, on a page that is not reworked/,
+    ],
+    [
+      'a close that quotes and does not say where',
+      {
+        ...spoken,
+        studies: { lead: 'a', items: [{ text: 'b' }], close: `Le rapport dit ${heard('peu')}.` },
+      },
+      /the close quotes a document and does not say where/,
+    ],
+    [
+      'a close that rests on no fact',
+      {
+        ...spoken,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b' }],
+          close: 'd',
+          close_rests_on: { on: 'items.3', where: 'p. 9' },
+        },
+      },
+      /the close: no fact « items\.3 »/,
+    ],
+    [
+      'a close that rests on a measure',
+      {
+        ...spoken,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b' }],
+          close: 'd',
+          close_rests_on: { on: 'p9c9-s01-m01', where: 'p. 9' },
+        },
+      },
+      /the close: no fact « p9c9-s01-m01 »/,
+    ],
+    [
+      'a close without its own page',
+      {
+        ...spoken,
+        studies: {
+          lead: 'a',
+          items: [{ text: 'b' }],
+          close: `Le rapport dit ${heard('peu')}.`,
+          close_rests_on: { on: 'items.0' },
+        },
+      },
+      /the close: its own page/,
+    ],
   ];
+  // A close that quotes, with the fact whose document it quotes and its own page: no problem.
+  assert.deepEqual(
+    shapeProblems({
+      ...spoken,
+      studies: {
+        lead: 'a',
+        items: [{ text: 'b' }],
+        close: `Le rapport dit ${heard('peu')}.`,
+        close_rests_on: { on: 'items.0', where: 'p. 9' },
+      },
+    }),
+    [],
+  );
+  // The same document named the same way, and two documents named each its own way: no problem.
+  assert.deepEqual(
+    shapeProblems({
+      ...spoken,
+      studies: {
+        lead: 'a',
+        items: [
+          { text: 'b', source: { url: 'https://example.org/a.pdf', cite: 'title' } },
+          { text: 'c', source: { url: 'https://example.org/a.pdf', cite: 'title' } },
+          { text: 'e', source: { url: 'https://example.org/b.pdf', cite: 'both' } },
+        ],
+        close: 'd',
+      },
+    }),
+    [],
+  );
   for (const [name, entry, expected] of broken) {
     assert.match(shapeProblems(entry).join(' ; '), expected, name);
   }
@@ -266,7 +432,7 @@ void test('what is said is short: a reply, a comeback, the text and the block of
     answer: `${words(20)} ${words(20)} ${words(3)} ${words(3)}`,
     studies: {
       lead: words(20),
-      items: [{ text: `${words(20)} ${words(20)} ${words(6)}` }, { text: words(150) }],
+      items: [{ text: `${words(20)} ${words(20)} ${words(6)}` }, { text: words(160) }],
       close: words(10),
     },
   };
@@ -277,8 +443,23 @@ void test('what is said is short: a reply, a comeback, the text and the block of
   assert.match(problems, /answer: 46 words/);
   assert.match(problems, /items\.0: 3 sentences/);
   assert.match(problems, /items\.0: 46 words/);
-  assert.match(problems, /items\.1: 150 words/);
-  assert.match(problems, /the block: 226 words/);
+  assert.match(problems, /items\.1: 160 words/);
+  assert.match(problems, new RegExp(`the block: 236 words, ${String(LIMITS.blockWords)} at most`));
+  // The block is counted without its limits (D23.43): 230 words of facts, and two limits under them.
+  const facts = {
+    lead: words(20),
+    items: [
+      { text: `${words(20)} ${words(20)}`, limit: words(20) },
+      { text: `${words(20)} ${words(20)}`, limit: words(20) },
+      { text: `${words(20)} ${words(20)}` },
+      { text: `${words(20)} ${words(20)}` },
+    ],
+    close: words(50),
+  };
+  const bounded: Answer = { ...spoken, studies: facts };
+  assert.deepEqual(lengthProblems(bounded), []);
+  const over: Answer = { ...spoken, studies: { ...facts, close: words(51) } };
+  assert.match(lengthProblems(over).join(), /the block: 231 words/);
 });
 
 void test('a reply speaks in no one’s name, asks nothing, judges no one, and denies nothing of the whole programme', () => {

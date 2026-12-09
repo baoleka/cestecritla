@@ -1,0 +1,284 @@
+/*
+ * « Quoi dire » — the page of an answer reworked for conversation, and the list of the
+ * objections (PLAN-QUOI-DIRE §4; D23.1, 8/12/2026).
+ *
+ * One rule reads on the page:
+ *   bold quotation marks      what you hear — the objection, and what comes back;
+ *   a violet frame            what you can say;
+ *   the tinted serif block    the programme, and it alone (`.verbatim`, src/styles/base.css);
+ *   running text              our description of the text, and the proofs.
+ *
+ * Every rule here touches the new markup only: an answer that is not reworked yet keeps the page
+ * it has, and no rule of src/styles/base.css is changed. Role colours only, so the dark set and
+ * the neutral set follow without a rule of their own; nothing under 12 px, no motion, no fixed
+ * height on a block of text, every link a target of 44 px.
+ *
+ * Learning note — why one sheet for the page and the list. The security policy of each page
+ * lists the hash of every stylesheet of the site, whichever the page uses: a second sheet would
+ * cost every page of the site one more hash, for rules that fit in one.
+ */
+
+/* ------------------------------------------------------------------------------------------
+ * What is heard: the objection. Whose words they are, small, right above them — a capture of
+ * the title holds the line that says it is something people say, not something we say.
+ * ---------------------------------------------------------------------------------------- */
+.r-kicker {
+  margin-block: 0 var(--space-2);
+  color: var(--brand);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+/* A title cut inside its words reads badly at this size: it breaks between words, and only a
+   word longer than the line is cut (`overflow-wrap`, inherited). Balanced where the browser
+   knows how: no last line of one word. */
+.r-heard {
+  margin-block-end: var(--space-5);
+  hyphens: manual;
+  text-wrap: balance;
+}
+
+/* ------------------------------------------------------------------------------------------
+ * What you can say: a frame. The reply, then — in the same frame, so that a capture of one
+ * holds the other — what it rests on, one link per ground.
+ * ---------------------------------------------------------------------------------------- */
+.say {
+  overflow: hidden;
+  border: 2px solid var(--brand);
+  border-radius: var(--radius-l);
+  background: var(--bg);
+}
+.say-fill {
+  padding: var(--space-4);
+}
+/* Sentences made to be said: never cut inside a word — a quoted word broken by a hyphen reads
+   as two, and the line is short enough to stay ragged. */
+.say-text {
+  margin: 0;
+  font-size: var(--font-size-h3);
+  line-height: 1.45;
+  font-weight: 500;
+  hyphens: manual;
+}
+/* The reply at the top is the one strong object of the first screen: a flat of violet, the text
+   in cream. Its label is inside the flat, and so is the line that says an AI prepared it: a
+   capture cropped to the flat keeps both. No link stands on the flat — the colour of a link
+   does not hold its contrast there. */
+.say-top .say-fill {
+  background: var(--brand);
+  color: var(--brand-on);
+}
+.say-top .say-text {
+  line-height: 1.4;
+  font-weight: 700;
+}
+.say-label {
+  margin-block: 0 var(--space-2);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.say-made {
+  margin-block: var(--space-3) 0;
+  font-size: var(--font-size-min);
+  line-height: var(--line-height-small);
+}
+/* What the reply rests on: small, on the ground of the page, each link a whole row to tap. */
+.say-grounds {
+  padding: var(--space-1) var(--space-4);
+  border-block-start: 1px solid var(--brand);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+.say-top .say-grounds {
+  border-block-start: 0;
+  padding-block-start: var(--space-3);
+}
+.say-where {
+  margin: 0;
+  color: var(--brand);
+  font-size: var(--font-size-label);
+  line-height: var(--line-height-small);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.say-grounds ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* 20 px of line and 12 px above and under: 44 px for a link of one line, more for a longer. */
+.say-grounds a {
+  display: block;
+  padding-block: var(--space-3);
+}
+
+/* ------------------------------------------------------------------------------------------
+ * What comes back: each comeback as it is heard, in bold quotation marks, then its reply in a
+ * frame without a flat. All of them on the page, nothing to open.
+ * ---------------------------------------------------------------------------------------- */
+.r-backs {
+  margin-block-start: var(--space-8);
+}
+.r-back,
+.r-unsure {
+  margin-block: var(--space-6) var(--space-3);
+  hyphens: manual;
+}
+.r-back {
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+/* ------------------------------------------------------------------------------------------
+ * Electoral silence (D23.6): what is said is not shown, and one line says it comes back. The
+ * attribute is set on <html> before the first paint (src/lib/silence-guard.ts); the « scrutin »
+ * build holds neither a reply nor a comeback, and shows the line.
+ * ---------------------------------------------------------------------------------------- */
+.r-paused {
+  display: none;
+  margin-block: 0 var(--space-6);
+}
+.r-paused-on,
+html[data-silence] .r-paused {
+  display: block;
+}
+html[data-silence] .r-said {
+  display: none;
+}
+
+/* ------------------------------------------------------------------------------------------
+ * The file under what is said: what the text says, where it is written, the proofs. A thick
+ * rule opens it; never folded — a closed block would show statements without their limits.
+ * ---------------------------------------------------------------------------------------- */
+.r-file {
+  margin-block-start: var(--space-10);
+  border-block-start: 4px solid var(--brand);
+}
+
+/* Where it is written: one line per measure, and under the line of a measure quoted in full,
+   its words. */
+.r-written {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.r-written li + li {
+  border-block-start: 1px solid var(--brand);
+}
+.r-written p {
+  margin: 0;
+}
+.r-written a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--tap-comfortable);
+}
+.r-written .verbatim {
+  margin-block: 0 var(--space-4);
+}
+
+/* The proofs, tightened (D23.4): short facts parted by a rule, what bounds a fact right under
+   it (D23.7), then its source — two sizes above the smallest, it is what makes the fact one. */
+.studies-tight ul {
+  padding: 0;
+  list-style: none;
+}
+.studies-tight li {
+  margin: 0;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--brand);
+}
+.studies-tight li:last-child {
+  border-block-end: 1px solid var(--brand);
+}
+.studies-tight .limit {
+  margin-block-start: var(--space-2);
+  padding-inline-start: var(--space-3);
+  border-inline-start: 4px solid var(--shadow-3d);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+.studies-tight .ref {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  /* A source is names and a title: none of them is cut at a line end (« Xa-vier »). */
+  hyphens: manual;
+}
+/* The same air above a source of one line and a source of four: the base rule centres a link in
+   its 44 px, which leaves a long one stuck to its fact and a short one floating under it. */
+.studies-tight .ref a {
+  display: inline-block;
+  padding-block: var(--space-3);
+}
+/* The source of the close stands right under it, as a fact's does. */
+.studies-tight > p:has(+ .ref) {
+  margin-block-end: 0;
+}
+
+/* ------------------------------------------------------------------------------------------
+ * The list of the objections: a card each — its theme, then the objection as it is heard. One
+ * column on a phone, two beyond. The order is the file's.
+ * ---------------------------------------------------------------------------------------- */
+.r-cards {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.r-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  box-sizing: border-box;
+  block-size: 100%;
+  padding: var(--space-4);
+  border: 2px solid var(--brand);
+  border-radius: var(--radius-l);
+  color: var(--text);
+  text-decoration: none;
+}
+.r-card:hover,
+.r-card:focus-visible {
+  background: var(--bg-elevated);
+}
+.r-theme {
+  color: var(--brand);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.r-quote {
+  font-size: var(--font-size-h3);
+  line-height: 1.3;
+  font-weight: 800;
+  hyphens: manual;
+}
+
+@media (min-width: 40em) {
+  .say-top .say-text {
+    font-size: var(--font-size-h2);
+    line-height: 1.35;
+  }
+  .r-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* On paper the flat falls, so that the text stays readable whatever the printer does with a
+   background: the frame alone says what it is. Nothing here is drawn to be handed out (R16). */
+@media print {
+  .say-top .say-fill {
+    background: none;
+    color: inherit;
+    border-block-end: 2px solid var(--brand);
+  }
+}

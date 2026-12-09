@@ -22,59 +22,17 @@
  *
  * Pure: no file is read here. The gates and the local tool give it what they read.
  */
-import { repliesOf, saidSentences, type Answer } from '../src/lib/replies.js';
+import {
+  NUMBER_WORDS,
+  QUANTITY_WORDS,
+  repliesOf,
+  saidSentences,
+  type Answer,
+  type Ground,
+} from '../src/lib/replies.js';
 
-/** The numbers our sentences write in words: a compound is held by its parts. */
-export const NUMBER_WORDS = [
-  'deux',
-  'trois',
-  'quatre',
-  'cinq',
-  'six',
-  'sept',
-  'huit',
-  'neuf',
-  'dix',
-  'onze',
-  'douze',
-  'treize',
-  'quatorze',
-  'quinze',
-  'seize',
-  'vingt',
-  'trente',
-  'quarante',
-];
-
-/**
- * The words that state a quantity without a digit. Said aloud, « la moitié » is a figure: a
- * line writes one only where a ground it designates writes the same word.
- */
-export const QUANTITY_WORDS = [
-  'cinquante',
-  'soixante',
-  'cent',
-  'cents',
-  'mille',
-  'moitié',
-  'tiers',
-  'quart',
-  'quarts',
-  'double',
-  'doublé',
-  'triple',
-  'triplé',
-  'dizaine',
-  'dizaines',
-  'centaine',
-  'centaines',
-  'millier',
-  'milliers',
-  'million',
-  'millions',
-  'milliard',
-  'milliards',
-];
+// The two lists live with the schema, where the page reads them too (D23.15): one copy.
+export { NUMBER_WORDS, QUANTITY_WORDS };
 
 /**
  * The words that state a share without a figure. In a reply, « la plupart des études » is a
@@ -87,9 +45,19 @@ const NBSP = String.fromCodePoint(0xa0);
 /**
  * The figures of a text, each whole: « 1 069 » is 1069, « 144,3 » is 144,3. A decimal was read as
  * two figures, 144 and 3, and a source that wrote « 144 » and « 3 » apart held it (S3, 7/12/2026).
+ *
+ * A space inside a figure is a thousands separator and nothing else: one to three digits, then
+ * groups of exactly three. Any run of digits and spaces used to be one figure, and the row of a
+ * table — « 1995 2 636 1 446 7,3 », a year and its three columns — was a single number that held
+ * none of its cells: a fact could not rest on a series a statistics office publishes as a table
+ * (lot 3, 9/12/2026). Two cells that look together like one grouped number (« 1 962 600 ») are
+ * still read as one: no reader of a flattened row can tell them apart, and such a cell is then
+ * held by a sentence of the document, or not at all.
  */
 export const figures = (text: string): string[] =>
-  [...text.matchAll(/\d(?:[\d\s]*\d)?(?:,\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
+  [...text.matchAll(/(?:\d{1,3}(?:\s\d{3})+(?!\d)|\d+)(?:,\d+)?/g)].map((m) =>
+    m[0].replace(/\s/g, ''),
+  );
 
 /**
  * The years a text writes: four digits standing alone. « 2 017 » is a count and « 0,2017 » a
@@ -212,6 +180,7 @@ export type Sourced = Omit<Answer, 'studies'> & {
   studies?: {
     lead: string;
     close: string;
+    close_rests_on?: Ground;
     items: readonly { text: string; limit?: string; source: { url: string } }[];
   };
 };
@@ -235,6 +204,16 @@ export interface SpokenCheck {
   problems: string[];
   /** Per part, what only the book can hold. Empty where the book was given. */
   fromBook: string[];
+}
+
+/**
+ * The places a ground shows, one by one: « p. 17 » is one page, « p. 1 et 5 » and « p. 3, 9 et
+ * 17 » are several. Any other way of saying where — a hearing, the recitals of a decision — is
+ * one place, compared whole.
+ */
+export function pagesShown(where: string): string[] {
+  const listed = /^p\. (\d+(?:, \d+)*(?: et \d+)?)$/.exec(where)?.[1];
+  return listed === undefined ? [where] : listed.split(/, | et /).map((page) => `p. ${page}`);
 }
 
 /**
@@ -280,13 +259,17 @@ export function spokenProblems(
       factTexts.push(fact.text);
       urls.add(fact.source.url);
       // The page shown under the reply, when it is not the page of the fact: an excerpt attested
-      // for THIS reply, in the document the fact cites.
+      // for THIS reply, in the document the fact cites. A reply that says two things of one
+      // document shows both pages in one link (« p. 1 et 5 »): each is held the same way.
       if (ground.where !== undefined) {
-        const paged = excerptsFor(part).some(
-          (record) => record.where === ground.where && record.url === fact.source.url,
+        const attested = new Set(
+          excerptsFor(part)
+            .filter((record) => record.url === fact.source.url)
+            .map((record) => record.where),
         );
-        if (!paged) {
-          problems.push(`${part}: « ${ground.where} » is the page of no excerpt attested for it`);
+        for (const page of pagesShown(ground.where)) {
+          if (attested.has(page)) continue;
+          problems.push(`${part}: « ${page} » is the page of no excerpt attested for it`);
         }
       }
     }
@@ -335,6 +318,31 @@ export function spokenProblems(
             );
           }
         }
+      }
+    }
+  }
+
+  // The source line under the close: the document of the fact it names, and pages that are each
+  // the page of an excerpt attested for the close in that document. Nothing of the close is read
+  // in another document than the one its line names.
+  const closing = entry.studies?.close_rests_on;
+  if (closing !== undefined) {
+    const fact = facts[Number(/^items\.(\d+)$/.exec(closing.on)?.[1])];
+    if (fact !== undefined) {
+      const mine = excerptsFor('close');
+      for (const record of mine) {
+        if (record.url !== fact.source.url) {
+          problems.push(
+            `close: an excerpt of another document than its line names (${record.url})`,
+          );
+        }
+      }
+      const attested = new Set(
+        mine.filter((record) => record.url === fact.source.url).map((record) => record.where),
+      );
+      for (const page of closing.where === undefined ? [] : pagesShown(closing.where)) {
+        if (attested.has(page)) continue;
+        problems.push(`close: « ${page} » is the page of no excerpt attested for it`);
       }
     }
   }

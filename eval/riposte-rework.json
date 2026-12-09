@@ -5,7 +5,8 @@
     "served_at": "8e2028f",
     "frozen_sha256": "75dc6120ebbc48d62a600f0a2b937823a8b8d5fa7394abf934cdcabec2c297a4",
     "written_by": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ]
   },
   "entries": {
@@ -70,19 +71,24 @@
     "rip-04": [
       {
         "from": "answer.1",
-        "text": "Le texte porte le SMIC à 1 700 euros net et indexe les salaires sur l'inflation."
+        "text": "Le texte porte le SMIC à 1 700 euros net et indexe les salaires sur l'inflation.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il prévoit aussi une caisse de péréquation entre entreprises, pour les TPE-PME."
+        "text": "Il prévoit aussi une caisse de péréquation entre entreprises, pour les TPE-PME.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Et l'égalité devant l'impôt entre PME et grands groupes."
+        "text": "Et l'égalité devant l'impôt entre PME et grands groupes.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas nier que le coût du travail augmente : montrer la caisse de péréquation et les sanctions contre les retards de paiement."
+        "text": "Ne pas nier que le coût du travail augmente : montrer la caisse de péréquation et les sanctions contre les retards de paiement.",
+        "to": "comebacks.0",
+        "why": "La carte sur le coût dit ce que la mesure ne chiffre pas ; les sanctions sont dans la réponse, la caisse dans la deuxième carte."
       }
     ],
     "rip-05": [
@@ -128,41 +134,52 @@
     "rip-07": [
       {
         "from": "answer.1",
-        "text": "Le programme garantit une distance maximale, de 15 à 30 minutes, entre chaque habitation et les services publics essentiels."
+        "text": "Le programme garantit une distance maximale, de 15 à 30 minutes, entre chaque habitation et les services publics essentiels.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il rouvre des lignes de train du quotidien."
+        "text": "Il rouvre des lignes de train du quotidien.",
+        "to": "comebacks.2"
       },
       {
         "from": "answer.3",
-        "text": "Il crée un fonds de soutien pour les communes rurales."
+        "text": "Il crée un fonds de soutien pour les communes rurales.",
+        "to": "reply"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas opposer villes et campagnes."
+        "text": "Ne pas opposer villes et campagnes.",
+        "to": "rule",
+        "why": "Aucune phrase à dire n'oppose les villes et les campagnes : une règle d'écriture de la page."
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas promettre une gare ou une maternité précise : citer la règle de distance du texte."
+        "text": "Ne pas promettre une gare ou une maternité précise : citer la règle de distance du texte.",
+        "to": "comebacks.3"
       }
     ],
     "rip-08": [
       {
         "from": "answer.1",
-        "text": "La nouvelle Constitution est écrite par une Assemblée constituante, puis soumise à référendum."
+        "text": "La nouvelle Constitution est écrite par une Assemblée constituante, puis soumise à référendum.",
+        "to": "reply"
       },
       {
         "from": "answer.2",
-        "text": "Le programme instaure aussi le référendum d'initiative citoyenne, qui permet de révoquer des élus."
+        "text": "Le programme instaure aussi le référendum d'initiative citoyenne, qui permet de révoquer des élus.",
+        "to": "reply"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas personnaliser : répondre par la procédure."
+        "text": "Ne pas personnaliser : répondre par la procédure.",
+        "to": "rule",
+        "why": "Aucune réponse ne nomme ni ne vise une personne : elles disent la procédure écrite dans le texte (D21.2, D22.2)."
       },
       {
         "from": "avoid.2",
-        "text": "Un référendum ouvre le processus, un autre le conclut."
+        "text": "Un référendum ouvre le processus, un autre le conclut.",
+        "to": "comebacks.0"
       }
     ],
     "rip-09": [
@@ -190,19 +207,25 @@
     "rip-10": [
       {
         "from": "answer.1",
-        "text": "Le texte supprime les lignes aériennes intérieures quand le train fait le trajet en moins de quatre heures."
+        "text": "Le texte supprime les lignes aériennes intérieures quand le train fait le trajet en moins de quatre heures.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il rouvre des lignes de train du quotidien."
+        "text": "Il rouvre des lignes de train du quotidien.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il développe les transports à la demande hors des zones denses."
+        "text": "Il développe les transports à la demande hors des zones denses.",
+        "to": "dropped",
+        "why": "Les transports à la demande ne répondent pas à l'objection sur l'avion : la mesure quitte « Où c'est écrit », et la page « campagnes » la dit dans une relance."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire « on ne touche pas à l'avion » : la suppression des lignes courtes est écrite."
+        "text": "Ne pas dire « on ne touche pas à l'avion » : la suppression des lignes courtes est écrite.",
+        "to": "comebacks.0",
+        "why": "La mise en garde devient la carte qui dit ce que le texte fait d'autre à l'avion : les vols de nuit et les créneaux de décollage."
       }
     ],
     "rip-11": [
@@ -244,23 +267,29 @@
     "rip-13": [
       {
         "from": "answer.1",
-        "text": "Le texte planifie une énergie 100 % renouvelable, au plus tard en 2060."
+        "text": "Le texte planifie une énergie 100 % renouvelable, au plus tard en 2060.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il déploie des technologies de stockage pour équilibrer le système."
+        "text": "Il déploie des technologies de stockage pour équilibrer le système.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il ferme progressivement les centrales nucléaires, sans les prolonger au-delà de 60 ans."
+        "text": "Il ferme progressivement les centrales nucléaires, sans les prolonger au-delà de 60 ans.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas cacher la sortie du nucléaire : elle est écrite, avec sa limite de 60 ans."
+        "text": "Ne pas cacher la sortie du nucléaire : elle est écrite, avec sa limite de 60 ans.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas promettre une date de fermeture par centrale."
+        "text": "Ne pas promettre une date de fermeture par centrale.",
+        "to": "rule",
+        "why": "Aucune phrase ne promet une date de fermeture par centrale : la mesure fixe un plafond de durée de vie, pas de calendrier."
       }
     ],
     "rip-14": [
@@ -284,251 +313,326 @@
     "rip-15": [
       {
         "from": "answer.1",
-        "text": "Le programme revient sur des privatisations qu'il nomme : aéroports, autoroutes, Française des jeux."
+        "text": "Le programme revient sur des privatisations qu'il nomme : aéroports, autoroutes, Française des jeux.",
+        "to": "answer",
+        "why": "« des privatisations qu'il nomme » tombe : la liste de la mesure finit par un etc. La réponse dit « comme celles des… »."
       },
       {
         "from": "answer.2",
-        "text": "Il crée des pôles publics dans des secteurs listés."
+        "text": "Il crée des pôles publics dans des secteurs listés.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il inscrit dans la Constitution la liste des biens communs."
+        "text": "Il inscrit dans la Constitution la liste des biens communs.",
+        "to": "answer",
+        "why": "La phrase dit la Constitution de la 6e République, les biens communs et les services essentiels à gérer collectivement."
       },
       {
         "from": "avoid.1",
-        "text": "Ne dire ni « rien ne sera nationalisé » ni « tout » : citer la liste."
+        "text": "Ne dire ni « rien ne sera nationalisé » ni « tout » : citer la liste.",
+        "to": "reply",
+        "why": "La réponse cite les deux listes du texte : les privatisations qu'il donne en exemple, les secteurs de ses pôles publics."
       }
     ],
     "rip-16": [
       {
         "from": "answer.1",
-        "text": "Le programme crée la taxe Zucman : un impôt plancher de 2 % du patrimoine pour chaque centimillionnaire."
+        "text": "Le programme crée la taxe Zucman : un impôt plancher de 2 % du patrimoine pour chaque centimillionnaire.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il rétablit et renforce l'ISF."
+        "text": "Il rétablit et renforce l'ISF.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Contre l'évasion fiscale, il rétablit aussi une exit tax renforcée et instaure un impôt universel, sur les entreprises comme sur les revenus des particuliers."
+        "text": "Contre l'évasion fiscale, il rétablit aussi une exit tax renforcée et instaure un impôt universel, sur les entreprises comme sur les revenus des particuliers.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire « personne ne part » : l'exil existe, il est faible."
+        "text": "Ne pas dire « personne ne part » : l'exil existe, il est faible.",
+        "to": "reply"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire que ces études mesurent la taxe Zucman ou les centimillionnaires."
+        "text": "Ne pas dire que ces études mesurent la taxe Zucman ou les centimillionnaires.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.3",
-        "text": "Leurs auteurs jugent difficile d'étendre leurs résultats à une réforme très différente, visant les très hauts patrimoines."
+        "text": "Leurs auteurs jugent difficile d'étendre leurs résultats à une réforme très différente, visant les très hauts patrimoines.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas avancer de recette : la mesure n'en chiffre pas."
+        "text": "Ne pas avancer de recette : la mesure n'en chiffre pas.",
+        "to": "rule",
+        "why": "Aucune phrase à dire n'avance de recette. Le bloc porte désormais le chiffrage de cette taxe publié par le même Conseil (quatrième fait), avec sa limite."
       },
       {
         "from": "studies.lead.1",
-        "text": "L'étude ne montre aucun départ massif : l'exil existe, mais il est faible."
+        "text": "L'étude ne montre aucun départ massif : l'exil existe, mais il est faible.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2017, 0,2 % du 1 % le plus riche en revenus du capital a quitté la France : deux fois moins que l'ensemble des Français (0,38 %)."
+        "text": "En 2017, 0,2 % du 1 % le plus riche en revenus du capital a quitté la France : deux fois moins que l'ensemble des Français (0,38 %).",
+        "to": "dropped",
+        "why": "Retrait proposé à l'éditeur, sa décision. Dite à voix haute, la comparaison devient « les riches partent deux fois moins » ; la même étude écrit qu'en classant les foyers par revenu total, ceux du 1 % le plus élevé partent nettement plus (p. 4). Le bloc donne à sa place l'ordre de grandeur de la conclusion de l'étude (p. 16)."
       },
       {
         "from": "studies.items.1.1",
-        "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour ce 1 %."
+        "text": "L'étude prend le cas de 4 milliards d'euros d'impôt en plus par an pour ce 1 %.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %."
+        "text": "Au bout de 15 à 20 ans, les départs provoqués réduisent la valeur ajoutée du pays de 0 à 0,05 %.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.1",
-        "text": "De l'ordre de 50 à 60 % de ceux qui quittent la France y reviennent après cinq à six ans ; les données françaises restent rares."
+        "text": "De l'ordre de 50 à 60 % de ceux qui quittent la France y reviennent après cinq à six ans ; les données françaises restent rares.",
+        "to": "dropped",
+        "why": "Retrait proposé à l'éditeur, sa décision. Une estimation orale, que son auteur dit fondée sur des données scandinaves et sur des données françaises « très parcellaires »."
       },
       {
         "from": "studies.close.1",
-        "text": "Pour les auteurs de l'étude, le débat sur l'exil « se trompe donc sans doute de cible »."
+        "text": "Pour les auteurs de l'étude, le débat sur l'exil « se trompe donc sans doute de cible ».",
+        "to": "studies.close"
       },
       {
         "from": "studies.close.2",
-        "text": "Ils jugent essentiel de porter aussi le débat sur les stratégies pour échapper à l'impôt."
+        "text": "Ils jugent essentiel de porter aussi le débat sur les stratégies pour échapper à l'impôt.",
+        "to": "studies.close"
       }
     ],
     "rip-17": [
       {
         "from": "answer.1",
-        "text": "Le texte permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures."
+        "text": "Le texte permet aux citoyens de révoquer un élu, s'ils réunissent assez de signatures.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "C'est le référendum d'initiative citoyenne."
+        "text": "C'est le référendum d'initiative citoyenne.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Le texte rend aussi effectif le non-cumul des mandats, y compris dans le temps."
+        "text": "Le texte rend aussi effectif le non-cumul des mandats, y compris dans le temps.",
+        "to": "answer"
       },
       {
         "from": "answer.4",
-        "text": "Et il fait appliquer la loi qui rend inéligible une personne condamnée pour corruption."
+        "text": "Et il fait appliquer la loi qui rend inéligible une personne condamnée pour corruption.",
+        "to": "answer",
+        "why": "« la loi qui rend inéligible une personne condamnée » devient « la loi sur l'inéligibilité des personnes condamnées » : dite comme un fait, la première tournure dit plus que la loi, où un juge prononce la peine et peut l'écarter (trouvaille A du camp d'en face ; signalée à part pour le texte en ligne, qui reprend les mots de la mesure)."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas promettre que tout sera tenu : montrer comment les citoyens pourront sanctionner un élu."
+        "text": "Ne pas promettre que tout sera tenu : montrer comment les citoyens pourront sanctionner un élu.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas avancer de délai ni de nombre de signatures pour révoquer : la mesure n'en fixe pas."
+        "text": "Ne pas avancer de délai ni de nombre de signatures pour révoquer : la mesure n'en fixe pas.",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas dire « à vie » pour les condamnés : la mesure ne fixe aucune durée."
+        "text": "Ne pas dire « à vie » pour les condamnés : la mesure ne fixe aucune durée.",
+        "to": "comebacks.3"
       }
     ],
     "rip-18": [
       {
         "from": "answer.1",
-        "text": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée, sur la base du volontariat."
+        "text": "Le texte crée une garantie d'emploi pour les chômeurs de longue durée, sur la base du volontariat.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Chacun d'eux pourra se voir proposer un poste dans un secteur d'urgence, payé au moins au SMIC revalorisé."
+        "text": "Chacun d'eux pourra se voir proposer un poste dans un secteur d'urgence, payé au moins au SMIC revalorisé.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Le texte crée aussi une garantie d'autonomie : nul ne vivra sous le seuil de pauvreté."
+        "text": "Le texte crée aussi une garantie d'autonomie : nul ne vivra sous le seuil de pauvreté.",
+        "to": "answer",
+        "why": "« nul ne vivra sous le seuil de pauvreté » promettait un résultat : la phrase dit ce que la mesure écrit, le revenu de chacun atteint le seuil de pauvreté."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas cacher ce que le texte supprime : les 15 heures d'activité obligatoires, l'obligation d'accepter une offre raisonnable d'emploi, la radiation au premier rendez-vous manqué."
+        "text": "Ne pas cacher ce que le texte supprime : les 15 heures d'activité obligatoires, l'obligation d'accepter une offre raisonnable d'emploi, la radiation au premier rendez-vous manqué.",
+        "to": "comebacks.1",
+        "why": "La carte dit l'abrogation de la loi dite France Travail et des 15 heures ; l'offre raisonnable d'emploi et la radiation restent en liens."
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire « un emploi pour tous » : la garantie vise les chômeurs de longue durée."
+        "text": "Ne pas dire « un emploi pour tous » : la garantie vise les chômeurs de longue durée.",
+        "to": "reply"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas dire que la fraude au RSA est marginale : son taux dépasse la moyenne de la branche famille."
+        "text": "Ne pas dire que la fraude au RSA est marginale : son taux dépasse la moyenne de la branche famille.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas dire que le RSA suffit à ramener vers l'emploi : la Cour des comptes juge cet accès difficile."
+        "text": "Ne pas dire que le RSA suffit à ramener vers l'emploi : la Cour des comptes juge cet accès difficile.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.lead.1",
-        "text": "Pour le RSA, les organismes publics décrivent un droit souvent non perçu, un accès à l'emploi difficile, et évaluent la fraude."
+        "text": "Pour le RSA, les organismes publics décrivent un droit souvent non perçu, un accès à l'emploi difficile, et évaluent la fraude.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas."
+        "text": "Fin 2021, en France métropolitaine, entre 33 % et 37 % des foyers qui avaient droit au RSA ne le percevaient pas.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.1.1",
-        "text": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi."
+        "text": "Ces foyers sont en moyenne moins défavorisés que ceux qui le perçoivent : plus souvent propriétaires, plus diplômés, plus proches de l'emploi.",
+        "to": "studies.items.0.limit",
+        "why": "Devient, entière, la limite du fait qu'elle borne (D23.7)."
       },
       {
         "from": "studies.items.1.2",
-        "text": "Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent."
+        "text": "Sans compter le RSA, 58 % d'entre eux vivent dans un ménage parmi les 10 % les plus pauvres, contre 83 % de ceux qui le perçoivent.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.2.1",
-        "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers »."
+        "text": "En 2022, la Cour des comptes jugeait les incitations monétaires à reprendre un emploi « globalement assurées, sauf dans des cas particuliers ».",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.2",
-        "text": "L'accès à l'emploi, lui, « reste difficile »."
+        "text": "L'accès à l'emploi, lui, « reste difficile ».",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.3.1",
-        "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros."
+        "text": "En 2025, le Haut Conseil du financement de la protection sociale évaluait la fraude sociale à 14 milliards d'euros.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Plus de la moitié porte sur les cotisations."
+        "text": "Plus de la moitié porte sur les cotisations.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.3.3",
-        "text": "Sur le RSA, le taux de fraude était d'environ 15 % en 2023, contre 5 % en moyenne pour l'ensemble de la branche famille, RSA compris."
+        "text": "Sur le RSA, le taux de fraude était d'environ 15 % en 2023, contre 5 % en moyenne pour l'ensemble de la branche famille, RSA compris.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude »."
+        "text": "Pour le Haut Conseil, ses évaluations sont « loin de montrer un système de protection sociale miné par la fraude ».",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour la DREES, on peut avoir droit au RSA sans le percevoir, parce que son versement « n'est pas automatique »."
+        "text": "Pour la DREES, on peut avoir droit au RSA sans le percevoir, parce que son versement « n'est pas automatique ».",
+        "to": "studies.close"
       }
     ],
     "rip-19": [
       {
         "from": "answer.1",
-        "text": "Le texte rend public le montant des aides que reçoivent les plus grandes entreprises."
+        "text": "Le texte rend public le montant des aides que reçoivent les plus grandes entreprises.",
+        "to": "answer",
+        "why": "« rend public le montant » devient « oblige à publier le montant » : la mesure rend cette publication obligatoire."
       },
       {
         "from": "answer.2",
-        "text": "Une commission d'enquête évaluera leur efficacité, pour les conditionner à des objectifs fixés par le Plan."
+        "text": "Une commission d'enquête évaluera leur efficacité, pour les conditionner à des objectifs fixés par le Plan.",
+        "to": "answer",
+        "why": "« évaluera leur efficacité, pour les conditionner » devient « pour évaluer leur efficacité et les conditionner » : la mesure met les deux verbes côte à côte, sans faire de l'un le but de l'autre (relevé par le vérificateur et par le camp d'en face)."
       },
       {
         "from": "answer.3",
-        "text": "Le texte supprime aussi la flat tax : les revenus du capital seront imposés comme ceux du travail."
+        "text": "Le texte supprime aussi la flat tax : les revenus du capital seront imposés comme ceux du travail.",
+        "to": "answer",
+        "why": "Resserrée avec la phrase suivante, pour tenir en trois phrases : la glose « les revenus du capital seront imposés comme ceux du travail » tombe."
       },
       {
         "from": "answer.4",
-        "text": "Et il instaure une taxe réelle sur les transactions financières."
+        "text": "Et il instaure une taxe réelle sur les transactions financières.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas parler de « cadeaux » : le périmètre élargi compte surtout des allègements de cotisations et des taux réduits de TVA."
+        "text": "Ne pas parler de « cadeaux » : le périmètre élargi compte surtout des allègements de cotisations et des taux réduits de TVA.",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire qu'on peut tout supprimer : le texte veut évaluer et conditionner."
+        "text": "Ne pas dire qu'on peut tout supprimer : le texte veut évaluer et conditionner.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas avancer de recette pour la fin de la flat tax ni pour la taxe sur les transactions : les mesures n'en donnent pas."
+        "text": "Ne pas avancer de recette pour la fin de la flat tax ni pour la taxe sur les transactions : les mesures n'en donnent pas.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas nier le déficit : dire où va l'argent, pas qu'il est sans limite."
+        "text": "Ne pas nier le déficit : dire où va l'argent, pas qu'il est sans limite.",
+        "to": "rule",
+        "why": "Devient une règle d'écriture : aucune phrase de la page ne nie le déficit ni ne dit l'argent sans limite. La relance « Et le déficit, alors ? » n'a pas de carte, proposé à l'éditeur : la page n'a pas de fait pour y répondre (le fait de la Cour des comptes a valu une trouvaille A au premier tour, la carte sans lui une B au deuxième) ; elle est listée pour lui."
       },
       {
         "from": "studies.lead.1",
-        "text": "Pour la première fois, une annexe au projet de budget est consacrée aux aides publiques aux entreprises."
+        "text": "Pour la première fois, une annexe au projet de budget est consacrée aux aides publiques aux entreprises.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle »."
+        "text": "Pour 2024, le gouvernement recense 60 milliards d'euros d'aides aux entreprises dans un périmètre « socle ».",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "Son périmètre « élargi » en compte 166 milliards."
+        "text": "Son périmètre « élargi » en compte 166 milliards.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "Les aides des collectivités et de l'Union européenne n'y sont pas comptées."
+        "text": "Les aides des collectivités et de l'Union européenne n'y sont pas comptées.",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "studies.items.0.4",
-        "text": "Sur les 60 milliards du socle, 3,9 sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État »."
+        "text": "Sur les 60 milliards du socle, 3,9 sont des prêts ou des garanties, qui « donnent lieu à des retours pour l'État ».",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.1.1",
-        "text": "Le périmètre élargi ajoute des dispositifs dont le statut d'aide est incertain."
+        "text": "Le périmètre élargi ajoute des dispositifs dont le statut d'aide est incertain.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Cet ajout est fait, pour plus de la moitié, d'allègements généraux de cotisations ; viennent ensuite des taux réduits de TVA."
+        "text": "Cet ajout est fait, pour plus de la moitié, d'allègements généraux de cotisations ; viennent ensuite des taux réduits de TVA.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.1",
-        "text": "Pour 2023, d'autres estimations allaient de 82 à 211 milliards d'euros, selon ce qu'on y comptait."
+        "text": "Pour 2023, d'autres estimations allaient de 82 à 211 milliards d'euros, selon ce qu'on y comptait.",
+        "to": "studies.items.2",
+        "why": "La fourchette « de 82 à 211 milliards » mêlait les estimations de deux organismes, et le même rapport écrit ailleurs « entre 34 Md€ et 211 Md€ » (p. 45). Le fait dit désormais de qui est le chiffre de 211 milliards et ce que son sens large compte (p. 46) ; le chiffre de 82 milliards quitte la page."
       },
       {
         "from": "studies.close.1",
-        "text": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides."
+        "text": "Ce suivi, écrit le gouvernement, « ouvre la voie à une évaluation régulière » de ces aides.",
+        "to": "studies.close"
       }
     ],
     "rip-20": [
@@ -762,201 +866,262 @@
     "rip-22": [
       {
         "from": "answer.1",
-        "text": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente."
+        "text": "Le texte légalise le cannabis sous un monopole d'État, de la production à la vente.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Les recettes de ses taxes financent la lutte contre les addictions, notamment à l'école, la prévention et l'aide à la désintoxication."
+        "text": "Les recettes de ses taxes financent la lutte contre les addictions, notamment à l'école, la prévention et l'aide à la désintoxication.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Le pilotage de la lutte contre les drogues passe de l'Intérieur à la Santé."
+        "text": "Le pilotage de la lutte contre les drogues passe de l'Intérieur à la Santé.",
+        "to": "reply"
       },
       {
         "from": "answer.4",
-        "text": "La police et les douanes reçoivent plus de moyens pour remonter les filières du crime organisé."
+        "text": "La police et les douanes reçoivent plus de moyens pour remonter les filières du crime organisé.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas promettre que la consommation baissera : selon les auteurs de la note, elle augmente chez les consommateurs réguliers."
+        "text": "Ne pas promettre que la consommation baissera : selon les auteurs de la note, elle augmente chez les consommateurs réguliers.",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas promettre la fin des trafics : selon les auteurs de la note, sans offre légale suffisante, le marché noir se maintient."
+        "text": "Ne pas promettre la fin des trafics : selon les auteurs de la note, sans offre légale suffisante, le marché noir se maintient.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas détailler l'âge ou le prix de vente : ces mesures ne les fixent pas."
+        "text": "Ne pas détailler l'âge ou le prix de vente : ces mesures ne les fixent pas.",
+        "to": "rule",
+        "why": "Aucune phrase ne dit que ces mesures fixent un âge ou un prix de vente ; la relance « Et les mineurs ? » est listée pour l'éditeur, sans carte."
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas dire que l'interdiction échoue chez les lycéens : leur usage baisse."
+        "text": "Ne pas dire que l'interdiction échoue chez les lycéens : leur usage baisse.",
+        "to": "studies.items.0",
+        "why": "Aucune phrase ne dit que l'interdiction échoue chez les lycéens ; la baisse de leur usage est le premier fait du bloc."
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas dire que le Conseil économique, social et environnemental défend un monopole d'État : il propose des points de vente sous licence."
+        "text": "Ne pas dire que le Conseil économique, social et environnemental défend un monopole d'État : il propose des points de vente sous licence.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.6",
-        "text": "Ne pas transposer les résultats du Canada, de l'Uruguay ou de l'Allemagne : leurs règles ne sont pas celles du texte."
+        "text": "Ne pas transposer les résultats du Canada, de l'Uruguay ou de l'Allemagne : leurs règles ne sont pas celles du texte.",
+        "to": "rule",
+        "why": "Aucune phrase ne transpose les règles d'un autre pays : le constat des auteurs de la note sur la consommation est dit avec son lieu, des légalisations à l'étranger (D22.9)."
       },
       {
         "from": "studies.lead.1",
-        "text": "Chez les lycéens, l'usage du cannabis baisse."
+        "text": "Chez les lycéens, l'usage du cannabis baisse.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "Chez les jeunes adultes, la France figure parmi les pays de l'Union européenne où il est le plus élevé."
+        "text": "Chez les jeunes adultes, la France figure parmi les pays de l'Union européenne où il est le plus élevé.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2024, 16,1 % des lycéens de France hexagonale avaient déjà essayé le cannabis, contre 22,5 % en 2022."
+        "text": "En 2024, 16,1 % des lycéens de France hexagonale avaient déjà essayé le cannabis, contre 22,5 % en 2022.",
+        "to": "studies.items.0",
+        "why": "Le fait garde la baisse depuis 2011 et le risque d'un usager sur quatre ; les taux d'expérimentation de 2022 et de 2024 (22,5 % et 16,1 %) ne sont plus dits. Un retrait partiel, sa décision."
       },
       {
         "from": "studies.items.0.2",
-        "text": "Depuis 2011, tous les indicateurs d'usage du cannabis baissent chez eux."
+        "text": "Depuis 2011, tous les indicateurs d'usage du cannabis baissent chez eux.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "Parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance."
+        "text": "Parmi ceux qui en ont consommé dans l'année, un sur quatre présenterait un risque élevé d'usage problématique ou de dépendance.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.4",
-        "text": "Cette part est stable depuis 2011."
+        "text": "Cette part est stable depuis 2011.",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "studies.items.1.1",
-        "text": "Chez les 15 à 34 ans, l'usage du cannabis dans l'année est le plus élevé en Italie, en Espagne, en France et en Tchéquie."
+        "text": "Chez les 15 à 34 ans, l'usage du cannabis dans l'année est le plus élevé en Italie, en Espagne, en France et en Tchéquie.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Il y concerne 18 % d'entre eux ou plus, contre environ 15 % dans l'ensemble de l'Union européenne."
+        "text": "Il y concerne 18 % d'entre eux ou plus, contre environ 15 % dans l'ensemble de l'Union européenne.",
+        "to": "studies.items.1",
+        "why": "Le fait garde les pays où l'usage est le plus élevé et les années des enquêtes ; les deux taux (18 % ou plus, environ 15 % dans l'Union) ne sont plus dits. Un retrait partiel, sa décision."
       },
       {
         "from": "studies.items.1.3",
-        "text": "Selon les pays, les enquêtes nationales, rassemblées par l'Agence de l'Union européenne sur les drogues, datent de 2017 à 2024."
+        "text": "Selon les pays, les enquêtes nationales, rassemblées par l'Agence de l'Union européenne sur les drogues, datent de 2017 à 2024.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.1",
-        "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée » : 88 voix pour, 26 contre, 17 abstentions."
+        "text": "En janvier 2023, le Conseil économique, social et environnemental a adopté un avis pour une « légalisation encadrée » : 88 voix pour, 26 contre, 17 abstentions.",
+        "to": "studies.items.2",
+        "why": "Le fait garde l'avis adopté ; le décompte des voix (88 pour, 26 contre, 17 abstentions) n'est plus dit. Un retrait partiel, sa décision."
       },
       {
         "from": "studies.items.2.2",
-        "text": "Il y préconisait la vente aux seuls majeurs, dans des points de vente sous licence."
+        "text": "Il y préconisait la vente aux seuls majeurs, dans des points de vente sous licence.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.3",
-        "text": "Il voulait aussi « protéger en priorité les mineurs »."
+        "text": "Il voulait aussi « protéger en priorité les mineurs ».",
+        "to": "dropped",
+        "why": "La clôture dit déjà, pour les auteurs de la note du Conseil d'analyse économique, la protection des mineurs comme premier objectif ; le fait du Conseil économique, social et environnemental garde la vente aux seuls majeurs."
       },
       {
         "from": "studies.items.3.1",
-        "text": "En 2019, une note du Conseil d'analyse économique recommandait « un monopole public de la production et de la distribution du cannabis récréatif »."
+        "text": "En 2019, une note du Conseil d'analyse économique recommandait « un monopole public de la production et de la distribution du cannabis récréatif ».",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Elle n'engage que ses auteurs."
+        "text": "Elle n'engage que ses auteurs.",
+        "to": "studies.items.3",
+        "why": "Le fait est dit comme celui de ses auteurs : « les auteurs d'une note du Conseil d'analyse économique »."
       },
       {
         "from": "studies.items.3.3",
-        "text": "Ils plaçaient ce monopole sous le contrôle d'une autorité de régulation indépendante."
+        "text": "Ils plaçaient ce monopole sous le contrôle d'une autorité de régulation indépendante.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Selon eux, une légalisation s'accompagne d'une hausse de l'usage chez les consommateurs réguliers."
+        "text": "Selon eux, une légalisation s'accompagne d'une hausse de l'usage chez les consommateurs réguliers.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.5",
-        "text": "Chez les jeunes, ils relèvent une baisse de la consommation quand l'interdit de vente aux mineurs est respecté."
+        "text": "Chez les jeunes, ils relèvent une baisse de la consommation quand l'interdit de vente aux mineurs est respecté.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour les auteurs de cette note, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics »."
+        "text": "Pour les auteurs de cette note, une légalisation doit viser d'abord « la protection des mineurs » et « l'éradication des trafics ».",
+        "to": "studies.close"
       }
     ],
     "rip-23": [
       {
         "from": "answer.1",
-        "text": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux."
+        "text": "Le texte organise des états généraux des quartiers populaires, et d'autres pour les espaces ruraux.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition, celle de territoires délaissés."
+        "text": "Pour lui, quartiers populaires, petites villes, ruralités et Outre-mer partagent une même condition, celle de territoires délaissés.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il renforce les dotations de l'État aux collectivités selon leurs inégalités sociales et économiques."
+        "text": "Il renforce les dotations de l'État aux collectivités selon leurs inégalités sociales et économiques.",
+        "to": "answer"
       },
       {
         "from": "answer.4",
-        "text": "Il rééquilibre la dotation globale de fonctionnement des communes, contre les inégalités territoriales, et l'indexe sur l'inflation."
+        "text": "Il rééquilibre la dotation globale de fonctionnement des communes, contre les inégalités territoriales, et l'indexe sur l'inflation.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas opposer banlieues et campagnes : le texte les range ensemble parmi les territoires délaissés."
+        "text": "Ne pas opposer banlieues et campagnes : le texte les range ensemble parmi les territoires délaissés.",
+        "to": "reply"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas promettre de montant, ni aux quartiers ni aux campagnes : les mesures citées n'en fixent aucun."
+        "text": "Ne pas promettre de montant, ni aux quartiers ni aux campagnes : les mesures citées n'en fixent aucun.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas dire que ces quartiers ne reçoivent presque rien : pour la Cour des comptes, leurs moyens spécifiques sont importants, mais éparpillés."
+        "text": "Ne pas dire que ces quartiers ne reçoivent presque rien : pour la Cour des comptes, leurs moyens spécifiques sont importants, mais éparpillés.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas dire que la politique de la ville a réussi : la Cour des comptes en doute."
+        "text": "Ne pas dire que la politique de la ville a réussi : la Cour des comptes en doute.",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "studies.lead.1",
-        "text": "La Cour des comptes a cherché ce que l'État dépense dans les quartiers prioritaires."
+        "text": "La Cour des comptes a cherché ce que l'État dépense dans les quartiers prioritaires.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2025, 1 362 quartiers prioritaires en métropole et 247 en outre-mer regroupaient 8,7 % de la population française."
+        "text": "En 2025, 1 362 quartiers prioritaires en métropole et 247 en outre-mer regroupaient 8,7 % de la population française.",
+        "to": "dropped",
+        "why": "Dans sa réponse au rapport, la ministre de l'action et des comptes publics écrit que ces populations datent de 2020 et de 2021, et doute que le numérateur et le dénominateur aient le même champ ; le fait garde les deux montants de 2024."
       },
       {
         "from": "studies.items.0.2",
-        "text": "En 2024, l'État leur a consacré 524 millions d'euros de crédits spécifiques, qui complètent « en principe » ceux du droit commun."
+        "text": "En 2024, l'État leur a consacré 524 millions d'euros de crédits spécifiques, qui complètent « en principe » ceux du droit commun.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "S'y ajoutaient 245 millions d'euros de dépenses fiscales et 117 millions d'euros d'une dotation de l'État à certaines des communes concernées."
+        "text": "S'y ajoutaient 245 millions d'euros de dépenses fiscales et 117 millions d'euros d'une dotation de l'État à certaines des communes concernées.",
+        "to": "studies.items.0",
+        "why": "Le fait garde les 245 millions d'euros de dépenses fiscales, la même année, sans les additionner ; les 117 millions d'euros ne sont plus dits : ce sont les crédits consommés en 2024 d'une dotation fixée à 150 millions, légèrement sous-exécutée. Un retrait partiel, sa décision."
       },
       {
         "from": "studies.items.1.1",
-        "text": "Pour la Cour, le montant global des moyens budgétaires dont bénéficient ces quartiers est « inconnu »."
+        "text": "Pour la Cour, le montant global des moyens budgétaires dont bénéficient ces quartiers est « inconnu ».",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Le document qui recense les crédits de droit commun de l'État « n'est pas fiable », faute de méthode commune aux ministères."
+        "text": "Le document qui recense les crédits de droit commun de l'État « n'est pas fiable », faute de méthode commune aux ministères.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.1",
-        "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires."
+        "text": "La Cour relève des « risques avérés d'éviction des moyens de droit commun » : des crédits spécifiques peuvent remplacer les crédits ordinaires.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "À Pau, la cité éducative paie dans le quartier une action contre le décrochage que la commune finance elle-même dans trois écoles hors quartier."
+        "text": "À Pau, la cité éducative paie dans le quartier une action contre le décrochage que la commune finance elle-même dans trois écoles hors quartier.",
+        "to": "dropped",
+        "why": "L'exemple de Pau illustre le constat de la Cour sans le borner ; le fait garde le constat, et sa limite dit que l'ampleur est difficilement évaluable."
       },
       {
         "from": "studies.items.2.3",
-        "text": "L'ampleur de cette substitution est « difficilement évaluable »."
+        "text": "L'ampleur de cette substitution est « difficilement évaluable ».",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.3.1",
-        "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030."
+        "text": "Le nouveau programme de renouvellement urbain prévoit 14 milliards d'euros pour 446 quartiers, de 2014 à 2030.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Action Logement en apporte 10 milliards, les bailleurs sociaux 2,7 milliards et l'État 1,2 milliard."
+        "text": "Action Logement en apporte 10 milliards, les bailleurs sociaux 2,7 milliards et l'État 1,2 milliard.",
+        "to": "studies.items.3",
+        "why": "Le fait garde la part de l'État et dit les paiements à la fin de 2024 ; les parts d'Action Logement et des bailleurs sociaux, des concours programmés, ne sont plus dites. Un retrait partiel, sa décision."
       },
       {
         "from": "studies.items.3.3",
-        "text": "Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés »."
+        "text": "Sur l'évolution de l'ensemble des quartiers prioritaires, la Cour dresse des constats « au mieux mitigés ».",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "studies.close.1",
-        "text": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers."
+        "text": "La Cour des comptes recommande d'abord d'« identifier les moyens et l'ensemble des actions de droit commun de l'État » dans ces quartiers.",
+        "to": "studies.close"
       }
     ],
     "rip-24": [

@@ -62,6 +62,10 @@ const APP_PATHS: readonly string[] = [
   '/r/controles/',
   '/r/aide-medicale/',
   '/r/medias/',
+  // An answer that quotes no measure whole, and one whose block cites a single decision: the two
+  // shortest forms of the file part of a reworked page (PLAN-QUOI-DIRE §10).
+  '/r/europe/',
+  '/r/radicalite/',
   '/r/rip-01/',
   '/mot/',
   '/mot/regle-verte/',
