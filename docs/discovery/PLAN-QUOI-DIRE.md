@@ -653,7 +653,7 @@ Des pistes, pas des faits : aucun de ces documents n'a été relu pour ce plan (
 
 **Reste, sur ses réponses** : le push ; l'aperçu ; la production ; puis le tour d'« impôts », les lots 6 à 8 et la clôture.
 
-### 9 décembre 2026, dans la nuit — le push des douze, puis « impôts » dans sa variante (commit `7e49959`, pas encore poussé)
+### 9 décembre 2026, dans la nuit — le push des douze, puis « impôts » dans sa variante (commit `7e49959`)
 
 **Le push est fait sur son accord** (D23.56) : `fb1523f` et `9397c37`, `1e0cc54..9397c37`. Rien ne change sur le site : l'aperçu et la production restent ses accords à part.
 
@@ -668,3 +668,14 @@ Des pistes, pas des faits : aucun de ces documents n'a été relu pour ce plan (
 **Les portes du commit** : types, contraste, les quatre builds, 861 tests sur 862 (un sauté exprès), lint, accessibilité (340 vérifications), e2e (50, 47, 47), mots expliqués, « Demander », le jeu, la feuille (129, 121, 121, rejouée après une build d'essai reconstruite : une autre porte réécrit à l'identique la matrice des contrastes), le balayage des pages `/r/` (treize pages ; « impôts » : 444 px sous la réponse à 390 × 844, 264 à 390 × 664) ; 350 extraits retrouvés ; manifeste publié conforme ; anti-fuite. Poids : 7,5 Kio pour « impôts », 19,3 Kio pour l'accueil. **La CI du push des douze est verte** (run `48367945122`).
 
 Relevé à part, sur la page en ligne (R83) : « Sous 150 000 euros, un héritage ne paie plus de droits de succession » — le camp d'en face le redit ; déjà signalé à l'éditeur avec les trouvailles des lots 2 et 3. La page refaite ne porte plus cette phrase.
+
+### 9 décembre 2026, au soir — treize pages en ligne (D23.59 à D23.61)
+
+**Sur ses réponses, une à une** : « impôts » poussée (`9397c37..58ca9f8`, D23.59) ; l'aperçu (D23.60) ; puis, l'aperçu vérifié, la production (D23.61).
+- **L'aperçu** `beta.cestecritla.fr` sert les treize pages refaites depuis 19 h 32 (18 h 32 UTC) : commit `58ca9f8`, Worker `cestecritla-preview` version `68367c85`. 1 258 fichiers envoyés : la feuille de style des pages refaites change la règle de sécurité de chaque page.
+- **La production** — `cestecritla.fr` et `www` — depuis 19 h 55 (18 h 55 UTC) : commit `58ca9f8`, Worker `cestecritla` version `f8abe748` (`home.serving`). Les quinze autres pages gardent leur forme d'aujourd'hui.
+- **Vérifié en ligne** : sur les trois hôtes, 1 422 fichiers sur 1 425 identiques à la build (les trois écarts connus ; sur l'apex, une première comparaison lancée à la seconde du déploiement voyait encore l'ancienne version d'une partie des fichiers, la seconde, deux minutes après, aucune) ; les treize pages lues dans trois moteurs sur chaque hôte (la réponse sur son aplat, toutes les relances, des liens qui sortent tous vers une page officielle ou un document, aucune erreur ni règle refusée — outil de la session `r-online.mts`) ; la sonde de la feuille, 293 « ok » sur chacun des trois hôtes ; poids : pages refaites de 7,5 à 9,0 Kio (plafond 14), accueil 19,3 Kio (plafond 20).
+- **Les onglets ouverts avant le déploiement**, sur la production, dans trois moteurs : un onglet qui avait déjà demandé rend un tour entier, « En clair » compris ; un onglet qui n'avait jamais demandé rend un tour de trois liens, sans « En clair » ni mot de panne — le fichier de « En clair » qu'il nomme n'est plus servi, puisque « Ce que dit le texte » a changé pour treize réponses. Recharger la page rend tout.
+- Retour arrière, sa décision : l'étiquette locale `prod-avant-quoi-dire` (`8e2028f`), la production d'avant le chantier ; ou `git revert` des commits des pages : le schéma accepte les deux formes jusqu'à la clôture.
+
+**Reste** : « dette », « europe », « logement », « agriculture » (gardent leur page d'aujourd'hui) ; « retraites » (lot à venir, D23.53) ; les lots 6 à 8 ; la clôture.
