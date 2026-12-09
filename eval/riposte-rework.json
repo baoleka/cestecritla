@@ -645,103 +645,131 @@
     "rip-20": [
       {
         "from": "answer.1",
-        "text": "Le texte lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols."
+        "text": "Le texte lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols.",
+        "to": "reply"
       },
       {
         "from": "answer.2",
-        "text": "Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse."
+        "text": "Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il confie au Parlement l'orientation de la politique pénale : un débat et un vote, chaque année."
+        "text": "Il confie au Parlement l'orientation de la politique pénale : un débat et un vote, chaque année.",
+        "to": "answer"
       },
       {
         "from": "answer.4",
-        "text": "Il veut aussi sortir du tout carcéral et en finir avec la surpopulation des prisons, par un mécanisme contraignant de régulation."
+        "text": "Il veut aussi sortir du tout carcéral et en finir avec la surpopulation des prisons, par un mécanisme contraignant de régulation.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas nier les sorties anticipées : pour la Cour des comptes, elles sont systématisées."
+        "text": "Ne pas nier les sorties anticipées : pour la Cour des comptes, elles sont systématisées.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire que la Cour approuve le texte : elle juge aussi impératif d'accélérer la construction de prisons."
+        "text": "Ne pas dire que la Cour approuve le texte : elle juge aussi impératif d'accélérer la construction de prisons.",
+        "to": "studies.items.3"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas dire qu'une régulation ne fait sortir personne : elle fait sortir plus tôt des condamnés en fin de peine."
+        "text": "Ne pas dire qu'une régulation ne fait sortir personne : elle fait sortir plus tôt des condamnés en fin de peine.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas promettre que les alternatives à l'incarcération désengorgeront les prisons : selon la Cour des comptes, elles ne s'y sont pas substituées."
+        "text": "Ne pas promettre que les alternatives à l'incarcération désengorgeront les prisons : selon la Cour des comptes, elles ne s'y sont pas substituées.",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas dire que la prison ne sert à rien."
+        "text": "Ne pas dire que la prison ne sert à rien.",
+        "to": "rule",
+        "why": "Aucune phrase ne dit que la prison ne sert à rien."
       },
       {
         "from": "studies.lead.1",
-        "text": "La Cour des comptes décrit des peines de plus en plus longues et des prisons saturées."
+        "text": "La Cour des comptes décrit des peines de plus en plus longues et des prisons saturées.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2019, 89 724 années de prison ferme ont été prononcées, contre 53 810 en 2000."
+        "text": "En 2019, 89 724 années de prison ferme ont été prononcées, contre 53 810 en 2000.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "En 2023, la Cour des comptes notait que ce durcissement échappait à l'opinion, « qui continue de considérer la justice comme trop laxiste »."
+        "text": "En 2023, la Cour des comptes notait que ce durcissement échappait à l'opinion, « qui continue de considérer la justice comme trop laxiste ».",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.1.1",
-        "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024."
+        "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Une loi de 2019, qui ne voulait plus faire de la prison la peine de référence, y a paradoxalement contribué, en restreignant les courtes peines."
+        "text": "Une loi de 2019, qui ne voulait plus faire de la prison la peine de référence, y a paradoxalement contribué, en restreignant les courtes peines.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "studies.items.1.3",
-        "text": "La Cour des comptes cite d'autres facteurs de durcissement, dont la hausse des condamnations pour violences conjugales."
+        "text": "La Cour des comptes cite d'autres facteurs de durcissement, dont la hausse des condamnations pour violences conjugales.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "studies.items.1.4",
-        "text": "Selon elle, la hausse du nombre de détenus depuis les années 1980 traduit aussi « une augmentation de la sévérité du système répressif »."
+        "text": "Selon elle, la hausse du nombre de détenus depuis les années 1980 traduit aussi « une augmentation de la sévérité du système répressif ».",
+        "to": "dropped",
+        "why": "Le bloc garde les peines plus longues et le taux de réponse pénale, qui disent cette sévérité en chiffres ; la phrase de la Cour des comptes sur la hausse du nombre de détenus depuis les années 1980 n'est plus dite."
       },
       {
         "from": "studies.items.1.5",
-        "text": "Le taux de réponse pénale est ainsi passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023."
+        "text": "Le taux de réponse pénale est ainsi passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.1",
-        "text": "Au 1er novembre 2026, la densité carcérale globale atteignait 144,3 %, contre 136,2 % un an plus tôt."
+        "text": "Au 1er novembre 2026, la densité carcérale globale atteignait 144,3 %, contre 136,2 % un an plus tôt.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "Elle rapporte le nombre de personnes détenues au nombre de places opérationnelles."
+        "text": "Elle rapporte le nombre de personnes détenues au nombre de places opérationnelles.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.3.1",
-        "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale."
+        "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Selon elle, ce mécanisme mettrait fin à l'usage des réductions et des aménagements de peines comme « substitut de fait »."
+        "text": "Selon elle, ce mécanisme mettrait fin à l'usage des réductions et des aménagements de peines comme « substitut de fait ».",
+        "to": "comebacks.2",
+        "why": "La relance dit que la Cour des comptes demande un mécanisme fixé par la loi, au lieu des sorties d'aujourd'hui ; « substitut de fait » n'est plus cité."
       },
       {
         "from": "studies.items.3.3",
-        "text": "Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées."
+        "text": "Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Pour elle, les alternatives à l'incarcération, moins coûteuses et d'une « efficacité au moins équivalente à la prison », doivent gagner en crédibilité comme sanction."
+        "text": "Pour elle, les alternatives à l'incarcération, moins coûteuses et d'une « efficacité au moins équivalente à la prison », doivent gagner en crédibilité comme sanction.",
+        "to": "comebacks.3"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale »."
+        "text": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale ».",
+        "to": "studies.close"
       },
       {
         "from": "studies.close.2",
-        "text": "Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés »."
+        "text": "Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés ».",
+        "to": "studies.close"
       }
     ],
     "rip-21": [
@@ -1454,115 +1482,149 @@
     "rip-27": [
       {
         "from": "answer.1",
-        "text": "Le texte veut démanteler les grands groupes de médias détenus par des milliardaires."
+        "text": "Le texte veut démanteler les grands groupes de médias détenus par des milliardaires.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées."
+        "text": "Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance."
+        "text": "Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance.",
+        "to": "reply"
       },
       {
         "from": "answer.4",
-        "text": "Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance."
+        "text": "Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance.",
+        "to": "reply"
       },
       {
         "from": "answer.5",
-        "text": "Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions."
+        "text": "Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions.",
+        "to": "comebacks.0",
+        "why": "La réponse à la relance dit l'élection des présidents au Parlement, après les droits des rédactions publiques, et avec ceux des usagers."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui."
+        "text": "Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui.",
+        "to": "comebacks.0",
+        "why": "La relance dit l'élection des présidents au Parlement ; qui les nomme aujourd'hui n'est plus dit : aucun extrait de la page ne le tient."
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote."
+        "text": "Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation."
+        "text": "Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation.",
+        "to": "answer"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale."
+        "text": "Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale.",
+        "to": "studies.items.0"
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution."
+        "text": "Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution.",
+        "to": "studies.items.1"
       },
       {
         "from": "avoid.6",
-        "text": "Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée."
+        "text": "Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "avoid.7",
-        "text": "Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes."
+        "text": "Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes.",
+        "to": "rule",
+        "why": "Aucune phrase ne nomme un propriétaire de médias."
       },
       {
         "from": "studies.lead.1",
-        "text": "Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle."
+        "text": "Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive."
+        "text": "Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle »."
+        "text": "En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle ».",
+        "to": "studies.lead",
+        "why": "L'ouverture le dit, avec le Conseil d'État qui le cite."
       },
       {
         "from": "studies.items.0.2",
-        "text": "Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions »."
+        "text": "Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ».",
+        "to": "dropped",
+        "why": "Cette règle de 1984 vise les lecteurs des quotidiens d'information politique et générale ; dite à voix haute, elle s'étendait à tous les médias, et se retournait contre l'élection des présidents de l'audiovisuel public au Parlement. La page ne la dit plus."
       },
       {
         "from": "studies.items.0.3",
-        "text": "Pour l'avenir, la loi peut fixer des règles plus rigoureuses."
+        "text": "Pour l'avenir, la loi peut fixer des règles plus rigoureuses.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.4",
-        "text": "Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif."
+        "text": "Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.5",
-        "text": "Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes."
+        "text": "Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes.",
+        "to": "studies.items.0.limit",
+        "why": "La limite garde la censure pour les situations existantes ; que les plafonds aient été admis pour les rachats à venir n'est plus dit que par le fait (la loi peut durcir les règles pour l'avenir). Un retrait partiel."
       },
       {
         "from": "studies.items.0.6",
-        "text": "Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu »."
+        "text": "Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ».",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "studies.items.1.1",
-        "text": "En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information."
+        "text": "En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information.",
+        "to": "comebacks.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution."
+        "text": "Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.3",
-        "text": "Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom."
+        "text": "Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.4",
-        "text": "Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions."
+        "text": "Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.5",
-        "text": "Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée »."
+        "text": "Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ».",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "studies.items.2.1",
-        "text": "En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias."
+        "text": "En juillet 2026, le Conseil d'État a constaté qu'aucune loi ne prévoit les règles qu'un règlement européen exige pour évaluer les concentrations dans les médias.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "Il a rejeté le recours : c'est au législateur de fixer ces règles."
+        "text": "Il a rejeté le recours : c'est au législateur de fixer ces règles.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.close.1",
-        "text": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs »."
+        "text": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs ».",
+        "to": "studies.close"
       }
     ],
     "rip-28": [

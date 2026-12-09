@@ -1633,8 +1633,82 @@
       "slug": "justice",
       "theme": "Justice",
       "objection": "« Avec vous, la justice sera encore plus laxiste »",
-      "answer": "Le texte lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols. Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse. Il confie au Parlement l'orientation de la politique pénale : un débat et un vote, chaque année. Il veut aussi sortir du tout carcéral et en finir avec la surpopulation des prisons, par un mécanisme contraignant de régulation.",
-      "avoid": "Ne pas nier les sorties anticipées : pour la Cour des comptes, elles sont systématisées. Ne pas dire que la Cour approuve le texte : elle juge aussi impératif d'accélérer la construction de prisons. Ne pas dire qu'une régulation ne fait sortir personne : elle fait sortir plus tôt des condamnés en fin de peine. Ne pas promettre que les alternatives à l'incarcération désengorgeront les prisons : selon la Cour des comptes, elles ne s'y sont pas substituées. Ne pas dire que la prison ne sert à rien.",
+      "reply": {
+        "text": "Le programme lutte contre l'impunité des agresseurs sexuels et contre la correctionnalisation des viols. Il veut doubler les effectifs qui luttent contre la délinquance financière. Il recrute davantage de magistrats, de greffiers et d'agents de la protection judiciaire de la jeunesse.",
+        "rests_on": [
+          {
+            "on": "p5c2-s04-m05"
+          },
+          {
+            "on": "p5c2-s04-m04"
+          },
+          {
+            "on": "p5c2-s05-m01"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Recruter, ça ne rend pas les peines plus sévères. »",
+          "reply": {
+            "text": "Selon la Cour des comptes, les peines de prison ferme pour délit sont passées en moyenne de 8 à 11 mois entre 2017 et 2024. Le texte confie au Parlement l'orientation de la politique pénale, par un débat et un vote chaque année.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 16 et 17"
+              },
+              {
+                "on": "p5c2-s04-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et la délinquance du quotidien, les cambriolages ? »",
+          "reply": {
+            "text": "Le texte rétablit une police de proximité, et renforce les moyens pour recueillir les plaintes et accompagner les victimes. Il veille aussi au retour des tribunaux de proximité.",
+            "rests_on": [
+              {
+                "on": "p5c2-s03-k01"
+              },
+              {
+                "on": "p5c2-s03-m03"
+              },
+              {
+                "on": "p5c2-s05-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Une régulation carcérale, c'est vider les prisons. »",
+          "reply": {
+            "text": "En décembre 2026, la Cour des comptes demande un « mécanisme législatif de régulation », qui ouvrirait des aménagements de peine aux condamnés en fin de peine. Selon elle, la saturation des prisons oblige déjà à « faire sortir un flux régulier de condamnés ». Le texte prévoit, lui, son propre mécanisme, contraignant.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 8, 31 et 35"
+              },
+              {
+                "on": "p5c2-s04-m03"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Des peines sans prison, c'est l'impunité. »",
+          "reply": {
+            "text": "Pour la Cour des comptes, en décembre 2026, les alternatives à l'incarcération préviennent la récidive au moins aussi bien que la prison. Après un travail d'intérêt général, elle mesure une récidive très proche de celle de la prison. Ces alternatives doivent gagner en crédibilité comme sanction.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 8, 39 et 40"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte renforce les moyens de la justice et lutte contre l'impunité des agresseurs sexuels. Il confie au Parlement l'orientation de la politique pénale, par un débat et un vote chaque année. Il veut en finir avec la surpopulation carcérale par une régulation contraignante.",
       "supports": [
         {
           "id": "p5c2-s04-m05",
@@ -1653,6 +1727,22 @@
         {
           "id": "p5c2-s04-m03",
           "sha256": "e1d66dc85599471649c08303cf635c33feaa6ed275051ecb454ae2e1a1cb5441"
+        },
+        {
+          "id": "p5c2-s04-m04",
+          "sha256": "c3adfffa2c03c1010ccbaf0b4e6670b7a4249b47136e8bad0e6f2d7f498e31b0"
+        },
+        {
+          "id": "p5c2-s03-k01",
+          "sha256": "810312a8519264885c5df271bcb0ae020298ffed5a93d3cbfa5a19b01b2186f4"
+        },
+        {
+          "id": "p5c2-s03-m03",
+          "sha256": "8f477e7971488f4437ed1a99e4de35390b178bf5a0f3a2618169a3e5f938f90c"
+        },
+        {
+          "id": "p5c2-s05-k01",
+          "sha256": "45d45e19dc26d0330c5795e64d2fd6ea1fb8fad77df198e1be94bce31d1de5a9"
         }
       ],
       "studies": {
@@ -1660,17 +1750,19 @@
         "items": [
           {
             "text": "En 2019, 89 724 années de prison ferme ont été prononcées, contre 53 810 en 2000. En 2023, la Cour des comptes notait que ce durcissement échappait à l'opinion, « qui continue de considérer la justice comme trop laxiste ».",
+            "limit": "Selon elle, les mesures alternatives ne se sont pas substituées à l'incarcération.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
               "title": "Une surpopulation carcérale persistante, une politique d'exécution des peines en question, rapport public thématique",
               "on": "2023-10",
               "url": "https://www.ccomptes.fr/sites/default/files/2025-01/20231005-surpopulation-carcerale-persistante_0.pdf",
-              "where": "p. 37"
+              "where": "p. 37 et 38"
             }
           },
           {
-            "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024. Une loi de 2019, qui ne voulait plus faire de la prison la peine de référence, y a paradoxalement contribué, en restreignant les courtes peines. La Cour des comptes cite d'autres facteurs de durcissement, dont la hausse des condamnations pour violences conjugales. Selon elle, la hausse du nombre de détenus depuis les années 1980 traduit aussi « une augmentation de la sévérité du système répressif ». Le taux de réponse pénale est ainsi passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023.",
+            "text": "Pour les délits, les peines de prison ferme prononcées sont passées en moyenne de 8 à 11 mois entre 2017 et 2024. Le taux de réponse pénale est passé de 68 % à 86,4 % entre 2000 et 2024, malgré une légère baisse depuis 2023.",
+            "limit": "Selon la Cour, une réforme qui restreignait les courtes peines a paradoxalement contribué à cet allongement, comme la hausse des condamnations pour violences conjugales. La légère baisse depuis 2023 traduit la suppression d'une alternative aux poursuites et l'augmentation des classements sans suite.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
@@ -1692,7 +1784,7 @@
             }
           },
           {
-            "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale. Selon elle, ce mécanisme mettrait fin à l'usage des réductions et des aménagements de peines comme « substitut de fait ». Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées. Pour elle, les alternatives à l'incarcération, moins coûteuses et d'une « efficacité au moins équivalente à la prison », doivent gagner en crédibilité comme sanction.",
+            "text": "En décembre 2026, la Cour des comptes appelle à « mettre en place un mécanisme législatif de régulation » de la population carcérale. Elle juge aussi « impérative » l'accélération des constructions de prisons déjà engagées.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
@@ -1703,12 +1795,16 @@
             }
           }
         ],
-        "close": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale ». Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés »."
+        "close": "Pour la Cour des comptes, la politique pénale est confrontée à une « injonction paradoxale ». Une pression sociale réclame plus de sévérité, et la saturation des prisons oblige à « faire sortir un flux régulier de condamnés ».",
+        "close_rests_on": {
+          "on": "items.3",
+          "where": "p. 8"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-09"
       }
     },
     {
@@ -2259,8 +2355,75 @@
       "slug": "medias",
       "theme": "Médias",
       "objection": "« Vous voulez contrôler les médias »",
-      "answer": "Le texte veut démanteler les grands groupes de médias détenus par des milliardaires. Pour protéger les médias des intérêts financiers et politiques, il veut donner des droits collectifs aux rédactions publiques et privées. Par exemple, un droit d'opposition, un droit de préemption en cas de vente, ou la motion de défiance. Les abonnés des journaux et les usagers de l'audiovisuel public auraient des droits sur leur gouvernance. Le texte veut aussi que le Parlement élise les présidents de Radio France et de France Télévisions.",
-      "avoid": "Ne pas cacher que le texte confie au Parlement l'élection des présidents de Radio France et de France Télévisions, que l'Arcom nomme aujourd'hui. Ne pas taire qu'il veut aussi interdire les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote. Ne pas taire non plus qu'il veut réguler les plateformes en ligne contre la désinformation. Ne pas promettre que le démantèlement passerait tel quel : pour le Conseil constitutionnel, défaire des situations existantes doit être réellement nécessaire, sauf acquisition illégale. Ne pas dire que le Conseil d'État approuve le démantèlement : selon lui, une interdiction stricte au-delà d'un seuil risquerait d'être contraire à la Constitution. Ne pas dire qu'une concentration porte toujours atteinte au pluralisme : pour le Conseil d'État, l'atteinte doit être démontrée. Ne pas nommer de propriétaires : on discute ici de règles, pas de personnes.",
+      "reply": {
+        "text": "Le texte donne des droits collectifs aux rédactions publiques et privées, pour protéger les médias des intérêts financiers et politiques. Parmi eux, un droit d'opposition, un droit de préemption en cas de vente et la motion de défiance. Les abonnés des journaux et les usagers de l'audiovisuel public auraient aussi des droits sur leur gouvernance.",
+        "rests_on": [
+          {
+            "on": "p5c1-s06-m04"
+          },
+          {
+            "on": "p5c1-s06-m06"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Faire élire les patrons de l'audiovisuel public par le Parlement, c'est le contrôle politique. »",
+          "reply": {
+            "text": "Le texte donne aux rédactions publiques des droits collectifs, dont un droit d'opposition et la motion de défiance. Les patrons de France Télévisions et de Radio France seraient élus au Parlement, et leurs usagers auraient des droits sur leur gouvernance.",
+            "rests_on": [
+              {
+                "on": "p5c1-s06-m04"
+              },
+              {
+                "on": "p5c1-s06-m08"
+              },
+              {
+                "on": "p5c1-s06-m06"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Démanteler des groupes de presse, c'est contraire à la Constitution. »",
+          "reply": {
+            "text": "En janvier 2026, sur une proposition de loi, le Conseil d'État relevait la pertinence d'une régulation étendue à l'ensemble des médias d'information. Selon lui, interdire à une même personne de contrôler des médias au-delà d'un seuil risquerait d'être contraire à la Constitution. Un dépassement pourrait plutôt déclencher un contrôle de l'Arcom, jusqu'à imposer des cessions en dernier recours.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 6"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les abonnés n'ont pas à se mêler de la gouvernance d'un journal. »",
+          "reply": {
+            "text": "En 2026, le Conseil d'État rappelle que la liberté de communication protège les éditeurs de programmes, mais aussi les « auditeurs, téléspectateurs et lecteurs ». Le texte va plus loin, avec des droits sur la gouvernance pour les abonnés des journaux et les usagers de l'audiovisuel public.",
+            "rests_on": [
+              {
+                "on": "items.1",
+                "where": "p. 4"
+              },
+              {
+                "on": "p5c1-s06-m06"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Interdire des sondages, c'est de la censure. »",
+          "reply": {
+            "text": "Le texte interdit les sondages politiques avant que les candidats soient connus, et dans les jours qui précèdent le vote. Il veut aussi renforcer leur transparence, en rendant publics leurs redressements.",
+            "rests_on": [
+              {
+                "on": "p5c1-s06-m13"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte veut démanteler les grands groupes de médias des milliardaires et donner des droits collectifs aux rédactions. Il veut aussi réguler les plateformes contre la désinformation. Il interdirait les sondages politiques avant qu'on connaisse les candidats, et dans les jours qui précèdent le vote.",
       "supports": [
         {
           "id": "p5c1-s06-k01",
@@ -2279,13 +2442,22 @@
         {
           "id": "p5c1-s06-m08",
           "sha256": "37707bac12f96e717b348528ce7a9434c0b46f26f8b2b71afe4968a9034761e5"
+        },
+        {
+          "id": "p5c1-s06-m05",
+          "sha256": "74d892885b40f88d9abe65633f510b04731bc52a7f2beed6b5b78d44f86de918"
+        },
+        {
+          "id": "p5c1-s06-m13",
+          "sha256": "a586949df45ebdda5ccb16c7d435998516c150152bdcecb4cc2eee24ed6a3f69"
         }
       ],
       "studies": {
         "lead": "Selon le Conseil constitutionnel, cité dans l'avis du Conseil d'État, le pluralisme et l'indépendance des médias sont des objectifs de valeur constitutionnelle. Mais la loi qui sert le pluralisme ne doit pas limiter la liberté d'entreprendre de façon excessive.",
         "items": [
           {
-            "text": "En 1984, le Conseil constitutionnel a jugé que le pluralisme des quotidiens d'information politique et générale est « en lui-même un objectif de valeur constitutionnelle ». Les lecteurs doivent pouvoir choisir « sans que ni les intérêts privés ni les pouvoirs publics puissent y substituer leurs propres décisions ». Pour l'avenir, la loi peut fixer des règles plus rigoureuses. Mais elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » pour atteindre cet objectif. Il a admis, pour les rachats à venir, les plafonds de diffusion de la loi qu'il examinait, mais censuré leur application aux situations existantes. Pour lui, la loi ne s'appuyait pas sur leur illégalité, et le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ».",
+            "text": "En 1984, le Conseil constitutionnel a admis que la loi durcisse, pour les rachats à venir, les règles contre la concentration de la presse. Elle ne peut défaire des situations existantes que si elles ont été « illégalement acquises », ou si c'est « réellement nécessaire » au pluralisme.",
+            "limit": "Il a censuré l'application aux situations existantes des plafonds de la loi qu'il examinait : le pluralisme des quotidiens nationaux n'avait pas « déjà disparu ».",
             "source": {
               "kind": "court",
               "by": "Conseil constitutionnel",
@@ -2296,7 +2468,8 @@
             }
           },
           {
-            "text": "En janvier 2026, consulté sur une proposition de loi, le Conseil d'État a relevé la pertinence d'une régulation étendue à tous les médias d'information. Mais selon lui, interdire strictement à une même personne de contrôler des médias dont l'influence cumulée dépasse un seuil risquerait d'être contraire à la Constitution. Il suggère plutôt qu'un dépassement déclenche un contrôle de l'Arcom. Si le pluralisme n'était pas assez respecté, elle pourrait exiger des mesures, puis, si rien d'autre ne suffisait, imposer des cessions. Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ».",
+            "text": "Pour le Conseil d'État, en 2026, interdire à une même personne de contrôler des médias au-delà d'un seuil risquerait d'être contraire à la Constitution. Sur la proposition de loi qu'il examinait, il suggère plutôt un contrôle de l'Arcom, jusqu'à imposer des cessions en dernier recours.",
+            "limit": "Pour lui, une atteinte au pluralisme doit être démontrée : elle « ne peut être présumée ».",
             "source": {
               "kind": "report",
               "by": "Conseil d'État",
@@ -2318,12 +2491,16 @@
             }
           }
         ],
-        "close": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs, mais aussi les « auditeurs, téléspectateurs et lecteurs »."
+        "close": "Dans son avis, le Conseil d'État rappelle que la liberté de communication protège les éditeurs de programmes, mais aussi les « auditeurs, téléspectateurs et lecteurs ».",
+        "close_rests_on": {
+          "on": "items.1",
+          "where": "p. 4 (point 11)"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-09"
       }
     },
     {

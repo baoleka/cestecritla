@@ -202,13 +202,16 @@ void test('the themes under the first gesture are six published answers of ours,
   assert.deepEqual(refusals(DOOR_THEMES), []);
   // The rule bites, on the answers as they are: the themes a capture could turn with a turtle
   // beside them are exactly those it leaves out — computed, not listed (two more with lot B of
-  // PLAN-OBJECTIONS, 8/12/2026, two more with its lot C the same day, and one with its lot D).
+  // PLAN-OBJECTIONS, 8/12/2026, two more with its lot C the same day, and one with its lot D;
+  // one more with lot 6 of PLAN-QUOI-DIRE, 9/12/2026: « justice » reworked rests on a measure of
+  // the police, a section no word of the game is taken from).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
   assert.deepEqual(out.sort(), [
     'aide-medicale',
     'cannabis',
     'controles',
     'immigration',
+    'justice',
     'laicite',
     'police',
     'radicalite',

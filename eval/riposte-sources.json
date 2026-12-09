@@ -1373,6 +1373,126 @@
           "level": "exact",
           "excerpt_sha256": "103bf4fbdacf2c1fa16f90b56236e2807a6449cd106e45eb258b4d8cd4022939"
         }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 16",
+        "excerpt": "Pour les délits, qui représentent, en 2024, 94 % des infractions principales sanctionnées par une condamnation définitive enregistrée",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "16",
+          "level": "exact",
+          "excerpt_sha256": "305f5999074876fa3cfd20f90f29c6b3591351faa07bbd4a5a3188748a47823d"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 17",
+        "excerpt": "au casier judiciaire national (CJN), les peines fermes passent de 8 à 11 mois entre 2017 et 2024. Cette augmentation poursuit une tendance qui s’amplifie depuis 2015.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "17",
+          "level": "exact",
+          "excerpt_sha256": "ff3e818f2eecab582321b521251547058003fe01c107534f598d0de379403231"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Dans le même temps, la saturation des prisons oblige le ministère de la justice à faire sortir un flux régulier de condamnés en vue de libérer des places via des décisions de justice de sortie de détention systématisées.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "103bf4fbdacf2c1fa16f90b56236e2807a6449cd106e45eb258b4d8cd4022939"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 31",
+        "excerpt": "A - Face à l’urgence, mettre en place un mécanisme législatif de régulation de la population carcérale",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "31",
+          "level": "exact",
+          "excerpt_sha256": "f40545db63e5f65998d5b0d080475462fabf5c16a8efe2f79d8d64ba4d427ec8"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 35",
+        "excerpt": "Ajuster le dispositif de régulation prévu dans le projet du ministère de la justice pour prendre en compte les taux d’occupation des établissements et ouvrir la possibilité d’aménagements pour l’ensemble des condamnés en fin de peine",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "33343077247dc18f5dee2deb4cce5b3cfc47385625cbef221eda97a5d8e55da2"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 8",
+        "excerpt": "Enfin, la mobilisation des mesures alternatives à l’incarcération s’impose. Moins coûteuses et d’une efficacité au moins équivalente à la prison, elles doivent gagner en crédibilité en tant que sanction à travers un contrôle mieux établi de leurs conditions de mise en œuvre.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "adf3ea80f14461ed76159f664f43f59b86f62868d6dd6c48fea04ccd7eb9d173"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 39",
+        "excerpt": "efficiente puisque ces dispositifs sont moins coûteux que l’incarcération et que leur efficacité est au moins équivalente en termes de prévention de la récidive.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "39",
+          "level": "exact",
+          "excerpt_sha256": "3a6855888c1f4a3a85c2e0a6b6b36885e26730ce723b1989b3bfc04410d95335"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf",
+        "where": "p. 40",
+        "excerpt": "Ces travaux illustrent que la récidive des condamnés après un TIG est très proche de celle constatée pour ceux qui ont été incarcérés, y compris lorsque leurs caractéristiques socio-économiques sont prises en compte et corrigées économétriquement, soit près de 60 % après cinq ans.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "aee226040e5a2ae73cc4a46767a087fa33b56c432dc2fd74a0665fe04721414c",
+          "page": "40",
+          "level": "exact",
+          "excerpt_sha256": "5400bd1b470556ed47386cb06910765f6e4b1e50da8eb066c91cc890b97b28e0"
+        }
       }
     ],
     "rip-21": [
@@ -4230,6 +4350,96 @@
           "level": "exact",
           "excerpt_sha256": "63abc0e60a318102d56f51a5ffa4235becbb80e90e086b05bad17fff555a064e"
         }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6",
+        "excerpt": "la pertinence d’une évolution de la régulation qui serait fondée, non plus sur un contrôle du pluralisme limité à l’évaluation de l’audience « potentielle » totale des seuls médias traditionnels, mais étendue à l’intégralité des médias offrant des contenus d’information",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "aefa7fda923bd1d5ae9085956f5df938d0b169c766ec30d1d1888952e68cbaee"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6",
+        "excerpt": "la détermination d’un seuil de part d’influence pourrait, plutôt que d’interdire son dépassement, avoir pour conséquence en cas de dépassement de déclencher un contrôle ou une enquête de l’Autorité de régulation de la communication",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "ee8f33fa4025d8a8fb7cc26bffebfb3efe6cca846f5fd60be0008be257a3e1ac"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6",
+        "excerpt": "pouvant aller jusqu’à l’obligation de procéder à des cessions ou des restructurations si aucun autre moyen d’assurer le respect du pluralisme n’est envisageable",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "059b2cf001dff84ddc572b3dc41908db15aab29f6de043127520517a072252a8"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 6",
+        "excerpt": "la prohibition stricte du contrôle par une même personne d’un ensemble de médias d’information, dont la part d’influence cumulée excèderait un certain seuil risquerait de porter, à la liberté d’entreprendre et à la liberté de communication elle-même, une atteinte qui ne serait pas adéquate, nécessaire et proportionnée et serait dès lors contraire aux exigences constitutionnelles.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "f37adbbfa36435ee04ff4708429ee028a28ac16748c1b0d7b13eddb0cb242575"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 4",
+        "excerpt": "Elle ne protège pas seulement les éditeurs de programmes mais également les auditeurs, téléspectateurs et lecteurs.",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "6e3df3e42d28aecbe47f3dd9549a7fa14394504d5027b4d01cea50b3f77c72b1"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2216_avis-conseil-etat.pdf",
+        "where": "p. 4",
+        "excerpt": "Le Conseil d’Etat rappelle que la liberté de communication proclamée par l’article 11 de la Déclaration des droits de l’homme et du citoyen est une liberté constitutionnelle particulièrement protégée",
+        "consulted_on": "2026-12-09",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "d1da780d6d2c39f767bc1950dbdf8b2385dfc133a0029c4fc706e0f50d11cdcd",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "63abc0e60a318102d56f51a5ffa4235becbb80e90e086b05bad17fff555a064e"
+        }
       }
     ],
     "rip-28": [
@@ -5361,9 +5571,9 @@
     },
     "rip-20": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "f0b6239c9f1b2870e96da0d6a9edeffa60f22e4c0a76f2466492ec5add7bb432"
+      "judged_sha256": "7e0454332a3d6908e7c0bd97805ed166c5015abb60b69d50f59bd8371702fef7"
     },
     "rip-21": {
       "by": "claude-sonnet-5-5",
@@ -5385,9 +5595,9 @@
     },
     "rip-27": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "debde95c4dd967b05f5745de57ad51e206f56909e532b99cc39adf8042c65ee1"
+      "judged_sha256": "c75a56f8ff2ba5e9f1037a76d7db37da8256abfadfc8efea9c041914ba4a3e4c"
     },
     "rip-28": {
       "by": "claude-sonnet-5-5",
@@ -5594,6 +5804,14 @@
     "rip-01": {
       "on": "2026-12-09",
       "judged_sha256": "91e0e7cd282d68a2eef109be175510f0186ececdae340a6c31a6a2058e1758ad"
+    },
+    "rip-20": {
+      "on": "2026-12-09",
+      "judged_sha256": "7e0454332a3d6908e7c0bd97805ed166c5015abb60b69d50f59bd8371702fef7"
+    },
+    "rip-27": {
+      "on": "2026-12-09",
+      "judged_sha256": "c75a56f8ff2ba5e9f1037a76d7db37da8256abfadfc8efea9c041914ba4a3e4c"
     }
   }
 }

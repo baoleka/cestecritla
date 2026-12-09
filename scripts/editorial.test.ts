@@ -771,12 +771,21 @@ void test('an answer accepted since 23 November 2026 is named in a decision of i
       );
     }
     if (entry.review.status !== 'accepted' || on < '2026-11-23') continue;
+    // From 9 December 2026 his word may be his mandate to finish « Quoi dire » (D23.62), on the
+    // model of D20.3: the session validates a reworked page under it, and names it in a decision
+    // of that day which says so — never in his name, never in silence. The mandate covers only
+    // reworked pages, and only until the content freeze of 1 March 2027.
+    const underMandate = (row: string): boolean =>
+      isSpoken(entry) &&
+      on >= '2026-12-09' &&
+      on < '2027-03-01' &&
+      row.includes('DÉCISION (session, sous le mandat D23.62)');
     assert.ok(
       rows.some(
         (row) =>
           row.includes(`| ${on} |`) &&
           row.includes(entry.id) &&
-          row.includes('DÉCISION (utilisateur)'),
+          (row.includes('DÉCISION (utilisateur)') || underMandate(row)),
       ),
       `riposte:${entry.id}: accepted on ${on}, and no decision of the editor that day names it`,
     );
