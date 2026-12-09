@@ -11,8 +11,71 @@
       "slug": "impots",
       "theme": "Impôts",
       "objection": "« Avec vous, les impôts vont exploser »",
-      "answer": "Le programme rend l'impôt sur le revenu plus progressif : un barème à 14 tranches contre 5 aujourd'hui. Il rétablit l'ISF. Sous 150 000 euros, un héritage ne paie plus de droits de succession.",
-      "avoid": "Ne pas dire « personne ne paiera plus ». Ne pas avancer de seuil de revenu : le texte donne le nombre de tranches, pas leurs montants.",
+      "reply": {
+        "text": "Le programme rend l'impôt sur le revenu plus progressif : son barème passe de 5 à 14 tranches. Il rétablit et renforce l'ISF, l'impôt de solidarité sur la fortune. Et il exonère de droits de succession un héritage de moins de 150 000 euros.",
+        "rests_on": [
+          {
+            "on": "p2c2-s02-k01"
+          },
+          {
+            "on": "p2c2-s02-m02"
+          },
+          {
+            "on": "p2c2-s02-m06"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et moi, je paierai plus ou moins ? »",
+          "reply": {
+            "text": "La mesure fixe 14 tranches sans en donner les seuils ni les taux : ce que paiera chaque foyer reste à calculer. Le texte met aussi fin au quotient conjugal, et crée un crédit d'impôt par enfant.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-k01"
+              },
+              {
+                "on": "p2c2-s02-m11"
+              },
+              {
+                "on": "p2c2-s02-m12"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Donc tu reconnais que des impôts augmentent ? »",
+          "reply": {
+            "text": "Le texte en augmente certains et en baisse d'autres. Il rétablit et renforce l'ISF, et augmente les droits de succession des plus hauts patrimoines. Il crée aussi un crédit d'impôt par enfant.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m02"
+              },
+              {
+                "on": "p2c2-s02-m05"
+              },
+              {
+                "on": "p2c2-s02-m12"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les plus hauts patrimoines, ça commence où ? »",
+          "reply": {
+            "text": "Où commencent les plus hauts patrimoines, la mesure ne l'écrit pas : elle compte l'ensemble des dons et héritages reçus au cours de la vie. Elle crée un héritage maximal de 12 millions d'euros. Une autre mesure exonère de droits de succession un héritage de moins de 150 000 euros.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m05"
+              },
+              {
+                "on": "p2c2-s02-m06"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte rend l'impôt sur le revenu plus progressif : 14 tranches contre 5 aujourd'hui. Il rétablit et renforce l'ISF, et augmente les droits de succession des plus hauts patrimoines. Il exonère de droits de succession un héritage de moins de 150 000 euros.",
       "supports": [
         {
           "id": "p2c2-s02-k01",
@@ -27,12 +90,24 @@
           "id": "p2c2-s02-m06",
           "sha256": "d22bae21acc30a0afd5835b36311afb045c89f9a59af7932eabf8658fce40ac9",
           "quote": true
+        },
+        {
+          "id": "p2c2-s02-m05",
+          "sha256": "46d490b4803a1161952b997887575e01ba4f1f888ec1cd9747e91297ff982832"
+        },
+        {
+          "id": "p2c2-s02-m11",
+          "sha256": "6b199b09055ba725716d958f6805f39bc92230ad810ca75d8e947e68288187b9"
+        },
+        {
+          "id": "p2c2-s02-m12",
+          "sha256": "61907a8c763b7ac2a4323af84d21d8084e4fefd5db875483aee647dd628bbb01"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-09"
       }
     },
     {

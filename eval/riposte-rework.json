@@ -13,23 +13,30 @@
     "rip-01": [
       {
         "from": "answer.1",
-        "text": "Le programme rend l'impôt sur le revenu plus progressif : un barème à 14 tranches contre 5 aujourd'hui."
+        "text": "Le programme rend l'impôt sur le revenu plus progressif : un barème à 14 tranches contre 5 aujourd'hui.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il rétablit l'ISF."
+        "text": "Il rétablit l'ISF.",
+        "to": "answer",
+        "why": "« et renforce », le verbe de la mesure, est rendu ; la hausse des droits de succession des plus hauts patrimoines s'ajoute, avec son appui (mesure 5)."
       },
       {
         "from": "answer.3",
-        "text": "Sous 150 000 euros, un héritage ne paie plus de droits de succession."
+        "text": "Sous 150 000 euros, un héritage ne paie plus de droits de succession.",
+        "to": "answer",
+        "why": "« ne paie plus » devient « il exonère », le verbe de la mesure, avec le texte pour sujet : « plus » laissait entendre que tout héritage sous ce seuil paie aujourd'hui (relevé par un lecteur hostile, confirmé par le vérificateur et par le camp d'en face ; signalé à part pour le texte en ligne)."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire « personne ne paiera plus »."
+        "text": "Ne pas dire « personne ne paiera plus ».",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas avancer de seuil de revenu : le texte donne le nombre de tranches, pas leurs montants."
+        "text": "Ne pas avancer de seuil de revenu : le texte donne le nombre de tranches, pas leurs montants.",
+        "to": "comebacks.0"
       }
     ],
     "rip-02": [

@@ -5436,11 +5436,18 @@
       "on": "2026-12-09",
       "verdict": "ok",
       "judged_sha256": "05328415c29cbe5761eb3297b874b81a4c874dac8b4ac71174cc39e11b153251"
+    },
+    "rip-01": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "91e0e7cd282d68a2eef109be175510f0186ececdae340a6c31a6a2058e1758ad"
     }
   },
   "written_by": {
     "rip-01": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-02": [
       "claude-fable-5-2",
@@ -5583,6 +5590,10 @@
     "rip-23": {
       "on": "2026-12-09",
       "judged_sha256": "fb7d6a5646d30720c87a31c3438e9fe3f35173e76b0ad754a4c363e77059b21a"
+    },
+    "rip-01": {
+      "on": "2026-12-09",
+      "judged_sha256": "91e0e7cd282d68a2eef109be175510f0186ececdae340a6c31a6a2058e1758ad"
     }
   }
 }
