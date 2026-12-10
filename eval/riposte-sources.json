@@ -4945,7 +4945,7 @@
         "excerpt": "A ce titre, le ministre de l’intérieur a adressé aux préfets et hauts-commissaires la circulaire attaquée du 2 février 2026 relative à l’attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d’arrondissements des 15 et 22 mars 2026.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -4960,7 +4960,7 @@
         "excerpt": "Si l’association La France insoumise soutient que le rattachement des candidats et des listes qu’elle a investis au bloc de clivages \" extrême gauche \" ne reflèterait pas sa ligne politique",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -4975,7 +4975,7 @@
         "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -4990,7 +4990,7 @@
         "excerpt": "il est constant que, pour les élections municipales organisées les 15 et 22 mars 2026, cette formation politique a investi, notamment dans la plupart des communes les plus peuplées, des candidats et listes relevant des nuances \" FI/La France insoumise \" et \" LFI/La France insoumise \" séparément des candidats et listes investies ou soutenues par les formations politiques dont les nuances sont regroupées dans le bloc de clivage \" gauche \"",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -5005,7 +5005,7 @@
         "excerpt": "Article 1er : La requête n° 512694 de l’association La France Insoumise, ainsi que ses conclusions au titre de l’article L. 761-1 du code de justice administrative présentées dans sa requête n° 512695 sont rejetées.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -5021,7 +5021,7 @@
         "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -5036,7 +5036,7 @@
         "excerpt": "Ces nuances, différentes de l’étiquette politique librement choisie par chaque candidat, sont déterminées sur la base de deux grilles de nuances politiques, l’une pour les candidats, l’autre pour les listes.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -5051,7 +5051,7 @@
         "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -5060,33 +5060,138 @@
         }
       },
       {
-        "for": "comebacks.2",
-        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
-        "where": "point 10",
-        "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
+        "for": "items.1",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 2",
+        "excerpt": "La circulaire du 16 aout 2023 du ministre de l’intérieur et des outre-mer relative à l’attribution des nuances politiques aux candidats aux élections sénatoriales du 24 septembre 2023",
         "consulted_on": "2026-12-10",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
           "type": "html",
-          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
           "page": "1",
           "level": "exact",
-          "excerpt_sha256": "f3a143a933fe63ba2622dc464461afee68f6f9adc65992ea54ffb8f9d7ab8bd9"
+          "excerpt_sha256": "0e7d9d315c57aa326e84f7191481f31356964e57c50f09d2c5924c81a004efd1"
         }
       },
       {
-        "for": "comebacks.2",
-        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
-        "where": "point 10",
-        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
+        "for": "items.1",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 5",
+        "excerpt": "tout en attribuant la nuance \" Gauche \" aux formations politiques \" Parti communiste français \" et \" La France insoumise \"",
         "consulted_on": "2026-12-10",
         "attested": {
-          "on": "2026-12-08",
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "8af6b0729e55aea5b0af11637560f3f38ad5a36f93e3dbde2867b716b1c411ba"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 2",
+        "excerpt": "L’association Rassemblement National demande l’annulation pour excès de pouvoir de cette circulaire en tant qu’elle prescrit le rattachement de la nuance politique \" Rassemblement National \" au bloc de clivage \" extrême droite \"",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "e7a1fd341d685eae944edfef72f210ab96a3698952ecea3a78d1cae17c90ab10"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "article 1er",
+        "excerpt": "Article 1er : La requête de l’association Rassemblement national est rejetée.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "601f9f10e8d083e8a4c31ddc6b47821ae47719a6541de40da72b193d8ba3af95"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
+        "where": "point 5",
+        "excerpt": "Les partis politiques La France insoumise, Europe Ecologie les Verts, Génération.s, Génération Ecologie, Les nouveaux Démocrates, le Parti communiste français, le Parti socialiste et la coalition la Nouvelle Union populaire écologique et sociale",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1920a06eef8e9482d0e25793ba10da9bfd4f44636ac42c5ca96f4c8d38a4ba13",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "29a04bb9acc76536a15aa55c82b0894294468e992d05558f3630ddb7b4dfaebb"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
+        "where": "point 5",
+        "excerpt": "de suspendre l’exécution de la circulaire du 13 mai 2022 en tant qu’elle ne prévoit pas la nuance \" NUPES \" dans la grille de nuances figurant à l’annexe 1",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1920a06eef8e9482d0e25793ba10da9bfd4f44636ac42c5ca96f4c8d38a4ba13",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "33a8e2f4a5f570ca7617ff9a7149936b70f450707710011c3b2600062fb78e56"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
+        "where": "point 6",
+        "excerpt": "pour les élections législatives des 12 et 19 juin 2022, la coalition \" NUPES \" rassemble les principaux partis et formations politiques d’opposition situés à gauche de l’échiquier politique français",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1920a06eef8e9482d0e25793ba10da9bfd4f44636ac42c5ca96f4c8d38a4ba13",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "faf76110767143db2fe9722226022f98ee7135488362f2bfa3fce3008e654a24"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
+        "where": "point 6",
+        "excerpt": "l’absence de comptabilisation, sous une nuance unique, des suffrages qui se porteront sur les candidats soutenus par la coalition \" NUPES \"",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "1920a06eef8e9482d0e25793ba10da9bfd4f44636ac42c5ca96f4c8d38a4ba13",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b83f639ecf28f74b8e7d86e3f4ad39a030fe619879acf4495952abfd0a295b05"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
           "level": "exact",
-          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+          "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
         }
       }
     ],
@@ -6430,9 +6535,9 @@
     },
     "rip-28": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-09",
+      "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "2fb43de73d93bee92450af32c173b2c892079b7bbb3bf0d1e19be838f4302104"
+      "judged_sha256": "824c8290b581c154e0bd9c8e89a8b471a4f8d8f286f5653e114dc6f891742d8d"
     },
     "rip-29": {
       "by": "claude-sonnet-5-5",
@@ -6741,7 +6846,7 @@
     },
     "rip-28": {
       "on": "2026-12-10",
-      "judged_sha256": "2fb43de73d93bee92450af32c173b2c892079b7bbb3bf0d1e19be838f4302104"
+      "judged_sha256": "824c8290b581c154e0bd9c8e89a8b471a4f8d8f286f5653e114dc6f891742d8d"
     },
     "rip-29": {
       "on": "2026-12-10",

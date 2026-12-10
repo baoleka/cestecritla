@@ -3308,11 +3308,16 @@
         {
           "heard": "« Même le Conseil d'État vous range à l'extrême gauche. »",
           "reply": {
-            "text": "Ce classement est celui du ministre de l'Intérieur, pour les municipales de 2026. Le Conseil d'État a refusé de l'annuler : rien au dossier ne le montrait « manifestement erroné ». Selon sa décision, les nuances servent à regrouper les résultats « d'une élection déterminée ».",
+            "text": "Ce classement est celui du ministre de l'Intérieur, pour les municipales de 2026 ; le Conseil d'État a refusé de l'annuler. Mais il a relevé que la circulaire des sénatoriales de 2023 attribuait au mouvement la nuance « Gauche ». Et en 2022, il décrivait sa coalition comme rassemblant des partis d'opposition « situés à gauche de l'échiquier politique français ».",
             "rests_on": [
               {
-                "on": "items.0",
-                "where": "point 10"
+                "on": "items.0"
+              },
+              {
+                "on": "items.1"
+              },
+              {
+                "on": "items.2"
               }
             ]
           }
@@ -3386,9 +3391,36 @@
               "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
               "where": "points 3 et 10, article 1er"
             }
+          },
+          {
+            "text": "Pour les sénatoriales de 2023, la circulaire du ministre de l'Intérieur attribuait au mouvement la nuance « Gauche », a relevé le Conseil d'État.",
+            "limit": "Il l'a relevé en rejetant le recours d'un autre parti, qui contestait son propre classement.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 488378",
+              "on": "2024-03-11",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+              "where": "points 2 et 5, article 1er"
+            }
+          },
+          {
+            "text": "Pour les législatives de 2022, le mouvement a demandé, avec d'autres partis, une nuance unique pour leur coalition. Le Conseil d'État, saisi en urgence, a relevé qu'elle rassemblait les principaux partis d'opposition « situés à gauche de l'échiquier politique français ».",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 464414",
+              "on": "2022-06-07",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
+              "where": "points 5 et 6"
+            }
           }
         ],
-        "close": "Selon la décision, les nuances du ministère diffèrent de l'étiquette politique que chaque candidat choisit librement."
+        "close": "Selon le Conseil d'État, les nuances du ministère diffèrent de l'étiquette politique que chaque candidat choisit librement. Elles servent à regrouper les résultats « d'une élection déterminée » : pour les municipales, le ministre n'avait pas à tenir compte d'alliances passées.",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "point 10"
+        }
       },
       "review": {
         "status": "accepted",
