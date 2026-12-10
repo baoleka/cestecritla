@@ -275,8 +275,51 @@
       "slug": "immigration",
       "theme": "Immigration",
       "objection": "« Avec eux, c'est l'immigration sans limite »",
-      "answer": "Le programme organise l'accueil : accès aux visas facilité, une carte de séjour de dix ans qui devient le titre de référence, un guichet unique. Il agit aussi sur les causes des départs, comme les accords commerciaux inéquitables.",
-      "avoid": "Ne pas répondre par un chiffre de tête. Dire ce que la section organise : visas, titre de séjour, accueil.",
+      "reply": {
+        "text": "Le programme s'attaque d'abord à ce qui pousse à partir : les guerres, les accords commerciaux qui détruisent les économies, le changement climatique. Pour ceux qui arrivent, il organise l'accueil : un titre de séjour de dix ans comme référence, un guichet unique et des structures d'accueil.",
+        "rests_on": [
+          {
+            "on": "p6c3-s02-p01"
+          },
+          {
+            "on": "p6c3-s02-k01"
+          },
+          {
+            "on": "p6c3-s02-m07"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« D'accord, mais la limite, elle est où ? »",
+          "reply": {
+            "text": "La mesure clé facilite l'accès aux visas, sans fixer de nombre d'entrées, et fait du titre de séjour de dix ans la référence. Pour le programme, les migrations ne doivent pas se réduire à des surenchères.",
+            "rests_on": [
+              {
+                "on": "p6c3-s02-k01"
+              },
+              {
+                "on": "p6c3-s02-p01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et en attendant que les guerres s'arrêtent, on fait quoi ? »",
+          "reply": {
+            "text": "En attendant, le programme prend en charge les personnes migrantes : un guichet unique, des structures d'accueil et d'hébergement sur tout le territoire. Il garantit le droit d'asile.",
+            "rests_on": [
+              {
+                "on": "p6c3-s02-m07"
+              },
+              {
+                "on": "p6c3-s02-m06"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le programme organise l'accueil. Il facilite l'accès aux visas et fait de la carte de séjour de dix ans le titre de référence. Il crée un guichet unique et agit sur les causes des départs, comme les accords commerciaux inéquitables.",
       "supports": [
         {
           "id": "p6c3-s02-k01",
@@ -294,12 +337,20 @@
         {
           "id": "p6c3-s02-m01",
           "sha256": "7081cf995be3ff5d4530b18e01cbde1b3e52d73b8f3e36c566ebb8f312b6ff4d"
+        },
+        {
+          "id": "p6c3-s02-p01",
+          "sha256": "71ae74c4f4a267fd3193e53ab9038be0c51c1e5da0ae582df6ec6b9e76ac1cb4"
+        },
+        {
+          "id": "p6c3-s02-m06",
+          "sha256": "fe75bae445e20f04a23e7fa7e171ff00cb2588187c4e64fbceb74386e030da02"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -2284,8 +2335,75 @@
       "slug": "regularisation",
       "theme": "Régularisation",
       "objection": "« Régulariser les sans-papiers, ça fait baisser les salaires »",
+      "reply": {
+        "text": "Pour l'économiste Anthony Edo, la crainte d'être arrêté ou expulsé donne aux employeurs un pouvoir sur les travailleurs sans titre de séjour. Selon son estimation, la régularisation de 1981 a contribué à relever le salaire moyen des hommes français peu diplômés d'Île-de-France, dans le privé. Le programme régularise les travailleurs sans papiers.",
+        "rests_on": [
+          {
+            "on": "items.0"
+          },
+          {
+            "on": "items.1"
+          },
+          {
+            "on": "p6c3-s02-m09"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Plus de travailleurs déclarés, c'est plus de concurrence sur les salaires. »",
+          "reply": {
+            "text": "Pour Anthony Edo, ce qui tend à dégrader la situation des travailleurs étrangers et nationaux, c'est ce qui renforce le pouvoir des employeurs. Il cite la hausse du nombre d'étrangers en situation irrégulière, ou le durcissement des conditions de régularisation.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 4"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« En Italie, la régularisation a fait baisser les salaires. »",
+          "reply": {
+            "text": "Selon une étude, la régularisation italienne de 2002 a stimulé l'économie locale et l'emploi, sans baisse du salaire moyen des Italiens à l'échelle des provinces. Mais les Italiens peu qualifiés employés dans des entreprises plus exposées ont vu leur salaire baisser.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 20, 23 et 30"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Régulariser, ça crée un appel d'air. »",
+          "reply": {
+            "text": "Pour Anthony Edo, c'est une crainte « à relativiser » : deux études portent sur les régularisations de 1986 aux États-Unis et de 2005 en Espagne. Selon elles, ces régularisations n'ont pas accru les flux venus du Mexique ou de pays non européens. En Italie, une étude ne voit pas d'appel d'air à l'échelle du pays, mais ne le confirme qu'en partie.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 4"
+              },
+              {
+                "on": "items.3",
+                "where": "p. 11"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Ta hausse, c'est une estimation : le salaire observé, lui, a baissé. »",
+          "reply": {
+            "text": "Selon Anthony Edo et George Borjas, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas. Quand ils ne retiennent que les plus attachés à l'emploi, l'effet sur le salaire devient positif. Selon la façon de mesurer, il n'est pas toujours significatif.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 29, 30 et 63"
+              }
+            ]
+          }
+        }
+      ],
       "answer": "Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers. Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation.",
-      "avoid": "Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu. Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative. Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé. Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas. Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs. Ne pas trancher la question de l'appel d'air. Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer. La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux. L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement.",
       "supports": [
         {
           "id": "p6c3-s02-m09",
@@ -2302,17 +2420,18 @@
         "lead": "Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires. Leurs résultats diffèrent selon les pays et selon les travailleurs.",
         "items": [
           {
-            "text": "Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs. Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle. Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir. Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation ».",
+            "text": "Selon l'économiste Anthony Edo, la crainte d'être arrêté ou expulsé donne aux employeurs un pouvoir sur les travailleurs sans titre de séjour. Selon des études qu'il rapporte, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle.",
             "source": {
               "by": "Anthony Edo",
               "title": "Régularisation exceptionnelle de 1981 : des retombées positives pour l'économie, La Lettre du CEPII n° 446",
               "on": "2024-05",
               "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
-              "where": "p. 2 et 4"
+              "where": "p. 2"
             }
           },
           {
-            "text": "Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour. Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs. Près des deux tiers vivaient en Île-de-France. Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points. L'écart s'est ensuite estompé. Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %. Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes.",
+            "text": "Sa note porte sur la régularisation de 1981, qui a délivré 131 360 titres de séjour. Selon son estimation, elle a contribué à relever de l'ordre de 3 % le salaire moyen des hommes français peu diplômés d'Île-de-France dans le privé.",
+            "limit": "Cette estimation compare l'Île-de-France à des régions peu touchées. La régularisation visait d'abord des étrangers arrivés avant 1981 et ayant un emploi stable, avant d'être élargie à d'autres cas.",
             "source": {
               "by": "Anthony Edo",
               "title": "Régularisation exceptionnelle de 1981 : des retombées positives pour l'économie, La Lettre du CEPII n° 446",
@@ -2322,32 +2441,38 @@
             }
           },
           {
-            "text": "Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation. Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé. Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas. Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif. Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît. Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière. Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet.",
+            "text": "Dans un document de travail de 2023, Anthony Edo et l'économiste George Borjas notent que le salaire moyen observé de ces hommes, lui, a baissé. Quand ils ne retiennent que les plus attachés à l'emploi, l'effet sur le salaire devient positif.",
+            "limit": "Selon la façon de mesurer, cet effet n'est pas toujours significatif. Ils préviennent qu'un bilan complet devrait aussi compter les effets d'une régularisation sur les incitations à émigrer et sur les finances publiques.",
             "source": {
               "by": "George J. Borjas et Anthony Edo",
               "title": "Monopsony, Efficiency, and the Regularization of Undocumented Immigrants, document de travail du CEPII n° 2023-18",
               "on": "2023-07",
               "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
-              "where": "p. 29, 30 et 39"
+              "where": "p. 29, 30, 39 et 63"
             }
           },
           {
-            "text": "Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour. Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme. Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative. Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires. À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires. Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi.",
+            "text": "Une étude récente porte sur la régularisation italienne de 2002 : le salaire moyen des Italiens n'en a pas souffert, à l'échelle des provinces. Mais les peu qualifiés employés dans des entreprises plus exposées ont vu leur salaire baisser.",
+            "limit": "Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi.",
             "source": {
               "by": "Gianluca Orefice, Giovanni Peri et Gianluca Santoni",
               "title": "Immigrants' Regularization and Native Workers' Response, document de travail du CEPII n° 2026-09",
               "on": "2026-07",
               "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
-              "where": "p. 2, 18, 20, 23 et 30"
+              "where": "p. 18, 20 et 23"
             }
           }
         ],
-        "close": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens. Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux."
+        "close": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens. Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux.",
+        "close_rests_on": {
+          "on": "items.3",
+          "where": "p. 30"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-10"
       }
     },
     {

@@ -101,19 +101,24 @@
     "rip-05": [
       {
         "from": "answer.1",
-        "text": "Le programme organise l'accueil : accès aux visas facilité, une carte de séjour de dix ans qui devient le titre de référence, un guichet unique."
+        "text": "Le programme organise l'accueil : accès aux visas facilité, une carte de séjour de dix ans qui devient le titre de référence, un guichet unique.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il agit aussi sur les causes des départs, comme les accords commerciaux inéquitables."
+        "text": "Il agit aussi sur les causes des départs, comme les accords commerciaux inéquitables.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas répondre par un chiffre de tête."
+        "text": "Ne pas répondre par un chiffre de tête.",
+        "to": "rule",
+        "why": "Aucune phrase ne donne un chiffre de tête ; le seul nombre dit est la durée du titre, écrite dans la mesure."
       },
       {
         "from": "avoid.2",
-        "text": "Dire ce que la section organise : visas, titre de séjour, accueil."
+        "text": "Dire ce que la section organise : visas, titre de séjour, accueil.",
+        "to": "reply"
       }
     ],
     "rip-06": [
@@ -1324,159 +1329,207 @@
     "rip-25": [
       {
         "from": "answer.1",
-        "text": "Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers."
+        "text": "Le texte veut régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation."
+        "text": "Il porte aussi le SMIC à 1 700 euros net par mois, dès le début, et indexe les salaires sur l'inflation.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu."
+        "text": "Ne pas dire qu'une régularisation fait monter tous les salaires : en Italie, les travailleurs peu qualifiés ont perdu.",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative."
+        "text": "Ne pas présenter la hausse de salaire mesurée en France comme acquise : selon la méthode de calcul, elle n'est pas toujours significative.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé."
+        "text": "Ne pas dire que l'effet sur l'emploi a duré en France : selon Anthony Edo, il s'est estompé.",
+        "to": "dropped",
+        "why": "Le bloc ne dit plus l'effet sur l'emploi en France : rien ne peut le faire durer."
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas."
+        "text": "Ne pas présenter la hausse du SMIC comme prouvée par ces études : elles ne l'évaluent pas.",
+        "to": "rule",
+        "why": "Aucune phrase ne dit que ces études évaluent la hausse du SMIC."
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs."
+        "text": "Ne pas transposer ces résultats aux étudiants ou aux parents : en France comme en Italie, la régularisation étudiée visait surtout des travailleurs.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "avoid.6",
-        "text": "Ne pas trancher la question de l'appel d'air."
+        "text": "Ne pas trancher la question de l'appel d'air.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.7",
-        "text": "Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer."
+        "text": "Le document de travail d'Anthony Edo et George Borjas n'exclut pas un effet sur les incitations à émigrer.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.8",
-        "text": "La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux."
+        "text": "La note d'Anthony Edo cite des études selon lesquelles d'autres régularisations n'ont pas accru les flux.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.9",
-        "text": "L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement."
+        "text": "L'étude italienne n'en voit pas à l'échelle du pays, un résultat qu'elle dit confirmé en partie seulement.",
+        "to": "comebacks.2"
       },
       {
         "from": "studies.lead.1",
-        "text": "Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires."
+        "text": "Des économistes ont mesuré les effets de grandes régularisations, en France et en Italie, sur l'emploi et les salaires.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "Leurs résultats diffèrent selon les pays et selon les travailleurs."
+        "text": "Leurs résultats diffèrent selon les pays et selon les travailleurs.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs."
+        "text": "Selon l'économiste Anthony Edo, la vulnérabilité des travailleurs sans titre de séjour, qui craignent d'être expulsés, donne un pouvoir de marché à leurs employeurs.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle."
+        "text": "Sa note rapporte des études selon lesquelles, à productivité égale, ils gagnent au moins 4 à 8 % de moins que les étrangers en règle.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir."
+        "text": "Pour lui, la situation des travailleurs étrangers et nationaux tend plutôt à se dégrader avec ce qui renforce ce pouvoir.",
+        "to": "comebacks.0"
       },
       {
         "from": "studies.items.0.4",
-        "text": "Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation »."
+        "text": "Il cite « la hausse du nombre d'étrangers en situation irrégulière ou le durcissement des conditions de régularisation ».",
+        "to": "comebacks.0"
       },
       {
         "from": "studies.items.1.1",
-        "text": "Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour."
+        "text": "Sa note porte sur la régularisation décidée en 1981, qui a délivré 131 360 titres de séjour.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs."
+        "text": "Les régularisés étaient en emploi pour 95 % d'entre eux, et représentaient un peu moins de 1 % des travailleurs.",
+        "to": "dropped",
+        "why": "La limite dit à qui la régularisation de 1981 s'adressait ; la part des régularisés en emploi et leur poids parmi les travailleurs ne sont plus chiffrés."
       },
       {
         "from": "studies.items.1.3",
-        "text": "Près des deux tiers vivaient en Île-de-France."
+        "text": "Près des deux tiers vivaient en Île-de-France.",
+        "to": "dropped",
+        "why": "Le fait dit l'Île-de-France ; la part des régularisés qui y vivaient n'est plus dite."
       },
       {
         "from": "studies.items.1.4",
-        "text": "Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points."
+        "text": "Comparé à des régions faiblement touchées, le taux d'emploi des hommes français peu diplômés y a d'abord gagné 4,5 points.",
+        "to": "dropped",
+        "why": "L'effet sur l'emploi des hommes, qui s'est estompé, n'est plus dit : l'objection porte sur les salaires."
       },
       {
         "from": "studies.items.1.5",
-        "text": "L'écart s'est ensuite estompé."
+        "text": "L'écart s'est ensuite estompé.",
+        "to": "dropped",
+        "why": "Avec la phrase d'avant."
       },
       {
         "from": "studies.items.1.6",
-        "text": "Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %."
+        "text": "Selon son estimation, la régularisation y a augmenté leur salaire moyen dans le privé de l'ordre de 3 %.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.7",
-        "text": "Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes."
+        "text": "Elle ne semble pas avoir eu d'effet significatif sur l'emploi des femmes.",
+        "to": "dropped",
+        "why": "Avec l'effet sur l'emploi."
       },
       {
         "from": "studies.items.2.1",
-        "text": "Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation."
+        "text": "Anthony Edo et l'économiste George Borjas ont publié en 2023 un document de travail sur la même régularisation.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé."
+        "text": "Ils y notent que le salaire moyen observé des hommes français peu diplômés de la région parisienne, lui, a baissé.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.3",
-        "text": "Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas."
+        "text": "Selon eux, l'entrée dans l'emploi d'hommes moins bien payés a pu tirer cette moyenne vers le bas.",
+        "to": "comebacks.3"
       },
       {
         "from": "studies.items.2.4",
-        "text": "Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif."
+        "text": "Quand ils ne retiennent que les hommes les plus attachés à l'emploi, l'effet sur le salaire devient positif.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.5",
-        "text": "Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît."
+        "text": "Ils préviennent que la leçon pour aujourd'hui est moins simple qu'il n'y paraît.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.2.6",
-        "text": "Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière."
+        "text": "Le gain mesuré corrige un défaut qui n'existerait pas sans travailleurs en situation irrégulière.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.2.7",
-        "text": "Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet."
+        "text": "Une régularisation peut aussi changer les incitations à émigrer, et ses effets sur les finances publiques devraient entrer dans un bilan complet.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.3.1",
-        "text": "Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour."
+        "text": "Une étude plus récente, publiée par le même institut, porte sur la régularisation italienne de 2002 : plus d'un demi-million d'étrangers sans titre de séjour.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme."
+        "text": "Selon ses auteurs, à l'échelle des provinces, le salaire moyen des Italiens n'en a pas souffert, et leur emploi a progressé à long terme.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.3",
-        "text": "Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative."
+        "text": "Mais, à l'échelle de chaque travailleur, le salaire des Italiens peu qualifiés a baissé de façon significative.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires."
+        "text": "Selon eux, la croissance des entreprises cachait une pression à la baisse sur ces salaires.",
+        "to": "dropped",
+        "why": "Le fait dit la baisse du salaire des peu qualifiés ; la pression cachée par la croissance n'est plus dite."
       },
       {
         "from": "studies.items.3.5",
-        "text": "À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires."
+        "text": "À profil égal, les plus touchés étaient les salariés du milieu de l'échelle des salaires.",
+        "to": "dropped",
+        "why": "Le fait dit qui a perdu en salaire et en emploi ; le détail par rang de salaire n'est plus dit."
       },
       {
         "from": "studies.items.3.6",
-        "text": "Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi."
+        "text": "Les moins bien payés, à profil égal, ont aussi perdu des chances d'emploi.",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens."
+        "text": "Pour les auteurs de l'étude italienne, la régularisation a stimulé l'économie locale et l'emploi, sans effet négatif sur le salaire moyen des Italiens.",
+        "to": "studies.close"
       },
       {
         "from": "studies.close.2",
-        "text": "Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux."
+        "text": "Ils ajoutent que les inégalités ont pu augmenter, ce qui suppose des perdants parmi eux.",
+        "to": "studies.close"
       }
     ],
     "rip-27": [

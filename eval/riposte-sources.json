@@ -3912,6 +3912,156 @@
           "level": "exact",
           "excerpt_sha256": "b8adbc5505eae9ed2f58cc23e214730d22ac6506aa04437d6bbcb80e2487b84f"
         }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 4",
+        "excerpt": "Au contraire, ce sont les éléments qui renforcent le pouvoir de marché des employeurs, comme la hausse du nombre d’étrangers en situation irrégulière ou le durcissement des conditions de régularisation, qui tendent à dégrader la situation des travailleurs étrangers et nationaux sur le marché du travail et à améliorer celle des employeurs.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "3cf8d321d05e6c58408832076f9708d50cfe2355445ce56968e5f485e4347c18"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 11",
+        "excerpt": "This suggests (as in Elias et al. (2024)) that the amnesty did not generate a subsequent increased immigration magnet at the aggregate level.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "e177971161a6694f3923fe1037feade2eb5fc855c29353b505ca431f983cb20f"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 11",
+        "excerpt": "This is only partially confirmed by results reported in Table 3.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "ee97dd86460f8b2f3b73cf0fdc3de94d3d3bbdf6a7f16da0658ddb658c02ae25"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 29",
+        "excerpt": "The changing sample composition mechanically reduces the observed mean wage in the market.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "29",
+          "level": "exact",
+          "excerpt_sha256": "1957a7cf0f7eec1e8a3bdeba06253318b23a9e67949d373b8d804a216cd1fdc1"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 30",
+        "excerpt": "Columns 3 and 4 show that the negative cross-section estimates of 𝛼1 and 𝛼2 turn positive and significant when we use a subsample of the male workforce that has a high level of labor force attachment",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "a54bf74ea11fe10846214c539110f7803a306eda1b3277b18bbb7599d19d579e"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 20",
+        "excerpt": "First, while skilled native workers do not face significant changes in their wage – see third row of Table 8, unskilled native",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "9451fc253a412232e1d78a0032f3cf553414ce6cc21355d4f30a85eebf4db527"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 23",
+        "excerpt": "workers experienced a significant reduction in their wage.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "9b20bc2689c401976843404ea843b93911ef551a504055d80ba4a7450259665d"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2026/wp2026-09.pdf",
+        "where": "p. 30",
+        "excerpt": "The results that amnestied immigrant workers stimulated the local economy and employment with no negative effects on average natives’ wages is an important finding.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "06482b2fe8c194be85358534a89f0261dea2e5c7e7628dc336a4e5cf017f617f",
+          "page": "30",
+          "level": "exact",
+          "excerpt_sha256": "ff30cf8713d6054af1e88d3f4a57bf5c7e5f0a15ce94c4c340040d3c344f4a19"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.cepii.fr/PDF_PUB/lettre/2024/let446.pdf",
+        "where": "p. 4",
+        "excerpt": "Une crainte à relativiser sachant que deux études portant sur les épisodes de régularisations massives de 1986 aux États-Unis et de 2005 en Espagne montrent qu’ils n’ont pas conduit à un accroissement des flux migratoires en provenance du Mexique ou de pays non européens.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "6e90a6d05ccd2e342ea0fada5ecf88dd9bab0594dd16b905e6b77341447d3cc1",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "088960d365c958d1ff4e978f3b21a071b1a2981de357396f6466297c0665527d"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-18.pdf",
+        "where": "p. 63",
+        "excerpt": "Wild bootstrap p-values in italics are computed using 1,000 bootstrap replications.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "fd0740d23f4fa2025376268b8a26974402292fcd3873a82dbbf21fddaa1d2302",
+          "page": "62",
+          "level": "exact",
+          "excerpt_sha256": "4cd4a62e2ed5ea284505989b285b6c7009a451a77d858aa400305be637237d29"
+        }
       }
     ],
     "rip-27": [
@@ -5589,9 +5739,9 @@
     },
     "rip-25": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "f06527fb10c0d5eec77df4590b3cb4a5f0fa8b10b6c6d012002dd529df3fb389"
+      "judged_sha256": "e0f5f5e24f0e297a2e613c931d6a51bb54652ab2e5bb650fda37836140731439"
     },
     "rip-27": {
       "by": "claude-sonnet-5-5",
@@ -5652,6 +5802,12 @@
       "on": "2026-12-09",
       "verdict": "ok",
       "judged_sha256": "91e0e7cd282d68a2eef109be175510f0186ececdae340a6c31a6a2058e1758ad"
+    },
+    "rip-05": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "5f76af1eeb0c68adbbddd01472a06a43c71c53412320915ff22ee2bf51828e25"
     }
   },
   "written_by": {
@@ -5812,6 +5968,14 @@
     "rip-27": {
       "on": "2026-12-09",
       "judged_sha256": "c75a56f8ff2ba5e9f1037a76d7db37da8256abfadfc8efea9c041914ba4a3e4c"
+    },
+    "rip-05": {
+      "on": "2026-12-10",
+      "judged_sha256": "5f76af1eeb0c68adbbddd01472a06a43c71c53412320915ff22ee2bf51828e25"
+    },
+    "rip-25": {
+      "on": "2026-12-10",
+      "judged_sha256": "e0f5f5e24f0e297a2e613c931d6a51bb54652ab2e5bb650fda37836140731439"
     }
   }
 }
