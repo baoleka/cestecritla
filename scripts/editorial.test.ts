@@ -351,7 +351,7 @@ void test('each figure said aloud is written in a ground its reply designates â€
       [],
       `${entry.id}: said aloud, and written in no ground of its reply`,
     );
-    // The session opens the measures of thirty-four sections, and asks for any other (D23.5).
+    // The session opens the measures of thirty-six sections, and asks for any other (D23.5, D23.53).
     assert.deepEqual(
       unopened(entry),
       [],

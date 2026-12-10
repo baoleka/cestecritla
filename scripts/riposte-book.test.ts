@@ -43,9 +43,9 @@ void test('a section is named by the first two parts of a measure’s identifier
   assert.equal(sectionOf('p2c2-s02-m03'), 'p2c2-s02');
   assert.equal(sectionOf('p2c2-s02-m03.s1'), 'p2c2-s02');
   assert.equal(sectionOf('p3c1-s07-k01'), 'p3c1-s07');
-  // The thirty-four sections of D23.5, each once, each a section.
-  assert.equal(OPENED_SECTIONS.length, 34);
-  assert.equal(new Set(OPENED_SECTIONS).size, 34);
+  // The thirty-four sections of D23.5 and the two of D23.53, each once, each a section.
+  assert.equal(OPENED_SECTIONS.length, 36);
+  assert.equal(new Set(OPENED_SECTIONS).size, 36);
   for (const section of OPENED_SECTIONS) assert.match(section, /^p[1-6]c\d-s\d{2}$/);
   assert.deepEqual(unopened({ supports: [{ id: 'p2c2-s02-m03' }, { id: 'p3c1-s07-k01' }] }), []);
   // A support of another section is asked of the editor before that section is opened.

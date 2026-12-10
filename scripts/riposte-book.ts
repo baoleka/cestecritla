@@ -37,9 +37,10 @@ const RIPOSTE_PATH = 'data/2026/riposte.json';
 const SOURCES_PATH = 'eval/riposte-sources.json';
 
 /**
- * The thirty-four sections whose measures the editor opened to the session, alone, for this work
- * (D23.5, 8/12/2026): where the supports of the twenty-eight answers are. A support of another
- * section — one added for a comeback — is asked of him before that section is opened.
+ * The thirty-six sections whose measures the editor opened to the session, alone, for this work
+ * (D23.5, 8/12/2026; two more for « retraites », D23.53, 9/12/2026): where the supports of the
+ * twenty-eight answers are. A support of another section — one added for a comeback — is asked of
+ * him before that section is opened.
  */
 export const OPENED_SECTIONS: readonly string[] = [
   'p1c3-s03',
@@ -54,8 +55,11 @@ export const OPENED_SECTIONS: readonly string[] = [
   'p2c3-s05',
   'p3c1-s01',
   'p3c1-s02',
+  // « retraites » (D23.53, 9/12/2026): two sections more, opened to the session alone.
+  'p3c1-s04',
   'p3c1-s05',
   'p3c1-s07',
+  'p3c1-s08',
   'p3c4-s01',
   'p3c4-s04',
   'p4c4-s04',
