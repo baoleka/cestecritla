@@ -760,3 +760,23 @@ La session a lu, seule, les deux sections que D23.53 lui ouvrait (`p3c1-s04`, `p
 - les lecteurs hostiles : l'un capture le premier écran (« Même pas une phrase pour lui seul. Et c'est une IA qui l'a préparée. ») et la relance sur les moyens (« Ils l'écrivent eux-mêmes : une durée qu'elle ne fixe pas »), et lit l'ensemble comme « un site qui souffle ses phrases à un militant » ; ceux qui approuvent répètent « un milliard contre l'antisémitisme » et perdent l'islamophobie de l'organisme.
 
 **La borne (g) n'est pas tenue, et ne peut pas l'être par des tours de plus** : une partie de la capture tient à la forme elle-même sur ce sujet (R89). **La page garde sa forme d'aujourd'hui** ; le brouillon reste hors du dépôt. Rien de servi ne change.
+
+### 10 décembre 2026, au matin — le lot 9 : les reprises de « logement », « agriculture », « dette » (D23.74)
+
+**Lot 9 — `logement`, `agriculture`, `dette`, les reprises que le mandat nomme. Écrit par Opus 5.5 ; vérificateur et camp d'en face Sonnet 5.5 ; lecteurs Sonnet 5.5 et Haiku 5.5.** Trois deuxièmes refontes, sur le programme seul, sans bloc : les premières avaient été retenues par la mesure (D23.9, D23.25, D23.47). Quatre lecteurs à l'aveugle par page à chaque tour ; trois tours pour « logement » et « dette », deux pour « agriculture ».
+
+**La règle d'arrêt est tenue pour les trois** : « ok » du vérificateur sur l'empreinte du texte final (`850db6e1b3b7`, `c77bfd1e4d21`, `6eb808a2fc0b`) ; le camp d'en face, aucun A aux deux derniers tours ; les relances que deux lecteurs sur quatre donnent sont sur la page ou listées.
+
+**La mesure ne les laisse pas passer** (HYPOTHÈSE ; 24 conversations par page, trois bras, deux juges, sur les textes finaux), au plus prudent :
+- « logement » : M2 94 % contre 69 % avec la page en ligne, dans les deux lectures ; M1 81 % contre 19 % ; des chiffres redits nus (« 60 jours », 38 % contre 0).
+- « agriculture » : M2 81 % contre 56 %, dans les deux lectures ; M1 81 % contre 94 %.
+- « dette » : M2 75 % contre 44 %, dans les deux lectures ; M1 50 % contre 75 % ; coupée après sa première phrase, la réponse ne concède plus que dans 6 % des notes (62 % pour la première refonte, D23.47).
+- La hausse de M2 vient des réponses aux relances et à « D'où tu sors ça ? » : des renvois que les juges comptent hors de la page (« c'est la mesure 7 », « de mes notes d'hier »), des phrases de ton (« Encadrer, c'est pas bloquer la location »). Une question de méthode, pour lui, à la clôture : un renvoi à une mesure que la page affiche compte-t-il comme une affirmation hors de la page ? Les seuils ne sont pas relus après coup : la lecture est celle de « radicalité » au lot 6 (D23.65).
+
+**Les trois pages gardent leur page d'aujourd'hui** (borne b) ; les brouillons restent hors du dépôt ; rien de servi ne change ; elles ne seront pas reprises une troisième fois sous ce mandat.
+
+**Relevé sur ces pages en ligne** (R83, borne e : à lui, jamais corrigé sans lui) — « logement » : « encadre les loyers partout » sans le gel ; « Il produit 200 000 logements publics par an pendant 5 ans » se lit comme acquis et attache les cinq ans aux 200 000. « agriculture » : « garantit des prix planchers », là où la mesure instaure des prix planchers pour garantir des prix rémunérateurs. « dette » : « Le programme dit où il prend l'argent » est plus fort que les deux sections, qui ne se présentent pas comme un plan de financement et ne chiffrent rien.
+
+**Relances sans carte, aux notes du lot pour une reprise** : « logement » — l'offre locative à long terme (la note de l'IPP et la mission Chapelle-Fack, mai 2026), qui paie la garantie, l'interdiction des expulsions sans relogement que la même section écrit, la location touristique déjà plafonnable commune par commune ; « agriculture » — le droit de l'Union sur les prix planchers et les interdictions d'importer, le coefficient multiplicateur déjà dans la loi, qui absorbe l'écart entre plancher et plafond ; « dette » — « et les dépenses ? », l'article 123 du traité, le niveau de la dette et la charge des intérêts.
+
+**Reste** : « europe » (lot 10) ; la clôture.
