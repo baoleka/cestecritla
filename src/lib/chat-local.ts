@@ -507,6 +507,16 @@ export function namesSomeone(question: string): boolean {
 }
 
 /**
+ * True when the text names a politician of the list — a person, not a party. Not read by the
+ * sheet: the gate of our answers reads it, where the editor let one page name parties and no
+ * person (D23.79, 10/12/2026). `namesSomeone` stays the rule of « Demander ».
+ */
+export function namesAPerson(text: string): boolean {
+  const folded = lawsFolded(text, LAW_NAME);
+  return new RegExp(`\\b${PERSON}\\b`).test(folded) || BARE_NAME.test(folded);
+}
+
+/**
  * Names that are also words of the book, or one letter from one — « Marine », « Portes »,
  * « Borne », « François », « Manuel ». Taken for the person when no article stands before
  * them: « marine inéligible », « le racisme de marine », « borne et la retraite »; « la

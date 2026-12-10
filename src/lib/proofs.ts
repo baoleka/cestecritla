@@ -24,9 +24,12 @@
  * haut conseil, a government annex to the budget — came with lot A (D22.9 g), its words his.
  * « statistic » — a series of the public statistics, such as the monthly count of prisoners —
  * came with lot B, where to file it being his question (PLAN-OBJECTIONS §5, S2): first, the most
- * factual of the four, and no title written before it names one.
+ * factual of the four, and no title written before it names one. « circular » — an instruction
+ * of a minister to the prefects, such as the grid of political nuances of an election — came with
+ * « extrême gauche » and the 2026 senatorial elections of « radicalité » (D23.79, 10/12/2026):
+ * an act of the administration, before the judges who review such acts.
  */
-export const PROOF_KINDS = ['statistic', 'study', 'report', 'court'] as const;
+export const PROOF_KINDS = ['statistic', 'study', 'report', 'circular', 'court'] as const;
 export type ProofKind = (typeof PROOF_KINDS)[number];
 
 /** What a source says of its kind: nothing for a study (D22.8). */
@@ -54,6 +57,7 @@ export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
   statistic: { name: 'riposte.proofs_kind.statistic', same: 'riposte.proofs_same.statistic' },
   study: { name: 'riposte.proofs_kind.study', same: 'riposte.proofs_same.study' },
   report: { name: 'riposte.proofs_kind.report', same: 'riposte.proofs_same.report' },
+  circular: { name: 'riposte.proofs_kind.circular', same: 'riposte.proofs_same.circular' },
   court: { name: 'riposte.proofs_kind.court', same: null },
 };
 
@@ -74,6 +78,10 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   // Statistics and decisions of justice: the same validated sentence (D23.42, 9/12/2026 —
   // « industrie », Insee and the Conseil constitutionnel).
   'statistic+court': 'concept.authorship.studies_reports_courts',
+  // Studies and judges (« extrême gauche »); circulars and judges (« radicalité »): D23.79,
+  // 10/12/2026, their sentences his to validate with the texts.
+  'study+court': 'concept.authorship.studies_courts',
+  'circular+court': 'concept.authorship.circulars_courts',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */

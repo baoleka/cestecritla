@@ -30,7 +30,7 @@ import {
   sameName,
   type Say,
 } from '../src/lib/proofs.js';
-import { namesSomeone } from '../src/lib/chat-local.js';
+import { namesAPerson, namesSomeone } from '../src/lib/chat-local.js';
 import {
   LIMITS,
   attributionProblems,
@@ -322,17 +322,39 @@ void test('what is said names no politician and no party, and neither does a com
   // that carries a name (« la taxe Zucman ») is no one. A comeback is someone else's sentence,
   // and it is ours to print: its wording names no one either (PLAN-QUOI-DIRE §6.5, R79).
   // The objections are not read here: they are as they are heard, and one of them names a man.
+  //
+  // One page may name parties, and still no person: « extrême gauche », whose history and
+  // alliances are the history and alliances of parties (D23.79, 10/12/2026 — the editor's
+  // exception to D22.2, for this page alone).
+  const partiesNamed: Readonly<Record<string, string>> = { 'rip-30': 'D23.79' };
   for (const entry of riposte.entries) {
+    const names = entry.id in partiesNamed ? namesAPerson : namesSomeone;
     for (const { part, reply, heard } of repliesOf(entry)) {
-      assert.ok(!namesSomeone(reply.text), `${entry.id}, ${part}: names someone`);
-      if (heard !== null)
-        assert.ok(!namesSomeone(heard), `${entry.id}, ${part}, as heard: names someone`);
+      assert.ok(!names(reply.text), `${entry.id}, ${part}: names someone`);
+      if (heard !== null) assert.ok(!names(heard), `${entry.id}, ${part}, as heard: names someone`);
     }
+  }
+  for (const [id, decision] of Object.entries(partiesNamed)) {
+    assert.ok(
+      riposte.entries.some((entry) => entry.id === id),
+      `${id}: no such answer, and ${decision} lets it name parties`,
+    );
+    const decisions = readFileSync('docs/discovery/decisions.md', 'utf8');
+    assert.match(
+      decisions,
+      new RegExp(`\\| ${decision.replace('.', '\\.')} \\|[^\\n]*${id}`),
+      `${decision} does not name ${id}`,
+    );
   }
   // The rule reads what it says it reads: a name, a party, and a law that carries a name.
   assert.ok(namesSomeone('Macron a dit le contraire.'));
   assert.ok(namesSomeone('Le RN vote contre.'));
   assert.ok(!namesSomeone('Le programme crée la taxe Zucman.'));
+  // The exception lets a party pass, never a person.
+  assert.ok(namesAPerson('Macron a dit le contraire.'));
+  assert.ok(namesAPerson('Mélenchon a dit le contraire.'));
+  assert.ok(!namesAPerson('Le Parti socialiste et le Parti communiste.'));
+  assert.ok(!namesAPerson('Le programme crée la taxe Zucman.'));
 });
 
 void test('each figure said aloud is written in a ground its reply designates — in public here, in the book where the book is (D23.2)', () => {
@@ -619,7 +641,7 @@ void test('every excerpt was found again in its document, as it is written now (
   assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
-void test('a proof is a study, a public report, a public statistic or a court decision, and one document is of one kind (D22.8)', () => {
+void test('a proof is a study, a public report, a public statistic, a circular or a court decision, and one document is of one kind (D22.8)', () => {
   // A closed list: each kind brings words of its own to the page — its name in the title, what
   // a second extract of it is called, the line that says what was checked —, and those are the
   // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
@@ -631,6 +653,7 @@ void test('a proof is a study, a public report, a public statistic or a court de
         source.kind === undefined ||
           source.kind === 'report' ||
           source.kind === 'statistic' ||
+          source.kind === 'circular' ||
           source.kind === 'court',
         `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
       );
@@ -690,7 +713,13 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
     'Chiffres des études vérifiés contre leurs documents, liés sous chacun.',
   );
   assert.equal(checkedLine([], say), null);
-  assert.throws(() => checkedLine(['study', 'court'], say), /D22\.9/);
+  // A study and judges had no line until « extrême gauche » cited both (D23.79): a new text, his
+  // to validate word for word with that page. A study and a public statistic still have none.
+  assert.equal(
+    checkedLine(['study', 'court'], say),
+    'Études et décisions de justice vérifiées contre leurs documents, liées sous chacune.',
+  );
+  assert.throws(() => checkedLine(['statistic', 'study'], say), /D22\.9/);
   // The order of the title is the order of the list, whatever the order of the figures.
   const block = (courts: boolean[]): Parameters<typeof kindsOf>[0] => ({
     items: courts.map((court) => ({ source: court ? { kind: 'court' as const } : {} })),
@@ -736,6 +765,22 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
     checkedLine(['report', 'court'], say),
     'Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun.',
   );
+  // A circular of a minister, the fifth kind, came with the 2026 senatorial elections of
+  // « radicalité » (D23.79): its name, its « Même circulaire » and its line are new texts, his to
+  // validate word for word. An act of the administration comes before the judges who review it.
+  assert.equal(
+    proofsTitle(['circular', 'court'], say),
+    `Ce que disent les circulaires et les juges${NBSP}:`,
+  );
+  assert.equal(sameName('circular', say), 'Même circulaire');
+  assert.equal(
+    checkedLine(['circular', 'court'], say),
+    'Circulaires et décisions de justice vérifiées contre leurs documents, liées sous chacune.',
+  );
+  const ruled: Parameters<typeof kindsOf>[0] = {
+    items: [{ source: { kind: 'court' } }, { source: { kind: 'circular' } }],
+  };
+  assert.deepEqual(kindsOf(ruled), ['circular', 'court']);
   assert.deepEqual(
     kindsOf({ items: [{ source: { kind: 'report' } }, { source: { kind: 'statistic' } }] }),
     ['statistic', 'report'],

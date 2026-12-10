@@ -37,6 +37,13 @@ const answers = (
     entries: (Answer & { id: string })[];
   }
 ).entries;
+/**
+ * Answers the site did not serve on the day the ledger was frozen: they have no sentence of
+ * yesterday, so no row — a closed list, each with the editor's decision that brought it. The
+ * ledger itself is not retouched (« frozen once »).
+ */
+const BORN_AFTER_FREEZE: Readonly<Record<string, string>> = { 'rip-30': 'D23.79' };
+const served = answers.filter((entry) => !(entry.id in BORN_AFTER_FREEZE));
 
 void test('the ledger holds the sentences that were served, frozen once', () => {
   const { meta, entries } = ledger;
@@ -52,11 +59,23 @@ void test('the ledger holds the sentences that were served, frozen once', () => 
     meta.frozen_sha256,
     'a frozen sentence or its identifier changed: the ledger is what the site served that day',
   );
-  // Every answer, in the order of the file, and no other.
+  // Every answer served that day, in the order of the file, and no other.
   assert.deepEqual(
     Object.keys(entries),
-    answers.map((entry) => entry.id),
+    served.map((entry) => entry.id),
   );
+  // An answer born after the freeze exists, is written in the form that says what to say, and
+  // was brought by a decision of the editor.
+  const decisions = readFileSync('docs/discovery/decisions.md', 'utf8');
+  for (const [id, decision] of Object.entries(BORN_AFTER_FREEZE)) {
+    const entry = answers.find((candidate) => candidate.id === id);
+    assert.ok(entry !== undefined, `${id}: born after the freeze, and no such answer`);
+    assert.ok(isSpoken(entry), `${id}: a new answer says what to say`);
+    assert.ok(
+      decisions.split('\n').some((line) => line.startsWith(`| ${decision} |`) && line.includes(id)),
+      `${id}: no row ${decision} in decisions.md that names it`,
+    );
+  }
   let rows = 0;
   for (const [id, list] of Object.entries(entries)) {
     const seen = new Set<string>();
@@ -106,7 +125,7 @@ void test('an answer that is not reworked yet says what its rows say', () => {
 });
 
 void test('a reworked answer has no sentence of yesterday without a destination', () => {
-  for (const entry of answers.filter(isSpoken)) {
+  for (const entry of served.filter(isSpoken)) {
     const rows = ledger.entries[entry.id] ?? [];
     assert.ok(rows.length > 0, `${entry.id}: no row`);
     const problems = rows.flatMap((row) => destinationProblems(row, entry));

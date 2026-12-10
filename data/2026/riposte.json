@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Vingt-huit objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report ») ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
+    "note_fr": "Vingt-neuf objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report »), une circulaire d'un ministre (« circular », D23.79, 10/12/2026) ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -3308,7 +3308,7 @@
         {
           "heard": "« Même le Conseil d'État vous range à l'extrême gauche. »",
           "reply": {
-            "text": "Ce classement est celui du ministre de l'Intérieur, pour les municipales de 2026 ; le Conseil d'État a refusé de l'annuler. Mais il a relevé que la circulaire des sénatoriales de 2023 attribuait au mouvement la nuance « Gauche ». Et en 2022, il décrivait sa coalition comme rassemblant des partis d'opposition « situés à gauche de l'échiquier politique français ».",
+            "text": "Ce classement est celui du ministre de l'Intérieur ; pour les municipales de 2026, le Conseil d'État a refusé de l'annuler. Mais il a relevé que la circulaire des sénatoriales de 2023 attribuait au mouvement la nuance « Gauche ». Et en 2022, il décrivait sa coalition comme rassemblant des partis d'opposition « situés à gauche de l'échiquier politique français ».",
             "rests_on": [
               {
                 "on": "items.0"
@@ -3378,7 +3378,7 @@
         }
       ],
       "studies": {
-        "lead": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme. Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné.",
+        "lead": "Pour les municipales puis pour les sénatoriales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme. Le Conseil d'État a refusé d'annuler le premier classement ; sa décision dit ce qu'il a examiné.",
         "items": [
           {
             "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ».",
@@ -3414,9 +3414,20 @@
               "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-07/464414",
               "where": "points 5 et 6"
             }
+          },
+          {
+            "text": "Pour les sénatoriales de septembre 2026, le ministre de l'Intérieur range aussi les candidats et les listes du mouvement dans le bloc « Extrême gauche ».",
+            "source": {
+              "kind": "circular",
+              "by": "Ministère de l'Intérieur",
+              "title": "Circulaire du 23 août 2026, NOR INTP2618666C",
+              "on": "2026-08-23",
+              "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+              "where": "annexes 1 et 2, p. 7 et 9"
+            }
           }
         ],
-        "close": "Selon le Conseil d'État, les nuances du ministère diffèrent de l'étiquette politique que chaque candidat choisit librement. Elles servent à regrouper les résultats « d'une élection déterminée » : pour les municipales, le ministre n'avait pas à tenir compte d'alliances passées.",
+        "close": "Selon le Conseil d'État, les nuances du ministère diffèrent de l'étiquette politique que chaque candidat choisit librement. Elles servent à regrouper les résultats « d'une élection déterminée ». Pour rattacher les nuances des municipales à un bloc, le ministre n'était pas tenu de se référer aux alliances d'élections précédentes.",
         "close_rests_on": {
           "on": "items.0",
           "where": "point 10"
@@ -3497,6 +3508,157 @@
           "quote": true
         }
       ],
+      "review": {
+        "status": "accepted",
+        "by": "Baoleka",
+        "on": "2026-12-10"
+      }
+    },
+    {
+      "id": "rip-30",
+      "slug": "extreme-gauche",
+      "theme": "Extrême gauche",
+      "objection": "« Ce mouvement, c'est l'extrême gauche »",
+      "reply": {
+        "text": "En 2024, ce mouvement a formé le Nouveau Front populaire avec le Parti socialiste, les Écologistes et le Parti communiste. Dans une démocratie libérale, des politologues appellent extrémiste qui rejette la démocratie elle-même. Ce programme veut changer de Constitution par une Assemblée constituante et par référendum.",
+        "rests_on": [
+          {
+            "on": "items.3"
+          },
+          {
+            "on": "items.1"
+          },
+          {
+            "on": "p5c1-s02-m01"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Le ministère de l'Intérieur le classe lui-même à l'extrême gauche. »",
+          "reply": {
+            "text": "Selon le Conseil d'État, ce classement regroupe les résultats « d'une élection déterminée », et ne sert pas d'abord à comparer des élections. Il a refusé d'annuler celui des municipales de 2026. Il a relevé que, dans de grandes villes, le mouvement présentait ses listes à part du bloc « gauche ».",
+            "rests_on": [
+              {
+                "on": "items.0"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« S'allier avec le Parti socialiste, c'est de la tactique. »",
+          "reply": {
+            "text": "Tactique ou non, il a formé en 2024 ce qu'une étude appelle la gauche unie, avec le Parti socialiste, les Écologistes et le Parti communiste. Et le Front de gauche, d'où il vient, a été lancé par des dissidents du Parti socialiste avec le Parti communiste.",
+            "rests_on": [
+              {
+                "on": "items.3"
+              },
+              {
+                "on": "items.2"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Un programme, c'est du papier : regarde ce qu'ils font. »",
+          "reply": {
+            "text": "Au second tour de 2024, les dirigeants de son alliance décident ensemble de retirer des candidats pour bloquer le Rassemblement national.",
+            "rests_on": [
+              {
+                "on": "items.3"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Des politologues le classent bien à l'extrême gauche. »",
+          "reply": {
+            "text": "Le critère compte. Dans une démocratie libérale, d'autres appellent extrémiste qui rejette la démocratie elle-même. Une étude rattache ce mouvement à la gauche radicale ; le Nouveau Parti anticapitaliste y était d'extrême gauche.",
+            "rests_on": [
+              {
+                "on": "items.1"
+              },
+              {
+                "on": "items.2"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte veut passer à une 6e République par une Assemblée constituante. Un référendum engage ce processus, et le projet de Constitution est soumis à référendum. Il rend le référendum obligatoire pour modifier la Constitution.",
+      "supports": [
+        {
+          "id": "p5c1-s02-k01",
+          "sha256": "0d171bfb41481d8243a4b6c4c7d8f96f3e1ef31e790361dced029cb08822e519"
+        },
+        {
+          "id": "p5c1-s02-m01",
+          "sha256": "c27c1a2a0f7abc1fa5fd95e7464eaf277375a043516e93653a91642860dc7767",
+          "quote": true
+        },
+        {
+          "id": "p5c1-s02-m02",
+          "sha256": "68ed2d74e8dd364719b50b6b667158d78ed370da16b0d8da25225808822491bd",
+          "quote": true
+        },
+        {
+          "id": "p5c1-s01-m07",
+          "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572"
+        }
+      ],
+      "studies": {
+        "lead": "Le ministre de l'Intérieur range ce mouvement à l'« extrême gauche », des politologues à la gauche radicale.",
+        "items": [
+          {
+            "text": "Aux municipales de mars 2026, le ministre a rangé dans le bloc « extrême gauche » les candidats et listes du mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ».",
+            "limit": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a relevé que, dans de grandes villes, le mouvement présentait ses listes séparément des leurs.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 512694",
+              "on": "2026-02-27",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+              "where": "points 3 et 10, article 1er"
+            }
+          },
+          {
+            "text": "Une étude distingue la radicalité, qui vise un changement en profondeur du système politique, de l'extrémisme, opposé aux valeurs et aux pratiques de la démocratie. Dans une démocratie libérale, elle appelle extrémiste qui rejette la démocratie en soi, radical qui rejette la démocratie libérale.",
+            "limit": "Elle comptait alors Lutte ouvrière et la Ligue communiste révolutionnaire parmi la gauche radicale française.",
+            "source": {
+              "by": "Luke March et Cas Mudde",
+              "title": "What's Left of the Radical Left? The European Radical Left After 1989: Decline and Mutation",
+              "on": "2005-04",
+              "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+              "where": "p. 24, 25 et 35"
+            }
+          },
+          {
+            "text": "Des dissidents du Parti socialiste lancent fin 2008 le Front de gauche avec le Parti communiste ; en 2016, ce mouvement le remplace. L'étude y voit l'évolution lente d'une partie de la gauche radicale vers le populisme ; le Nouveau Parti anticapitaliste était, pour elle, d'extrême gauche.",
+            "source": {
+              "by": "Chloé Alexandre, Antoine Bristielle et Laura Chazel",
+              "title": "From The Front de gauche to La France insoumise: Causes and Consequences of the Conversion of the French Radical Left to Populism",
+              "on": "2021-07-15",
+              "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+              "where": "p. 933, 935, 938, 940 et 950"
+            }
+          },
+          {
+            "text": "En 2024, ce mouvement forme avec le Parti socialiste, les Écologistes et le Parti communiste le Nouveau Front populaire, la gauche unie. Au second tour, les dirigeants de cette alliance décident ensemble de retirer des candidats pour bloquer le Rassemblement national.",
+            "source": {
+              "by": "Sergiu Mișcoiu et Sergiu Gherghina",
+              "title": "Candidate withdrawal in the French 2024 national legislative elections",
+              "on": "2025-03",
+              "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
+              "where": "partie « Why candidates withdrew »"
+            }
+          }
+        ],
+        "close": "Selon le Conseil d'État, les nuances du ministère regroupent les résultats « d'une élection déterminée », et diffèrent de l'étiquette que chaque candidat choisit. Pour les rattacher à un bloc aux municipales, le ministre n'était pas tenu de se référer aux alliances d'élections précédentes.",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "point 10"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",

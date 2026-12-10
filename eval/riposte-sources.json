@@ -5193,6 +5193,96 @@
           "level": "exact",
           "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
         }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 1",
+        "excerpt": "Attribution des nuances aux candidats des élections sénatoriales (série 2) du 27 septembre 2026",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "597214480acaa08e3468899f1cd16563b792d9d17351f71fe0c0a6855e480c48"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 7",
+        "excerpt": "Annexe 1 : Grille des nuances individuelles à attribuer aux candidats aux élections sénatoriales (série 2) de 2026",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "7",
+          "level": "exact",
+          "excerpt_sha256": "9a930a9308be67b1547605626322b8632f66035979b2792621bf6f81aa293e10"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 7",
+        "excerpt": "EXG Extrême gauche Extrême gauche",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "7",
+          "level": "exact",
+          "excerpt_sha256": "f1a4ee4ca3bb741530987d8639ea6e24a8c2712987ee12825ee33a6b465abe79"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 7",
+        "excerpt": "FI La France insoumise",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "7",
+          "level": "exact",
+          "excerpt_sha256": "8e4ffc3dac4bebc0fc25c66fd1fdb6a897899702c662633ca263ceb74d37275c"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 9",
+        "excerpt": "LFI La France insoumise Listes investies par La France insoumise",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "49a41edc9875d4080981da42663467e02b19359c516a73ae1504ffa6cfde01b5"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45684/CIRC",
+        "where": "p. 4",
+        "excerpt": "une liste soutenue sans être investie par La France insoumise sera nuancée LEXG",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "977ffc094cb2266d55535fc101ef88006fb23cf676f96a377ed84658b6a83b15",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "bceab5a09854a98265f320858df6c6f9930ece042f93fc1402ef2e06133377ff"
+        }
       }
     ],
     "rip-15": [
@@ -6464,6 +6554,429 @@
           "excerpt_sha256": "ac4b56441ead3cd987d76e7c5d6a6b36b2d60e2f1c2eb9286a3772e75ebcd23c"
         }
       }
+    ],
+    "rip-30": [
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 3",
+        "excerpt": "A ce titre, le ministre de l’intérieur a adressé aux préfets et hauts-commissaires la circulaire attaquée du 2 février 2026 relative à l’attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d’arrondissements des 15 et 22 mars 2026.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "ec625f911fe5808456f2ca87b57fcea0252402ee62cca0916bb52140bf207dd9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "Si l’association La France insoumise soutient que le rattachement des candidats et des listes qu’elle a investis au bloc de clivages \" extrême gauche \" ne reflèterait pas sa ligne politique",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b116b038b553f3366095f5723891baeb804b3f592375f5bc72e2d4901a22014e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f3a143a933fe63ba2622dc464461afee68f6f9adc65992ea54ffb8f9d7ab8bd9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "il est constant que, pour les élections municipales organisées les 15 et 22 mars 2026, cette formation politique a investi, notamment dans la plupart des communes les plus peuplées, des candidats et listes relevant des nuances \" FI/La France insoumise \" et \" LFI/La France insoumise \" séparément des candidats et listes investies ou soutenues par les formations politiques dont les nuances sont regroupées dans le bloc de clivage \" gauche \"",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a4803e0b59fbf689dd182a47c94f4efb811513dc42f518623e71bde0faceb1c4"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "article 1er",
+        "excerpt": "Article 1er : La requête n° 512694 de l’association La France Insoumise, ainsi que ses conclusions au titre de l’article L. 761-1 du code de justice administrative présentées dans sa requête n° 512695 sont rejetées.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "28dd5b5a2bc369a709044485085d3836213a28b81e3130699b5b948d828ff434"
+        },
+        "recheck_on": "2027-03-01"
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 24",
+        "excerpt": "Here we prefer to use the term ‘radicalism’ in a broad sense to denote an ideological and practical orientation towards ‘root and branch’ systemic change of the political system occupied by the radical actor.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "11a55b39933098f27a344f1c2c709b388d0257c0b46e7eabab5c10f0c2f8231c"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 24",
+        "excerpt": "‘Extremism’, in contrast, is an ideological and practical opposition to the values and practices of democracy",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "cd8909a39430974729ea00ac1b35c70c480bd66e441e557d880edaade98d660d"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 25",
+        "excerpt": "extremists can be defined as anti-democrats per se, while radicals are anti-liberal democratic, but not anti-democratic per se",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "3",
+          "level": "skeleton",
+          "excerpt_sha256": "ca1a76e1999242ac13b4a95afd6079a90115660286fcee11fa947f6c6dd30b01"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 35",
+        "excerpt": "Parts of the French radical left have begun to develop similar traits.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "13",
+          "level": "exact",
+          "excerpt_sha256": "33d5d5ff569a569d0b35c97449bd51039974eddf24806aed256a41a61ab79469"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 35",
+        "excerpt": "The key parties are Lutte Ouvrière (Workers’ Struggle), a traditional Trotskyist organisation",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "13",
+          "level": "skeleton",
+          "excerpt_sha256": "53180141376217c86d7f5c516857f6480fa51b5265ff5d1603e85ae97918720a"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 35",
+        "excerpt": "Ligue Communiste Révolutionnaire (Revolutionary Communist League, LCR), while still Trotskyist in inspiration",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "13",
+          "level": "skeleton",
+          "excerpt_sha256": "f03427133e3cff9a958294a700f00a69b95b3ded72381e2708bc415fe31e9b0f"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
+        "where": "p. 24",
+        "excerpt": "Within a liberal democratic context, which applies to most, though not all, European countries",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
+          "page": "2",
+          "level": "exact",
+          "excerpt_sha256": "53809e50f22a64e9eefb5c5287ec24b81f15ed017caaf9ba57bb6e1ac5611418"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 938",
+        "excerpt": "Eventually, Mélenchon and his faction officially announced their resignation from the Parti socialiste on 7 November 2008",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "c74d1f89b1f7417bbefe9f21cc39e751e34b444dd7db5ee73a2b9e9659f7a2c0"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 938",
+        "excerpt": "The communists responded positively, but amended the project: they did not wish to disappear as a party, and instead proposed to form a strong electoral coalition",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "2e423f34d3f4814054e71ca7e57604011e4b22c739e890747882dc484d2ff9e2"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 938",
+        "excerpt": "On 18 November, the Front de gauche coalition was launched to prepare for the 2009 European elections.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "6",
+          "level": "exact",
+          "excerpt_sha256": "09a7d87d4329c8fe820c5ae9c0798992d66e89c515fe506a1efc283b6e4637fe"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 940",
+        "excerpt": "This strategic evolution culminated in February 2016, when Mélenchon officially declared himself candidate for the 2017 presidential election, “outside any party framework.”",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "f844bdbd86ba4b70cd4fc79d91594478d5363454b6d909e624fbaf673599de2b"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 940",
+        "excerpt": "a new party-movement called La France insoumise (LFI), founded at the same time.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "b928266a85494b4947eea61d488b6353cd5abcef27511c4a4e2b5b6466cad60d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 950",
+        "excerpt": "which was replaced by La France insoumise in 2016",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "18",
+          "level": "exact",
+          "excerpt_sha256": "938043760ac65328db692542cd3876da3bd8fbb3e9a7f6c331b0b931049c48e9"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 933",
+        "excerpt": "this article shows how the space of the French radical left has evolved since the 2000s.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f9bc12b777077ce15ee3e71918843b66d2f37456988c1c3b5952d52fd38058d0"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 935",
+        "excerpt": "We propose to analyze the slow mutations of part of the French radical left toward populism in the 2010s",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "04c1b1de1182f249e8b2dda568e849371269f0341c25aaa4abab3f7d66630e0d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
+        "where": "p. 935",
+        "excerpt": "the Nouveau Parti Anticapitaliste (New Anti-Capitalist Party, NPA) was an extreme left party.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
+          "page": "3",
+          "level": "exact",
+          "excerpt_sha256": "e568b34cf2d0e6dfeda41e80baffa96c73975cb16e13fd714ca166a6f8464662"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
+        "where": "partie « Why candidates withdrew »",
+        "excerpt": "There were three main political competitors in France’s 2024 national legislative elections",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "57c5a0630c8b4ba9849773fa7fbc94dcc1aaa7c231cf3eb8ae7181af97c20bd2"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
+        "where": "partie « Why candidates withdrew »",
+        "excerpt": "the united left–the Nouveau Front Populaire (NFP), composed of the LFI, the PS, the Ecologists, the Communist Party, PCF, along with some other smaller civic and political organizations.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "ab44c2d64531cb7ae9f20c87a4faaa4b0ec3f6c7dd0be07353f2aae12a9639ad"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
+        "where": "partie « Why candidates withdrew »",
+        "excerpt": "If the NFP’s national leaders officially decided in unison to withdraw their candidates in order to block the election of the RN",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f4bc1e38cfc6fb46ede9308c5c36ffa46dd9ba70ecaec9214b882789b0066edf"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
+        }
+      }
     ]
   },
   "verified": {
@@ -6537,7 +7050,7 @@
       "by": "claude-sonnet-5-5",
       "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "824c8290b581c154e0bd9c8e89a8b471a4f8d8f286f5653e114dc6f891742d8d"
+      "judged_sha256": "968cc6b4475dacbed23297e7f0fe47c5cf3f4055c0fdb272bb73481f1fbbee30"
     },
     "rip-29": {
       "by": "claude-sonnet-5-5",
@@ -6634,6 +7147,12 @@
       "on": "2026-12-10",
       "verdict": "ok",
       "judged_sha256": "878efb42acf4e2eb5a1aeba900b372968745b8db892cfa58646a1cdd1275ebaf"
+    },
+    "rip-30": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "f3815837fb269645da061464a1ab45c5e7e5360cdd1fff1813ade6ee7ca87e71"
     }
   },
   "written_by": {
@@ -6736,6 +7255,9 @@
       "claude-opus-5-5"
     ],
     "rip-29": [
+      "claude-opus-5-5"
+    ],
+    "rip-30": [
       "claude-opus-5-5"
     ]
   },
@@ -6846,11 +7368,15 @@
     },
     "rip-28": {
       "on": "2026-12-10",
-      "judged_sha256": "824c8290b581c154e0bd9c8e89a8b471a4f8d8f286f5653e114dc6f891742d8d"
+      "judged_sha256": "968cc6b4475dacbed23297e7f0fe47c5cf3f4055c0fdb272bb73481f1fbbee30"
     },
     "rip-29": {
       "on": "2026-12-10",
       "judged_sha256": "0fd30fa5adcc8812932d5c9838f21ec0916cbd34fe0424e5f57d92c63fbf98eb"
+    },
+    "rip-30": {
+      "on": "2026-12-10",
+      "judged_sha256": "f3815837fb269645da061464a1ab45c5e7e5360cdd1fff1813ade6ee7ca87e71"
     }
   }
 }

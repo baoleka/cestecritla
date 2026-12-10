@@ -66,6 +66,8 @@ const APP_PATHS: readonly string[] = [
   // shortest forms of the file part of a reworked page (PLAN-QUOI-DIRE §10).
   '/r/europe/',
   '/r/radicalite/',
+  // The one block of studies and judges, and the one page that names parties (D23.79).
+  '/r/extreme-gauche/',
   '/r/rip-01/',
   '/mot/',
   '/mot/regle-verte/',

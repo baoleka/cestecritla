@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 49,
-    "words": 1057
+    "count": 50,
+    "words": 1076
   },
   "quotes": [
     {
@@ -298,6 +298,16 @@
       ]
     },
     {
+      "id": "p5c1-s02-m01",
+      "text": "Convoquer un référendum (article 11) pour engager le processus constituant et décider des modalités de composition de l’Assemblée constituante",
+      "words": 19,
+      "sha256": "c27c1a2a0f7abc1fa5fd95e7464eaf277375a043516e93653a91642860dc7767",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique:~:text=Convoquer%20un%20r%C3%A9f%C3%A9rendum%20(article%E2%80%AF11",
+      "used_by": [
+        "riposte:rip-30"
+      ]
+    },
+    {
       "id": "p5c1-s02-m02",
       "text": "Le projet de Constitution proposé par la Constituante sera soumis à référendum après ses travaux",
       "words": 15,
@@ -305,7 +315,8 @@
       "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique:~:text=Le%20projet%20de%20Constitution",
       "used_by": [
         "mot:6e-republique",
-        "riposte:rip-08"
+        "riposte:rip-08",
+        "riposte:rip-30"
       ]
     },
     {

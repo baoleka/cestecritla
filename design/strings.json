@@ -1,7 +1,7 @@
 {
   "$meta": {
     "name": "C'est écrit là — kit de chaînes d'interface",
-    "version": "0.23.0",
+    "version": "0.24.0",
     "date": "2026-12-10",
     "supersedes": "0.20.0",
     "decisions": [
@@ -66,7 +66,9 @@
       "D9.9",
       "D21.1",
       "D22.8",
-      "D23.37"
+      "D23.37",
+      "D23.79",
+      "D23.80"
     ],
     "conventions_fr": "Clés anglaises en snake_case, triées par ordre de code, uniques. Valeurs françaises au tu, sauf les écrans atteints par un lien (home.link.*, link.*, q.link.*, play.link.*, mention IA), à l'impersonnel (D3.12). Espace insécable U+00A0 avant : ; ! ? » % et après « ; apostrophe droite convertie en ’ au rendu ; « … » en un caractère ; l'italique du titre du livre et du nom de l'app est posée par CSS. Chaque phrase fait 15 mots au plus (placeholder = un mot), sauf les clés de l'allowlist de scripts/check-strings.test.ts. Aucun emoji, sans exception (la clé easter et ses deux emojis sont retirées, D16.37).strawberry_milk (D16.20). Le mot « tortue » ne paraît que sous turtle.* et privacy.* (D16.11) ; aucune chaîne ne dit que le programme ne contient pas quelque chose. Aucun disclaimer de contenu (D0.1) : une mention décrit un mécanisme, jamais une réserve.",
     "placeholders_rule_fr": "Règle unique, appliquée clé par clé depuis la v0.5. Une valeur figée par une décision et qu'aucune porte de dépôt n'interdit d'écrire en clair EST écrite en clair : le pseudonyme « Baoleka » (about.who, concept.authorship.reviewed) et l'URL du dépôt (legal.license.code). Une valeur reste un placeholder dans deux cas seulement : elle est calculée au rendu ou au build (chapter, count, date, dates, model, n, nextChapter, parts, pollSponsor, pollster, read, reopenTime, section, term, title, topic, total, url, version), ou une porte de CI interdit sa forme littérale dans un fichier suivi — c'est le cas de {contactEmail}, que la porte « adresse e-mail dans un fichier suivi » (prompt-final.md §6, H-CNF-17c) ne tolère que sous forme de placeholder, et qui est résolu au build en contact@cestecritla.fr. Toute clé listée ici doit être réellement utilisée, et toute clé utilisée doit être listée : scripts/check-strings.test.ts échoue dans les deux sens.",
@@ -166,7 +168,8 @@
       "v0.20.0 (08/12/2026, PLAN-OBJECTIONS, lot C, D22.24 et D22.25, validées par l'éditeur) : about.ai_reviewed passe de « Vingt-trois » à « Vingt-cinq », avec les réponses 24 et 25. Aucune autre chaîne ne change : leurs blocs sont titrés par des genres qui existent déjà (« Ce que disent les rapports publics : », « Ce que disent les études : »).",
       "v0.21.0 (08/12/2026, PLAN-OBJECTIONS, lot D, D22.28 à D22.30, validées par l'éditeur) : une page qui ne cite que des juges est titrée « Ce que disent les juges : », et concept.authorship.courts (« Décisions de justice vérifiées contre leurs documents, liées sous chacune. ») le dit sous elle ; une page qui cite des rapports publics et des juges est titrée « Ce que disent les rapports publics et les juges : », et concept.authorship.reports_courts (« Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun. ») le dit sous elle. about.ai_reviewed passe de « Vingt-cinq » à « Vingt-huit », avec les réponses 27 à 29.",
       "v0.22.0 (09/12/2026, PLAN-QUOI-DIRE, lot 1 et lot 5, D23.15, D23.17 à D23.19, validées par l'éditeur) : une réponse refaite dit quoi répondre. riposte.say_label (« Tu peux répondre : ») titre la réponse du haut, dans son aplat violet, avec meta.ai_prepared (« Préparé avec une IA. ») ; riposte.comebacks_label (« Si on te répond… ») titre les relances ; riposte.unsure_label (« Et si tu ne sais pas : ») et riposte.unsure_say (« Je vérifie, et je te montre où c'est écrit. ») ferment les relances ; silence.replies (« Les réponses à dire reviennent après le vote. ») les remplace pendant le silence électoral (D23.6). Sous une réponse refaite qui n'écrit aucun chiffre, concept.authorship.accepted_no_figures (« Préparé avec une IA. Mesures citées vérifiées contre le livre. ») remplace concept.authorship.accepted, inchangée partout ailleurs.",
-      "v0.23.0 (10/12/2026, PLAN-QUOI-DIRE, lot 10, D23.37, validée par l'éditeur le 9 décembre) : support.chapter (« Le texte du chapitre ») nomme, dans « Où c'est écrit » et sous une réponse à dire, un paragraphe de l'introduction d'un chapitre, qu'aucune section ne porte ; il mène à la page officielle du chapitre, et le titre du chapitre reste sans lien : le site n'a pas de page de chapitre. Un tel paragraphe n'est jamais cité."
+      "v0.23.0 (10/12/2026, PLAN-QUOI-DIRE, lot 10, D23.37, validée par l'éditeur le 9 décembre) : support.chapter (« Le texte du chapitre ») nomme, dans « Où c'est écrit » et sous une réponse à dire, un paragraphe de l'introduction d'un chapitre, qu'aucune section ne porte ; il mène à la page officielle du chapitre, et le titre du chapitre reste sans lien : le site n'a pas de page de chapitre. Un tel paragraphe n'est jamais cité.",
+      "v0.24.0 (10/12/2026, PLAN-QUOI-DIRE après sa clôture, D23.79 et D23.80, validées par l'éditeur) : un cinquième genre de preuve, la circulaire du ministère. riposte.proofs_kind.circular (« les circulaires ») entre dans le titre du bloc, riposte.proofs_same.circular (« Même circulaire ») sous une deuxième circulaire ; sous une réponse qui cite des circulaires et des juges, concept.authorship.circulars_courts (« Circulaires et décisions de justice vérifiées contre leurs documents, liées sous chacune. ») ; sous une réponse qui cite des études et des juges, concept.authorship.studies_courts (« Études et décisions de justice vérifiées contre leurs documents, liées sous chacune. ») ; about.ai_reviewed dit « Vingt-neuf »."
     ],
     "status_fr": "v0.8 : les familles chat.*, game.* et turtle.* existent dans le kit avant leurs écrans ; elles sont relues à la construction de chacun (lots H, I, L, M), puis par l'éditeur sur l'aperçu. Les chaînes chat.* ne sont rendues que si data/2026/ask.json dit « chat » (D16.4, D16.51) ; easter.strawberry_milk, confirmée par l'éditeur le 13 novembre, a été retirée par lui le 14 après la session des personas (D16.37)."
   },
@@ -174,7 +177,7 @@
   "about.ai_limits": "L'IA peut se tromper sur un mot : ses phrases portent toujours la mention IA. Ce que prévoit le programme, les phrases écrites d'avance et le livre le disent.",
   "about.ai_line": "Quand tu demandes, des phrases écrites d'avance répondent. Une IA les a écrites et vérifiées. Si tu le demandes, une IA ({model}), hébergée chez Cloudflare, explique leurs mots.",
   "about.ai_method": "Chercher se fait sur ton téléphone. Quand tu demandes, la page envoie seulement les numéros des mesures trouvées. Notre serveur, chez Cloudflare, renvoie une phrase par mesure. Une IA a écrit chaque phrase d'avance, en lisant la mesure, puis l'a relue. Si tu le demandes, une IA ({model}) explique les mots de ces phrases. Elle reçoit ces phrases et les mots à expliquer, jamais ta question. Elle ne lit jamais le livre. Un contrôle relit ce qu'elle écrit : rien ne doit parler à la place du programme. Une seule phrase refusée, et aucune explication ne s'affiche.",
-  "about.ai_reviewed": "Vingt-huit objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ».",
+  "about.ai_reviewed": "Vingt-neuf objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ».",
   "about.contact_lead": "Une question, une erreur repérée : écris-nous.",
   "about.corpus_version": "Texte à jour au {date}, vérifié section par section.",
   "about.gists_game": "Le jeu montre aussi de ces phrases, sur ses cartes. Chacune dit une mesure où le mot est écrit.",
@@ -309,6 +312,7 @@
   "common.skip": "Passer",
   "concept.authorship.accepted": "Préparé avec une IA. Mesures citées et chiffres vérifiés contre le livre.",
   "concept.authorship.accepted_no_figures": "Préparé avec une IA. Mesures citées vérifiées contre le livre.",
+  "concept.authorship.circulars_courts": "Circulaires et décisions de justice vérifiées contre leurs documents, liées sous chacune.",
   "concept.authorship.courts": "Décisions de justice vérifiées contre leurs documents, liées sous chacune.",
   "concept.authorship.pending": "Pas encore validé pour publication",
   "concept.authorship.reports": "Chiffres des rapports vérifiés contre leurs documents, liés sous chacun.",
@@ -316,6 +320,7 @@
   "concept.authorship.reviewed": "Rédigé par nous, relu par Baoleka",
   "concept.authorship.statistics_reports": "Chiffres des statistiques et des rapports vérifiés contre leurs documents, liés sous chacun.",
   "concept.authorship.studies": "Chiffres des études vérifiés contre leurs documents, liés sous chacun.",
+  "concept.authorship.studies_courts": "Études et décisions de justice vérifiées contre leurs documents, liées sous chacune.",
   "concept.authorship.studies_reports": "Chiffres des études et des rapports vérifiés contre leurs documents, liés sous chacun.",
   "concept.authorship.studies_reports_courts": "Chiffres et décisions de justice vérifiés contre leurs documents, liés sous chacun.",
   "concept.explorable.hint": "Le curseur n'a pas d'unité : il montre le principe, pas des chiffres.",
@@ -675,11 +680,13 @@
   "riposte.next": "Objection suivante",
   "riposte.objection_label": "On te dit :",
   "riposte.position": "{n} sur {total}",
+  "riposte.proofs_kind.circular": "les circulaires",
   "riposte.proofs_kind.court": "les juges",
   "riposte.proofs_kind.report": "les rapports publics",
   "riposte.proofs_kind.statistic": "les statistiques publiques",
   "riposte.proofs_kind.study": "les études",
   "riposte.proofs_label": "Ce que disent {sources} :",
+  "riposte.proofs_same.circular": "Même circulaire",
   "riposte.proofs_same.report": "Même rapport",
   "riposte.proofs_same.statistic": "Même série",
   "riposte.proofs_same.study": "Même étude",
