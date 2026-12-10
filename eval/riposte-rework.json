@@ -42,37 +42,47 @@
     "rip-02": [
       {
         "from": "answer.1",
-        "text": "Le texte rétablit la retraite à 60 ans à taux plein, avec 40 annuités de cotisation."
+        "text": "Le texte rétablit la retraite à 60 ans à taux plein, avec 40 annuités de cotisation.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il nomme des recettes : la fin des avantages fiscaux de la capitalisation, et la compensation des exonérations de cotisations."
+        "text": "Il nomme des recettes : la fin des avantages fiscaux de la capitalisation, et la compensation des exonérations de cotisations.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas avancer un coût en milliards de tête : la section n'en donne pas."
+        "text": "Ne pas avancer un coût en milliards de tête : la section n'en donne pas.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire « ça ne coûte rien »."
+        "text": "Ne pas dire « ça ne coûte rien ».",
+        "to": "comebacks.1"
       }
     ],
     "rip-03": [
       {
         "from": "answer.1",
-        "text": "Le programme dit où il prend l'argent : niches fiscales passées au crible, taxe sur les superprofits, fraude et évasion fiscales en priorité."
+        "text": "Le programme dit où il prend l'argent : niches fiscales passées au crible, taxe sur les superprofits, fraude et évasion fiscales en priorité.",
+        "to": "answer",
+        "why": "La tournure « dit où il prend l'argent » est retirée : la page officielle présente ces mesures par le principe de progressivité, pas comme un plan de financement, et « en priorité » n'est écrit que de la fraude. Les mesures restent décrites, la taxe sur les superprofits avec sa condition."
       },
       {
         "from": "answer.2",
-        "text": "Pour la dette publique, il réinstaure un circuit du Trésor, hors des marchés financiers."
+        "text": "Pour la dette publique, il réinstaure un circuit du Trésor, hors des marchés financiers.",
+        "to": "reply",
+        "why": "« hors des marchés financiers » devient, dans la réponse à dire, « pour la sortir de la main des marchés financiers », l'image de la mesure : « hors » disait plus. « Ce que dit le texte » ne garde que le circuit du Trésor."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas improviser un chiffrage global : ces sections n'en contiennent pas."
+        "text": "Ne pas improviser un chiffrage global : ces sections n'en contiennent pas.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.2",
-        "text": "Citer les recettes que le texte nomme."
+        "text": "Citer les recettes que le texte nomme.",
+        "to": "reply"
       }
     ],
     "rip-04": [
@@ -124,23 +134,29 @@
     "rip-06": [
       {
         "from": "answer.1",
-        "text": "Le programme renforce les effectifs spécialisés contre la criminalité organisée, les trafics et la délinquance financière."
+        "text": "Le programme renforce les effectifs spécialisés contre la criminalité organisée, les trafics et la délinquance financière.",
+        "to": "reply"
       },
       {
         "from": "answer.2",
-        "text": "Il double les moyens de la police scientifique."
+        "text": "Il double les moyens de la police scientifique.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il porte à deux ans la formation des gardiens de la paix et rétablit la police de proximité."
+        "text": "Il porte à deux ans la formation des gardiens de la paix et rétablit la police de proximité.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas cacher la mesure clé : elle rétablit la police de proximité et démantèle les BAC et les BRAV-M."
+        "text": "Ne pas cacher la mesure clé : elle rétablit la police de proximité et démantèle les BAC et les BRAV-M.",
+        "to": "answer"
       },
       {
         "from": "avoid.2",
-        "text": "Commencer par les effectifs et la formation."
+        "text": "Commencer par les effectifs et la formation.",
+        "to": "order",
+        "why": "La réponse commence par les effectifs spécialisés et la police scientifique ; la police de proximité et le démantèlement des BAC sont dans « Ce que dit le texte » et sous une relance."
       }
     ],
     "rip-07": [
@@ -197,23 +213,31 @@
     "rip-09": [
       {
         "from": "answer.1",
-        "text": "Le programme garantit des prix planchers aux agriculteurs."
+        "text": "Le programme garantit des prix planchers aux agriculteurs.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il encadre les marges de l'agroalimentaire et de la grande distribution."
+        "text": "Il encadre les marges de l'agroalimentaire et de la grande distribution.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il reprend les dettes de ceux qui sont passés au 100 % bio et vise 500 000 emplois agricoles."
+        "text": "Il reprend les dettes de ceux qui sont passés au 100 % bio et vise 500 000 emplois agricoles.",
+        "to": "answer",
+        "why": "« 500 000 emplois agricoles » reste dans « Ce que dit le texte » ; la reprise des dettes des exploitants convertis au 100 % bio n'y est plus dite, et la mesure reste dans « Où c'est écrit » : un retrait partiel, décidé sous le mandat."
       },
       {
         "from": "avoid.1",
-        "text": "Face à un agriculteur, commencer par le revenu : prix planchers, marges encadrées."
+        "text": "Face à un agriculteur, commencer par le revenu : prix planchers, marges encadrées.",
+        "to": "order",
+        "why": "La réponse à dire commence par le revenu : les prix planchers, puis les marges encadrées."
       },
       {
         "from": "avoid.2",
-        "text": "Les pesticides viennent après."
+        "text": "Les pesticides viennent après.",
+        "to": "order",
+        "why": "Les pesticides ne viennent ni dans la réponse à dire ni dans une relance : la page met le revenu d'abord."
       }
     ],
     "rip-10": [
@@ -243,37 +267,49 @@
     "rip-11": [
       {
         "from": "answer.1",
-        "text": "Le programme garantit la liberté de conscience et une application stricte de la laïcité."
+        "text": "Le programme garantit la liberté de conscience et une application stricte de la laïcité.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il refuse les financements publics des édifices religieux."
+        "text": "Il refuse les financements publics des édifices religieux.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il abroge le concordat d'Alsace-Moselle."
+        "text": "Il abroge le concordat d'Alsace-Moselle.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas reprendre le mot de l'accusation ni débattre d'une religion : lire la mesure clé."
+        "text": "Ne pas reprendre le mot de l'accusation ni débattre d'une religion : lire la mesure clé.",
+        "to": "rule",
+        "why": "La réponse ne reprend pas le mot de l'accusation et ne nomme aucune religion ; elle s'ouvre sur la mesure clé."
       }
     ],
     "rip-12": [
       {
         "from": "answer.1",
-        "text": "Le chapitre Europe prévoit un droit d'objection : le Parlement français peut suspendre certaines règles européennes, le temps de les réviser."
+        "text": "Le chapitre Europe prévoit un droit d'objection : le Parlement français peut suspendre certaines règles européennes, le temps de les réviser.",
+        "to": "comebacks.3",
+        "why": "« peut suspendre » devient « vote sur la suspension… quand elle est indispensable au programme » : le texte écrit un vote et une condition."
       },
       {
         "from": "answer.2",
-        "text": "Il propose aussi de changer les traités."
+        "text": "Il propose aussi de changer les traités.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Tout accord est soumis à référendum."
+        "text": "Tout accord est soumis à référendum.",
+        "to": "answer",
+        "why": "« Tout accord » devient l'accord sur de nouveaux traités : c'est lui que le texte soumet à référendum."
       },
       {
         "from": "avoid.1",
-        "text": "Ne dire ni « on restera quoi qu'il arrive » ni « on sortira » : le texte parle de suspension, de négociation et de référendum."
+        "text": "Ne dire ni « on restera quoi qu'il arrive » ni « on sortira » : le texte parle de suspension, de négociation et de référendum.",
+        "to": "reply",
+        "why": "La réponse dit ce que le chapitre écrit : pas de sortie de l'Union ni de la zone euro, et le programme appliqué même si les traités ne le permettent pas."
       }
     ],
     "rip-13": [
@@ -307,19 +343,24 @@
     "rip-14": [
       {
         "from": "answer.1",
-        "text": "Le programme encadre les loyers partout, à la baisse dans les grandes villes."
+        "text": "Le programme encadre les loyers partout, à la baisse dans les grandes villes.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il protège aussi le bailleur : une garantie universelle couvre les impayés."
+        "text": "Il protège aussi le bailleur : une garantie universelle couvre les impayés.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il produit 200 000 logements publics par an pendant 5 ans."
+        "text": "Il produit 200 000 logements publics par an pendant 5 ans.",
+        "to": "reply"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire « les propriétaires paieront » : la garantie des loyers les protège aussi."
+        "text": "Ne pas dire « les propriétaires paieront » : la garantie des loyers les protège aussi.",
+        "to": "reply",
+        "why": "La réponse à dire dit que la garantie est un filet de sécurité contre les impayés pour les propriétaires comme pour les locataires ; la consigne de ne pas dire « les propriétaires paieront » n'est plus donnée : la page ne dit pas qui paie la baisse des loyers. Un retrait partiel, décidé sous le mandat."
       }
     ],
     "rip-15": [
@@ -780,127 +821,161 @@
     "rip-21": [
       {
         "from": "answer.1",
-        "text": "Le texte met en place le récépissé de contrôle d'identité, contre le contrôle au faciès."
+        "text": "Le texte met en place le récépissé de contrôle d'identité, contre le contrôle au faciès.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il l'entoure de formation, de contrôle et de sanctions ; la formation des policiers contre les discriminations devient un brevet obligatoire."
+        "text": "Il l'entoure de formation, de contrôle et de sanctions ; la formation des policiers contre les discriminations devient un brevet obligatoire.",
+        "to": "comebacks.2"
       },
       {
         "from": "answer.3",
-        "text": "Il remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, qui pourra sanctionner les agents fautifs."
+        "text": "Il remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, qui pourra sanctionner les agents fautifs.",
+        "to": "answer"
       },
       {
         "from": "answer.4",
-        "text": "Il met fin à la politique du chiffre et aux primes aux résultats : les agents seront évalués sur la qualité du service rendu."
+        "text": "Il met fin à la politique du chiffre et aux primes aux résultats : les agents seront évalués sur la qualité du service rendu.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire que la Cour des comptes recommande le récépissé : elle évoque d'autres évolutions possibles."
+        "text": "Ne pas dire que la Cour des comptes recommande le récépissé : elle évoque d'autres évolutions possibles.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire que le Conseil d'État a condamné l'État : il a rejeté la requête."
+        "text": "Ne pas dire que le Conseil d'État a condamné l'État : il a rejeté la requête.",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas citer l'écart des jeunes hommes sans dire qu'il combine l'âge, le sexe et l'origine perçue."
+        "text": "Ne pas citer l'écart des jeunes hommes sans dire qu'il combine l'âge, le sexe et l'origine perçue.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas reprendre les chiffres de l'ancienne enquête du Défenseur des droits : selon lui, l'écart a baissé car les autres sont plus souvent contrôlés."
+        "text": "Ne pas reprendre les chiffres de l'ancienne enquête du Défenseur des droits : selon lui, l'écart a baissé car les autres sont plus souvent contrôlés.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas dire que le récépissé ne coûte rien : selon la Cour des comptes, il prend du temps, et son efficacité suppose un nouveau fichier."
+        "text": "Ne pas dire que le récépissé ne coûte rien : selon la Cour des comptes, il prend du temps, et son efficacité suppose un nouveau fichier.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.6",
-        "text": "Ne pas dire qu'il laissera le nombre de contrôles inchangé : selon elle, son coût dissuaderait de les multiplier."
+        "text": "Ne pas dire qu'il laissera le nombre de contrôles inchangé : selon elle, son coût dissuaderait de les multiplier.",
+        "to": "comebacks.0"
       },
       {
         "from": "studies.lead.1",
-        "text": "Le Défenseur des droits décrit des contrôles nombreux, souvent inexpliqués, inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire."
+        "text": "Le Défenseur des droits décrit des contrôles nombreux, souvent inexpliqués, inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "La Cour des comptes rapporte à quoi le récépissé sert à l'étranger."
+        "text": "La Cour des comptes rapporte à quoi le récépissé sert à l'étranger.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2024, en France métropolitaine, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans."
+        "text": "En 2024, en France métropolitaine, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "Ils étaient 16 % en 2016."
+        "text": "Ils étaient 16 % en 2016.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "La hausse touche toutes les catégories de population ; elle tient surtout à de simples vérifications d'identité."
+        "text": "La hausse touche toutes les catégories de population ; elle tient surtout à de simples vérifications d'identité.",
+        "to": "studies.items.0.limit",
+        "why": "La limite garde la part des simples vérifications d'identité ; « toutes les catégories de population » n'est plus dit : l'annexe de l'enquête (p. 26) ne trouve pas de hausse significative pour plusieurs groupes. Un retrait partiel."
       },
       {
         "from": "studies.items.0.4",
-        "text": "Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué."
+        "text": "Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.1.1",
-        "text": "En 2024, à autres facteurs égaux, les personnes perçues comme noires, arabes ou maghrébines avaient 30 % de risque en plus d'être contrôlées."
+        "text": "En 2024, à autres facteurs égaux, les personnes perçues comme noires, arabes ou maghrébines avaient 30 % de risque en plus d'être contrôlées.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.2",
-        "text": "En combinant l'âge, le sexe et l'origine perçue, les jeunes hommes ainsi perçus en avaient 4 fois plus que le reste de la population."
+        "text": "En combinant l'âge, le sexe et l'origine perçue, les jeunes hommes ainsi perçus en avaient 4 fois plus que le reste de la population.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.3",
-        "text": "Pour un contrôle « poussé », avec fouille ou palpation par exemple, c'était 12 fois plus."
+        "text": "Pour un contrôle « poussé », avec fouille ou palpation par exemple, c'était 12 fois plus.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.2.1",
-        "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi d'autres objectifs, « y compris au bénéfice des forces de sécurité intérieure »."
+        "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi d'autres objectifs, « y compris au bénéfice des forces de sécurité intérieure ».",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "Il permet d'« établir des statistiques détaillées sur les pratiques de contrôle et leurs effets »."
+        "text": "Il permet d'« établir des statistiques détaillées sur les pratiques de contrôle et leurs effets ».",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.3",
-        "text": "Selon elle, ces motivations « pourraient trouver à s'appliquer en France »."
+        "text": "Selon elle, ces motivations « pourraient trouver à s'appliquer en France ».",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.4",
-        "text": "Le ministère de l'intérieur s'opposait au récépissé, « compte tenu de la charge » qu'il imposerait aux policiers et aux gendarmes."
+        "text": "Le ministère de l'intérieur s'opposait au récépissé, « compte tenu de la charge » qu'il imposerait aux policiers et aux gendarmes.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.3.1",
-        "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles fondés sur des caractéristiques physiques associées à une origine réelle ou supposée."
+        "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles fondés sur des caractéristiques physiques associées à une origine réelle ou supposée.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "Faute de traçabilité des contrôles, il s'est fondé sur des témoignages et des rapports, dont les études du Défenseur des droits."
+        "text": "Faute de traçabilité des contrôles, il s'est fondé sur des témoignages et des rapports, dont les études du Défenseur des droits.",
+        "to": "comebacks.1"
       },
       {
         "from": "studies.items.3.3",
-        "text": "Il n'a pas retenu le caractère « systémique » ou « généralisé » qu'affirmaient les associations à l'origine de la requête."
+        "text": "Il n'a pas retenu le caractère « systémique » ou « généralisé » qu'affirmaient les associations à l'origine de la requête.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Mais il n'y a pas vu de simples « cas isolés » : il y a vu « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires »."
+        "text": "Mais il n'y a pas vu de simples « cas isolés » : il y a vu « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires ».",
+        "to": "studies.items.3",
+        "why": "Le fait garde « cas isolés » ; « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires » n'est plus dite. Un retrait partiel."
       },
       {
         "from": "studies.items.3.5",
-        "text": "Il a rejeté la requête."
+        "text": "Il a rejeté la requête.",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "studies.items.3.6",
-        "text": "Selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient le rôle du juge d'une action de groupe."
+        "text": "Selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient le rôle du juge d'une action de groupe.",
+        "to": "studies.items.3.limit"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour la Cour des comptes, la nécessité des contrôles fait consensus au sein des forces de sécurité."
+        "text": "Pour la Cour des comptes, la nécessité des contrôles fait consensus au sein des forces de sécurité.",
+        "to": "dropped",
+        "why": "La clôture assemblait deux passages de la Cour des comptes autour d'un « Pourtant » qui n'était pas le sien ; elle garde le second, tel qu'elle l'écrit."
       },
       {
         "from": "studies.close.2",
-        "text": "Pourtant, elles ne se sont pas donné les moyens de tous les recenser, ni « d'en comprendre les motifs et d'en analyser les résultats »."
+        "text": "Pourtant, elles ne se sont pas donné les moyens de tous les recenser, ni « d'en comprendre les motifs et d'en analyser les résultats ».",
+        "to": "studies.close"
       }
     ],
     "rip-22": [
@@ -1167,163 +1242,214 @@
     "rip-24": [
       {
         "from": "answer.1",
-        "text": "Le texte garantit l'accès à l'aide médicale d'État."
+        "text": "Le texte garantit l'accès à l'aide médicale d'État.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial."
+        "text": "Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers."
+        "text": "Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
+        "to": "answer"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne."
+        "text": "Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer."
+        "text": "Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles."
+        "text": "Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles.",
+        "to": "rule",
+        "why": "Aucune phrase ne donne un taux de rejet après contrôle : il se lirait comme un taux de fraude."
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas avancer une part du budget de l'État calculée de tête."
+        "text": "Ne pas avancer une part du budget de l'État calculée de tête.",
+        "to": "rule",
+        "why": "Aucune phrase ne donne une part du budget de l'État."
       },
       {
         "from": "avoid.5",
-        "text": "Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent."
+        "text": "Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent.",
+        "to": "rule",
+        "why": "Aucune phrase ne dit que personne ne vient en France pour se soigner."
       },
       {
         "from": "avoid.6",
-        "text": "Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité."
+        "text": "Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité.",
+        "to": "comebacks.3"
       },
       {
         "from": "avoid.7",
-        "text": "Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate."
+        "text": "Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate.",
+        "to": "rule",
+        "why": "Aucune phrase ne compare cette aide avec celles des pays voisins."
       },
       {
         "from": "avoid.8",
-        "text": "Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle."
+        "text": "Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle.",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.lead.1",
-        "text": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas."
+        "text": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État."
+        "text": "Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an."
+        "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "Les soins à l'hôpital en représentaient 65 %."
+        "text": "Les soins à l'hôpital en représentaient 65 %.",
+        "to": "dropped",
+        "why": "Le bloc garde le montant et sa hausse ; la part des soins à l'hôpital n'est plus dite."
       },
       {
         "from": "studies.items.0.3",
-        "text": "Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %."
+        "text": "Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.4",
-        "text": "La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard."
+        "text": "La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard.",
+        "to": "dropped",
+        "why": "Les contrôles au hasard ne sont plus dits : un taux de rejet se lit comme un taux de fraude, ce que « ne pas dire » interdisait ; la relance sur la fraude cite la Cour des comptes."
       },
       {
         "from": "studies.items.0.5",
-        "text": "Parmi eux, 2 % présentaient une anomalie et ont été rejetés."
+        "text": "Parmi eux, 2 % présentaient une anomalie et ont été rejetés.",
+        "to": "dropped",
+        "why": "Avec la phrase d'avant."
       },
       {
         "from": "studies.items.1.1",
-        "text": "Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations."
+        "text": "Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations.",
+        "to": "dropped",
+        "why": "La relance sur la fraude s'en tient à ce que la mission a trouvé ; le jugement de la Cour sur la vérification des déclarations n'est plus dit."
       },
       {
         "from": "studies.items.1.2",
-        "text": "Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment."
+        "text": "Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment.",
+        "to": "dropped",
+        "why": "Avec la phrase d'avant."
       },
       {
         "from": "studies.items.1.3",
-        "text": "Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient."
+        "text": "Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.4",
-        "text": "Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie."
+        "text": "Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.5",
-        "text": "Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025."
+        "text": "Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025.",
+        "to": "studies.items.1"
       },
       {
         "from": "studies.items.1.6",
-        "text": "Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle."
+        "text": "Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle.",
+        "to": "studies.items.1.limit"
       },
       {
         "from": "studies.items.1.7",
-        "text": "Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette."
+        "text": "Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette.",
+        "to": "dropped",
+        "why": "Le fait dit les crédits sous-évalués et la dette ; la recommandation de la Cour sur le budget n'est plus dite."
       },
       {
         "from": "studies.items.2.1",
-        "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires »."
+        "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ».",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.2.2",
-        "text": "Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière."
+        "text": "Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière.",
+        "to": "dropped",
+        "why": "La conclusion de la mission, citée en entier, dit l'augmentation récente du nombre de bénéficiaires ; son pourcentage depuis 2015 n'est plus dit."
       },
       {
         "from": "studies.items.2.3",
-        "text": "Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles »."
+        "text": "Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles ».",
+        "to": "comebacks.2"
       },
       {
         "from": "studies.items.2.4",
-        "text": "Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France."
+        "text": "Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.2.5",
-        "text": "Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État."
+        "text": "Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État.",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.2.6",
-        "text": "Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent »."
+        "text": "Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent ».",
+        "to": "studies.items.2.limit"
       },
       {
         "from": "studies.items.2.7",
-        "text": "Elle jugeait que le dispositif « mérite d'être adapté »."
+        "text": "Elle jugeait que le dispositif « mérite d'être adapté ».",
+        "to": "studies.items.2"
       },
       {
         "from": "studies.items.3.1",
-        "text": "Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée."
+        "text": "Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.2",
-        "text": "L'ampleur de ce basculement « reste à évaluer », précise-t-elle."
+        "text": "L'ampleur de ce basculement « reste à évaluer », précise-t-elle.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.3",
-        "text": "Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville."
+        "text": "Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.4",
-        "text": "Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État."
+        "text": "Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État.",
+        "to": "studies.items.3"
       },
       {
         "from": "studies.items.3.5",
-        "text": "Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration »."
+        "text": "Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ».",
+        "to": "comebacks.3"
       },
       {
         "from": "studies.items.3.6",
-        "text": "Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit »."
+        "text": "Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ».",
+        "to": "comebacks.3"
       },
       {
         "from": "studies.items.3.7",
-        "text": "Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration."
+        "text": "Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration.",
+        "to": "comebacks.3"
       },
       {
         "from": "studies.close.1",
-        "text": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France »."
+        "text": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France ».",
+        "to": "studies.close"
       }
     ],
     "rip-25": [
@@ -1683,105 +1809,136 @@
     "rip-28": [
       {
         "from": "answer.1",
-        "text": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen."
+        "text": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen.",
+        "to": "reply"
       },
       {
         "from": "answer.2",
-        "text": "Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire."
+        "text": "Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire.",
+        "to": "reply"
       },
       {
         "from": "answer.3",
-        "text": "Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent."
+        "text": "Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent.",
+        "to": "answer",
+        "why": "« Ce que dit le texte » garde les dispositions qui, selon le texte, ont instauré un état d'urgence permanent ; l'évaluation des lois déjà adoptées n'est plus dite. Un retrait partiel."
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement."
+        "text": "Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement.",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche »."
+        "text": "Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche ».",
+        "to": "comebacks.2"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas comparer avec d'autres partis : l'objection porte sur ce programme."
+        "text": "Ne pas comparer avec d'autres partis : l'objection porte sur ce programme.",
+        "to": "rule",
+        "why": "Aucune phrase ne compare ce programme à d'autres partis."
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police."
+        "text": "Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police.",
+        "to": "comebacks.1"
       },
       {
         "from": "studies.lead.1",
-        "text": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme."
+        "text": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.lead.2",
-        "text": "Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné."
+        "text": "Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné.",
+        "to": "studies.lead"
       },
       {
         "from": "studies.items.0.1",
-        "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement."
+        "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement.",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.2",
-        "text": "Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné »."
+        "text": "Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ».",
+        "to": "studies.items.0"
       },
       {
         "from": "studies.items.0.3",
-        "text": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche »."
+        "text": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ».",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "studies.items.0.4",
-        "text": "Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations."
+        "text": "Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations.",
+        "to": "studies.items.0.limit"
       },
       {
         "from": "studies.items.0.5",
-        "text": "Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes."
+        "text": "Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes.",
+        "to": "dropped",
+        "why": "La limite dit ce que le juge a examiné ; que le ministre n'ait pas eu à tenir compte des alliances d'élections précédentes n'est plus dit."
       },
       {
         "from": "studies.close.1",
-        "text": "Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée »."
+        "text": "Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée ».",
+        "to": "studies.close",
+        "why": "La clôture le dit sans citer : les nuances du ministère diffèrent de l'étiquette que chaque candidat choisit ; à quoi elles servent, regrouper les résultats « d'une élection déterminée », est dit sous la relance sur le Conseil d'État."
       }
     ],
     "rip-29": [
       {
         "from": "answer.1",
-        "text": "Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme."
+        "text": "Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme.",
+        "to": "answer"
       },
       {
         "from": "answer.2",
-        "text": "Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes."
+        "text": "Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes.",
+        "to": "answer"
       },
       {
         "from": "answer.3",
-        "text": "Il prévoit un milliard pour l'ensemble de ce plan."
+        "text": "Il prévoit un milliard pour l'ensemble de ce plan.",
+        "to": "answer"
       },
       {
         "from": "answer.4",
-        "text": "Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels."
+        "text": "Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels.",
+        "to": "reply"
       },
       {
         "from": "answer.5",
-        "text": "Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom."
+        "text": "Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom.",
+        "to": "reply"
       },
       {
         "from": "answer.6",
-        "text": "Il lui donne notamment pour objectif d'accompagner les victimes."
+        "text": "Il lui donne notamment pour objectif d'accompagner les victimes.",
+        "to": "reply"
       },
       {
         "from": "avoid.1",
-        "text": "Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan."
+        "text": "Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan.",
+        "to": "comebacks.0"
       },
       {
         "from": "avoid.2",
-        "text": "Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée."
+        "text": "Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée.",
+        "to": "comebacks.1"
       },
       {
         "from": "avoid.3",
-        "text": "Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures."
+        "text": "Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures.",
+        "to": "rule",
+        "why": "Aucune phrase ne parle à la place de personnes ni ne prête d'intention à qui fait ce reproche : chaque phrase dit ce qu'une mesure écrit."
       },
       {
         "from": "avoid.4",
-        "text": "Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite."
+        "text": "Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite.",
+        "to": "rule",
+        "why": "Aucune phrase ne cite d'enquête d'opinion : la page répond par le programme seul (D22.10)."
       }
     ]
   }

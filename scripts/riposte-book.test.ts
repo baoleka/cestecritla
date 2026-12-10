@@ -8,7 +8,13 @@
  */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { OPENED_SECTIONS, bookProblems, sectionOf, unopened } from './riposte-book.js';
+import {
+  OPENED_PARAGRAPHS,
+  OPENED_SECTIONS,
+  bookProblems,
+  sectionOf,
+  unopened,
+} from './riposte-book.js';
 
 const NB = String.fromCodePoint(0xa0);
 const BOOK = new Map([
@@ -51,6 +57,12 @@ void test('a section is named by the first two parts of a measure’s identifier
   // A support of another section is asked of the editor before that section is opened.
   assert.deepEqual(unopened({ supports: [{ id: 'p2c2-s02-m03' }, { id: 'p4c1-s01-m02' }] }), [
     'p4c1-s01-m02',
+  ]);
+  // One paragraph of a chapter's own introduction, for « europe » (D23.37) — that one, no other.
+  assert.deepEqual(OPENED_PARAGRAPHS, ['p6c1-p04']);
+  assert.deepEqual(unopened({ supports: [{ id: 'p6c1-p04' }, { id: 'p6c1-s02-m01' }] }), []);
+  assert.deepEqual(unopened({ supports: [{ id: 'p6c1-p03' }, { id: 'p6c1-s02-m01' }] }), [
+    'p6c1-p03',
   ]);
 });
 

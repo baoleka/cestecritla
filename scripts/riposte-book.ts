@@ -82,14 +82,20 @@ export const OPENED_SECTIONS: readonly string[] = [
   'p6c3-s02',
 ];
 
+/**
+ * The paragraphs of a chapter's own introduction the editor opened to the session, alone: one,
+ * for « europe » (D23.37, 9/12/2026) — no section holds them.
+ */
+export const OPENED_PARAGRAPHS: readonly string[] = ['p6c1-p04'];
+
 /** The section of a measure: « p2c2-s02 » for « p2c2-s02-m03 » and for « p2c2-s02-m03.s1 ». */
 export const sectionOf = (id: string): string => id.split('-').slice(0, 2).join('-');
 
-/** The supports of an answer that are in no section the editor opened. */
+/** The supports of an answer that are in no section, and no paragraph, the editor opened. */
 export const unopened = (entry: { supports: readonly { id: string }[] }): string[] =>
   entry.supports
     .map((support) => support.id)
-    .filter((id) => !OPENED_SECTIONS.includes(sectionOf(id)));
+    .filter((id) => !OPENED_SECTIONS.includes(sectionOf(id)) && !OPENED_PARAGRAPHS.includes(id));
 
 type Entry = Sourced & Judged & { id: string };
 
@@ -141,9 +147,14 @@ function main(argv: readonly string[]): number {
   const wanted = new Set(spoken.flatMap((entry) => entry.supports.map((support) => support.id)));
   const corpus = JSON.parse(readFileSync(BOOK_PATH, 'utf8')) as PrivateCorpus;
   const measures = new Map(
-    corpus.sections
-      .filter((section) => OPENED_SECTIONS.includes(section.id))
-      .flatMap((section) => flatItems(section.items))
+    [
+      ...corpus.sections
+        .filter((section) => OPENED_SECTIONS.includes(section.id))
+        .flatMap((section) => flatItems(section.items)),
+      ...corpus.chapters
+        .flatMap((chapter) => chapter.items)
+        .filter((item) => OPENED_PARAGRAPHS.includes(item.id)),
+    ]
       .filter((item) => wanted.has(item.id))
       .map((item) => [item.id, item.text]),
   );

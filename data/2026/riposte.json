@@ -115,8 +115,48 @@
       "slug": "retraites",
       "theme": "Retraites",
       "objection": "« La retraite à 60 ans, c'est infinançable »",
+      "reply": {
+        "text": "Le programme rétablit la retraite à 60 ans à taux plein, avec 40 annuités de cotisation. La même section nomme des recettes : la fin des avantages fiscaux de la capitalisation, et la compensation des exonérations de cotisations.",
+        "rests_on": [
+          {
+            "on": "p3c1-s07-k01"
+          },
+          {
+            "on": "p3c1-s07-m03"
+          },
+          {
+            "on": "p3c1-s07-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et ça coûte combien ? »",
+          "reply": {
+            "text": "La section fixe un âge, 60 ans, et une durée, 40 annuités. Elle ne donne pas de montant.",
+            "rests_on": [
+              {
+                "on": "p3c1-s07-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Donc, pour toi, ça ne coûte rien ? »",
+          "reply": {
+            "text": "Si : la section nomme elle-même des recettes pour financer le système par répartition. Elle ne chiffre ni la mesure ni ces recettes.",
+            "rests_on": [
+              {
+                "on": "p3c1-s07-m03"
+              },
+              {
+                "on": "p3c1-s07-m04"
+              }
+            ]
+          }
+        }
+      ],
       "answer": "Le texte rétablit la retraite à 60 ans à taux plein, avec 40 annuités de cotisation. Il nomme des recettes : la fin des avantages fiscaux de la capitalisation, et la compensation des exonérations de cotisations.",
-      "avoid": "Ne pas avancer un coût en milliards de tête : la section n'en donne pas. Ne pas dire « ça ne coûte rien ».",
       "supports": [
         {
           "id": "p3c1-s07-k01",
@@ -136,7 +176,7 @@
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -144,8 +184,65 @@
       "slug": "dette",
       "theme": "Dette et financement",
       "objection": "« Ils vont ruiner le pays, c'est infinançable »",
-      "answer": "Le programme dit où il prend l'argent : niches fiscales passées au crible, taxe sur les superprofits, fraude et évasion fiscales en priorité. Pour la dette publique, il réinstaure un circuit du Trésor, hors des marchés financiers.",
-      "avoid": "Ne pas improviser un chiffrage global : ces sections n'en contiennent pas. Citer les recettes que le texte nomme.",
+      "reply": {
+        "text": "Le programme passe les niches fiscales au crible et supprime celles qui sont injustes, socialement inefficaces ou nuisibles à l'écologie. Il renforce massivement les moyens du contrôle fiscal, contre la fraude et l'évasion. Pour la dette, il réinstaure un circuit du Trésor, pour la sortir de la main des marchés financiers.",
+        "rests_on": [
+          {
+            "on": "p2c2-s02-m08"
+          },
+          {
+            "on": "p2c2-s02-m13"
+          },
+          {
+            "on": "p2c3-s04-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et ça rapporte combien, tout ça ? »",
+          "reply": {
+            "text": "Le texte rétablit et renforce l'impôt de solidarité sur la fortune, et impose les revenus du capital comme ceux du travail. Il taxe aussi les superprofits des grandes entreprises, quand leurs bénéfices bondissent pendant une crise. Ces mesures ne donnent pas de montant.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m02"
+              },
+              {
+                "on": "p2c2-s02-m04"
+              },
+              {
+                "on": "p2c2-s02-m10"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« La fraude, tout le monde promet de la récupérer. »",
+          "reply": {
+            "text": "Le texte renforce massivement le contrôle fiscal, en moyens humains et financiers. Si les négociations bloquent au niveau européen ou international, il assume des mesures unilatérales.",
+            "rests_on": [
+              {
+                "on": "p2c2-s02-m13"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les marchés feront monter les taux. »",
+          "reply": {
+            "text": "Le programme propose de modifier les traités, pour que la Banque centrale européenne achète de la dette publique sans les banques privées. Sans attendre ce changement, il demande qu'elle reprenne ses rachats de dettes des États, comme en 2015 et en 2020.",
+            "rests_on": [
+              {
+                "on": "p2c3-s04-k01"
+              },
+              {
+                "on": "p2c3-s04-m03"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte renforce le contrôle fiscal et taxe les superprofits des grandes entreprises en période de crise. Il passe les niches fiscales au crible ; pour celles qu'il garde, il change les réductions d'impôt en crédits d'impôt. Pour la dette, il réinstaure un circuit du Trésor.",
       "supports": [
         {
           "id": "p2c2-s02-m08",
@@ -163,12 +260,28 @@
           "id": "p2c3-s04-m04",
           "sha256": "7acd596377e5218d147a99ec3dff7632f6d4b49ed83b0ceff14d50f6272c5349",
           "quote": true
+        },
+        {
+          "id": "p2c3-s04-k01",
+          "sha256": "b119fa44a83830de1384753445e8bf2687a38fd616b7b83a54943719c9fae300"
+        },
+        {
+          "id": "p2c3-s04-m03",
+          "sha256": "9a2c05f9dd21788f1b585c11847e554b43c3ff6185c8ee43c20f7dac4b2e3b07"
+        },
+        {
+          "id": "p2c2-s02-m02",
+          "sha256": "3701e770bc2839b843965abfc400937a7befc547d46c1bf07e89c13290766cc0"
+        },
+        {
+          "id": "p2c2-s02-m04",
+          "sha256": "b4b0db0c29776c95ab0b9533ab5f38e8b9e4d545ddf874d97d1edcaa3991fabc"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -358,8 +471,65 @@
       "slug": "police",
       "theme": "Police et sécurité",
       "objection": "« Vous êtes anti-flics, laxistes sur la sécurité »",
-      "answer": "Le programme renforce les effectifs spécialisés contre la criminalité organisée, les trafics et la délinquance financière. Il double les moyens de la police scientifique. Il porte à deux ans la formation des gardiens de la paix et rétablit la police de proximité.",
-      "avoid": "Ne pas cacher la mesure clé : elle rétablit la police de proximité et démantèle les BAC et les BRAV-M. Commencer par les effectifs et la formation.",
+      "reply": {
+        "text": "Le programme renforce les effectifs spécialisés contre la criminalité organisée, les trafics et la délinquance financière. Il veut doubler les moyens de la police scientifique, et recréer un corps de police judiciaire sous l'autorité des magistrats enquêteurs.",
+        "rests_on": [
+          {
+            "on": "p5c2-s03-m04"
+          },
+          {
+            "on": "p5c2-s03-m05"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et la délinquance du quotidien, qui patrouille dans nos rues ? »",
+          "reply": {
+            "text": "Le texte fait de la police de proximité un pilier du service public. Il intègre progressivement les polices municipales dans cette police de proximité, qui n'aurait pas d'armes létales. Il renforce aussi les moyens pour recueillir les plaintes et accompagner les victimes.",
+            "rests_on": [
+              {
+                "on": "p5c2-s03-k01"
+              },
+              {
+                "on": "p5c2-s03-m01"
+              },
+              {
+                "on": "p5c2-s03-m03"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Sans BAC ni LBD, la police sera désarmée. »",
+          "reply": {
+            "text": "Le texte veut un maintien de l'ordre fondé sur la désescalade. Il interdit pour cela taser, LBD et grenades de désencerclement à la police du quotidien et lors des rassemblements. Il revoit la formation des élèves gardiens de la paix, et démantèle les BAC et les BRAV-M.",
+            "rests_on": [
+              {
+                "on": "p5c2-s02-m03"
+              },
+              {
+                "on": "p5c2-s02-m04"
+              },
+              {
+                "on": "p5c2-s03-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Supprimer l'IGPN, c'est s'attaquer aux policiers. »",
+          "reply": {
+            "text": "Le texte remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, avec des magistrats, des universitaires et des citoyens. Elle aurait son propre pouvoir de sanction disciplinaire sur les agents fautifs.",
+            "rests_on": [
+              {
+                "on": "p5c2-s02-m02"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte renforce les effectifs spécialisés contre la criminalité organisée et double les moyens de la police scientifique. Il rétablit la police de proximité et démantèle les BAC et les BRAV-M. La formation des élèves gardiens de la paix serait portée à deux ans.",
       "supports": [
         {
           "id": "p5c2-s03-m04",
@@ -378,12 +548,28 @@
         {
           "id": "p5c2-s02-m04",
           "sha256": "41541ebddb7e830cc80f19a1e09eba60385315c3abac58fa8ff0ce39b40c401c"
+        },
+        {
+          "id": "p5c2-s03-m01",
+          "sha256": "804234746bbadff6a901cf9cee93ce3824cd8594b4bddaabc789724967d8f262"
+        },
+        {
+          "id": "p5c2-s03-m03",
+          "sha256": "8f477e7971488f4437ed1a99e4de35390b178bf5a0f3a2618169a3e5f938f90c"
+        },
+        {
+          "id": "p5c2-s02-m03",
+          "sha256": "8c792d3f3462ab24a797d5048e2a95146f9c241cb7f89521cc93a33071b33ac8"
+        },
+        {
+          "id": "p5c2-s02-m02",
+          "sha256": "4803c678de42a1fe04bb1c35ec7bf2ba1b275a116a475effb1693fd3fd39ef0d"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -588,8 +774,42 @@
       "slug": "agriculture",
       "theme": "Agriculture",
       "objection": "« Vous êtes contre les agriculteurs »",
-      "answer": "Le programme garantit des prix planchers aux agriculteurs. Il encadre les marges de l'agroalimentaire et de la grande distribution. Il reprend les dettes de ceux qui sont passés au 100 % bio et vise 500 000 emplois agricoles.",
-      "avoid": "Face à un agriculteur, commencer par le revenu : prix planchers, marges encadrées. Les pesticides viennent après.",
+      "reply": {
+        "text": "Le programme prévoit des prix planchers, pour garantir des prix rémunérateurs aux agriculteurs. Il encadre les marges de l'agroalimentaire et de la grande distribution.",
+        "rests_on": [
+          {
+            "on": "p1c3-s08-m01"
+          },
+          {
+            "on": "p1c3-s08-m07"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« C'est le consommateur qui paiera. »",
+          "reply": {
+            "text": "Le texte plafonne aussi le prix des produits alimentaires. Il fixe pour cela des coefficients multiplicateurs, et encadre les marges de l'agroalimentaire et de la grande distribution.",
+            "rests_on": [
+              {
+                "on": "p1c3-s08-m07"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et les importations à bas prix ? »",
+          "reply": {
+            "text": "Le texte fixe un prix minimum d'entrée contre la concurrence déloyale. Il applique aussi la clause de sauvegarde, pour interdire les produits importés contraires aux normes sanitaires ou environnementales nationales.",
+            "rests_on": [
+              {
+                "on": "p1c3-s08-m06"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte prévoit des prix planchers pour garantir des prix rémunérateurs aux agriculteurs. Il plafonne le prix des produits alimentaires et encadre les marges de l'agroalimentaire et de la grande distribution. Il veut créer 500 000 emplois agricoles.",
       "supports": [
         {
           "id": "p1c3-s08-m01",
@@ -606,14 +826,14 @@
           "sha256": "0155d4c8e97872e5c0fadf293323125fa4cec89b9e776f72eceddc9a6dbf4ab5"
         },
         {
-          "id": "p1c3-s08-m02",
-          "sha256": "107ed9303e42e1780e71f86ce11733473e0761dd2d3e77198731f0872f3909e9"
+          "id": "p1c3-s08-m06",
+          "sha256": "acc7d734bc03144d3d979b447d58cb1bb115316d2a6262b88255aa041659bf89"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -749,8 +969,68 @@
       "slug": "laicite",
       "theme": "Laïcité",
       "objection": "« Vous avez abandonné la laïcité »",
-      "answer": "Le programme garantit la liberté de conscience et une application stricte de la laïcité. Il refuse les financements publics des édifices religieux. Il abroge le concordat d'Alsace-Moselle.",
-      "avoid": "Ne pas reprendre le mot de l'accusation ni débattre d'une religion : lire la mesure clé.",
+      "reply": {
+        "text": "Le programme abroge le concordat d'Alsace-Moselle et refuse l'argent public pour construire des édifices religieux. Il interdit aussi aux élus locaux, aux parlementaires, aux ministres et aux préfets d'assister à une cérémonie religieuse au titre de leur fonction.",
+        "rests_on": [
+          {
+            "on": "p5c1-s05-m01"
+          },
+          {
+            "on": "p5c1-s05-m05"
+          },
+          {
+            "on": "p5c1-s05-m03"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et face au communautarisme, vous faites quoi ? »",
+          "reply": {
+            "text": "Le programme veut combattre tous les communautarismes, et l'usage des religions en politique. Pour lui, la laïcité interdit aux religions de se mêler des affaires publiques.",
+            "rests_on": [
+              {
+                "on": "p5c1-s05-m04"
+              },
+              {
+                "on": "p5c1-s05-p01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Le concordat est conforme à la Constitution, pourquoi y toucher ? »",
+          "reply": {
+            "text": "En 2013, à propos du traitement des pasteurs, le Conseil constitutionnel a jugé que la laïcité « implique » que la République « ne salarie aucun culte ». Selon lui, la Constitution n'a pas pour autant « entendu remettre en cause » ce régime local. Le programme l'abroge.",
+            "rests_on": [
+              {
+                "on": "items.0"
+              },
+              {
+                "on": "p5c1-s05-m01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Interdire aux élus d'aller à une cérémonie religieuse, c'est contraire à la liberté. »",
+          "reply": {
+            "text": "La mesure vise leur présence au titre de leur fonction. Le programme garantit la liberté de conscience. Pour lui, la laïcité garantit aussi le libre exercice des cultes.",
+            "rests_on": [
+              {
+                "on": "p5c1-s05-m03"
+              },
+              {
+                "on": "p5c1-s05-k01"
+              },
+              {
+                "on": "p5c1-s05-p01"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le programme garantit la liberté de conscience et une application stricte de la laïcité. Il abroge le concordat d'Alsace-Moselle. Il refuse l'argent public pour construire des édifices religieux.",
       "supports": [
         {
           "id": "p5c1-s05-k01",
@@ -769,12 +1049,48 @@
         {
           "id": "p5c1-s05-m01",
           "sha256": "a9195a59b2d1e7ba3dea8d86523dfcf4b439b64b5a6f8e0b771d2efa60415ac7"
+        },
+        {
+          "id": "p5c1-s05-m03",
+          "sha256": "5542d5c24b367f1cfdd0eac837ea0453161d1fc69d5c5a79cc6140f019da96b4"
+        },
+        {
+          "id": "p5c1-s05-p01",
+          "sha256": "dcb0dcd3b834e0e8fc6418abf3ed1a41f2c400717f541adfa532f33b0daded79"
         }
       ],
+      "studies": {
+        "lead": "Le Conseil constitutionnel s'est prononcé sur le traitement des pasteurs d'Alsace-Moselle, l'Observatoire de la laïcité sur le régime local des cultes.",
+        "items": [
+          {
+            "text": "En 2013, le Conseil constitutionnel a jugé que la laïcité « implique » que la République « ne salarie aucun culte ». Mais la Constitution n'a pas, selon lui, « entendu remettre en cause » les régimes locaux d'avant 1958, dont la rémunération de ministres du culte.",
+            "source": {
+              "kind": "court",
+              "by": "Conseil constitutionnel",
+              "title": "Décision n° 2012-297 QPC",
+              "on": "2013-02-21",
+              "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+              "where": "considérants 5 et 6"
+            }
+          },
+          {
+            "text": "En 2015, pour l'Observatoire de la laïcité, les décisions du Conseil constitutionnel n'interdisaient pas de supprimer le régime d'Alsace-Moselle. Mais les auditions de l'Observatoire rappelaient « l'attachement de la grande majorité des populations concernées » ; il proposait, « à ce stade », des évolutions vers plus de laïcité.",
+            "source": {
+              "kind": "report",
+              "by": "Observatoire de la laïcité",
+              "title": "Avis sur le régime local des cultes en Alsace et en Moselle",
+              "on": "2015-05-12",
+              "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+              "where": "p. 15"
+            }
+          }
+        ],
+        "close": "Ces documents disent l'état du droit ; ils ne jugent pas le programme."
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -782,8 +1098,83 @@
       "slug": "europe",
       "theme": "Europe",
       "objection": "« Ils veulent sortir de l'UE et de l'euro »",
-      "answer": "Le chapitre Europe prévoit un droit d'objection : le Parlement français peut suspendre certaines règles européennes, le temps de les réviser. Il propose aussi de changer les traités. Tout accord est soumis à référendum.",
-      "avoid": "Ne dire ni « on restera quoi qu'il arrive » ni « on sortira » : le texte parle de suspension, de négociation et de référendum.",
+      "reply": {
+        "text": "Le chapitre sur l'Europe écrit que la France ne sortira ni de l'Union européenne, ni de la zone euro. Il écrit qu'en revanche elle appliquera, sans aucune concession, le programme que son peuple a choisi démocratiquement, même si les traités ne le permettent pas. Il propose de nouveaux traités ; en cas d'accord, cet accord est soumis à référendum.",
+        "rests_on": [
+          {
+            "on": "p6c1-p04"
+          },
+          {
+            "on": "p6c1-s04-p02"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Désobéir aux traités, c'est déjà sortir, sans le dire. »",
+          "reply": {
+            "text": "En 2018, la Cour de justice de l'Union a jugé qu'un État ne peut pas être contraint de se retirer contre sa volonté. Le chapitre écrit qu'il faudra assumer la confrontation avec les institutions européennes.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "point 65"
+              },
+              {
+                "on": "p6c1-s02-p03"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« La France sera condamnée à des amendes. »",
+          "reply": {
+            "text": "Pour faire valoir sa position au Conseil européen, le chapitre cite parmi ses leviers le conditionnement de la contribution française au budget européen. Selon la Commission européenne, 14 États membres ont payé des sanctions financières imposées par la Cour de justice entre août 2025 et juillet 2026.",
+            "rests_on": [
+              {
+                "on": "p6c1-s02-p03"
+              },
+              {
+                "on": "items.1"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Et si les autres pays refusent de renégocier ? »",
+          "reply": {
+            "text": "Selon le chapitre, tant qu'un accord sur les traités n'est pas acquis, la France négocie et désobéit en parallèle aux règles bloquantes. Parmi ses leviers, il cite le veto sur les accords de libre-échange ou sur l'élargissement. Il ne fixe pas de terme à cette négociation ; la France, écrit-il, ne sortira ni de l'Union européenne, ni de la zone euro.",
+            "rests_on": [
+              {
+                "on": "p6c1-s04-p02"
+              },
+              {
+                "on": "p6c1-s02-p03"
+              },
+              {
+                "on": "p6c1-p04"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Aucun traité ne permet de suspendre une règle européenne. »",
+          "reply": {
+            "text": "Selon le chapitre, la France applique son programme même si les traités ne le permettent pas. Il prévoit que le Parlement français vote sur la suspension de certaines règles, le temps de leur révision, quand elle est indispensable au programme. Parmi ces règles, le chapitre nomme le semestre européen.",
+            "rests_on": [
+              {
+                "on": "p6c1-p04"
+              },
+              {
+                "on": "p6c1-s02-p01"
+              },
+              {
+                "on": "p6c1-s02-m01"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Selon le texte, la France ne sort ni de l'Union, ni de la zone euro. En revanche, elle applique son programme, sans concession, même si les traités ne le permettent pas. Le texte propose de nouveaux traités, soumis à référendum en cas d'accord.",
       "supports": [
         {
           "id": "p6c1-s02-p01",
@@ -800,12 +1191,54 @@
         {
           "id": "p6c1-s04-m01",
           "sha256": "55d3ed28c5fff36c784c3809541ae5736b4aef9e6daf11ec09611bbb1dd9fce5"
+        },
+        {
+          "id": "p6c1-s02-p03",
+          "sha256": "0bd44e9899d898b4d95bac9893b5c1605260d1938ac1132c7cef0b9f179d93f4"
+        },
+        {
+          "id": "p6c1-p04",
+          "sha256": "00c2b6aa05462fa3bb588322d567e993df878817a203732e2c8cd3b8e0da3655"
         }
       ],
+      "studies": {
+        "lead": "La Cour de justice de l'Union a dit qui décide d'un retrait ; la Commission européenne rend compte des procédures d'infraction.",
+        "items": [
+          {
+            "text": "En 2018, la Cour de justice de l'Union a jugé que la décision de retrait « relève de la seule volonté » de l'État membre. Un État « ne peut pas non plus être contraint de se retirer de l'Union contre sa volonté », ajoute-t-elle.",
+            "limit": "L'arrêt porte sur un État qui a notifié son retrait : jusqu'à sa sortie, cet État « reste soumis à toutes les obligations » des traités.",
+            "source": {
+              "kind": "court",
+              "by": "Cour de justice de l'Union européenne",
+              "title": "Arrêt Wightman e.a., affaire C-621/18, assemblée plénière",
+              "on": "2018-12-10",
+              "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+              "where": "points 50, 65 et 73"
+            }
+          },
+          {
+            "text": "Entre août 2025 et juillet 2026, la Commission européenne a engagé 874 procédures d'infraction, le nombre le plus élevé en dix ans. Sur cette période, 14 États membres ont payé plus de 500 millions d'euros de sanctions financières imposées par la Cour de justice.",
+            "limit": "Par ordre de grandeur, ces sanctions concernent d'abord les règles sur l'asile, puis le traitement des eaux usées urbaines et les décharges de déchets.",
+            "source": {
+              "kind": "report",
+              "by": "Commission européenne",
+              "title": "Rapport sur la simplification, la mise en œuvre et l'application, COM(2026) 715 final",
+              "on": "2026-11-04",
+              "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+              "where": "p. 7 et 23"
+            }
+          }
+        ],
+        "close": "Pour la Commission, le nombre de ces procédures témoigne de « sa détermination à garantir le respect du droit de l'Union ».",
+        "close_rests_on": {
+          "on": "items.1",
+          "where": "p. 23"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -955,8 +1388,45 @@
       "slug": "logement",
       "theme": "Logement",
       "objection": "« Encadrer les loyers, plus personne ne louera »",
-      "answer": "Le programme encadre les loyers partout, à la baisse dans les grandes villes. Il protège aussi le bailleur : une garantie universelle couvre les impayés. Il produit 200 000 logements publics par an pendant 5 ans.",
-      "avoid": "Ne pas dire « les propriétaires paieront » : la garantie des loyers les protège aussi.",
+      "reply": {
+        "text": "Le programme gèle puis encadre les loyers, et crée une garantie universelle des loyers contre les impayés, pour les propriétaires comme pour les locataires. Il prévoit aussi 200 000 logements publics par an, ainsi que 30 000 logements jeunes, pendant 5 ans.",
+        "rests_on": [
+          {
+            "on": "p5c3-s04-m04"
+          },
+          {
+            "on": "p5c3-s04-m02"
+          },
+          {
+            "on": "p5c3-s04-m03"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Les logements partiront en location touristique. »",
+          "reply": {
+            "text": "Le programme limite la location de meublés touristiques à 60 jours par an. Il l'interdit dans l'hypercentre des grandes métropoles, et supprime la niche fiscale de ces meublés. Il fixe aussi un quota de ces locations dans les zones en tension.",
+            "rests_on": [
+              {
+                "on": "p5c3-s04-m12"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Les propriétaires ne feront plus les travaux. »",
+          "reply": {
+            "text": "Le programme lance un grand plan de rénovation des logements, contre l'habitat indigne et les passoires thermiques. Il conditionne aussi toute mise en location à un permis de louer.",
+            "rests_on": [
+              {
+                "on": "p5c3-s04-m08"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte gèle les loyers, le temps de déployer leur encadrement partout. Dans les grandes villes, il les encadre à la baisse. Il crée une garantie universelle des loyers contre les impayés.",
       "supports": [
         {
           "id": "p5c3-s04-m02",
@@ -971,12 +1441,20 @@
         {
           "id": "p5c3-s04-m03",
           "sha256": "eaaa241aead7098ff0921d56f453bf60879fe737b249f3235c0286020e5b1b6a"
+        },
+        {
+          "id": "p5c3-s04-m12",
+          "sha256": "fef8ee5158459a38305b7f95e8f67bb03a2e8740dbb4dc802232d0978efad8e4"
+        },
+        {
+          "id": "p5c3-s04-m08",
+          "sha256": "8a4d864e6578d26446341f49226240b38c9e69f443db1f30ff7bb5213b43a8d0"
         }
       ],
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-11-14"
+        "on": "2026-12-10"
       }
     },
     {
@@ -1863,8 +2341,86 @@
       "slug": "controles",
       "theme": "Contrôles d'identité",
       "objection": "« Le récépissé de contrôle d'identité, ça empêche la police de travailler »",
-      "answer": "Le texte met en place le récépissé de contrôle d'identité, contre le contrôle au faciès. Il l'entoure de formation, de contrôle et de sanctions ; la formation des policiers contre les discriminations devient un brevet obligatoire. Il remplace l'IGPN et l'IGGN par une autorité indépendante, rattachée au Défenseur des droits, qui pourra sanctionner les agents fautifs. Il met fin à la politique du chiffre et aux primes aux résultats : les agents seront évalués sur la qualité du service rendu.",
-      "avoid": "Ne pas dire que la Cour des comptes recommande le récépissé : elle évoque d'autres évolutions possibles. Ne pas dire que le Conseil d'État a condamné l'État : il a rejeté la requête. Ne pas citer l'écart des jeunes hommes sans dire qu'il combine l'âge, le sexe et l'origine perçue. Ne pas reprendre les chiffres de l'ancienne enquête du Défenseur des droits : selon lui, l'écart a baissé car les autres sont plus souvent contrôlés. Ne pas dire que le récépissé ne coûte rien : selon la Cour des comptes, il prend du temps, et son efficacité suppose un nouveau fichier. Ne pas dire qu'il laissera le nombre de contrôles inchangé : selon elle, son coût dissuaderait de les multiplier.",
+      "reply": {
+        "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi « au bénéfice des forces de sécurité intérieure ». Selon elle, il permet d'« établir des statistiques détaillées » sur les contrôles. Le texte le met en place contre le contrôle au faciès, avec de la formation, du contrôle et des sanctions.",
+        "rests_on": [
+          {
+            "on": "items.2",
+            "where": "p. 58"
+          },
+          {
+            "on": "p3c4-s04-k01"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Remplir un récépissé à chaque contrôle, ça prend du temps. »",
+          "reply": {
+            "text": "La Cour des comptes range ce « coût opérationnel » parmi les objectifs que le récépissé sert à l'étranger : il dissuaderait de multiplier les contrôles. Selon le Défenseur des droits, la hausse des contrôles entre 2016 et 2024 correspond surtout à de simples vérifications d'identité.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 58 et 59"
+              },
+              {
+                "on": "items.0",
+                "where": "p. 4 et 10"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Rien ne prouve que ça marcherait en France. »",
+          "reply": {
+            "text": "Pour la Cour des comptes, qui envisage aussi d'autres évolutions, les raisons du récépissé à l'étranger « pourraient trouver à s'appliquer en France ». Faute de traçabilité des contrôles, le Conseil d'État s'est fondé, en 2023, sur des témoignages et des rapports.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 59"
+              },
+              {
+                "on": "items.3",
+                "where": "p. 10"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Formation, contrôle, sanctions : vous traitez les policiers en suspects. »",
+          "reply": {
+            "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles motivés par des caractéristiques physiques associées à une origine réelle ou supposée. Il n'y a vu ni un caractère « systémique », ni de simples « cas isolés ». Le texte y répond par un brevet obligatoire contre les discriminations, et une évaluation des agents sur la qualité du service rendu.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 10"
+              },
+              {
+                "on": "p3c4-s04-m02"
+              },
+              {
+                "on": "p5c2-s03-m02"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Même le Conseil d'État a refusé d'imposer le récépissé. »",
+          "reply": {
+            "text": "En 2023, le Conseil d'État a jugé que les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient son office. Le texte fait ce choix de politique publique, avec de la formation, du contrôle et des sanctions.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 10 et 11"
+              },
+              {
+                "on": "p3c4-s04-k01"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte met en place le récépissé de contrôle d'identité contre le contrôle au faciès, avec formation, contrôle et sanctions. Il remplace l'IGPN et l'IGGN par une autorité indépendante rattachée au Défenseur des droits. Il met fin à la politique du chiffre.",
       "supports": [
         {
           "id": "p3c4-s04-k01",
@@ -1885,10 +2441,11 @@
         }
       ],
       "studies": {
-        "lead": "Le Défenseur des droits décrit des contrôles nombreux, souvent inexpliqués, inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire. La Cour des comptes rapporte à quoi le récépissé sert à l'étranger.",
+        "lead": "Le Défenseur des droits décrit des contrôles nombreux et inégalement répartis ; le Conseil d'État a jugé établie une pratique discriminatoire. La Cour des comptes rapporte à quoi le récépissé sert à l'étranger.",
         "items": [
           {
-            "text": "En 2024, en France métropolitaine, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans. Ils étaient 16 % en 2016. La hausse touche toutes les catégories de population ; elle tient surtout à de simples vérifications d'identité. Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué.",
+            "text": "En 2024, en métropole, 26 % des 18 à 79 ans disaient avoir été contrôlés au moins une fois en 5 ans, contre 16 % en 2016. Pour plus d'une personne contrôlée sur deux, le motif n'était pas expliqué.",
+            "limit": "La hausse correspond surtout à de simples vérifications d'identité.",
             "source": {
               "by": "Défenseur des droits",
               "title": "Enquête sur l'accès aux droits, relations police/population",
@@ -1898,17 +2455,19 @@
             }
           },
           {
-            "text": "En 2024, à autres facteurs égaux, les personnes perçues comme noires, arabes ou maghrébines avaient 30 % de risque en plus d'être contrôlées. En combinant l'âge, le sexe et l'origine perçue, les jeunes hommes ainsi perçus en avaient 4 fois plus que le reste de la population. Pour un contrôle « poussé », avec fouille ou palpation par exemple, c'était 12 fois plus.",
+            "text": "En 2024, à autres facteurs égaux, être perçu comme noir, arabe ou maghrébin augmentait de 30 % le risque d'être contrôlé. Chez les jeunes hommes ainsi perçus, il était 4 fois plus élevé que dans le reste de la population, 12 fois pour un contrôle « poussé ».",
+            "limit": "Cet écart combine l'âge, le sexe et l'origine perçue. Selon le Défenseur des droits, il a baissé depuis l'enquête précédente parce que le reste de la population est plus souvent contrôlé.",
             "source": {
               "by": "Défenseur des droits",
               "title": "Enquête sur l'accès aux droits, relations police/population",
               "on": "2025-06",
               "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
-              "where": "p. 4 et 15"
+              "where": "p. 4, 15 et 16"
             }
           },
           {
-            "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi d'autres objectifs, « y compris au bénéfice des forces de sécurité intérieure ». Il permet d'« établir des statistiques détaillées sur les pratiques de contrôle et leurs effets ». Selon elle, ces motivations « pourraient trouver à s'appliquer en France ». Le ministère de l'intérieur s'opposait au récépissé, « compte tenu de la charge » qu'il imposerait aux policiers et aux gendarmes.",
+            "text": "En 2023, la Cour des comptes relevait qu'à l'étranger, le récépissé sert aussi « au bénéfice des forces de sécurité intérieure ». Il permet d'« établir des statistiques détaillées », et ces motivations « pourraient trouver à s'appliquer en France ».",
+            "limit": "Pour être efficace, il suppose un nouveau fichier ; le ministère de l'intérieur s'y opposait, « compte tenu de la charge » pour les policiers et les gendarmes. La Cour évoque aussi d'autres évolutions, dont celles qu'elle propose, qui « pourraient avoir les mêmes effets ».",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
@@ -1919,7 +2478,8 @@
             }
           },
           {
-            "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles fondés sur des caractéristiques physiques associées à une origine réelle ou supposée. Faute de traçabilité des contrôles, il s'est fondé sur des témoignages et des rapports, dont les études du Défenseur des droits. Il n'a pas retenu le caractère « systémique » ou « généralisé » qu'affirmaient les associations à l'origine de la requête. Mais il n'y a pas vu de simples « cas isolés » : il y a vu « une méconnaissance caractérisée de l'interdiction des pratiques discriminatoires ». Il a rejeté la requête. Selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique » et excédaient le rôle du juge d'une action de groupe.",
+            "text": "En 2023, le Conseil d'État a jugé « suffisamment établie » une pratique de contrôles motivés par des caractéristiques physiques associées à une origine réelle ou supposée. Il n'y a vu ni un caractère « systémique », ni de simples « cas isolés ».",
+            "limit": "Il a rejeté la requête : selon lui, les mesures demandées, dont le récépissé, relevaient de « la détermination d'une politique publique ».",
             "source": {
               "kind": "court",
               "by": "Conseil d'État",
@@ -1930,12 +2490,16 @@
             }
           }
         ],
-        "close": "Pour la Cour des comptes, la nécessité des contrôles fait consensus au sein des forces de sécurité. Pourtant, elles ne se sont pas donné les moyens de tous les recenser, ni « d'en comprendre les motifs et d'en analyser les résultats »."
+        "close": "Selon la Cour des comptes, les forces de sécurité ne se sont pas donné les moyens de recenser les contrôles « de manière exhaustive ».",
+        "close_rests_on": {
+          "on": "items.2",
+          "where": "p. 10"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-10"
       }
     },
     {
@@ -2261,8 +2825,66 @@
       "slug": "aide-medicale",
       "theme": "Aide médicale d'État",
       "objection": "« L'aide médicale d'État, c'est un gouffre »",
+      "reply": {
+        "text": "Selon la mission d'évaluation de 2023, il n'est pas acquis qu'une aide limitée à l'urgence fasse faire des économies à l'État. Selon elle, une partie des soins de ville basculerait vers l'hôpital, et les hospitalisations sont « beaucoup plus coûteuses ». Le programme garantit l'accès à l'aide médicale d'État.",
+        "rests_on": [
+          {
+            "on": "items.3"
+          },
+          {
+            "on": "p6c3-s02-m13"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Et ça coûte combien, au juste ? »",
+          "reply": {
+            "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an. Selon le gouvernement, la hausse s'expliquerait surtout par la dépense moyenne, alors que le nombre de bénéficiaires baissait.",
+            "rests_on": [
+              {
+                "on": "items.0"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« \"Pas acquis\", ça ne veut pas dire qu'on n'économiserait rien. »",
+          "reply": {
+            "text": "La mission ne chiffre pas ce basculement vers l'hôpital : son ampleur « reste à évaluer ». Mais elle rappelle que les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville.",
+            "rests_on": [
+              {
+                "on": "items.3"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Il y a des abus et de la fraude. »",
+          "reply": {
+            "text": "La mission ne relève pas d'« abus ou fraudes structurelles » dans les soins payés par l'aide médicale d'État. Elle confirme d'autres abus, non mesurés et sans lien direct avec cette aide : surtout des soins urgents après une entrée régulière. Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer avec cette aide.",
+            "rests_on": [
+              {
+                "on": "items.2",
+                "where": "p. 15 et 27"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Cette aide crée un appel d'air. »",
+          "reply": {
+            "text": "Pour la mission, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Mais elle ajoute que cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ». Selon elle, au-delà de cette aide, l'offre de soins fait « probablement partie d'un ensemble de facteurs » de migration.",
+            "rests_on": [
+              {
+                "on": "items.3",
+                "where": "p. 22"
+              }
+            ]
+          }
+        }
+      ],
       "answer": "Le texte garantit l'accès à l'aide médicale d'État. Il veut aussi que les demandeurs d'asile aient réellement accès à un soutien psychosocial. Il veut enfin régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers.",
-      "avoid": "Ne pas dire que la dépense est stable : selon le gouvernement, elle augmente, surtout par la dépense moyenne. Ne pas dire qu'il n'y a aucun abus : la mission en confirme, liés aux soins urgents, sans avoir pu les mesurer. Ne pas présenter les rejets après contrôle comme un taux de fraude : la Cour des comptes juge ces contrôles perfectibles. Ne pas avancer une part du budget de l'État calculée de tête. Ne pas dire que personne ne vient pour se soigner : d'après une enquête, la mission estime que plusieurs milliers de bénéficiaires par an le déclarent. Ne pas dire que l'aide médicale d'État ne joue aucun rôle dans les migrations : selon la mission, elle contribue au maintien en clandestinité. Ne pas trancher d'un mot la comparaison avec les pays voisins : la mission la juge délicate. Ne pas dire que la mission approuve le texte : elle proposait d'adapter le dispositif, par exemple en comptant les revenus d'un conjoint en règle.",
       "supports": [
         {
           "id": "p6c3-s02-m13",
@@ -2275,43 +2897,46 @@
         }
       ],
       "studies": {
-        "lead": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas. Pour la mission que le gouvernement avait chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État.",
+        "lead": "Le coût de l'aide médicale d'État augmente, et ses crédits ne suivent pas. Pour la mission chargée de l'évaluer, rien ne garantit qu'une aide limitée à l'urgence coûterait moins cher à l'État.",
         "items": [
           {
-            "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an. Les soins à l'hôpital en représentaient 65 %. Selon le gouvernement, la hausse s'expliquerait surtout par celle de la dépense moyenne, alors que le nombre de bénéficiaires baissait de 1,5 %. La même année, 16,24 % des dossiers sur le point d'être acceptés ou renouvelés ont été contrôlés en détail, au hasard. Parmi eux, 2 % présentaient une anomalie et ont été rejetés.",
+            "text": "En 2025, l'assurance maladie a enregistré 1 340 millions d'euros de dépenses d'aide médicale d'État de droit commun, en hausse de 7 % sur un an. Selon le gouvernement, cette hausse s'expliquerait surtout par la dépense moyenne ; le nombre de bénéficiaires baissait de 1,5 %.",
+            "limit": "Ce montant ne compte ni les soins urgents ni l'aide médicale d'État dite humanitaire.",
             "source": {
               "kind": "report",
               "by": "Gouvernement",
               "title": "Rapport annuel de performances de la mission Santé, annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2025",
               "on": "2026-04",
               "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109934/file/Sante_SA.pdf",
-              "where": "p. 71, 79 et 80"
+              "where": "p. 79 à 81"
             }
           },
           {
-            "text": "Pour la Cour des comptes, la vérification de ce que déclarent les demandeurs n'exploite pas toutes les informations des administrations. Elle juge les contrôles de cette aide « perfectibles », même si des moyens contre la fraude ont été renforcés récemment. Elle estime aussi que les crédits prévus pour 2025 étaient sous-évalués, alors que des prévisions assez fiables existaient. Pour la deuxième année de suite, la dépense réelle les a dépassés, ce qui alourdit la dette de l'État envers l'assurance maladie. Selon ses estimations, cette dette devait atteindre 399 millions d'euros fin 2025. Sans réforme structurelle qui freine la dépense, cette dette continuera de croître de façon soutenue, selon elle. Elle recommande de fonder le budget sur les prévisions les plus récentes et de prévoir le remboursement de cette dette.",
+            "text": "Pour la Cour des comptes, les crédits prévus pour 2025 étaient sous-évalués : pour la deuxième année de suite, la dépense réelle les a dépassés. Selon ses estimations, la dette de l'État envers l'assurance maladie devait atteindre 399 millions d'euros fin 2025.",
+            "limit": "Selon la Cour, faute de perspective de réforme qui freine la dépense, cette dette va continuer de croître de façon soutenue.",
             "source": {
               "kind": "report",
               "by": "Cour des comptes",
               "title": "Mission Santé, analyse de l'exécution budgétaire 2025",
               "on": "2026-04",
               "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Sante.pdf",
-              "where": "p. 5, 9 et 31"
+              "where": "p. 5 et 31"
             }
           },
           {
-            "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ». Ce nombre avait augmenté de 39 % entre fin 2015 et mi-2023 : selon elle, une conséquence du nombre de personnes en situation irrégulière. Les soins payés par l'aide médicale d'État ne faisaient pas apparaître d'« abus ou fraudes structurelles ». Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France. Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État. Elle n'a pas pu mesurer ces abus, « mais elle peut confirmer qu'ils existent ». Elle jugeait que le dispositif « mérite d'être adapté ».",
+            "text": "En décembre 2023, la mission concluait à « un dispositif sanitaire utile, maîtrisé pour l'essentiel mais exposé à l'augmentation récente du nombre de ses bénéficiaires ». Ce dispositif « mérite d'être adapté » : elle recommandait par exemple de compter aussi les revenus d'un conjoint français ou en règle.",
+            "limit": "Elle relevait toutefois un risque d'abus sans lien direct avec cette aide : des soins urgents obtenus très vite après une entrée régulière en France. Quand ces soins durent, certaines de ces personnes restent sans titre de séjour pour les continuer grâce à l'aide médicale d'État. Elle n'a pas pu les mesurer, mais confirme qu'ils existent.",
             "source": {
               "kind": "report",
               "by": "Claude Évin et Patrick Stefanini",
               "title": "Rapport sur l'aide médicale de l'État",
               "on": "2023-12",
               "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
-              "where": "p. 7, 8, 15 et 27"
+              "where": "p. 7, 15, 27 et 28"
             }
           },
           {
-            "text": "Selon la mission, une aide limitée à l'urgence ferait basculer une partie des soins de ville vers l'hôpital, peut-être quand la maladie est plus avancée. L'ampleur de ce basculement « reste à évaluer », précise-t-elle. Or les hospitalisations sont « beaucoup plus coûteuses » que les soins en ville. Elle jugeait donc non acquis qu'une telle aide fasse faire des économies à l'État. Pour elle, l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Mais, ajoute-t-elle, cette aide « contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ». Au-delà de l'aide médicale d'État, l'offre de soins en France fait « probablement partie d'un ensemble de facteurs » qui orientent les parcours de migration.",
+            "text": "Pour la mission de 2023, une aide limitée à l'urgence ferait basculer vers l'hôpital une partie, qui « reste à évaluer », des soins de ville. Les hospitalisations étant « beaucoup plus coûteuses », elle jugeait non acquis qu'une telle aide fasse faire des économies à l'État.",
             "source": {
               "kind": "report",
               "by": "Claude Évin et Patrick Stefanini",
@@ -2322,12 +2947,16 @@
             }
           }
         ],
-        "close": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France »."
+        "close": "Pour la mission, l'aide médicale d'État vise à protéger la santé des personnes, mais aussi « la santé collective de la population résidant en France ».",
+        "close_rests_on": {
+          "on": "items.2",
+          "where": "p. 16"
+        }
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-10"
       }
     },
     {
@@ -2633,8 +3262,80 @@
       "slug": "radicalite",
       "theme": "Radicalité",
       "objection": "« C'est un programme extrémiste, trop radical »",
-      "answer": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire. Il veut évaluer les lois déjà adoptées, et supprimer les dispositions qu'il juge liberticides : pour lui, elles ont installé un état d'urgence permanent.",
-      "avoid": "Ne pas nier que ce mouvement a été classé à l'extrême gauche pour les municipales : le Conseil d'État a refusé d'annuler ce classement. Ne pas dire que le juge s'est prononcé sur le programme : il a examiné la place du mouvement par rapport au bloc « gauche ». Ne pas comparer avec d'autres partis : l'objection porte sur ce programme. Ne pas nier que le texte veut des changements profonds, d'une nouvelle Constitution au démantèlement de brigades de police.",
+      "reply": {
+        "text": "Le texte rend le référendum obligatoire pour modifier la Constitution ou adopter un nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire.",
+        "rests_on": [
+          {
+            "on": "p5c1-s01-m07"
+          },
+          {
+            "on": "p5c2-s01-m04"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« Un référendum pour chaque traité européen, c'est tout bloquer. »",
+          "reply": {
+            "text": "Cette mesure vise la Constitution et les nouveaux traités européens, pas les lois ordinaires. Pour une loi, le texte prévoit un référendum d'initiative citoyenne, quand des citoyens réunissent assez de signatures.",
+            "rests_on": [
+              {
+                "on": "p5c1-s01-m07"
+              },
+              {
+                "on": "p5c1-s01-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Tu choisis les mesures présentables ; et le reste du programme ? »",
+          "reply": {
+            "text": "Le texte veut passer à une 6e République, par une Assemblée constituante, et démanteler les BAC et les BRAV-M. Avec assez de signatures, les citoyens pourraient proposer ou abroger une loi, modifier la Constitution ou révoquer des élus.",
+            "rests_on": [
+              {
+                "on": "p5c1-s02-k01"
+              },
+              {
+                "on": "p5c2-s03-k01"
+              },
+              {
+                "on": "p5c1-s01-k01"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Même le Conseil d'État vous range à l'extrême gauche. »",
+          "reply": {
+            "text": "Ce classement est celui du ministre de l'Intérieur, pour les municipales de 2026. Le Conseil d'État a refusé de l'annuler : rien au dossier ne le montrait « manifestement erroné ». Selon sa décision, les nuances servent à regrouper les résultats « d'une élection déterminée ».",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "point 10"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Un juge face aux terroristes, c'est agir trop tard. »",
+          "reply": {
+            "text": "Le texte réaffirme la place centrale du renseignement humain, et veut assécher les réseaux qui financent le terrorisme. Il veut aussi garantir, dans cette lutte, le contrôle du juge judiciaire.",
+            "rests_on": [
+              {
+                "on": "p5c2-s01-m01"
+              },
+              {
+                "on": "p5c2-s01-m02"
+              },
+              {
+                "on": "p5c2-s01-m04"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "Le texte soumet au référendum toute modification de la Constitution et tout nouveau traité européen. Dans la lutte contre le terrorisme, il veut garantir le contrôle du juge judiciaire. Il veut abroger les dispositions qui, selon lui, ont instauré un état d'urgence permanent.",
       "supports": [
         {
           "id": "p5c1-s01-m07",
@@ -2649,13 +3350,34 @@
         {
           "id": "p5c2-s01-m03",
           "sha256": "cad9a0a3999829435717378fa8b235ee475ca20cac11225fd6434ffb1688945d"
+        },
+        {
+          "id": "p5c1-s01-k01",
+          "sha256": "1ab56a0a89197563108197c9003fdafa394798fbff985305613b6c3e790e36a3"
+        },
+        {
+          "id": "p5c1-s02-k01",
+          "sha256": "0d171bfb41481d8243a4b6c4c7d8f96f3e1ef31e790361dced029cb08822e519"
+        },
+        {
+          "id": "p5c2-s01-m01",
+          "sha256": "384cc14c8fcd67d1d4a333058aecc980417bde4e74049038c0abb96dad650b75"
+        },
+        {
+          "id": "p5c2-s01-m02",
+          "sha256": "29f8d8aa337905dadccc047d29df3736c6999ec2c9ed4671251403d9e7677ea4"
+        },
+        {
+          "id": "p5c2-s03-k01",
+          "sha256": "810312a8519264885c5df271bcb0ae020298ffed5a93d3cbfa5a19b01b2186f4"
         }
       ],
       "studies": {
         "lead": "Pour les municipales, le ministre de l'Intérieur a classé à l'« extrême gauche » le mouvement qui porte ce programme. Le Conseil d'État a refusé d'annuler ce classement ; sa décision dit ce qu'il a examiné.",
         "items": [
           {
-            "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ». Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a aussi relevé que, dans la plupart des grandes villes, le mouvement présentait ses candidats et ses listes à part de ces formations. Selon lui, rien n'obligeait le ministre à tenir compte de ses alliances lors d'élections précédentes.",
+            "text": "Pour les municipales de mars 2026, le ministre de l'Intérieur a rangé dans le bloc « extrême gauche » les candidats et listes investis par le mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ».",
+            "limit": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a relevé que, dans de grandes villes, le mouvement présentait ses listes séparément des leurs.",
             "source": {
               "kind": "court",
               "by": "Conseil d'État",
@@ -2666,12 +3388,12 @@
             }
           }
         ],
-        "close": "Selon la décision, les nuances politiques, différentes de « l'étiquette politique librement choisie par chaque candidat », servent à regrouper les résultats « d'une élection déterminée »."
+        "close": "Selon la décision, les nuances du ministère diffèrent de l'étiquette politique que chaque candidat choisit librement."
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-10"
       }
     },
     {
@@ -2679,8 +3401,54 @@
       "slug": "antisemitisme",
       "theme": "Antisémitisme",
       "objection": "« Vous avez abandonné la lutte contre l'antisémitisme »",
-      "answer": "Le texte nomme l'antisémitisme dans sa mesure clé contre le racisme. Il veut un plan d'action pour l'analyser, le prévenir et le combattre, avec l'islamophobie et le racisme sous toutes ses formes. Il prévoit un milliard pour l'ensemble de ce plan. Face aux attaques et aux menaces contre des synagogues et des mosquées, il veut renforcer, si nécessaire, la protection policière des lieux cultuels et culturels. Il veut créer un organisme indépendant contre les complotismes et la haine antisémite et islamophobe en ligne, sous l'égide de l'Arcom. Il lui donne notamment pour objectif d'accompagner les victimes.",
-      "avoid": "Ne pas présenter ces mesures comme propres à l'antisémitisme : le texte les prévoit aussi contre l'islamophobie, et le milliard finance tout le plan. Ne pas dire que le milliard est annuel : la mesure clé ne donne pas de durée. Ne pas parler à la place de personnes, ni prêter d'intention à qui fait ce reproche : répondre par les mesures. Ne pas brandir d'enquête d'opinion pour dire qui serait plus ou moins antisémite.",
+      "reply": {
+        "text": "La mesure clé du programme contre le racisme vise l'antisémitisme, l'islamophobie et toutes les formes de racisme. Face aux attaques et menaces contre des synagogues et des mosquées, il veut assurer la sécurité des lieux de culte. Il crée aussi un organisme contre la haine antisémite et islamophobe en ligne, chargé notamment d'accompagner les victimes.",
+        "rests_on": [
+          {
+            "on": "p3c4-s01-k01"
+          },
+          {
+            "on": "p3c4-s01-m02"
+          },
+          {
+            "on": "p3c4-s01-m05"
+          }
+        ]
+      },
+      "comebacks": [
+        {
+          "heard": "« L'antisémitisme est noyé dans la liste de tous les racismes. »",
+          "reply": {
+            "text": "La mesure clé le nomme par son nom, à côté de l'islamophobie. Le programme y revient pour la sécurité des synagogues comme des mosquées, et contre la haine antisémite et islamophobe en ligne.",
+            "rests_on": [
+              {
+                "on": "p3c4-s01-k01"
+              },
+              {
+                "on": "p3c4-s01-m02"
+              },
+              {
+                "on": "p3c4-s01-m05"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Un plan et un organisme : avec quels moyens, et pour quand ? »",
+          "reply": {
+            "text": "La mesure clé alloue à tout le plan, sur une durée qu'elle ne fixe pas, un milliard de budget. L'organisme contre la haine antisémite et islamophobe en ligne serait indépendant, placé sous l'égide de l'Arcom.",
+            "rests_on": [
+              {
+                "on": "p3c4-s01-k01"
+              },
+              {
+                "on": "p3c4-s01-m05"
+              }
+            ]
+          }
+        }
+      ],
+      "answer": "La mesure clé contre le racisme nomme l'antisémitisme. Elle prévoit un plan, et un milliard, contre l'antisémitisme, l'islamophobie et tout racisme. Le programme veut aussi assurer la sécurité des lieux de culte et créer un organisme contre la haine antisémite et islamophobe en ligne.",
       "supports": [
         {
           "id": "p3c4-s01-k01",
@@ -2700,7 +3468,7 @@
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-08"
+        "on": "2026-12-10"
       }
     }
   ]

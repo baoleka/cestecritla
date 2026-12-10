@@ -1,8 +1,8 @@
 {
   "$meta": {
     "name": "C'est écrit là — kit de chaînes d'interface",
-    "version": "0.22.0",
-    "date": "2026-12-08",
+    "version": "0.23.0",
+    "date": "2026-12-10",
     "supersedes": "0.20.0",
     "decisions": [
       "D0.1",
@@ -65,7 +65,8 @@
       "D9.5",
       "D9.9",
       "D21.1",
-      "D22.8"
+      "D22.8",
+      "D23.37"
     ],
     "conventions_fr": "Clés anglaises en snake_case, triées par ordre de code, uniques. Valeurs françaises au tu, sauf les écrans atteints par un lien (home.link.*, link.*, q.link.*, play.link.*, mention IA), à l'impersonnel (D3.12). Espace insécable U+00A0 avant : ; ! ? » % et après « ; apostrophe droite convertie en ’ au rendu ; « … » en un caractère ; l'italique du titre du livre et du nom de l'app est posée par CSS. Chaque phrase fait 15 mots au plus (placeholder = un mot), sauf les clés de l'allowlist de scripts/check-strings.test.ts. Aucun emoji, sans exception (la clé easter et ses deux emojis sont retirées, D16.37).strawberry_milk (D16.20). Le mot « tortue » ne paraît que sous turtle.* et privacy.* (D16.11) ; aucune chaîne ne dit que le programme ne contient pas quelque chose. Aucun disclaimer de contenu (D0.1) : une mention décrit un mécanisme, jamais une réserve.",
     "placeholders_rule_fr": "Règle unique, appliquée clé par clé depuis la v0.5. Une valeur figée par une décision et qu'aucune porte de dépôt n'interdit d'écrire en clair EST écrite en clair : le pseudonyme « Baoleka » (about.who, concept.authorship.reviewed) et l'URL du dépôt (legal.license.code). Une valeur reste un placeholder dans deux cas seulement : elle est calculée au rendu ou au build (chapter, count, date, dates, model, n, nextChapter, parts, pollSponsor, pollster, read, reopenTime, section, term, title, topic, total, url, version), ou une porte de CI interdit sa forme littérale dans un fichier suivi — c'est le cas de {contactEmail}, que la porte « adresse e-mail dans un fichier suivi » (prompt-final.md §6, H-CNF-17c) ne tolère que sous forme de placeholder, et qui est résolu au build en contact@cestecritla.fr. Toute clé listée ici doit être réellement utilisée, et toute clé utilisée doit être listée : scripts/check-strings.test.ts échoue dans les deux sens.",
@@ -164,7 +165,8 @@
       "v0.19.0 (08/12/2026, PLAN-OBJECTIONS, lot B, D22.19 et D22.20, validées par l'éditeur) : le quatrième genre de preuve, la statistique publique (le comptage mensuel des détenus). riposte.proofs_kind.statistic (« les statistiques publiques ») vient en tête des titres : « Ce que disent les statistiques publiques et les rapports publics : » ; riposte.proofs_same.statistic (« Même série ») remplace le nom d'une série qui se répète ; concept.authorship.statistics_reports dit ce qui est vérifié sous une page qui cite des statistiques et des rapports. Une page qui cite des études, des rapports et des juges est titrée « Ce que disent les études, les rapports publics et les juges : », et concept.authorship.studies_reports_courts (« Chiffres et décisions de justice vérifiés contre leurs documents, liés sous chacun. ») le dit sous elle. about.ai_reviewed passe de « Dix-neuf » à « Vingt-trois », avec les réponses 20 à 23 ; accuracy.studies dit « Certaines réponses citent aussi des études, des rapports, des statistiques ou des décisions de justice. Leurs chiffres et leurs citations sont vérifiés contre les documents publiés, liés sous chacun. »",
       "v0.20.0 (08/12/2026, PLAN-OBJECTIONS, lot C, D22.24 et D22.25, validées par l'éditeur) : about.ai_reviewed passe de « Vingt-trois » à « Vingt-cinq », avec les réponses 24 et 25. Aucune autre chaîne ne change : leurs blocs sont titrés par des genres qui existent déjà (« Ce que disent les rapports publics : », « Ce que disent les études : »).",
       "v0.21.0 (08/12/2026, PLAN-OBJECTIONS, lot D, D22.28 à D22.30, validées par l'éditeur) : une page qui ne cite que des juges est titrée « Ce que disent les juges : », et concept.authorship.courts (« Décisions de justice vérifiées contre leurs documents, liées sous chacune. ») le dit sous elle ; une page qui cite des rapports publics et des juges est titrée « Ce que disent les rapports publics et les juges : », et concept.authorship.reports_courts (« Rapports et décisions de justice vérifiés contre leurs documents, liés sous chacun. ») le dit sous elle. about.ai_reviewed passe de « Vingt-cinq » à « Vingt-huit », avec les réponses 27 à 29.",
-      "v0.22.0 (09/12/2026, PLAN-QUOI-DIRE, lot 1 et lot 5, D23.15, D23.17 à D23.19, validées par l'éditeur) : une réponse refaite dit quoi répondre. riposte.say_label (« Tu peux répondre : ») titre la réponse du haut, dans son aplat violet, avec meta.ai_prepared (« Préparé avec une IA. ») ; riposte.comebacks_label (« Si on te répond… ») titre les relances ; riposte.unsure_label (« Et si tu ne sais pas : ») et riposte.unsure_say (« Je vérifie, et je te montre où c'est écrit. ») ferment les relances ; silence.replies (« Les réponses à dire reviennent après le vote. ») les remplace pendant le silence électoral (D23.6). Sous une réponse refaite qui n'écrit aucun chiffre, concept.authorship.accepted_no_figures (« Préparé avec une IA. Mesures citées vérifiées contre le livre. ») remplace concept.authorship.accepted, inchangée partout ailleurs."
+      "v0.22.0 (09/12/2026, PLAN-QUOI-DIRE, lot 1 et lot 5, D23.15, D23.17 à D23.19, validées par l'éditeur) : une réponse refaite dit quoi répondre. riposte.say_label (« Tu peux répondre : ») titre la réponse du haut, dans son aplat violet, avec meta.ai_prepared (« Préparé avec une IA. ») ; riposte.comebacks_label (« Si on te répond… ») titre les relances ; riposte.unsure_label (« Et si tu ne sais pas : ») et riposte.unsure_say (« Je vérifie, et je te montre où c'est écrit. ») ferment les relances ; silence.replies (« Les réponses à dire reviennent après le vote. ») les remplace pendant le silence électoral (D23.6). Sous une réponse refaite qui n'écrit aucun chiffre, concept.authorship.accepted_no_figures (« Préparé avec une IA. Mesures citées vérifiées contre le livre. ») remplace concept.authorship.accepted, inchangée partout ailleurs.",
+      "v0.23.0 (10/12/2026, PLAN-QUOI-DIRE, lot 10, D23.37, validée par l'éditeur le 9 décembre) : support.chapter (« Le texte du chapitre ») nomme, dans « Où c'est écrit » et sous une réponse à dire, un paragraphe de l'introduction d'un chapitre, qu'aucune section ne porte ; il mène à la page officielle du chapitre, et le titre du chapitre reste sans lien : le site n'a pas de page de chapitre. Un tel paragraphe n'est jamais cité."
     ],
     "status_fr": "v0.8 : les familles chat.*, game.* et turtle.* existent dans le kit avant leurs écrans ; elles sont relues à la construction de chacun (lots H, I, L, M), puis par l'éditeur sur l'aperçu. Les chaînes chat.* ne sont rendues que si data/2026/ask.json dit « chat » (D16.4, D16.51) ; easter.strawberry_milk, confirmée par l'éditeur le 13 novembre, a été retirée par lui le 14 après la session des personas (D16.37)."
   },
@@ -769,6 +771,7 @@
   "statcard.survey_date": "Enquête de {dates}",
   "statcard.toggle_hide": "Masquer le chiffre",
   "statcard.toggle_show": "Voir le chiffre ({dates})",
+  "support.chapter": "Le texte du chapitre",
   "support.prose": "Le texte de la section",
   "turtle.button": "Ta tortue",
   "turtle.erase": "Tout effacer",

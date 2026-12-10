@@ -76,8 +76,12 @@ function main(): void {
     ids.length === 0
       ? 'none'
       : `${String(ids.length)} — ${ids.slice(0, 30).join(', ')}${ids.length > 30 ? ', …' : ''}`;
+  // A support may be a paragraph of a chapter's own introduction (D23.37): its pin is checked too.
   const hashes = new Map(
-    fresh.sections.flatMap((s) => flatItems(s.items)).map((i) => [i.id, i.hash]),
+    [
+      ...fresh.sections.flatMap((s) => flatItems(s.items)),
+      ...fresh.chapters.flatMap((c) => c.items),
+    ].map((i) => [i.id, i.hash]),
   );
   const broken = pinnedSupports()
     .filter(({ pin }) => hashes.get(pin.id) !== pin.sha256)

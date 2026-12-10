@@ -176,17 +176,26 @@ export const cards = (): Card[] => (read('data/2026/glossary.json') as { entries
 export const prose = (text: string): string => text.replace(/'/g, '’');
 
 export interface ResolvedSupport {
-  section: Section;
+  /**
+   * The section it is written in — null for a paragraph of a chapter's own introduction, which
+   * no section holds (« europe », D23.37): its line has no page of a section on this site.
+   */
+  section: Section | null;
+  /** The official page its line leads to: its section's, or its chapter's. */
+  url: string;
+  /** The programme's title over that page: its section's, or its chapter's. */
+  title: string;
   item: ManifestItem;
-  /** "Mesure clé", "Mesure 7.2", or "Le texte de la section" for prose. */
+  /** "Mesure clé", "Mesure 7.2", "Le texte de la section", or "Le texte du chapitre". */
   label: string;
   /** The whole proposition, when the entry quotes it. */
   quote: Quote | null;
 }
 
 /**
- * Looks every support up in the manifest. A support whose hash no longer matches stops the
- * build: the sentence it backed was written against another text.
+ * Looks every support up in the manifest: in a section, or in a chapter's own introduction. A
+ * support whose hash no longer matches stops the build: the sentence it backed was written
+ * against another text.
  */
 export function resolve(owner: string, supports: readonly Support[]): ResolvedSupport[] {
   const listed = new Map(quotes().quotes.map((q) => [q.id, q]));
@@ -208,7 +217,19 @@ export function resolve(owner: string, supports: readonly Support[]): ResolvedSu
       if (support.quote === true && quote === null) {
         throw new Error(`${owner}: ${support.id} is quoted but absent from quotes.json`);
       }
-      return { section, item, label, quote };
+      return { section, url: section.url, title: section.title, item, label, quote };
+    }
+    // A paragraph of a chapter's introduction (D23.37): never quoted — it is prose, and the
+    // quotations are whole propositions (D15.7).
+    for (const chapter of manifest().chapters) {
+      const item = chapter.items.find((i) => i.id === support.id);
+      if (item === undefined) continue;
+      if (item.sha256 !== support.sha256) {
+        throw new Error(`${owner}: ${support.id} changed since it was pinned`);
+      }
+      if (support.quote === true) throw new Error(`${owner}: ${support.id} is prose, never quoted`);
+      const label = t('support.chapter');
+      return { section: null, url: chapter.url, title: chapter.title, item, label, quote: null };
     }
     throw new Error(`${owner}: ${support.id} is not in the manifest`);
   });
@@ -223,9 +244,7 @@ export function resolve(owner: string, supports: readonly Support[]): ResolvedSu
  */
 export function writtenLines(supports: readonly ResolvedSupport[]): ResolvedSupport[] {
   const sameLine = (a: ResolvedSupport, b: ResolvedSupport): boolean =>
-    a.section.id === b.section.id &&
-    a.label === b.label &&
-    (a.item.locator ?? null) === (b.item.locator ?? null);
+    a.url === b.url && a.label === b.label && (a.item.locator ?? null) === (b.item.locator ?? null);
   return supports.filter(
     (support, at) =>
       support.quote !== null || !supports.slice(0, at).some((before) => sameLine(before, support)),
@@ -244,7 +263,7 @@ export interface GroundLink {
   fragment: string | null;
   /** « Mesure 3 », or the document: who signs it, when, and the page the fact is read on. */
   label: string;
-  /** The title of the measure's section: the programme's words, which the page marks as such. */
+  /** The title of the measure's section (or chapter): the programme's words, marked as such. */
   title: string | null;
 }
 
@@ -295,10 +314,10 @@ export function groundsOf(
       );
     }
     return {
-      href: support.section.url,
+      href: support.url,
       fragment: support.item.locator ?? null,
       label: support.label,
-      title: support.section.title,
+      title: support.title,
     };
   });
   const same = (a: GroundLink, b: GroundLink): boolean =>

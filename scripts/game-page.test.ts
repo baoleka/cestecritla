@@ -204,12 +204,14 @@ void test('the themes under the first gesture are six published answers of ours,
   // beside them are exactly those it leaves out — computed, not listed (two more with lot B of
   // PLAN-OBJECTIONS, 8/12/2026, two more with its lot C the same day, and one with its lot D;
   // one more with lot 6 of PLAN-QUOI-DIRE, 9/12/2026: « justice » reworked rests on a measure of
-  // the police, a section no word of the game is taken from).
+  // the police, a section no word of the game is taken from; and « europe » reworked, 10/12/2026
+  // (D23.77), leans on a paragraph of its chapter's own introduction, which no section holds).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
   assert.deepEqual(out.sort(), [
     'aide-medicale',
     'cannabis',
     'controles',
+    'europe',
     'immigration',
     'justice',
     'laicite',
@@ -217,7 +219,12 @@ void test('the themes under the first gesture are six published answers of ours,
     'radicalite',
     'regularisation',
   ]);
-  for (const slug of out) assert.match(refusals([slug]).join('\n'), /no word of the game/);
+  for (const slug of out) {
+    assert.match(
+      refusals([slug]).join('\n'),
+      slug === 'europe' ? /p6c1-p04, which no section holds/ : /no word of the game/,
+    );
+  }
   // …and on what a list could become: a theme twice, a name nobody filed, an answer that is
   // not published, a measure no section holds.
   const first = DOOR_THEMES[0] ?? '';

@@ -21,9 +21,9 @@ const quoted = supports.filter((s) => s.quote !== null);
     <Quote
       kind="quote"
       text={s.quote?.text ?? ''}
-      href={s.section.url}
+      href={s.url}
       fragment={s.item.locator ?? null}
-      sectionTitle={s.section.title}
+      sectionTitle={s.title}
     />
   ))
 }
@@ -32,9 +32,13 @@ const quoted = supports.filter((s) => s.quote !== null);
   {
     supports.map((s) => (
       <li>
-        <a href={s.section.url} data-fragment={s.item.locator ?? null} rel="noopener noreferrer">{s.label}</a>
+        <a href={s.url} data-fragment={s.item.locator ?? null} rel="noopener noreferrer">{s.label}</a>
         <span aria-hidden="true"> · </span>
-        <a href={`/s/${s.section.id}/`} data-programme="title">{s.section.title}</a>
+        {s.section === null ? (
+          <span data-programme="title">{s.title}</span>
+        ) : (
+          <a href={`/s/${s.section.id}/`} data-programme="title">{s.title}</a>
+        )}
       </li>
     ))
   }

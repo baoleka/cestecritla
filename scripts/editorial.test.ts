@@ -175,7 +175,12 @@ const entries: Entry[] = [
     short: e.short === true,
   })),
 ];
-const published = new Map(manifest.sections.flatMap((s) => s.items).map((i) => [i.id, i]));
+// A support is an item of a section â€” or a paragraph of a chapter's own introduction (D23.37).
+const published = new Map(
+  [...manifest.sections.flatMap((s) => s.items), ...manifest.chapters.flatMap((c) => c.items)].map(
+    (i) => [i.id, i],
+  ),
+);
 const NBSP = String.fromCodePoint(0xa0);
 
 void test('every support is in the manifest, pinned by the hash it has there', () => {
@@ -351,7 +356,8 @@ void test('each figure said aloud is written in a ground its reply designates â€
       [],
       `${entry.id}: said aloud, and written in no ground of its reply`,
     );
-    // The session opens the measures of thirty-six sections, and asks for any other (D23.5, D23.53).
+    // The session opens the measures of thirty-six sections and one paragraph of a chapter, and
+    // asks for any other (D23.5, D23.37, D23.53).
     assert.deepEqual(
       unopened(entry),
       [],
@@ -395,7 +401,10 @@ const skip = existsSync('private/corpus/aec-2026.json')
 void test('every figure we state is written in one of the supports', { skip }, () => {
   const corpus = json('private/corpus/aec-2026.json') as PrivateCorpus;
   const texts = new Map(
-    corpus.sections.flatMap((s) => flatItems(s.items)).map((i) => [i.id, i.text]),
+    [
+      ...corpus.sections.flatMap((s) => flatItems(s.items)),
+      ...corpus.chapters.flatMap((c) => c.items),
+    ].map((i) => [i.id, i.text]),
   );
   const unsupported: string[] = [];
   for (const entry of entries) {

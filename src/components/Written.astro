@@ -12,6 +12,10 @@
  * Two supports that would make the same line make one (`writtenLines`): two paragraphs of one
  * section are both « Le texte de la section », at the same address.
  *
+ * A paragraph of a chapter's own introduction (« europe », D23.37) is « Le texte du chapitre »,
+ * into the chapter's official page; no section holds it, and this site has no page of a chapter:
+ * its title stands without a link.
+ *
  * The words themselves are printed by Quote.astro and by nothing else (D15.7): the build gates
  * count what it prints.
  */
@@ -32,17 +36,21 @@ const { supports } = Astro.props;
     writtenLines(supports).map((s) => (
       <li>
         <p>
-          <a href={s.section.url} data-fragment={s.item.locator ?? null} rel="noopener noreferrer">{s.label}</a>
+          <a href={s.url} data-fragment={s.item.locator ?? null} rel="noopener noreferrer">{s.label}</a>
           <span aria-hidden="true"> · </span>
-          <a href={`/s/${s.section.id}/`} data-programme="title">{s.section.title}</a>
+          {s.section === null ? (
+            <span data-programme="title">{s.title}</span>
+          ) : (
+            <a href={`/s/${s.section.id}/`} data-programme="title">{s.title}</a>
+          )}
         </p>
         {s.quote !== null && (
           <Quote
             kind="quote"
             text={s.quote.text}
-            href={s.section.url}
+            href={s.url}
             fragment={s.item.locator ?? null}
-            sectionTitle={s.section.title}
+            sectionTitle={s.title}
           />
         )}
       </li>

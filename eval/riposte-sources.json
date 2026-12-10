@@ -1930,6 +1930,216 @@
           "level": "exact",
           "excerpt_sha256": "cd4445122c241e801826cfb6d66d6dc6d1f994bc6cb2908bea069a67e85a1c48"
         }
+      },
+      {
+        "for": "reply",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "L’exemple des pratiques étrangères montre qu’un tel outil concourt en réalité à d’autres objectifs, y compris au bénéfice des forces de sécurité intérieure",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "5c583039391984b4b98dc86e675bb93bae7311ca4c907d951f979b2e0c91835e"
+        }
+      },
+      {
+        "for": "reply",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "il permet d’établir des statistiques détaillées sur les pratiques de contrôle et leurs effets, au-delà même de la relation du policier ou du gendarme avec la personne qu’il contrôle",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "69a775912aff924821d7b86568de6922ca3bd9cde935f57c70392da68f9b4405"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "le « coût opérationnel » (durée, procédure) de l’émission du récépissé dissuaderait les représentants des forces de l’ordre de multiplier les contrôles.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "b07ee952700a5ae00de017bbf9d1cb24047ea51b2521fa47a699d4e11e6f4828"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 58",
+        "excerpt": "L’exemple des pratiques étrangères montre qu’un tel outil concourt en réalité à d’autres objectifs, y compris au bénéfice des forces de sécurité intérieure",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "58",
+          "level": "exact",
+          "excerpt_sha256": "5c583039391984b4b98dc86e675bb93bae7311ca4c907d951f979b2e0c91835e"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 4",
+        "excerpt": "La proportion de personnes ayant fait l’objet d’un contrôle d’identité a connu une forte augmentation entre 2016 et 2024 : 26 % de la population de France métropolitaine a été contrôlée au moins une fois sur les 5 dernières années en 2024, contre 16 % en 2016.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "28bf18c5d192bfe81629cdced7e7d8ea371397e5b1a00ad2360d5b232887a503"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-06/ddd_EAD-2024_volume-1_relations-police-population.pdf",
+        "where": "p. 10",
+        "excerpt": "La hausse globale des contrôles correspond donc principalement à une hausse des opérations de simple vérification des titres d’identité.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "2f8fe0ebcbc0127adae7189c86370eb59ed2584fe2e02cd9e346c7a588986a71",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "8f92d0e4471c3d225e2c9f9d309db160121e7ca16e13b6fd9112c9ca2d3b0cc1"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "Au vu des constats posés par le présent rapport, ces motivations pourraient trouver à s’appliquer en France. Néanmoins la mise en place de récépissés fait l’objet d’une opposition constamment rappelée du ministère de l’intérieur, compte tenu de la charge qu’elle imposerait aux policiers et aux gendarmes.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "4366e2a6402ce90b00487ad1fba8832af8f7e62c1458959704619804c00219e4"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "Compte tenu de l’absence de traçabilité administrative des contrôles d’identité effectués sur le territoire et de l’impossibilité qui en résulte de déterminer leur nombre et leurs motifs",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "4ccb3ec2980d7ef772d8cac54f7793f1b9d4de0474b1475602e633a921be7505"
+        }
+      },
+      {
+        "for": "comebacks.1",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "l’ensemble des témoignages et rapports produits, notamment les études réalisées par le Défenseur des droits, permet de tenir pour suffisamment établie l’existence d’une pratique de contrôles d’identité motivés par les caractéristiques physiques, associées à une origine réelle ou supposée, des personnes contrôlées, qui ne peut être regardée comme se réduisant à des cas isolés.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "4c3e2b5aea1080b25cecb1ea441a94b15d5741cfdd0a52167438a93bdbc36741"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "l’ensemble des témoignages et rapports produits, notamment les études réalisées par le Défenseur des droits, permet de tenir pour suffisamment établie l’existence d’une pratique de contrôles d’identité motivés par les caractéristiques physiques, associées à une origine réelle ou supposée, des personnes contrôlées, qui ne peut être regardée comme se réduisant à des cas isolés.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "4c3e2b5aea1080b25cecb1ea441a94b15d5741cfdd0a52167438a93bdbc36741"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "S’ils ne revêtent pas, comme le prétendent les requérantes, un caractère « systémique » ou « généralisé », de tels faits, qui créent un dommage pour les personnes qui y sont exposées, constituent une méconnaissance caractérisée de l’interdiction des pratiques discriminatoires",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "6724fe2926ff411572f21365e6f2f1fe3d04857528cad654396233f0e915144f"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 10",
+        "excerpt": "Elles soutiennent, en outre, qu’il conviendrait d’imposer la remise d’un récépissé de contrôle aux personnes contrôlées",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "10",
+          "level": "exact",
+          "excerpt_sha256": "be3c6985d0f5d98fad920dc96a89f1b6ac255f6c8d1e2a84f2d31ba98441d9b5"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.conseil-etat.fr/content/download/196843/document/454836.pdf",
+        "where": "p. 11",
+        "excerpt": "Elles relèvent donc de la détermination d’une politique publique et excèdent par suite, ainsi qu’il a été dit aux points 8 et 9, l’office du juge de l’action de groupe.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "43b56095ae117230ba311842640863f9e50f29d0e8b3555703ca8279d9b60696",
+          "page": "11",
+          "level": "exact",
+          "excerpt_sha256": "91e1cad3b25fa4961e2f744120a05fbad2ab693b105403bd543f6bab5f5f862d"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-12/20231206_controles-identite.pdf",
+        "where": "p. 59",
+        "excerpt": "D’autres évolutions sont possibles – dont celles proposées par la Cour dans le présent rapport, notamment pour la conservation et le traitement des données des terminaux Neo – qui pourraient avoir les mêmes effets.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-07",
+          "type": "pdf",
+          "document_sha256": "87022fde58dfa7722fd906da3733ac14ba20603fb0bff1579d4c0f8983c6649e",
+          "page": "59",
+          "level": "exact",
+          "excerpt_sha256": "79622f08e4cebf189cc7cf7d8456be839af001cbc2bd49ad68b1c0e078fd9ce9"
+        }
       }
     ],
     "rip-22": [
@@ -3282,6 +3492,21 @@
         }
       },
       {
+        "for": "items.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 1",
+        "excerpt": "Établi par Claude EVIN Ancien ministre Patrick STEFANINI Conseiller d’État honoraire avec l’appui de l’inspection générale de l’administration et de l’inspection générale des affaires sociales Décembre 2023",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "2cd6abecaa151e90e9c74318b94934dd17dc857406d145f61ca556d64ef7544f"
+        }
+      },
+      {
         "for": "close",
         "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
         "where": "p. 16",
@@ -3294,6 +3519,126 @@
           "page": "16",
           "level": "exact",
           "excerpt_sha256": "a0c2b0ccefba0de0727095142a073646cd94c41f68755ded918c079ff379efce"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Par ailleurs, sans lien direct avec l’AME, il demeure dans le dispositif français un risque d’abus ou de fraudes dont certains témoignages ont confirmé l’existence sans en apporter l’étendue ou la fréquence. La mission n’a eu ni les moyens, ni le temps de mesurer ce que pouvaient peser ces risques et abus, mais elle peut confirmer qu’ils existent.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "4537148baaf933db89eb181f18c108f93ade4f540006d5fba9e44bca5b8e0396"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 27",
+        "excerpt": "mis en œuvre et contrôlé de manière professionnelle par les services de l’assurance maladie et qui ne génère pas de consommations de soins faisant apparaître des atypismes, abus ou fraudes structurelles.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "27",
+          "level": "exact",
+          "excerpt_sha256": "a07fdc1eb2bcf4809d7f6442f204093dcc1602bd95b59a88df233ddf28ffebd0"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "L’AME n’apparaît pas comme un facteur d’attractivité pour les candidats à l’immigration, mais elle contribue au maintien en situation de clandestinité d’étrangers dont elle est parfois le seul droit Si la comparaison des conditions d’accès aux soins pour les ESI en Europe occidentale se révèle délicate",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "f8088613a133f638fcee7e4d6f45a811f0cb8df524f99cc79502b285e55793a6"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Ils s’adossent principalement sur les entrées régulières en France",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "77d454c01a3e030df7fe9007d2883ff2a2c25ccf83caa2fd13d313aa4529340f"
+        }
+      },
+      {
+        "for": "comebacks.3",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 22",
+        "excerpt": "Au-delà de l’AME proprement dite, l’offre de soins délivrée dans notre pays fait probablement partie d’un ensemble de facteurs qui oriente les parcours de migration",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "556162c395672fbe9f1a0bb533123b06433f2c735e3268028e56aac2ffa2701e"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 28",
+        "excerpt": "la mission recommande que, dans tous les cas, les ressources à prendre en compte pour l’admission à l’AME soient celles de l’ensemble du foyer lorsque les personnes sont conjoints, partenaires de PACS ou concubins.",
+        "consulted_on": "2026-12-08",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "28",
+          "level": "exact",
+          "excerpt_sha256": "3b5b80d1b621c1a88ac901098835f73ec63fd44e49caf11a0301b94989910a70"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Par ailleurs, sans lien direct avec l’AME, il demeure dans le dispositif français un risque d’abus ou de fraudes dont certains témoignages ont confirmé l’existence sans en apporter l’étendue ou la fréquence.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "33b4609517116312d60292517b42ec28d0f7a72198650c1114d78098070e4afe"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf",
+        "where": "p. 15",
+        "excerpt": "Ces personnes souvent dans des situations médicales complexes restent sur le territoire en situation irrégulière afin de continuer, via l’AME, à bénéficier des soins.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "pdf",
+          "document_sha256": "27737f29eafbbbdbfd509c7a75100539ad4c3abf4eaa9a14603d95e119ea0d32",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "598c8877a20bdb9cc03737af7819882ea583de32eabf5697a9debf7296706b8e"
         }
       }
     ],
@@ -4713,6 +5058,36 @@
           "level": "exact",
           "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
         }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f3a143a933fe63ba2622dc464461afee68f6f9adc65992ea54ffb8f9d7ab8bd9"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
+        "where": "point 10",
+        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-08",
+          "type": "html",
+          "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+        }
       }
     ],
     "rip-15": [
@@ -5680,6 +6055,310 @@
           "excerpt_sha256": "6e9563915f41366d76539cfa4ed627b7b52f7e5fe1b11c994c836a7e3d00467c"
         }
       }
+    ],
+    "rip-11": [
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+        "where": "en-tête",
+        "excerpt": "Décision n° 2012-297 QPC du 21 février 2013",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "f14ce0acdfe5c422c4a52e2cbcbe7c706ee6284c778178f22014e35d3039c29b",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c563ebe5e65a919ef522cd60eabc7f2345d6fd1cfdaaf2b5bcc74ebbfd6d16d3"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+        "where": "considérant 5",
+        "excerpt": "qu’il implique que celle-ci ne salarie aucun culte",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "f14ce0acdfe5c422c4a52e2cbcbe7c706ee6284c778178f22014e35d3039c29b",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b2f6b6ffaa377e6c0895cbf5472b96fe321a63be697b4104afe3d1783c6aef99"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+        "where": "considérant 6",
+        "excerpt": "Considérant, toutefois, qu’il ressort tant des travaux préparatoires du projet de la Constitution du 27 octobre 1946 relatifs à son article 1er que de ceux du projet de la Constitution du 4 octobre 1958",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "f14ce0acdfe5c422c4a52e2cbcbe7c706ee6284c778178f22014e35d3039c29b",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f084d5dc1bb5e148255f18552ee54219d83033c367849c474c28d83f26a5bb69"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+        "where": "considérant 6",
+        "excerpt": "la Constitution n’a pas pour autant entendu remettre en cause les dispositions législatives ou règlementaires particulières applicables dans plusieurs parties du territoire de la République lors de l’entrée en vigueur de la Constitution et relatives à l’organisation de certains cultes et, notamment, à la rémunération de ministres du culte",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "f14ce0acdfe5c422c4a52e2cbcbe7c706ee6284c778178f22014e35d3039c29b",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b439c4cc752140ae0f1e3f55a635a45f9e80cc937cbb577e4cd6ca163910d06a"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+        "where": "p. 1",
+        "excerpt": "Paris, le mardi 12 mai 2015 Objet : avis sur le régime local des cultes en Alsace et en Moselle",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "d4d8af01b64925c80f519ba1941fe4b2a9b2d2525340438bdba4753ca82d6145",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f42111f158284c74686e480407ee0bd7aa7ecd0e41c73f6259286b36a25ee596"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+        "where": "p. 15",
+        "excerpt": "Les décisions précitées du Conseil constitutionnel du 5 août 2011 et du 21 février 2013 rappellent la possibilité de maintenir le régime dérogatoire en vigueur en Alsace-Moselle, mais n’interdisent pas au législateur de le modifier dans le but d’une convergence avec le droit commun, ni même de le supprimer",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "d4d8af01b64925c80f519ba1941fe4b2a9b2d2525340438bdba4753ca82d6145",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "cd8233e05032f213197c31402745481280879bd1838c4cc064909aa25c180448"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+        "where": "p. 15",
+        "excerpt": "Cependant, les auditions menées par l’Observatoire de la laïcité ont rappelé l’attachement de la grande majorité des populations concernées aux particularités du droit local, dont le régime concordataire",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "d4d8af01b64925c80f519ba1941fe4b2a9b2d2525340438bdba4753ca82d6145",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "8fd3fbd202de60a9e2a0ef5c6688c1ad86691556c9586f0835547d854843fafb"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+        "where": "p. 15",
+        "excerpt": "L’Observatoire prend en compte les témoignages concordants sur cet attachement, tout en proposant, à ce stade, des évolutions",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "d4d8af01b64925c80f519ba1941fe4b2a9b2d2525340438bdba4753ca82d6145",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "eca1c0bec6e6aa1a00e1b8c1d17de7a5ae17351f4bfa7d8dd42ae778b2703f3d"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2013/2012297QPC.htm",
+        "where": "en-tête",
+        "excerpt": "Traitement des pasteurs des églises consistoriales dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "f14ce0acdfe5c422c4a52e2cbcbe7c706ee6284c778178f22014e35d3039c29b",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "bd121367ea1d90ae20ae7078fb9e82a7d55caba9bb62c1bc80483c3496247beb"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.info.gouv.fr/upload/media/organization/0001/01/sites_default_files_contenu_piece-jointe_2015_05_avis_alsace-moselle_definitif_0.pdf",
+        "where": "p. 15",
+        "excerpt": "tout en proposant, à ce stade, des évolutions dans le sens d’une application plus large du principe de laïcité en Alsace-Moselle",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "d4d8af01b64925c80f519ba1941fe4b2a9b2d2525340438bdba4753ca82d6145",
+          "page": "15",
+          "level": "exact",
+          "excerpt_sha256": "f5189ae261170cc4d9b69300f3df1b839b81f500982c0d1e565d63d81458e91a"
+        }
+      }
+    ],
+    "rip-12": [
+      {
+        "for": "items.0",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+        "where": "date de l'arrêt",
+        "excerpt": "ARRÊT DE LA COUR (assemblée plénière) 10 décembre 2018",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "03c8c0e1aa33e518e064fa6ce500b5598db8872212ff67551c76829af6d65b37",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "d91b76eecb27c2f09d780c93a7acdcb2afabe5376d8da4024bf9562072734dd1"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+        "where": "point 50",
+        "excerpt": "La décision de retrait relève de la seule volonté de cet État membre, dans le respect de ses règles constitutionnelles, et dépend donc de son seul choix souverain.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "03c8c0e1aa33e518e064fa6ce500b5598db8872212ff67551c76829af6d65b37",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "e7a6b096edab234a92135e1a142bfb4cef603bd85fb0ccb1c44ec7390ec692a9"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+        "where": "point 65",
+        "excerpt": "si un État ne peut être contraint d’adhérer à l’Union contre sa volonté, il ne peut pas non plus être contraint de se retirer de l’Union contre sa volonté",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "03c8c0e1aa33e518e064fa6ce500b5598db8872212ff67551c76829af6d65b37",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "0ad970e30cc1f4025e0e442d8338ed51756a6a61723b29fada0e003496133d60"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+        "where": "point 73",
+        "excerpt": "qui dispose, sous réserve de l’article 50, paragraphe 4, TUE, de tous les droits et reste soumis à toutes les obligations prévus par les traités",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "03c8c0e1aa33e518e064fa6ce500b5598db8872212ff67551c76829af6d65b37",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "a389ff9a0edc033aaad5d0a057d00cd1462746d17f05da29215e1921279f26fb"
+        }
+      },
+      {
+        "for": "comebacks.0",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62018CJ0621",
+        "where": "point 65",
+        "excerpt": "si un État ne peut être contraint d’adhérer à l’Union contre sa volonté, il ne peut pas non plus être contraint de se retirer de l’Union contre sa volonté",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "html",
+          "document_sha256": "03c8c0e1aa33e518e064fa6ce500b5598db8872212ff67551c76829af6d65b37",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "0ad970e30cc1f4025e0e442d8338ed51756a6a61723b29fada0e003496133d60"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+        "where": "p. 7",
+        "excerpt": "Ce deuxième rapport annuel de synthèse couvre la période allant du 1er août 2025 au 31 juillet 2026",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "44a14eb56f39c0c0bc5248a89c4e1ce0d7934eee90b481f2f1fe94b17f656a35",
+          "page": "8",
+          "level": "exact",
+          "excerpt_sha256": "bd98d16fe8144978e25c87724a87b1585b62cf33428d33ead1d8f7130777966c"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+        "where": "p. 23",
+        "excerpt": "Au cours de la période couverte par le présent rapport, la Commission a engagé 874 procédures d’infraction, soit le nombre le plus élevé des dix dernières années.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "44a14eb56f39c0c0bc5248a89c4e1ce0d7934eee90b481f2f1fe94b17f656a35",
+          "page": "24",
+          "level": "exact",
+          "excerpt_sha256": "9bb5a6d79c75ac27cf200dc47bb95a8f73f12922fe886daefbcc270ca748c278"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+        "where": "p. 23",
+        "excerpt": "Au cours de la même période, 14 États membres ont payé des sanctions financières imposées par la Cour de justice, pour un montant de plus de 500 millions d’EUR",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "44a14eb56f39c0c0bc5248a89c4e1ce0d7934eee90b481f2f1fe94b17f656a35",
+          "page": "24",
+          "level": "exact",
+          "excerpt_sha256": "356bfbc3da244262fc5d55300359bbae8ba3d4271a1f7154e82d3937f9637819"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+        "where": "p. 23",
+        "excerpt": "Les domaines les plus concernés sont, par ordre de grandeur, les règles de l’UE en matière d’asile, de traitement des eaux urbaines résiduaires, de mise en décharge des déchets",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "44a14eb56f39c0c0bc5248a89c4e1ce0d7934eee90b481f2f1fe94b17f656a35",
+          "page": "24",
+          "level": "exact",
+          "excerpt_sha256": "5036cad92a96f1fbb55ad62d47fe34cdbab65ddab64798863da634cbd79c3d88"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-14863-2026-INIT/fr/pdf",
+        "where": "p. 23",
+        "excerpt": "Ces chiffres témoignent des efforts déployés par la Commission et de sa détermination à garantir le respect du droit de l’Union.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-09",
+          "type": "pdf",
+          "document_sha256": "44a14eb56f39c0c0bc5248a89c4e1ce0d7934eee90b481f2f1fe94b17f656a35",
+          "page": "24",
+          "level": "exact",
+          "excerpt_sha256": "ac4b56441ead3cd987d76e7c5d6a6b36b2d60e2f1c2eb9286a3772e75ebcd23c"
+        }
+      }
     ]
   },
   "verified": {
@@ -5727,15 +6406,15 @@
     },
     "rip-21": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "ebbd4c7c2a4178d58a716ff50dec6cfa00cbac3c66b5057d97b764b325e18684"
+      "judged_sha256": "0a973e681b9e9f021894fc4703bd96234cf8d4f283b1be9c49624ef16a5067f0"
     },
     "rip-24": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "f932439c02d10665547b19991809cfdd573eb5773b6dc948752a540123734aa5"
+      "judged_sha256": "ed112430caf0f70be7e36d8114ad204ebfed4509087083ca34d9f3cfbe4b8098"
     },
     "rip-25": {
       "by": "claude-sonnet-5-5",
@@ -5751,15 +6430,15 @@
     },
     "rip-28": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-09",
       "verdict": "ok",
-      "judged_sha256": "8cf8a061b71ade5591e26d704cde769a7771a4b4c261d42c349362a6f3a10fa3"
+      "judged_sha256": "2fb43de73d93bee92450af32c173b2c892079b7bbb3bf0d1e19be838f4302104"
     },
     "rip-29": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-08",
+      "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "9bcc139873a5a2370cab1ecb7bf89655ebdb803f7624d7a8426cbc90757829cd"
+      "judged_sha256": "0fd30fa5adcc8812932d5c9838f21ec0916cbd34fe0424e5f57d92c63fbf98eb"
     },
     "rip-04": {
       "by": "claude-sonnet-5-5",
@@ -5808,6 +6487,48 @@
       "on": "2026-12-10",
       "verdict": "ok",
       "judged_sha256": "5f76af1eeb0c68adbbddd01472a06a43c71c53412320915ff22ee2bf51828e25"
+    },
+    "rip-03": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "6eb808a2fc0b8f0b1daba6bf6ed85b58e0d157ece0e38fc7613c4e3f4a33170a"
+    },
+    "rip-06": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-09",
+      "verdict": "ok",
+      "judged_sha256": "8190beb4ae1d544b77095ea7946f59488ce5650f8658271b6e4e11da4ac1a7f8"
+    },
+    "rip-09": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "c77bfd1e4d21d67d843d219598254f3d1082be4e68f45483fe4994356bbbb91c"
+    },
+    "rip-11": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "334aa7f13c9eb4d71c02116cb9666facd8ecbda6cdc74212eed9c483ea6c2a25"
+    },
+    "rip-12": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "7f6dcfd8538f0d440c446ed2bde75bf2979755764c79d63c868f1dbeb77e2836"
+    },
+    "rip-14": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "850db6e1b3b7287a5b0cf8d7ca73672f831535bdd741cd729c55b1a025c9a421"
+    },
+    "rip-02": {
+      "by": "claude-sonnet-5-5",
+      "on": "2026-12-10",
+      "verdict": "ok",
+      "judged_sha256": "878efb42acf4e2eb5a1aeba900b372968745b8db892cfa58646a1cdd1275ebaf"
     }
   },
   "written_by": {
@@ -5820,7 +6541,8 @@
       "claude-opus-5-5"
     ],
     "rip-03": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-04": [
       "claude-fable-5-2"
@@ -5830,7 +6552,8 @@
       "claude-opus-5-5"
     ],
     "rip-06": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-07": [
       "claude-fable-5-2",
@@ -5841,7 +6564,8 @@
       "claude-opus-5-5"
     ],
     "rip-09": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-10": [
       "claude-fable-5-2",
@@ -5852,14 +6576,16 @@
       "claude-opus-5-5"
     ],
     "rip-12": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-13": [
       "claude-fable-5-2",
       "claude-opus-5-5"
     ],
     "rip-14": [
-      "claude-fable-5-2"
+      "claude-fable-5-2",
+      "claude-opus-5-5"
     ],
     "rip-15": [
       "claude-fable-5-2"
@@ -5976,6 +6702,50 @@
     "rip-25": {
       "on": "2026-12-10",
       "judged_sha256": "e0f5f5e24f0e297a2e613c931d6a51bb54652ab2e5bb650fda37836140731439"
+    },
+    "rip-02": {
+      "on": "2026-12-10",
+      "judged_sha256": "878efb42acf4e2eb5a1aeba900b372968745b8db892cfa58646a1cdd1275ebaf"
+    },
+    "rip-03": {
+      "on": "2026-12-10",
+      "judged_sha256": "6eb808a2fc0b8f0b1daba6bf6ed85b58e0d157ece0e38fc7613c4e3f4a33170a"
+    },
+    "rip-06": {
+      "on": "2026-12-10",
+      "judged_sha256": "8190beb4ae1d544b77095ea7946f59488ce5650f8658271b6e4e11da4ac1a7f8"
+    },
+    "rip-09": {
+      "on": "2026-12-10",
+      "judged_sha256": "c77bfd1e4d21d67d843d219598254f3d1082be4e68f45483fe4994356bbbb91c"
+    },
+    "rip-11": {
+      "on": "2026-12-10",
+      "judged_sha256": "334aa7f13c9eb4d71c02116cb9666facd8ecbda6cdc74212eed9c483ea6c2a25"
+    },
+    "rip-12": {
+      "on": "2026-12-10",
+      "judged_sha256": "7f6dcfd8538f0d440c446ed2bde75bf2979755764c79d63c868f1dbeb77e2836"
+    },
+    "rip-14": {
+      "on": "2026-12-10",
+      "judged_sha256": "850db6e1b3b7287a5b0cf8d7ca73672f831535bdd741cd729c55b1a025c9a421"
+    },
+    "rip-21": {
+      "on": "2026-12-10",
+      "judged_sha256": "0a973e681b9e9f021894fc4703bd96234cf8d4f283b1be9c49624ef16a5067f0"
+    },
+    "rip-24": {
+      "on": "2026-12-10",
+      "judged_sha256": "ed112430caf0f70be7e36d8114ad204ebfed4509087083ca34d9f3cfbe4b8098"
+    },
+    "rip-28": {
+      "on": "2026-12-10",
+      "judged_sha256": "2fb43de73d93bee92450af32c173b2c892079b7bbb3bf0d1e19be838f4302104"
+    },
+    "rip-29": {
+      "on": "2026-12-10",
+      "judged_sha256": "0fd30fa5adcc8812932d5c9838f21ec0916cbd34fe0424e5f57d92c63fbf98eb"
     }
   }
 }

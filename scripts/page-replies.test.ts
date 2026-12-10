@@ -441,25 +441,27 @@ const said = entries.filter(spoken);
 
 interface ManifestFile {
   sections: { url: string; items: { id: string; kind: string; locator?: string }[] }[];
+  chapters: { url: string; items: { id: string; kind: string; locator?: string }[] }[];
 }
 /**
  * Each measure: the page of its section, and the passage its link names. A paragraph has no
- * passage of its own: its link is the link of its section's text (`prose`).
+ * passage of its own: its link is the link of its section's text (`prose`) — or, for a paragraph
+ * of a chapter's own introduction (D23.37), of its chapter's text.
  */
+const book = JSON.parse(readFileSync('data/2026/manifest.json', 'utf8')) as ManifestFile;
 const measures = new Map(
-  (JSON.parse(readFileSync('data/2026/manifest.json', 'utf8')) as ManifestFile).sections.flatMap(
-    (section) =>
-      section.items.map(
-        (item) =>
-          [
-            item.id,
-            {
-              href: section.url,
-              fragment: item.locator ?? null,
-              prose: item.kind === 'paragraph',
-            },
-          ] as const,
-      ),
+  [...book.sections, ...book.chapters].flatMap((section) =>
+    section.items.map(
+      (item) =>
+        [
+          item.id,
+          {
+            href: section.url,
+            fragment: item.locator ?? null,
+            prose: item.kind === 'paragraph',
+          },
+        ] as const,
+    ),
   ),
 );
 const kit = JSON.parse(readFileSync('design/strings.json', 'utf8')) as Record<string, unknown>;
