@@ -3489,6 +3489,21 @@
               }
             ]
           }
+        },
+        {
+          "heard": "« Et à l'Assemblée, vos députés ont fait quoi contre l'antisémitisme ? »",
+          "reply": {
+            "text": "En juin 2025, des députés du groupe de ce mouvement y ont déposé une résolution contre l'antisémitisme. Elle invite le gouvernement à former les agents publics, police et justice comprises, à lutter contre l'antisémitisme et tout racisme. Son dossier ne mentionne ni examen ni vote : une résolution invite le gouvernement, sans l'obliger.",
+            "rests_on": [
+              {
+                "on": "items.0",
+                "where": "p. 1 et 23"
+              },
+              {
+                "on": "items.2"
+              }
+            ]
+          }
         }
       ],
       "answer": "La mesure clé contre le racisme nomme l'antisémitisme. Elle prévoit un plan, et un milliard, contre l'antisémitisme, l'islamophobie et tout racisme. Le programme veut aussi assurer la sécurité des lieux de culte et créer un organisme contre la haine antisémite et islamophobe en ligne.",
@@ -3508,6 +3523,50 @@
           "quote": true
         }
       ],
+      "studies": {
+        "lead": "À l'Assemblée, des députés du groupe de ce mouvement ont déposé une résolution contre l'antisémitisme. Voici une partie de ce qu'elle demande au gouvernement, et où elle en est.",
+        "items": [
+          {
+            "text": "En juin 2025, des députés de son groupe à l'Assemblée déposent une proposition de résolution contre l'antisémitisme. Elle invite le gouvernement à adopter la définition de l'antisémitisme de la Déclaration de Jérusalem.",
+            "limit": "Une résolution invite le gouvernement : elle ne l'oblige pas.",
+            "source": {
+              "kind": "parliament",
+              "by": "Assemblée nationale",
+              "title": "Proposition de résolution n° 1596",
+              "on": "2025-06-18",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+              "where": "p. 1 et 22"
+            }
+          },
+          {
+            "text": "Elle l'invite aussi à former les agents des services publics, police et justice comprises, à lutter contre l'antisémitisme et tout racisme. Elle l'invite à évaluer les besoins humains et financiers de la lutte contre le racisme, dont l'antisémitisme, pour « élaborer un budget suffisant ».",
+            "source": {
+              "kind": "parliament",
+              "by": "Assemblée nationale",
+              "title": "Proposition de résolution n° 1596",
+              "on": "2025-06-18",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+              "where": "p. 23"
+            }
+          },
+          {
+            "text": "Le dossier de cette résolution à l'Assemblée ne mentionne ni examen ni vote depuis son dépôt, le 18 juin 2025.",
+            "source": {
+              "kind": "parliament",
+              "by": "Assemblée nationale",
+              "title": "Dossier législatif de la proposition de résolution n° 1596",
+              "on": "2025-06-18",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_efficacement_antisemitisme_cadre_lutte_toutes_formes_racisme",
+              "where": "étapes du dossier"
+            }
+          }
+        ],
+        "close": "Pour cette résolution, la lutte contre l'antisémitisme « fait partie intégrante de la lutte contre le racisme et les discriminations ». Cette lutte appelle aussi « des mesures qui tiennent compte de sa spécificité ».",
+        "close_rests_on": {
+          "on": "items.0",
+          "where": "p. 22"
+        }
+      },
       "review": {
         "status": "accepted",
         "by": "Baoleka",

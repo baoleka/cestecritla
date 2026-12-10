@@ -6555,6 +6555,145 @@
         }
       }
     ],
+    "rip-29": [
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 1",
+        "excerpt": "Enregistré à la Présidence de l’Assemblée nationale le 18 juin 2025.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4f6f7681a3f8e11e5ec3f97ec8196546bd5bc98c520cc37441e3bf15bcfcd71d"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 22",
+        "excerpt": "Invite le Gouvernement à adopter la définition de l’antisémitisme issue de la déclaration de Jérusalem",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "c9795d00a59ab1d8735a9b2dacf8ef69d899af8116e0fce06d4e6ec0e5977ccb"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 23",
+        "excerpt": "Invite le Gouvernement à assurer au niveau local, régional et national, la formation continue des agents et agentes des services publics, et notamment les personnels de police et de justice, à la prévention et à la lutte contre l’antisémitisme et toutes les formes de racisme",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "ff090b389470d666b5fb2103e3e2cec8d4123ed16552e6c4d8687363645791aa"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 23",
+        "excerpt": "Invite le Gouvernement à engager une évaluation précise et détaillée des besoins humains et financiers en matière de lutte contre le racisme et les discriminations raciales de manière générale et spécifique, notamment contre l’antisémitisme, afin d’élaborer un budget suffisant pour y répondre",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "e67fef5ee824bf1be751e0526de6e736a9d7d1b40feef7c77a01d92f2a3ee16d"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 1",
+        "excerpt": "Enregistré à la Présidence de l’Assemblée nationale le 18 juin 2025.",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "4f6f7681a3f8e11e5ec3f97ec8196546bd5bc98c520cc37441e3bf15bcfcd71d"
+        }
+      },
+      {
+        "for": "comebacks.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 23",
+        "excerpt": "Invite le Gouvernement à assurer au niveau local, régional et national, la formation continue des agents et agentes des services publics, et notamment les personnels de police et de justice, à la prévention et à la lutte contre l’antisémitisme et toutes les formes de racisme",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "23",
+          "level": "exact",
+          "excerpt_sha256": "ff090b389470d666b5fb2103e3e2cec8d4123ed16552e6c4d8687363645791aa"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_efficacement_antisemitisme_cadre_lutte_toutes_formes_racisme",
+        "where": "étapes du dossier",
+        "excerpt": "Dépôt à l'Assemblée nationale",
+        "consulted_on": "2026-12-10",
+        "recheck_on": "2027-03-01",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "edb3022e99f0492fec395bee82044a546e4b05864ed2a6426d208df5dde48fc8",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "7e5200acdb6cb4003c21ad554674ec1e399260675533fe89dc9febe022c75b25"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/lutter_efficacement_antisemitisme_cadre_lutte_toutes_formes_racisme",
+        "where": "étapes du dossier",
+        "excerpt": "déposée le mercredi 18 juin 2025",
+        "consulted_on": "2026-12-10",
+        "recheck_on": "2027-03-01",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "html",
+          "document_sha256": "edb3022e99f0492fec395bee82044a546e4b05864ed2a6426d208df5dde48fc8",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "6e92aed967b660793464bd0f557d188ffca17374ebb1bb0408f36d4bed379464"
+        }
+      },
+      {
+        "for": "close",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1596_proposition-resolution.pdf",
+        "where": "p. 22",
+        "excerpt": "Considérant que la lutte contre l’antisémitisme fait partie intégrante de la lutte contre le racisme et les discriminations, tout en appelant des mesures qui tiennent compte de sa spécificité",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-10",
+          "type": "pdf",
+          "document_sha256": "5a08893a32c7d3c69c03e7f190db82e3c719f05c2a42178142d242ac8a8930a9",
+          "page": "22",
+          "level": "exact",
+          "excerpt_sha256": "493352fa5ecbbcd78529307685b8c27a45fec28d52ccadcdeb3bd6f96cf73003"
+        }
+      }
+    ],
     "rip-30": [
       {
         "for": "items.0",
@@ -7056,7 +7195,7 @@
       "by": "claude-sonnet-5-5",
       "on": "2026-12-10",
       "verdict": "ok",
-      "judged_sha256": "0fd30fa5adcc8812932d5c9838f21ec0916cbd34fe0424e5f57d92c63fbf98eb"
+      "judged_sha256": "23ff7d446ba8320080e83417ab9d7fbab913ff34f13cc94b76653e808753c3fe"
     },
     "rip-04": {
       "by": "claude-sonnet-5-5",
@@ -7372,7 +7511,7 @@
     },
     "rip-29": {
       "on": "2026-12-10",
-      "judged_sha256": "0fd30fa5adcc8812932d5c9838f21ec0916cbd34fe0424e5f57d92c63fbf98eb"
+      "judged_sha256": "23ff7d446ba8320080e83417ab9d7fbab913ff34f13cc94b76653e808753c3fe"
     },
     "rip-30": {
       "on": "2026-12-10",

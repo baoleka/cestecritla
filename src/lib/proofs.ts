@@ -27,9 +27,19 @@
  * factual of the four, and no title written before it names one. « circular » — an instruction
  * of a minister to the prefects, such as the grid of political nuances of an election — came with
  * « extrême gauche » and the 2026 senatorial elections of « radicalité » (D23.79, 10/12/2026):
- * an act of the administration, before the judges who review such acts.
+ * an act of the administration, before the judges who review such acts. « parliament » — a
+ * document of the Assemblée nationale, such as a resolution a group tabled — came with
+ * « antisémitisme » (D23.82, D23.83, 10/12/2026): what the group asks, in the house's own record;
+ * before the administration, which applies the law the house votes.
  */
-export const PROOF_KINDS = ['statistic', 'study', 'report', 'circular', 'court'] as const;
+export const PROOF_KINDS = [
+  'statistic',
+  'study',
+  'report',
+  'parliament',
+  'circular',
+  'court',
+] as const;
 export type ProofKind = (typeof PROOF_KINDS)[number];
 
 /** What a source says of its kind: nothing for a study (D22.8). */
@@ -57,6 +67,10 @@ export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
   statistic: { name: 'riposte.proofs_kind.statistic', same: 'riposte.proofs_same.statistic' },
   study: { name: 'riposte.proofs_kind.study', same: 'riposte.proofs_same.study' },
   report: { name: 'riposte.proofs_kind.report', same: 'riposte.proofs_same.report' },
+  parliament: {
+    name: 'riposte.proofs_kind.parliament',
+    same: 'riposte.proofs_same.parliament',
+  },
   circular: { name: 'riposte.proofs_kind.circular', same: 'riposte.proofs_same.circular' },
   court: { name: 'riposte.proofs_kind.court', same: null },
 };
@@ -82,6 +96,9 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   // 10/12/2026, their sentences his to validate with the texts.
   'study+court': 'concept.authorship.studies_courts',
   'circular+court': 'concept.authorship.circulars_courts',
+  // Documents of the Assemblée nationale (« antisémitisme »): D23.83, 10/12/2026, its sentence his
+  // to validate with the texts.
+  parliament: 'concept.authorship.parliament',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */

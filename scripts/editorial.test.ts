@@ -641,7 +641,7 @@ void test('every excerpt was found again in its document, as it is written now (
   assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
-void test('a proof is a study, a public report, a public statistic, a circular or a court decision, and one document is of one kind (D22.8)', () => {
+void test('a proof is a study, a public report, a public statistic, a document of the Assemblée, a circular or a court decision, and one document is of one kind (D22.8)', () => {
   // A closed list: each kind brings words of its own to the page — its name in the title, what
   // a second extract of it is called, the line that says what was checked —, and those are the
   // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
@@ -653,6 +653,7 @@ void test('a proof is a study, a public report, a public statistic, a circular o
         source.kind === undefined ||
           source.kind === 'report' ||
           source.kind === 'statistic' ||
+          source.kind === 'parliament' ||
           source.kind === 'circular' ||
           source.kind === 'court',
         `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
@@ -776,6 +777,22 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
   assert.equal(
     checkedLine(['circular', 'court'], say),
     'Circulaires et décisions de justice vérifiées contre leurs documents, liées sous chacune.',
+  );
+  // A document of the Assemblée nationale, the sixth kind, came with « antisémitisme » (D23.82):
+  // a resolution a group tabled (D23.83: what it asks, nothing of a vote). Its words are his to
+  // validate.
+  assert.equal(
+    proofsTitle(['parliament'], say),
+    `Ce que disent les documents de l'Assemblée nationale${NBSP}:`,
+  );
+  assert.equal(sameName('parliament', say), 'Même document');
+  assert.equal(
+    checkedLine(['parliament'], say),
+    "Documents de l'Assemblée nationale vérifiés contre leurs originaux, liés sous chacun.",
+  );
+  assert.deepEqual(
+    kindsOf({ items: [{ source: { kind: 'court' } }, { source: { kind: 'parliament' } }] }),
+    ['parliament', 'court'],
   );
   const ruled: Parameters<typeof kindsOf>[0] = {
     items: [{ source: { kind: 'court' } }, { source: { kind: 'circular' } }],
