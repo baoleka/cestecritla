@@ -6697,12 +6697,612 @@
     "rip-30": [
       {
         "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 1",
+        "excerpt": "Enregistré à la Présidence de l’Assemblée nationale le 23 juillet 2010.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "b3c4d88a6ebf0bf582155256d48d521ede176756ae67f4209ad87bd108be3742"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 71",
+        "excerpt": "Là où la droite impose, les socialistes entendent privilégier la liberté de choix et l’incitation.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "71",
+          "level": "exact",
+          "excerpt_sha256": "6a25d5569c39917a939509185b219acb6b5ffa2d1634e8f23ffecc9c5fe035ab"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 82",
+        "excerpt": "C’est bien une majorité UMP qui va introduire la reconnaissance individuelle de la pénibilité.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "82",
+          "level": "exact",
+          "excerpt_sha256": "b00e16888cfb391fb2fadf761b8cfd5dac0957a9abbc4b5ab7973480693c752e"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 224",
+        "excerpt": "Depuis l’ordonnance n° 82-270 du 26 mars 1982 relative à l’abaissement de l’âge de la retraite des assurés du régime général et du régime des assurances sociales agricoles, l’âge légal à compter duquel tout assuré peut prétendre bénéficier d’une pension de retraite est fixé à 60 ans. Cet âge n’a pas bougé depuis",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "224",
+          "level": "exact",
+          "excerpt_sha256": "7205956a94157561392398937633a27b5b765f3203958e69c4a6f39dbe049465"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 224",
+        "excerpt": "il relève l’âge d’ouverture des droits à la retraite de 60 à 62 ans à compter de la génération née en 1956. D’ici là, un relèvement progressif de quatre mois par an sera opéré, ce à compter du 1er juillet 2011.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "224",
+          "level": "exact",
+          "excerpt_sha256": "7d35b33607eba9a21369e38c0d087b8d92babf8d1494f71542f48cc5320573e3"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 107",
+        "excerpt": "À cette époque, la durée de cotisation était de 150 trimestres, elle est aujourd’hui de 162.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "107",
+          "level": "exact",
+          "excerpt_sha256": "a6d6ed527143239682856838f583c5865242bf8e392d36abedaf4717e875fc24"
+        }
+      },
+      {
+        "for": "items.0",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+        "where": "p. 201",
+        "excerpt": "Après la convergence des durées de référence du secteur privé et de la fonction publique à quarante annuités en 2008, la loi prévoyait au III de l’article 5 de majorer la durée d’assurance d’un trimestre par an entre 2009 et 2012 pour atteindre quarante et une annuités en 2012.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "162413992781b60bdb98990f8683257ea649fe60f22a3e32d314ea8cff863f15",
+          "page": "201",
+          "level": "exact",
+          "excerpt_sha256": "3b3c557e3a72c502a152bd1a9477251eeb4da0cf9a06c6893052b4a163d1845f"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "titre",
+        "excerpt": "Séance du 29 novembre 2004",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "5f69c82e067d1d4c84bfe8e1cd0271fa361301616b281fe6107c3675c3ffaa5d"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "Arrive la première cohabitation ; MM. Chirac et Balladur suppriment l’impôt.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "dc910922c6bc5c432fb09cc0fee41ca705b5ca9c26ca5e9b8a88a818b7d3c163"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "En 1988, l’impôt est rétabli par la majorité de l’époque, et plus particulièrement par moi-même",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "d82894a33032590f439b3deba6e0b2665b2c47a051f714f23ef165a70dced040"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "Plutôt que d’adopter, comme en 1986, une mesure d’éradication, la droite préfère rogner petit à petit l’ISF.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "0eb1b17011b9d57b8b480a87d33d5453ce618980a3dbe04a55d9fcb76c36d92e"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "Même si l’ISF était une mesure imparfaite, c’était une bonne initiative, prise par la gauche.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "f7a3d6c1ed07d40ca93d9f0eeb116fe80c3d413680d3ec307191ef7bdccf5884"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "D’abord, il s’agit de la revalorisation sur l’inflation et de l’indexation automatique.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "25462fcc78a45f0dcb0937b068a0e5a9e89b16839cf0193cda8f35f5f8b9e44a"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "il n’entre pas dans la feuille de route du Gouvernement puisqu’il vise à relever le seuil d’imposition à 800 000 euros, et non plus à 732 000 euros",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "c714fa2172e2b4557e424ef0e8289d05dc2673cd92b27420f40c767ab4a4a472"
+        }
+      },
+      {
+        "for": "items.1",
+        "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+        "where": "article 9 bis",
+        "excerpt": "Une voie consiste à faire ce qui se pratique en Europe, c’est-à-dire à supprimer l’impôt de solidarité sur la fortune.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "3f664ca38d32dc600a21c986fb6f465d7d19869e18aa4ee630102222a7fcf641",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "38b385e5b58bf0a96113e35b566985685216d54b7fc73a98217f01b46149a00e"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 9",
+        "excerpt": "remplacement de l’impôt de solidarité sur la fortune (ISF) par un impôt recentré sur la fortune immobilière (IFI)",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "e1cd83f6eedc2a32f4aec72a97b03a122f937c763756ea25d25e108d2d440994"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 12",
+        "excerpt": "En 2018, pour sa première année d’existence, les recettes d’IFI se sont élevées à",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "12",
+          "level": "exact",
+          "excerpt_sha256": "1f39dc5df5583f84a74aa2b740bb45750317173ee4ef02d4a8e13744eb5deabb"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 12",
+        "excerpt": "En 2022, le coût budgétaire de la transformation de l’ISF en IFI serait vraisemblablement supérieur à 4 milliards d’euros",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "12",
+          "level": "exact",
+          "excerpt_sha256": "e041d1fc57a26a3667250d80faeb4e293fed98aa00a5a6099a41e3f0278d1135"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 12",
+        "excerpt": "Il est difficile de répondre à cette question, tout au plus peut-on donner des ordres de grandeur.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "12",
+          "level": "exact",
+          "excerpt_sha256": "aaf0c1f59d58bdb10f9f39f0802e5c9b6dbbdb45aa05b841a1673b911a080d4a"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 13",
+        "excerpt": "la perte de recettes liées à sa transformation en IFI se serait donc élevée à 4,5 milliards d’euros",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "13",
+          "level": "exact",
+          "excerpt_sha256": "cae8219e856fda4d3789174e44053d9a96112464a06c1e9a19f340aebaed9f8a"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 12",
+        "excerpt": "Sous l’hypothèse que les recettes d’ISF auraient crû au même rythme que les recettes d’IFI",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "12",
+          "level": "exact",
+          "excerpt_sha256": "4129312b2736ee716d5797b961bb78f4d1282cac5a808962758908c2c47cd704"
+        }
+      },
+      {
+        "for": "items.2",
+        "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+        "where": "p. 9",
+        "excerpt": "Le comité d’évaluation des réformes de la fiscalité du capital a été installé en décembre 2018",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "fe3d8a87c4a8a5046a7771eff96ed63fc2c65eeada506e41166077eda2ce519e",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "0b4cb552f0168bec990306029077064e83051ce7f0c58c26db5cca915ab51793"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 1",
+        "excerpt": "Enregistré à la Présidence de l’Assemblée nationale le 3 février 2016.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "24950cd27f87446cf78ccff2e1c71ceedbcef864a52cfc85465d7ae71428eabc"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 9",
+        "excerpt": "elle a quitté le commandement militaire intégré de l’Organisation en 1966, sur la décision du général de Gaulle. Toujours membre de l’alliance politique, la France a engagé un lent processus de rapprochement",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "367db698ad063a1b7fd13fc764a1fc9f02e1a6ccca38ca1f5757871f33e9a871"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 9",
+        "excerpt": "aboutissant à la réintégration au sein du commandement militaire intégré en 2009",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "013e7397be515429152ed93fceb2480e3ce85165d2bf6c428c2eab5220882889"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 9",
+        "excerpt": "Vos rapporteurs partagent les conclusions de ce rapport, qui encouragent au maintien de la France au sein du commandement militaire intégré",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "9",
+          "level": "exact",
+          "excerpt_sha256": "21f135569e539adbf2d04138a7559ed3a2ee7f88d90b2da72e716d9e1a959642"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 49",
+        "excerpt": "de cesser sa participation aux commandements « intégrés » et de ne plus mettre de forces à la disposition de l’OTAN",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "49",
+          "level": "exact",
+          "excerpt_sha256": "fef25a361f61042c8ad1c55186f5fbe0b1a0a6e36c71064d5615adc98979ccb7"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 49",
+        "excerpt": "ne remet nullement en cause l’engagement français à prendre part à la défense collective de l’Alliance",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "49",
+          "level": "exact",
+          "excerpt_sha256": "72dea1c3ba19e63f0353d39cb9bc3c78a9db29e589005371ca517bfa3943ca56"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 50",
+        "excerpt": "Le maintien d’une présence auprès de l’OTAN pendant la Guerre froide",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "4",
+          "level": "exact",
+          "excerpt_sha256": "4c71432450e2fb6117a8c83e511760e2d6ddbc828561f4d0d83b0c92661ed95a"
+        }
+      },
+      {
+        "for": "items.3",
+        "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+        "where": "p. 94",
+        "excerpt": "la France n’a jamais complètement quitté l’OTAN, et s’en est fortement rapprochée depuis le début des années 1990",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "3061e853497c0ee9cc4cba5a09b6d185db71aca65eef4a267a7159b39a27719f",
+          "page": "47",
+          "level": "exact",
+          "excerpt_sha256": "afcda1a657eb41fb8d13af269e34b1a009287b662b2217c597cc942437d8263c"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 20",
+        "excerpt": "La mise en place des institutions de la IVème République a quant à elle donné lieu à trois référendums successifs.",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "d0b8a5bf30e759c210ee8b3b57373d635cbb4f142e5f339bf8d093c657f20bdd"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 20",
+        "excerpt": "Le 20 octobre 1945, où deux questions distinctes furent posées",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "fdd753bf51b4dee8a7eb97f89959de21d87e41798d9c8b4099321b8c96f4c3f9"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 20",
+        "excerpt": "ou sur l’élaboration d’une nouvelle Constitution, cette seconde solution ayant été approuvée à 96,4 % des suffrages exprimés",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "09d96d7c2c9f11b4dfa093adf917eeaf3deef26da01cc2fe2f88832a25797165"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 20",
+        "excerpt": "Le 5 mai 1946, le premier projet de Constitution de la IVème République est rejeté par 53 % des suffrages exprimés",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "9a5610fa13d42b28064aa1e57c7546c5bc4bcd965f729cbaab7bf16364986625"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 20",
+        "excerpt": "Le 13 octobre 1946, la nouvelle Constitution (Constitution du 27 octobre 1946) est finalement approuvée par 53,6 % des suffrages exprimés",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "19",
+          "level": "exact",
+          "excerpt_sha256": "42b32ffb9e7d34c765c11fc6cddc9bc8beab032537b950e68349fa817f1f5a94"
+        }
+      },
+      {
+        "for": "items.4",
+        "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+        "where": "p. 21",
+        "excerpt": "Le 28 septembre 1958, approbation de la Constitution de la Vème République, par 79,3 % des voix",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "pdf",
+          "document_sha256": "223ac32b0895273852c874c31d3352b713a8d0206c20f52e53302eb6fcf1d1e5",
+          "page": "20",
+          "level": "exact",
+          "excerpt_sha256": "08fede971682ef640bb5807e0f857626381ae44e1ad5b477f20ed2349b536bda"
+        }
+      },
+      {
+        "for": "items.6",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 2",
+        "excerpt": "La circulaire du 16 aout 2023 du ministre de l’intérieur et des outre-mer relative à l’attribution des nuances politiques aux candidats aux élections sénatoriales du 24 septembre 2023",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "0e7d9d315c57aa326e84f7191481f31356964e57c50f09d2c5924c81a004efd1"
+        }
+      },
+      {
+        "for": "items.6",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 5",
+        "excerpt": "tout en attribuant la nuance \" Gauche \" aux formations politiques \" Parti communiste français \" et \" La France insoumise \"",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "8af6b0729e55aea5b0af11637560f3f38ad5a36f93e3dbde2867b716b1c411ba"
+        }
+      },
+      {
+        "for": "items.6",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "point 2",
+        "excerpt": "L’association Rassemblement National demande l’annulation pour excès de pouvoir de cette circulaire en tant qu’elle prescrit le rattachement de la nuance politique \" Rassemblement National \" au bloc de clivage \" extrême droite \"",
+        "consulted_on": "2026-12-10",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "e7a1fd341d685eae944edfef72f210ab96a3698952ecea3a78d1cae17c90ab10"
+        }
+      },
+      {
+        "for": "items.6",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+        "where": "en-tête",
+        "excerpt": "lecture du 11 mars 2024",
+        "consulted_on": "2026-12-13",
+        "attested": {
+          "on": "2026-12-13",
+          "type": "html",
+          "document_sha256": "1b5dc69fd307e45329d76e44abe70e118695c383270cd32824107c0278bcf0a4",
+          "page": "1",
+          "level": "exact",
+          "excerpt_sha256": "7e17ab358730758fc056043e2c50d41616835337d286727adbe4f2504e099add"
+        }
+      },
+      {
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 3",
         "excerpt": "A ce titre, le ministre de l’intérieur a adressé aux préfets et hauts-commissaires la circulaire attaquée du 2 février 2026 relative à l’attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d’arrondissements des 15 et 22 mars 2026.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6711,13 +7311,13 @@
         }
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
         "excerpt": "Si l’association La France insoumise soutient que le rattachement des candidats et des listes qu’elle a investis au bloc de clivages \" extrême gauche \" ne reflèterait pas sa ligne politique",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6726,13 +7326,13 @@
         }
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
         "excerpt": "il ne ressort pas des éléments versés au dossier qu’eu égard à l’objet des rattachements aux blocs de clivage, qui est de répartir les formations politiques sur l’ensemble du champ politique, le rattachement auquel procède la circulaire attaquée serait manifestement erroné au regard de son positionnement politique par rapport aux formations relevant du bloc de clivages \" gauche \"",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6741,13 +7341,13 @@
         }
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
         "excerpt": "il est constant que, pour les élections municipales organisées les 15 et 22 mars 2026, cette formation politique a investi, notamment dans la plupart des communes les plus peuplées, des candidats et listes relevant des nuances \" FI/La France insoumise \" et \" LFI/La France insoumise \" séparément des candidats et listes investies ou soutenues par les formations politiques dont les nuances sont regroupées dans le bloc de clivage \" gauche \"",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6756,13 +7356,13 @@
         }
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "article 1er",
         "excerpt": "Article 1er : La requête n° 512694 de l’association La France Insoumise, ainsi que ses conclusions au titre de l’article L. 761-1 du code de justice administrative présentées dans sa requête n° 512695 sont rejetées.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6772,13 +7372,13 @@
         "recheck_on": "2027-03-01"
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
         "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6787,13 +7387,13 @@
         }
       },
       {
-        "for": "items.0",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
         "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
         "consulted_on": "2026-12-08",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
@@ -6802,318 +7402,33 @@
         }
       },
       {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 24",
-        "excerpt": "Here we prefer to use the term ‘radicalism’ in a broad sense to denote an ideological and practical orientation towards ‘root and branch’ systemic change of the political system occupied by the radical actor.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "2",
-          "level": "exact",
-          "excerpt_sha256": "11a55b39933098f27a344f1c2c709b388d0257c0b46e7eabab5c10f0c2f8231c"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 24",
-        "excerpt": "‘Extremism’, in contrast, is an ideological and practical opposition to the values and practices of democracy",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "2",
-          "level": "exact",
-          "excerpt_sha256": "cd8909a39430974729ea00ac1b35c70c480bd66e441e557d880edaade98d660d"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 25",
-        "excerpt": "extremists can be defined as anti-democrats per se, while radicals are anti-liberal democratic, but not anti-democratic per se",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "3",
-          "level": "skeleton",
-          "excerpt_sha256": "ca1a76e1999242ac13b4a95afd6079a90115660286fcee11fa947f6c6dd30b01"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 35",
-        "excerpt": "Parts of the French radical left have begun to develop similar traits.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "13",
-          "level": "exact",
-          "excerpt_sha256": "33d5d5ff569a569d0b35c97449bd51039974eddf24806aed256a41a61ab79469"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 35",
-        "excerpt": "The key parties are Lutte Ouvrière (Workers’ Struggle), a traditional Trotskyist organisation",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "13",
-          "level": "skeleton",
-          "excerpt_sha256": "53180141376217c86d7f5c516857f6480fa51b5265ff5d1603e85ae97918720a"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 35",
-        "excerpt": "Ligue Communiste Révolutionnaire (Revolutionary Communist League, LCR), while still Trotskyist in inspiration",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "13",
-          "level": "skeleton",
-          "excerpt_sha256": "f03427133e3cff9a958294a700f00a69b95b3ded72381e2708bc415fe31e9b0f"
-        }
-      },
-      {
-        "for": "items.1",
-        "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-        "where": "p. 24",
-        "excerpt": "Within a liberal democratic context, which applies to most, though not all, European countries",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "b43831ab7c56b9d3f792688419d829ebd06d13e2224c83074174146c8614bf83",
-          "page": "2",
-          "level": "exact",
-          "excerpt_sha256": "53809e50f22a64e9eefb5c5287ec24b81f15ed017caaf9ba57bb6e1ac5611418"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 938",
-        "excerpt": "Eventually, Mélenchon and his faction officially announced their resignation from the Parti socialiste on 7 November 2008",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "6",
-          "level": "exact",
-          "excerpt_sha256": "c74d1f89b1f7417bbefe9f21cc39e751e34b444dd7db5ee73a2b9e9659f7a2c0"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 938",
-        "excerpt": "The communists responded positively, but amended the project: they did not wish to disappear as a party, and instead proposed to form a strong electoral coalition",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "6",
-          "level": "exact",
-          "excerpt_sha256": "2e423f34d3f4814054e71ca7e57604011e4b22c739e890747882dc484d2ff9e2"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 938",
-        "excerpt": "On 18 November, the Front de gauche coalition was launched to prepare for the 2009 European elections.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "6",
-          "level": "exact",
-          "excerpt_sha256": "09a7d87d4329c8fe820c5ae9c0798992d66e89c515fe506a1efc283b6e4637fe"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 940",
-        "excerpt": "This strategic evolution culminated in February 2016, when Mélenchon officially declared himself candidate for the 2017 presidential election, “outside any party framework.”",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "8",
-          "level": "exact",
-          "excerpt_sha256": "f844bdbd86ba4b70cd4fc79d91594478d5363454b6d909e624fbaf673599de2b"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 940",
-        "excerpt": "a new party-movement called La France insoumise (LFI), founded at the same time.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "8",
-          "level": "exact",
-          "excerpt_sha256": "b928266a85494b4947eea61d488b6353cd5abcef27511c4a4e2b5b6466cad60d"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 950",
-        "excerpt": "which was replaced by La France insoumise in 2016",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "18",
-          "level": "exact",
-          "excerpt_sha256": "938043760ac65328db692542cd3876da3bd8fbb3e9a7f6c331b0b931049c48e9"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 933",
-        "excerpt": "this article shows how the space of the French radical left has evolved since the 2000s.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "1",
-          "level": "exact",
-          "excerpt_sha256": "f9bc12b777077ce15ee3e71918843b66d2f37456988c1c3b5952d52fd38058d0"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 935",
-        "excerpt": "We propose to analyze the slow mutations of part of the French radical left toward populism in the 2010s",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "3",
-          "level": "exact",
-          "excerpt_sha256": "04c1b1de1182f249e8b2dda568e849371269f0341c25aaa4abab3f7d66630e0d"
-        }
-      },
-      {
-        "for": "items.2",
-        "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-        "where": "p. 935",
-        "excerpt": "the Nouveau Parti Anticapitaliste (New Anti-Capitalist Party, NPA) was an extreme left party.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "pdf",
-          "document_sha256": "763cecf6201ec18b4d800605327397a484ae81ac37e6696a0c2ff88b07eb2c4e",
-          "page": "3",
-          "level": "exact",
-          "excerpt_sha256": "e568b34cf2d0e6dfeda41e80baffa96c73975cb16e13fd714ca166a6f8464662"
-        }
-      },
-      {
-        "for": "items.3",
-        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
-        "where": "partie « Why candidates withdrew »",
-        "excerpt": "There were three main political competitors in France’s 2024 national legislative elections",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "html",
-          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
-          "page": "1",
-          "level": "exact",
-          "excerpt_sha256": "57c5a0630c8b4ba9849773fa7fbc94dcc1aaa7c231cf3eb8ae7181af97c20bd2"
-        }
-      },
-      {
-        "for": "items.3",
-        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
-        "where": "partie « Why candidates withdrew »",
-        "excerpt": "the united left–the Nouveau Front Populaire (NFP), composed of the LFI, the PS, the Ecologists, the Communist Party, PCF, along with some other smaller civic and political organizations.",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "html",
-          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
-          "page": "1",
-          "level": "exact",
-          "excerpt_sha256": "ab44c2d64531cb7ae9f20c87a4faaa4b0ec3f6c7dd0be07353f2aae12a9639ad"
-        }
-      },
-      {
-        "for": "items.3",
-        "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
-        "where": "partie « Why candidates withdrew »",
-        "excerpt": "If the NFP’s national leaders officially decided in unison to withdraw their candidates in order to block the election of the RN",
-        "consulted_on": "2026-12-10",
-        "attested": {
-          "on": "2026-12-10",
-          "type": "html",
-          "document_sha256": "2b8b6b6d08b92126ab3006fb8063e945db674443aa062538305b9e3d91c6b732",
-          "page": "1",
-          "level": "exact",
-          "excerpt_sha256": "f4bc1e38cfc6fb46ede9308c5c36ffa46dd9ba70ecaec9214b882789b0066edf"
-        }
-      },
-      {
-        "for": "close",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
         "where": "point 10",
-        "excerpt": "les nuances politiques et blocs de clivages ayant pour objet, ainsi qu’il a été dit, de permettre l’agrégation des résultats d’une élection déterminée et non pas principalement d’effectuer des comparaisons entre des élections différentes.",
-        "consulted_on": "2026-12-08",
+        "excerpt": "n’a pas entaché son appréciation d’erreur manifeste",
+        "consulted_on": "2026-12-13",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
           "level": "exact",
-          "excerpt_sha256": "c15af9c76b3fb36e725e0832b2d1e36023d17c935cce7128b3e7c39f4694b8ab"
+          "excerpt_sha256": "77388d992500b616b5b5d0d61603021a673c0a92755f447429b205ebb39b819f"
         }
       },
       {
-        "for": "close",
+        "for": "items.5",
         "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
-        "where": "point 10",
-        "excerpt": "qui n'était pas tenu de se référer, pour déterminer les blocs de clivage auxquels ces nuances sont rattachées, aux alliances conclues par La France insoumise à l'occasion de précédents scrutins",
-        "consulted_on": "2026-12-10",
+        "where": "point 4",
+        "excerpt": "en classant notamment, d’une part, dans le bloc de clivages \" extrême gauche \" la nuance LFI",
+        "consulted_on": "2026-12-13",
         "attested": {
-          "on": "2026-12-10",
+          "on": "2026-12-13",
           "type": "html",
           "document_sha256": "5f397e56acc50bec64b3f57e9d9aa72dd896d092deb936f05d80fdee4d16cbdb",
           "page": "1",
           "level": "exact",
-          "excerpt_sha256": "192e91c5a668ca0b53c7b29fdd3a83c34f277f38616392332a547775304ac465"
+          "excerpt_sha256": "cdb9bb56adbac9cb99a1360e86dcf78357b2cc05b582c5cc1ea6283f32ac209d"
         }
       }
     ]
@@ -7187,9 +7502,9 @@
     },
     "rip-28": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-10",
+      "on": "2026-12-13",
       "verdict": "ok",
-      "judged_sha256": "968cc6b4475dacbed23297e7f0fe47c5cf3f4055c0fdb272bb73481f1fbbee30"
+      "judged_sha256": "2c5a4e72fc3f4e19adb84de139549db7c9c87a265570aff850fa3fc317b3791f"
     },
     "rip-29": {
       "by": "claude-sonnet-5-5",
@@ -7289,9 +7604,9 @@
     },
     "rip-30": {
       "by": "claude-sonnet-5-5",
-      "on": "2026-12-10",
+      "on": "2026-12-13",
       "verdict": "ok",
-      "judged_sha256": "f3815837fb269645da061464a1ab45c5e7e5360cdd1fff1813ade6ee7ca87e71"
+      "judged_sha256": "f3f075349ba833bdb45fc2714527162b7d7813b4737e0e9afcc088f101ab8cb9"
     }
   },
   "written_by": {
@@ -7506,16 +7821,16 @@
       "judged_sha256": "ed112430caf0f70be7e36d8114ad204ebfed4509087083ca34d9f3cfbe4b8098"
     },
     "rip-28": {
-      "on": "2026-12-10",
-      "judged_sha256": "968cc6b4475dacbed23297e7f0fe47c5cf3f4055c0fdb272bb73481f1fbbee30"
+      "on": "2026-12-13",
+      "judged_sha256": "2c5a4e72fc3f4e19adb84de139549db7c9c87a265570aff850fa3fc317b3791f"
     },
     "rip-29": {
       "on": "2026-12-10",
       "judged_sha256": "23ff7d446ba8320080e83417ab9d7fbab913ff34f13cc94b76653e808753c3fe"
     },
     "rip-30": {
-      "on": "2026-12-10",
-      "judged_sha256": "f3815837fb269645da061464a1ab45c5e7e5360cdd1fff1813ade6ee7ca87e71"
+      "on": "2026-12-13",
+      "judged_sha256": "f3f075349ba833bdb45fc2714527162b7d7813b4737e0e9afcc088f101ab8cb9"
     }
   }
 }

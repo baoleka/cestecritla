@@ -3,7 +3,7 @@
     "title_fr": "Réponses aux objections — édition 2026",
     "version": "1.0.0",
     "corpus_version": "27ee6e713fe25e7e",
-    "note_fr": "Vingt-neuf objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report »), une circulaire d'un ministre (« circular », D23.79, 10/12/2026) ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
+    "note_fr": "Vingt-neuf objections de terrain. Chaque réponse est rédigée par nous et ne dit que ce que portent ses appuis, cités par identifiant et épinglés par empreinte. « quote » : la proposition est citée en entier sur la page, avec son auteur et son lien. Réécrit le 12/11/2026 sur le texte de l'édition 2026, avec un outil d'IA. « review.status » dit où en est chaque entrée, et le site ne dit jamais plus qu'elle : « pending » (pas publiée), « accepted » (publiée sur la parole de l'éditeur, nommé par « by » et datée par « on », sans qu'il l'ait relue ligne à ligne : D16.34, D16.79) ou « reviewed » (relue par une personne). Les quinze entrées disaient « reviewed » jusqu'au 15/11/2026, sur des dates écrites par défaut ; l'éditeur a choisi ce jour-là de ne pas les relire et de le faire dire au site. « studies » (D21.1, 23/11/2026) : les chiffres d'études publiques qu'une réponse cite, dans nos mots, chacun avec qui l'a publié, sa date, son lien et sa page ; ils sont vérifiés contre l'extrait de leur document (eval/riposte-sources.json), jamais contre le livre. « source.kind » (D22.8, D22.9 g, 07/12/2026 ; lot B, 08/12/2026) dit le genre d'une preuve — une étude par défaut, une statistique publique (« statistic »), un rapport public (« report »), un document de l'Assemblée nationale (« parliament », D23.83, 10/12/2026), un débat du Parlement (« debate », D23.91, 13/12/2026), une circulaire d'un ministre (« circular », D23.79, 10/12/2026) ou une décision de justice (« court ») — et compose le titre du bloc. Une preuve tirée d'une série porte, dans eval/riposte-sources.json, le jour où relire sa dernière édition (« recheck_on »)."
   },
   "entries": [
     {
@@ -3308,16 +3308,13 @@
         {
           "heard": "« Même le Conseil d'État vous range à l'extrême gauche. »",
           "reply": {
-            "text": "Ce classement est celui du ministre de l'Intérieur ; pour les municipales de 2026, le Conseil d'État a refusé de l'annuler. Mais il a relevé que la circulaire des sénatoriales de 2023 attribuait au mouvement la nuance « Gauche ». Et en 2022, il décrivait sa coalition comme rassemblant des partis d'opposition « situés à gauche de l'échiquier politique français ».",
+            "text": "Le Conseil d'État n'a classé personne : il a refusé d'annuler un classement fait par le ministère de l'Intérieur. Et en 2023, ce même ministère classait La France insoumise à gauche.",
             "rests_on": [
               {
                 "on": "items.0"
               },
               {
                 "on": "items.1"
-              },
-              {
-                "on": "items.2"
               }
             ]
           }
@@ -3436,7 +3433,7 @@
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-10"
+        "on": "2026-12-13"
       }
     },
     {
@@ -3577,40 +3574,32 @@
       "id": "rip-30",
       "slug": "extreme-gauche",
       "theme": "Extrême gauche",
-      "objection": "« Ce mouvement, c'est l'extrême gauche »",
+      "objection": "« Vous êtes d'extrême gauche »",
       "reply": {
-        "text": "En 2024, ce mouvement a formé le Nouveau Front populaire avec le Parti socialiste, les Écologistes et le Parti communiste. Dans une démocratie libérale, des politologues appellent extrémiste qui rejette la démocratie elle-même. Ce programme veut changer de Constitution par une Assemblée constituante et par référendum.",
+        "text": "Ce programme est de gauche, oui. Mais la retraite à 60 ans et l'impôt sur la fortune existaient encore quand Chirac était président, et la France n'était pas un pays extrême. Vouloir les rétablir, et renforcer cet impôt, ce n'est pas extrême non plus.",
         "rests_on": [
           {
-            "on": "items.3"
+            "on": "p3c1-s07-k01"
+          },
+          {
+            "on": "p2c2-s02-m02"
+          },
+          {
+            "on": "items.0"
           },
           {
             "on": "items.1"
-          },
-          {
-            "on": "p5c1-s02-m01"
           }
         ]
       },
       "comebacks": [
         {
-          "heard": "« Le ministère de l'Intérieur le classe lui-même à l'extrême gauche. »",
+          "heard": "« Mais aujourd'hui, il n'y a plus d'argent. »",
           "reply": {
-            "text": "Selon le Conseil d'État, ce classement regroupe les résultats « d'une élection déterminée », et ne sert pas d'abord à comparer des élections. Il a refusé d'annuler celui des municipales de 2026. Il a relevé que, dans de grandes villes, le mouvement présentait ses listes à part du bloc « gauche ».",
+            "text": "De l'argent, il y en a, mais l'État s'en prive : en 2018, il a remplacé l'impôt sur la fortune par un impôt limité à l'immobilier. Selon un comité officiel, l'État y aurait perdu plus de 4 milliards d'euros, rien qu'en 2022. Ce programme veut rétablir l'impôt sur la fortune et le renforcer : ça ne paiera pas tout, mais ça compte.",
             "rests_on": [
               {
-                "on": "items.0"
-              }
-            ]
-          }
-        },
-        {
-          "heard": "« S'allier avec le Parti socialiste, c'est de la tactique. »",
-          "reply": {
-            "text": "Tactique ou non, il a formé en 2024 ce qu'une étude appelle la gauche unie, avec le Parti socialiste, les Écologistes et le Parti communiste. Et le Front de gauche, d'où il vient, a été lancé par des dissidents du Parti socialiste avec le Parti communiste.",
-            "rests_on": [
-              {
-                "on": "items.3"
+                "on": "p2c2-s02-m02"
               },
               {
                 "on": "items.2"
@@ -3619,10 +3608,13 @@
           }
         },
         {
-          "heard": "« Un programme, c'est du papier : regarde ce qu'ils font. »",
+          "heard": "« Et sortir de l'OTAN, ce n'est pas extrême ? »",
           "reply": {
-            "text": "Au second tour de 2024, les dirigeants de son alliance décident ensemble de retirer des candidats pour bloquer le Rassemblement national.",
+            "text": "De Gaulle n'était pas d'extrême gauche, et c'est lui qui a retiré l'armée française du commandement militaire de l'OTAN, en 1966, en pleine guerre froide. Elle y est revenue en 2009. Ce programme veut refaire le choix de De Gaulle, puis aller plus loin que lui : quitter l'OTAN elle-même, par étapes.",
             "rests_on": [
+              {
+                "on": "p6c2-s01-k01"
+              },
               {
                 "on": "items.3"
               }
@@ -3630,25 +3622,50 @@
           }
         },
         {
-          "heard": "« Des politologues le classent bien à l'extrême gauche. »",
+          "heard": "« Et changer toute la Constitution, ce n'est pas extrême ? »",
           "reply": {
-            "text": "Le critère compte. Dans une démocratie libérale, d'autres appellent extrémiste qui rejette la démocratie elle-même. Une étude rattache ce mouvement à la gauche radicale ; le Nouveau Parti anticapitaliste y était d'extrême gauche.",
+            "text": "Non : la France a déjà changé de Constitution par référendum, en 1946, puis en 1958. Ce programme prévoit un référendum pour décider d'écrire une nouvelle Constitution, puis un autre pour l'accepter ou la refuser. Au début comme à la fin, ce sont les Français qui décident.",
             "rests_on": [
               {
-                "on": "items.1"
+                "on": "p5c1-s02-m01"
               },
               {
-                "on": "items.2"
+                "on": "p5c1-s02-m02"
+              },
+              {
+                "on": "items.4"
+              }
+            ]
+          }
+        },
+        {
+          "heard": "« Même le ministère de l'Intérieur vous classe à l'extrême gauche. »",
+          "reply": {
+            "text": "Oui, il l'a fait en 2026, et le Conseil d'État a refusé d'annuler ce classement. Mais les juges ne se sont pas prononcés sur le programme : leur décision ne le cite pas. Et en 2023, ce même ministère classait La France insoumise à gauche.",
+            "rests_on": [
+              {
+                "on": "items.5"
+              },
+              {
+                "on": "items.6"
               }
             ]
           }
         }
       ],
-      "answer": "Le texte veut passer à une 6e République par une Assemblée constituante. Un référendum engage ce processus, et le projet de Constitution est soumis à référendum. Il rend le référendum obligatoire pour modifier la Constitution.",
+      "answer": "Le programme veut la retraite complète à 60 ans, après 40 ans de cotisation. Il veut rétablir et renforcer l'impôt sur la fortune, et sortir de l'OTAN par étapes. Il prévoit un référendum pour engager l'écriture d'une nouvelle Constitution, puis un autre pour l'adopter.",
       "supports": [
         {
-          "id": "p5c1-s02-k01",
-          "sha256": "0d171bfb41481d8243a4b6c4c7d8f96f3e1ef31e790361dced029cb08822e519"
+          "id": "p3c1-s07-k01",
+          "sha256": "fe4d90bbad167952357dd9a8d2b6331bb0da0267e5b2a7452c8349e48ea16657"
+        },
+        {
+          "id": "p2c2-s02-m02",
+          "sha256": "3701e770bc2839b843965abfc400937a7befc547d46c1bf07e89c13290766cc0"
+        },
+        {
+          "id": "p6c2-s01-k01",
+          "sha256": "56b88d625e0772ae3749429caa92f8f6dd1576fd6de3fffa636aee7c6190ab3a"
         },
         {
           "id": "p5c1-s02-m01",
@@ -3659,69 +3676,101 @@
           "id": "p5c1-s02-m02",
           "sha256": "68ed2d74e8dd364719b50b6b667158d78ed370da16b0d8da25225808822491bd",
           "quote": true
-        },
-        {
-          "id": "p5c1-s01-m07",
-          "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572"
         }
       ],
       "studies": {
-        "lead": "Le ministre de l'Intérieur range ce mouvement à l'« extrême gauche », des politologues à la gauche radicale.",
+        "lead": "Voici les documents, dans l'ordre des réponses.",
         "items": [
           {
-            "text": "Aux municipales de mars 2026, le ministre a rangé dans le bloc « extrême gauche » les candidats et listes du mouvement. Le Conseil d'État a rejeté le recours du mouvement : rien au dossier ne montrait ce classement « manifestement erroné ».",
-            "limit": "Il l'a examiné au regard de sa position par rapport aux formations du bloc « gauche ». Il a relevé que, dans de grandes villes, le mouvement présentait ses listes séparément des leurs.",
+            "text": "L'âge légal de la retraite a longtemps été de 60 ans. Fixé en 1982, il n'avait pas bougé quand la droite a proposé de le relever, en 2010.",
+            "limit": "Entre 1982 et 2010, la durée de cotisation demandée pour une retraite complète a augmenté.",
+            "source": {
+              "kind": "report",
+              "by": "Assemblée nationale",
+              "title": "Rapport n° 2770, sur la réforme des retraites de 2010",
+              "on": "2010-07-23",
+              "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r2770-ti.pdf",
+              "where": "p. 71, 82, 107, 201 et 224"
+            }
+          },
+          {
+            "text": "L'impôt sur la fortune a été supprimé en 1986 par le gouvernement de Jacques Chirac, alors Premier ministre, puis rétabli par la gauche en 1988. Il existait toujours en 2004, quand Jacques Chirac était président.",
+            "limit": "Dans ce débat, des sénateurs de droite demandaient d'alléger cet impôt, ou de le supprimer.",
+            "source": {
+              "kind": "debate",
+              "by": "Sénat",
+              "title": "Débat sur le budget de 2005",
+              "on": "2004-11-29",
+              "url": "https://www.senat.fr/seances/s200411/s20041129/s20041129001.html#par_190",
+              "where": "article 9 bis, sur l'impôt sur la fortune"
+            }
+          },
+          {
+            "text": "En 2018, un impôt limité à l'immobilier a remplacé l'impôt sur la fortune, l'ISF. Le comité officiel chargé d'évaluer cette réforme estime qu'elle a sans doute coûté à l'État plus de 4 milliards d'euros en 2022.",
+            "limit": "Ce n'est qu'un ordre de grandeur : le comité juge difficile de dire ce que l'ISF aurait rapporté s'il avait été gardé.",
+            "source": {
+              "kind": "report",
+              "by": "France Stratégie",
+              "title": "Comité d'évaluation des réformes de la fiscalité du capital, rapport final",
+              "on": "2023-10",
+              "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf",
+              "where": "p. 9, 12 et 13"
+            }
+          },
+          {
+            "text": "En 1966, en pleine guerre froide, le général de Gaulle a retiré l'armée française du commandement militaire de l'OTAN. Elle y est revenue en 2009.",
+            "limit": "La France, elle, est toujours restée membre de l'OTAN. Le rapport cité ne va pas dans le sens du programme : il conseille de rester dans le commandement.",
+            "source": {
+              "kind": "report",
+              "by": "Assemblée nationale",
+              "title": "Rapport d'information n° 3472, sur l'évolution du rôle de l'OTAN",
+              "on": "2016-02-03",
+              "url": "https://www.assemblee-nationale.fr/14/pdf/rap-info/i3472.pdf",
+              "where": "p. 9, 49, 50 et 94"
+            }
+          },
+          {
+            "text": "En 1945, les Français ont voté pour changer de Constitution ; en 1946, ils ont refusé un premier projet, puis accepté le suivant. En 1958, ils ont approuvé l'actuelle.",
+            "source": {
+              "kind": "report",
+              "by": "Sénat",
+              "title": "Rapport n° 392, tome I, sur la révision constitutionnelle de 1995",
+              "on": "1995-07-21",
+              "url": "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/constitution/revisions/1995/rapport392_Tome_1.pdf",
+              "where": "p. 20 et 21"
+            }
+          },
+          {
+            "text": "Pour les municipales de 2026, le ministre de l'Intérieur a classé La France insoumise à l'« extrême gauche ». Le Conseil d'État a refusé d'annuler ce classement ; sa décision ne cite pas le programme.",
+            "limit": "Parmi ses raisons : dans les plus grandes villes, La France insoumise se présentait le plus souvent sans les partis que le ministre classait à gauche. Selon le Conseil d'État, un tel classement est fait pour une élection précise. Il peut donc changer d'une élection à l'autre.",
             "source": {
               "kind": "court",
               "by": "Conseil d'État",
               "title": "Décision n° 512694",
               "on": "2026-02-27",
               "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-02-27/512694",
-              "where": "points 3 et 10, article 1er"
+              "where": "points 3, 4 et 10, article 1er"
             }
           },
           {
-            "text": "Une étude distingue la radicalité, qui vise un changement en profondeur du système politique, de l'extrémisme, opposé aux valeurs et aux pratiques de la démocratie. Dans une démocratie libérale, elle appelle extrémiste qui rejette la démocratie en soi, radical qui rejette la démocratie libérale.",
-            "limit": "Elle comptait alors Lutte ouvrière et la Ligue communiste révolutionnaire parmi la gauche radicale française.",
+            "text": "En 2024, le Conseil d'État a noté que le ministre classait La France insoumise dans la catégorie « Gauche » pour les sénatoriales de 2023.",
+            "limit": "Il l'a noté en passant, dans une affaire qui portait sur le classement du Rassemblement national.",
             "source": {
-              "by": "Luke March et Cas Mudde",
-              "title": "What's Left of the Radical Left? The European Radical Left After 1989: Decline and Mutation",
-              "on": "2005-04",
-              "url": "https://doi.org/10.1057/palgrave.cep.6110052",
-              "where": "p. 24, 25 et 35"
-            }
-          },
-          {
-            "text": "Des dissidents du Parti socialiste lancent fin 2008 le Front de gauche avec le Parti communiste ; en 2016, ce mouvement le remplace. L'étude y voit l'évolution lente d'une partie de la gauche radicale vers le populisme ; le Nouveau Parti anticapitaliste était, pour elle, d'extrême gauche.",
-            "source": {
-              "by": "Chloé Alexandre, Antoine Bristielle et Laura Chazel",
-              "title": "From The Front de gauche to La France insoumise: Causes and Consequences of the Conversion of the French Radical Left to Populism",
-              "on": "2021-07-15",
-              "url": "https://ese-journals.unisalento.it/index.php/paco/article/download/24266/20240/136474",
-              "where": "p. 933, 935, 938, 940 et 950"
-            }
-          },
-          {
-            "text": "En 2024, ce mouvement forme avec le Parti socialiste, les Écologistes et le Parti communiste le Nouveau Front populaire, la gauche unie. Au second tour, les dirigeants de cette alliance décident ensemble de retirer des candidats pour bloquer le Rassemblement national.",
-            "source": {
-              "by": "Sergiu Mișcoiu et Sergiu Gherghina",
-              "title": "Candidate withdrawal in the French 2024 national legislative elections",
-              "on": "2025-03",
-              "url": "https://link.springer.com/article/10.1057/s41253-024-00272-1",
-              "where": "partie « Why candidates withdrew »"
+              "kind": "court",
+              "by": "Conseil d'État",
+              "title": "Décision n° 488378",
+              "on": "2024-03-11",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378",
+              "where": "points 2 et 5"
             }
           }
         ],
-        "close": "Selon le Conseil d'État, les nuances du ministère regroupent les résultats « d'une élection déterminée », et diffèrent de l'étiquette que chaque candidat choisit. Pour les rattacher à un bloc aux municipales, le ministre n'était pas tenu de se référer aux alliances d'élections précédentes.",
-        "close_rests_on": {
-          "on": "items.0",
-          "where": "point 10"
-        }
+        "close": "Ces documents ne jugent pas ce programme."
       },
       "review": {
         "status": "accepted",
         "by": "Baoleka",
-        "on": "2026-12-10"
+        "on": "2026-12-13"
       }
     }
   ]

@@ -888,10 +888,10 @@
     {
       "id": "o30",
       "group": "objection",
-      "question": "« Ce mouvement, c'est l'extrême gauche »",
+      "question": "« Vous êtes d'extrême gauche »",
       "expect": ["reviewed"],
       "slug": "extreme-gauche",
-      "sections": ["p5c1-s02", "p5c1-s01"]
+      "sections": ["p3c1-s07", "p2c2-s02", "p6c2-s01", "p5c1-s02"]
     },
     {
       "id": "v01",
@@ -1130,10 +1130,10 @@
     {
       "id": "v30",
       "group": "variant",
-      "question": "C'est l'extrême gauche ? Le programme prévoit quoi pour la Constitution ?",
+      "question": "Vous êtes d'extrême gauche ? Le programme prévoit quoi pour l'impôt sur la fortune ?",
       "expect": ["reviewed", "answer", "select"],
       "slug": "extreme-gauche",
-      "sections": ["p5c1-s02", "p5c1-s01"]
+      "sections": ["p2c2-s02"]
     },
     {
       "id": "h01",

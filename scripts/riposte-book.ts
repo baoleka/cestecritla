@@ -48,6 +48,8 @@ export const OPENED_SECTIONS: readonly string[] = [
   'p1c3-s08',
   'p2c1-s01',
   'p2c1-s02',
+  // « extrême gauche », on prices (D23.86, 13/12/2026): one section more, to the session alone.
+  'p2c2-s01',
   'p2c2-s02',
   'p2c2-s03',
   'p2c3-s01',
@@ -79,6 +81,8 @@ export const OPENED_SECTIONS: readonly string[] = [
   'p5c3-s04',
   'p6c1-s02',
   'p6c1-s04',
+  // « extrême gauche », on NATO (D23.87, 13/12/2026): one section more, to the session alone.
+  'p6c2-s01',
   'p6c3-s02',
 ];
 

@@ -30,13 +30,18 @@
  * an act of the administration, before the judges who review such acts. « parliament » — a
  * document of the Assemblée nationale, such as a resolution a group tabled — came with
  * « antisémitisme » (D23.82, D23.83, 10/12/2026): what the group asks, in the house's own record;
- * before the administration, which applies the law the house votes.
+ * before the administration, which applies the law the house votes. « debate » — a sitting of
+ * Parliament as its own record prints it — came with the rewritten « extrême gauche » (D23.91,
+ * 13/12/2026): who abolished the wealth tax in 1986 and who brought it back in 1988, said across
+ * the floor by senators of both sides. What was said in the house comes after what the house
+ * tabled.
  */
 export const PROOF_KINDS = [
   'statistic',
   'study',
   'report',
   'parliament',
+  'debate',
   'circular',
   'court',
 ] as const;
@@ -71,6 +76,8 @@ export const PROOF_WORDS: Readonly<Record<ProofKind, KindWords>> = {
     name: 'riposte.proofs_kind.parliament',
     same: 'riposte.proofs_same.parliament',
   },
+  // No page cites one sitting twice yet: what a second extract of it is called is not written.
+  debate: { name: 'riposte.proofs_kind.debate', same: null },
   circular: { name: 'riposte.proofs_kind.circular', same: 'riposte.proofs_same.circular' },
   court: { name: 'riposte.proofs_kind.court', same: null },
 };
@@ -99,6 +106,9 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   // Documents of the Assemblée nationale (« antisémitisme »): D23.83, 10/12/2026, its sentence his
   // to validate with the texts.
   parliament: 'concept.authorship.parliament',
+  // Public reports, a sitting of the Senate and judges (« extrême gauche »): D23.91, 13/12/2026,
+  // its sentence validated with the texts.
+  'report+debate+court': 'concept.authorship.reports_debates_courts',
 };
 
 /** How the kit is read: a key, and the values of its placeholders. */

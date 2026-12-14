@@ -41,7 +41,7 @@ export interface Ground {
    */
   where?: string;
 }
-/** Sentences to say as they are, and what they rest on (one to three grounds). */
+/** Sentences to say as they are, and what they rest on (one to four grounds). */
 export interface Reply {
   text: string;
   rests_on: Ground[];
@@ -101,8 +101,8 @@ export const LIMITS = {
   heardWords: 15,
   /** How many comebacks a page shows. */
   comebacks: [2, 4],
-  /** What a reply may rest on. */
-  grounds: [1, 3],
+  /** What a reply may rest on: four since D23.91 — two measures, each with its precedent. */
+  grounds: [1, 4],
   /** « Ce que dit le texte », tightened (D23.4). */
   answerSentences: 3,
   answerWords: 45,

@@ -205,13 +205,16 @@ void test('the themes under the first gesture are six published answers of ours,
   // PLAN-OBJECTIONS, 8/12/2026, two more with its lot C the same day, and one with its lot D;
   // one more with lot 6 of PLAN-QUOI-DIRE, 9/12/2026: « justice » reworked rests on a measure of
   // the police, a section no word of the game is taken from; and « europe » reworked, 10/12/2026
-  // (D23.77), leans on a paragraph of its chapter's own introduction, which no section holds).
+  // (D23.77), leans on a paragraph of its chapter's own introduction, which no section holds;
+  // and « extrême gauche » rewritten, 13/12/2026, answers on NATO, from a section of the game's
+  // own list of sensitive ones).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
   assert.deepEqual(out.sort(), [
     'aide-medicale',
     'cannabis',
     'controles',
     'europe',
+    'extreme-gauche',
     'immigration',
     'justice',
     'laicite',

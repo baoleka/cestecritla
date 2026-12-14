@@ -327,17 +327,45 @@ void test('what is said names no politician and no party, and neither does a com
   // alliances are the history and alliances of parties (D23.79, 10/12/2026 — the editor's
   // exception to D22.2, for this page alone).
   const partiesNamed: Readonly<Record<string, string>> = { 'rip-30': 'D23.79' };
+  // Three names more, each said where the editor let it be and nowhere else (13/12/2026): the
+  // movement that carries the programme, in one reply of « radicalité » — « ce mouvement » left
+  // readers asking which one (D23.89) — and, on « extrême gauche », two presidents of the right,
+  // for what the law of France was under them: de Gaulle, who left NATO's command in 1966
+  // (D23.88), and Jacques Chirac, under whom France retired at 60 and taxed wealth (D23.90).
+  // History, not opponents. The list of names never held either of them: theirs are read here.
+  const movement = 'La France insoumise';
+  const movementSaid = { 'rip-28': 'D23.89' } as const;
+  const movementPart = 'comebacks.2';
+  const presidents = [
+    { name: /\bGaulle\b/i, said: { 'rip-30': 'D23.88' } },
+    { name: /\bChirac\b/i, said: { 'rip-30': 'D23.90' } },
+  ] as const;
   for (const entry of riposte.entries) {
     const names = entry.id in partiesNamed ? namesAPerson : namesSomeone;
     for (const { part, reply, heard } of repliesOf(entry)) {
-      assert.ok(!names(reply.text), `${entry.id}, ${part}: names someone`);
+      const said =
+        entry.id in movementSaid && part === movementPart
+          ? reply.text.replaceAll(movement, 'ce mouvement')
+          : reply.text;
+      assert.ok(!names(said), `${entry.id}, ${part}: names someone`);
       if (heard !== null) assert.ok(!names(heard), `${entry.id}, ${part}, as heard: names someone`);
     }
+    for (const { name, said } of presidents) {
+      if (entry.id in said) continue;
+      for (const text of entryTexts(entry)) {
+        assert.ok(!name.test(text), `${entry.id}: names a man one page alone may name`);
+      }
+    }
   }
-  for (const [id, decision] of Object.entries(partiesNamed)) {
+  const letBy = [
+    ...Object.entries(partiesNamed),
+    ...Object.entries(movementSaid),
+    ...presidents.flatMap(({ said }) => Object.entries(said)),
+  ];
+  for (const [id, decision] of letBy) {
     assert.ok(
       riposte.entries.some((entry) => entry.id === id),
-      `${id}: no such answer, and ${decision} lets it name parties`,
+      `${id}: no such answer, and ${decision} lets it name someone`,
     );
     const decisions = readFileSync('docs/discovery/decisions.md', 'utf8');
     assert.match(
@@ -500,7 +528,10 @@ void test('a figure of a study is written in the excerpt of its document, named,
         `${entry.id}: ${record.for}`,
       );
     }
-    assert.ok(studies.items.length >= 1 && studies.items.length <= 4, `${entry.id}: figures`);
+    // One to four facts until 13/12/2026; seven since (D23.91): « extrême gauche » answers with
+    // facts of history, and each reply brings its own documents. What bounds a block is its words
+    // (LIMITS.blockWords, D23.43), not its facts.
+    assert.ok(studies.items.length >= 1 && studies.items.length <= 7, `${entry.id}: figures`);
     for (const text of [studies.lead, studies.close]) {
       // Our sentence and the authors' conclusion carry no figure of their own.
       assert.deepEqual(figures(text), [], `${entry.id}: a figure outside a figure of a study`);
@@ -641,7 +672,7 @@ void test('every excerpt was found again in its document, as it is written now (
   assert.ok(attested >= 6, `${String(attested)} excerpt(s) attested`);
 });
 
-void test('a proof is a study, a public report, a public statistic, a document of the Assemblée, a circular or a court decision, and one document is of one kind (D22.8)', () => {
+void test('a proof is a study, a public report, a public statistic, a document of the Assemblée, a debate, a circular or a court decision, and one document is of one kind (D22.8)', () => {
   // A closed list: each kind brings words of its own to the page — its name in the title, what
   // a second extract of it is called, the line that says what was checked —, and those are the
   // editor's (D22.9). A study is what a source is when it says nothing: written, « study » would
@@ -654,6 +685,7 @@ void test('a proof is a study, a public report, a public statistic, a document o
           source.kind === 'report' ||
           source.kind === 'statistic' ||
           source.kind === 'parliament' ||
+          source.kind === 'debate' ||
           source.kind === 'circular' ||
           source.kind === 'court',
         `${entry.id}, figure ${String(i + 1)}: « ${String(source.kind)} » is no kind of proof`,
@@ -793,6 +825,22 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
   assert.deepEqual(
     kindsOf({ items: [{ source: { kind: 'court' } }, { source: { kind: 'parliament' } }] }),
     ['parliament', 'court'],
+  );
+  // A sitting of Parliament, the seventh kind, came with the rewritten « extrême gauche »: its
+  // name and the line of a page that cites reports, debates and judges were validated word for
+  // word (D23.91, 13/12/2026). No page cites one sitting twice: nothing is written.
+  assert.equal(
+    proofsTitle(['report', 'debate', 'court'], say),
+    `Ce que disent les rapports publics, les débats du Parlement et les juges${NBSP}:`,
+  );
+  assert.throws(() => sameName('debate', say));
+  assert.equal(
+    checkedLine(['report', 'debate', 'court'], say),
+    'Rapports, débats et décisions de justice vérifiés contre leurs documents, liés sous chacun.',
+  );
+  assert.deepEqual(
+    kindsOf({ items: [{ source: { kind: 'court' } }, { source: { kind: 'debate' } }] }),
+    ['debate', 'court'],
   );
   const ruled: Parameters<typeof kindsOf>[0] = {
     items: [{ source: { kind: 'court' } }, { source: { kind: 'circular' } }],
