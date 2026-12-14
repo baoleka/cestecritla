@@ -1,7 +1,7 @@
 {
   "$meta": {
     "name": "C'est écrit là — kit de chaînes d'interface",
-    "version": "0.26.0",
+    "version": "0.27.0",
     "date": "2026-12-13",
     "supersedes": "0.20.0",
     "decisions": [
@@ -178,7 +178,8 @@
       "v0.23.0 (10/12/2026, PLAN-QUOI-DIRE, lot 10, D23.37, validée par l'éditeur le 9 décembre) : support.chapter (« Le texte du chapitre ») nomme, dans « Où c'est écrit » et sous une réponse à dire, un paragraphe de l'introduction d'un chapitre, qu'aucune section ne porte ; il mène à la page officielle du chapitre, et le titre du chapitre reste sans lien : le site n'a pas de page de chapitre. Un tel paragraphe n'est jamais cité.",
       "v0.24.0 (10/12/2026, PLAN-QUOI-DIRE après sa clôture, D23.79 et D23.80, validées par l'éditeur) : un cinquième genre de preuve, la circulaire du ministère. riposte.proofs_kind.circular (« les circulaires ») entre dans le titre du bloc, riposte.proofs_same.circular (« Même circulaire ») sous une deuxième circulaire ; sous une réponse qui cite des circulaires et des juges, concept.authorship.circulars_courts (« Circulaires et décisions de justice vérifiées contre leurs documents, liées sous chacune. ») ; sous une réponse qui cite des études et des juges, concept.authorship.studies_courts (« Études et décisions de justice vérifiées contre leurs documents, liées sous chacune. ») ; about.ai_reviewed dit « Vingt-neuf ».",
       "v0.25.0 (10/12/2026, PLAN-QUOI-DIRE après sa clôture, D23.82 à D23.84, validées par l'éditeur) : un sixième genre de preuve, le document de l'Assemblée nationale (une proposition de résolution). riposte.proofs_kind.parliament (« les documents de l'Assemblée nationale ») entre dans le titre du bloc, riposte.proofs_same.parliament (« Même document ») sous un deuxième extrait d'un même document ; sous une réponse qui ne cite que des documents de l'Assemblée, concept.authorship.parliament (« Documents de l'Assemblée nationale vérifiés contre leurs originaux, liés sous chacun. »).",
-      "v0.26.0 (13/12/2026, PLAN-QUOI-DIRE après sa clôture, D23.88 à D23.91, validées par l'éditeur) : un septième genre de preuve, la séance du Parlement, telle que son compte rendu l'imprime. riposte.proofs_kind.debate (« les débats du Parlement ») entre dans le titre du bloc ; sous une réponse qui cite des rapports publics, une séance et des juges, concept.authorship.reports_debates_courts (« Rapports, débats et décisions de justice vérifiés contre leurs documents, liés sous chacun. »)."
+      "v0.26.0 (13/12/2026, PLAN-QUOI-DIRE après sa clôture, D23.88 à D23.91, validées par l'éditeur) : un septième genre de preuve, la séance du Parlement, telle que son compte rendu l'imprime. riposte.proofs_kind.debate (« les débats du Parlement ») entre dans le titre du bloc ; sous une réponse qui cite des rapports publics, une séance et des juges, concept.authorship.reports_debates_courts (« Rapports, débats et décisions de justice vérifiés contre leurs documents, liés sous chacun. »).",
+      "v0.27.0 (14/12/2026, D23.93, sur la demande de l'éditeur) : la réponse « radicalité » est retirée du site, parce qu'elle doublait « extrême gauche ». about.ai_reviewed dit de nouveau « Vingt-huit objections… » (le texte de la v0.21.0). Les mots des circulaires (riposte.proofs_kind.circular, riposte.proofs_same.circular, concept.authorship.circulars_courts), que cette page était la seule à employer, restent au kit ; aucune page ne les montre."
     ],
     "status_fr": "v0.8 : les familles chat.*, game.* et turtle.* existent dans le kit avant leurs écrans ; elles sont relues à la construction de chacun (lots H, I, L, M), puis par l'éditeur sur l'aperçu. Les chaînes chat.* ne sont rendues que si data/2026/ask.json dit « chat » (D16.4, D16.51) ; easter.strawberry_milk, confirmée par l'éditeur le 13 novembre, a été retirée par lui le 14 après la session des personas (D16.37)."
   },
@@ -186,7 +187,7 @@
   "about.ai_limits": "L'IA peut se tromper sur un mot : ses phrases portent toujours la mention IA. Ce que prévoit le programme, les phrases écrites d'avance et le livre le disent.",
   "about.ai_line": "Quand tu demandes, des phrases écrites d'avance répondent. Une IA les a écrites et vérifiées. Si tu le demandes, une IA ({model}), hébergée chez Cloudflare, explique leurs mots.",
   "about.ai_method": "Chercher se fait sur ton téléphone. Quand tu demandes, la page envoie seulement les numéros des mesures trouvées. Notre serveur, chez Cloudflare, renvoie une phrase par mesure. Une IA a écrit chaque phrase d'avance, en lisant la mesure, puis l'a relue. Si tu le demandes, une IA ({model}) explique les mots de ces phrases. Elle reçoit ces phrases et les mots à expliquer, jamais ta question. Elle ne lit jamais le livre. Un contrôle relit ce qu'elle écrit : rien ne doit parler à la place du programme. Une seule phrase refusée, et aucune explication ne s'affiche.",
-  "about.ai_reviewed": "Vingt-neuf objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ».",
+  "about.ai_reviewed": "Vingt-huit objections ont une réponse préparée d'avance. La feuille la montre d'abord, sous « En clair ».",
   "about.contact_lead": "Une question, une erreur repérée : écris-nous.",
   "about.corpus_version": "Texte à jour au {date}, vérifié section par section.",
   "about.gists_game": "Le jeu montre aussi de ces phrases, sur ses cartes. Chacune dit une mesure où le mot est écrit.",

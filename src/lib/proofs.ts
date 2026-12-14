@@ -99,8 +99,9 @@ export const PROOF_CHECKED: Readonly<Partial<Record<string, string>>> = {
   // Statistics and decisions of justice: the same validated sentence (D23.42, 9/12/2026 —
   // « industrie », Insee and the Conseil constitutionnel).
   'statistic+court': 'concept.authorship.studies_reports_courts',
-  // Studies and judges (« extrême gauche »); circulars and judges (« radicalité »): D23.79,
-  // 10/12/2026, their sentences his to validate with the texts.
+  // Studies and judges (« extrême gauche », before it was rewritten); circulars and judges
+  // (« radicalité », withdrawn on 14/12/2026, D23.93): D23.79, 10/12/2026, their sentences his to
+  // validate with the texts. No page shows them today.
   'study+court': 'concept.authorship.studies_courts',
   'circular+court': 'concept.authorship.circulars_courts',
   // Documents of the Assemblée nationale (« antisémitisme »): D23.83, 10/12/2026, its sentence his

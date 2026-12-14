@@ -207,7 +207,7 @@ void test('the themes under the first gesture are six published answers of ours,
   // the police, a section no word of the game is taken from; and « europe » reworked, 10/12/2026
   // (D23.77), leans on a paragraph of its chapter's own introduction, which no section holds;
   // and « extrême gauche » rewritten, 13/12/2026, answers on NATO, from a section of the game's
-  // own list of sensitive ones).
+  // own list of sensitive ones; the one of lot D, « radicalité », left the site on 14/12/2026).
   const out = answers.filter((answer) => refusals([answer.slug]).length > 0).map((a) => a.slug);
   assert.deepEqual(out.sort(), [
     'aide-medicale',
@@ -219,7 +219,6 @@ void test('the themes under the first gesture are six published answers of ours,
     'justice',
     'laicite',
     'police',
-    'radicalite',
     'regularisation',
   ]);
   for (const slug of out) {

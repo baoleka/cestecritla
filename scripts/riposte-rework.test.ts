@@ -9,7 +9,9 @@
  *                 correction decided by the editor made of them;
  *   reworked      an answer that says what to say has no row without a destination, each
  *                 destination exists on its page, and what has no sentence of its own any more —
- *                 a rule of writing, the order of the reply, a withdrawal — says why.
+ *                 a rule of writing, the order of the reply, a withdrawal — says why;
+ *   withdrawn     an answer the editor took off the site keeps its rows: the ledger still says
+ *                 what was served that day, and which decision ended it.
  *
  * Run: npx tsx --test scripts/riposte-rework.test.ts
  */
@@ -43,6 +45,11 @@ const answers = (
  * ledger itself is not retouched (« frozen once »).
  */
 const BORN_AFTER_FREEZE: Readonly<Record<string, string>> = { 'rip-30': 'D23.79' };
+/**
+ * Answers the site served that day and no longer has — a closed list, each with the editor's
+ * decision that withdrew it. Their rows stay: what was served is not rewritten.
+ */
+const WITHDRAWN_SINCE: Readonly<Record<string, string>> = { 'rip-28': 'D23.93' };
 const served = answers.filter((entry) => !(entry.id in BORN_AFTER_FREEZE));
 
 void test('the ledger holds the sentences that were served, frozen once', () => {
@@ -59,9 +66,9 @@ void test('the ledger holds the sentences that were served, frozen once', () => 
     meta.frozen_sha256,
     'a frozen sentence or its identifier changed: the ledger is what the site served that day',
   );
-  // Every answer served that day, in the order of the file, and no other.
+  // Every answer served that day, in the order of the file, and no other — but those withdrawn.
   assert.deepEqual(
-    Object.keys(entries),
+    Object.keys(entries).filter((id) => !(id in WITHDRAWN_SINCE)),
     served.map((entry) => entry.id),
   );
   // An answer born after the freeze exists, is written in the form that says what to say, and
@@ -74,6 +81,22 @@ void test('the ledger holds the sentences that were served, frozen once', () => 
     assert.ok(
       decisions.split('\n').some((line) => line.startsWith(`| ${decision} |`) && line.includes(id)),
       `${id}: no row ${decision} in decisions.md that names it`,
+    );
+  }
+  // A withdrawn answer has its rows, has no page, and was withdrawn by a decision of the editor.
+  for (const [id, decision] of Object.entries(WITHDRAWN_SINCE)) {
+    assert.ok((entries[id] ?? []).length > 0, `${id}: withdrawn, and no row of what it said`);
+    assert.ok(!answers.some((entry) => entry.id === id), `${id}: withdrawn, and still an answer`);
+    assert.ok(
+      decisions
+        .split('\n')
+        .some(
+          (line) =>
+            line.startsWith(`| ${decision} |`) &&
+            line.includes(id) &&
+            line.includes('DÉCISION (utilisateur)'),
+        ),
+      `${id}: no decision ${decision} of the editor that names it`,
     );
   }
   let rows = 0;

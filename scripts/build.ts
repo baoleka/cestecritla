@@ -316,7 +316,8 @@ console.log(`✓ astro build (${String(Date.now() - astroStarted)} ms)`);
 // Old links must land somewhere (D15.4, D15.8). The output is emptied before every build, so
 // a file written here can never survive into a build of the other mode. The holding site redirects
 // every old prefix to its one page; the app answers `/m/`, `/a/`, `/s/` and `/r/` with real
-// bridge pages and only redirects the two prefixes it has nothing to put behind.
+// bridge pages and only redirects the two prefixes it has nothing to put behind — and the address
+// of an answer that was withdrawn.
 writeFileSync(
   resolve(root, outDir, '_redirects'),
   mode === 'holding' ? holdingRedirects() : appRedirects(),

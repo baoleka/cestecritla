@@ -16,6 +16,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import {
   APP_REDIRECT_PREFIXES,
+  WITHDRAWN_ANSWERS,
   CHAT_CONFIG,
   DEPLOY_GUARD,
   HOLDING_PAGES,
@@ -534,11 +535,25 @@ void test('the policy counts as validated only when it carries a date', () => {
   assert.equal(citationPolicyValidated(), policy.validated_on !== null);
 });
 
-void test('the app redirects only the two old prefixes it has nothing to put behind', () => {
+void test('the app redirects only the two old prefixes it has nothing to put behind, and an answer it withdrew', () => {
   const lines = appRedirects()
     .split('\n')
     .filter((l) => l !== '' && !l.startsWith('#'));
-  assert.deepEqual(lines, ['/p/* / 302', '/res/* / 302']);
+  assert.deepEqual(lines, [
+    '/r/radicalite /r/extreme-gauche/ 302',
+    '/r/radicalite/ /r/extreme-gauche/ 302',
+    '/p/* / 302',
+    '/res/* / 302',
+  ]);
+  // A redirect is followed even where a page exists: a withdrawn answer is no answer any more, and
+  // the one its address leads to is.
+  const slugs = (
+    JSON.parse(readFileSync('data/2026/riposte.json', 'utf8')) as { entries: { slug: string }[] }
+  ).entries.map((entry) => entry.slug);
+  for (const [gone, kept] of Object.entries(WITHDRAWN_ANSWERS)) {
+    assert.ok(!slugs.includes(gone), `${gone}: withdrawn, and still an answer`);
+    assert.ok(slugs.includes(kept), `${gone}: its address leads to ${kept}, which is no answer`);
+  }
   // `/m/`, `/a/`, `/s/` and `/r/` are real pages in the app: a redirect rule would shadow them.
   for (const prefix of ['m', 'a', 's', 'r']) {
     assert.ok(!APP_REDIRECT_PREFIXES.includes(prefix), `/${prefix}/ must stay a real page`);

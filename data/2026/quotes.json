@@ -1,8 +1,8 @@
 {
   "meta": {
     "corpus_version": "27ee6e713fe25e7e",
-    "count": 50,
-    "words": 1076
+    "count": 48,
+    "words": 1045
   },
   "quotes": [
     {
@@ -278,16 +278,6 @@
       ]
     },
     {
-      "id": "p5c1-s01-m07",
-      "text": "Rendre obligatoire le recours au référendum en cas de modification de la Constitution ou d’adoption d’un nouveau traité européen",
-      "words": 19,
-      "sha256": "d653d83c28480a95f02a787b61822b491e08278f94f144d2e518acba3e94d572",
-      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#une-republique-de-la-souverainete-populaire-permanente:~:text=Rendre%20obligatoire%20le%20recours",
-      "used_by": [
-        "riposte:rip-28"
-      ]
-    },
-    {
       "id": "p5c1-s02-k01",
       "text": "Convoquer une Constituante pour passer à la 6e République",
       "words": 9,
@@ -357,16 +347,6 @@
       "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/#la-revolution-citoyenne-dans-les-medias:~:text=Prot%C3%A9ger%20le%20secteur%20des",
       "used_by": [
         "riposte:rip-27"
-      ]
-    },
-    {
-      "id": "p5c2-s01-m04",
-      "text": "Garantir le contrôle du juge judiciaire dans la lutte contre le terrorisme",
-      "words": 12,
-      "sha256": "62d09f82776f41567ddb0ea6615b1ae5e1e3f1ccd18f8f413c156756b2c8286e",
-      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/#sortir-de-l-etat-d-urgence-permanent:~:text=Garantir%20le%20contr%C3%B4le%20du",
-      "used_by": [
-        "riposte:rip-28"
       ]
     },
     {

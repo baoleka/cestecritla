@@ -16,6 +16,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import {
   HOLDING_PAGES,
+  WITHDRAWN_ANSWERS,
   appRedirects,
   holdingRedirects,
   htmlPages,
@@ -317,6 +318,12 @@ void test('an app build redirects only what it has no page for (D15.8)', () => {
   for (const prefix of redirected) {
     assert.ok(!existsSync(`dist${prefix}`), `${prefix} is redirected AND built`);
     assert.match(appRedirects(), new RegExp(`^${prefix}\\* / 302$`, 'm'));
+  }
+  // The address of a withdrawn answer is the one rule under `/r/`: no page stands behind it, and
+  // the page it leads to is built (D23.93).
+  for (const [gone, kept] of Object.entries(WITHDRAWN_ANSWERS)) {
+    assert.ok(!existsSync(`dist/r/${gone}`), `/r/${gone}/ is redirected AND built`);
+    assert.ok(existsSync(`dist/r/${kept}/index.html`), `/r/${gone}/ leads nowhere`);
   }
 });
 

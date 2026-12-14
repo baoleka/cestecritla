@@ -62,10 +62,9 @@ const APP_PATHS: readonly string[] = [
   '/r/controles/',
   '/r/aide-medicale/',
   '/r/medias/',
-  // An answer that quotes no measure whole, and one whose block cites a single decision: the two
-  // shortest forms of the file part of a reworked page (PLAN-QUOI-DIRE §10).
+  // An answer that quotes no measure whole: the shortest form of the file part of a reworked page
+  // (PLAN-QUOI-DIRE §10).
   '/r/europe/',
-  '/r/radicalite/',
   // The one block of studies and judges, and the one page that names parties (D23.79).
   '/r/extreme-gauche/',
   '/r/rip-01/',

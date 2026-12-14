@@ -327,15 +327,12 @@ void test('what is said names no politician and no party, and neither does a com
   // alliances are the history and alliances of parties (D23.79, 10/12/2026 — the editor's
   // exception to D22.2, for this page alone).
   const partiesNamed: Readonly<Record<string, string>> = { 'rip-30': 'D23.79' };
-  // Three names more, each said where the editor let it be and nowhere else (13/12/2026): the
-  // movement that carries the programme, in one reply of « radicalité » — « ce mouvement » left
-  // readers asking which one (D23.89) — and, on « extrême gauche », two presidents of the right,
-  // for what the law of France was under them: de Gaulle, who left NATO's command in 1966
-  // (D23.88), and Jacques Chirac, under whom France retired at 60 and taxed wealth (D23.90).
-  // History, not opponents. The list of names never held either of them: theirs are read here.
-  const movement = 'La France insoumise';
-  const movementSaid = { 'rip-28': 'D23.89' } as const;
-  const movementPart = 'comebacks.2';
+  // Two names more, on that page and nowhere else (13/12/2026): two presidents of the right, for
+  // what the law of France was under them — de Gaulle, who left NATO's command in 1966 (D23.88),
+  // and Jacques Chirac, under whom France retired at 60 and taxed wealth (D23.90). History, not
+  // opponents. The list of names never held either of them: theirs are read here.
+  // The movement that carries the programme was named in one reply of « radicalité » (D23.89):
+  // that exception left with the page (D23.93, 14/12/2026).
   const presidents = [
     { name: /\bGaulle\b/i, said: { 'rip-30': 'D23.88' } },
     { name: /\bChirac\b/i, said: { 'rip-30': 'D23.90' } },
@@ -343,11 +340,7 @@ void test('what is said names no politician and no party, and neither does a com
   for (const entry of riposte.entries) {
     const names = entry.id in partiesNamed ? namesAPerson : namesSomeone;
     for (const { part, reply, heard } of repliesOf(entry)) {
-      const said =
-        entry.id in movementSaid && part === movementPart
-          ? reply.text.replaceAll(movement, 'ce mouvement')
-          : reply.text;
-      assert.ok(!names(said), `${entry.id}, ${part}: names someone`);
+      assert.ok(!names(reply.text), `${entry.id}, ${part}: names someone`);
       if (heard !== null) assert.ok(!names(heard), `${entry.id}, ${part}, as heard: names someone`);
     }
     for (const { name, said } of presidents) {
@@ -359,7 +352,6 @@ void test('what is said names no politician and no party, and neither does a com
   }
   const letBy = [
     ...Object.entries(partiesNamed),
-    ...Object.entries(movementSaid),
     ...presidents.flatMap(({ said }) => Object.entries(said)),
   ];
   for (const [id, decision] of letBy) {
@@ -801,6 +793,7 @@ void test('the block of proofs is titled by what it cites: the editor’s three 
   // A circular of a minister, the fifth kind, came with the 2026 senatorial elections of
   // « radicalité » (D23.79): its name, its « Même circulaire » and its line are new texts, his to
   // validate word for word. An act of the administration comes before the judges who review it.
+  // That page was withdrawn on 14/12/2026 (D23.93): no page cites a circular, the words stay.
   assert.equal(
     proofsTitle(['circular', 'court'], say),
     `Ce que disent les circulaires et les juges${NBSP}:`,
